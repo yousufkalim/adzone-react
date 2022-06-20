@@ -1,0 +1,31 @@
+
+.location{
+    display: flex;
+}
+.searchBar{
+   margin-left: 50px;
+   
+}
+.searchBar1{
+    border: none;
+    background-color: #F1F1F1;
+ }
+ .searchsection{
+    display: flex;
+    background: #F1F1F1;
+    border-radius: 10px;
+    padding: 1%;
+    width: 45rem;
+ }
+ .searchicon{
+    margin-left: 24rem;
+ }
+ .dropdown{
+    margin-left: -2rem;
+ }
+ .line{
+    color:'black'
+ }
+.navbaruser{
+   display: flex; 
+}
