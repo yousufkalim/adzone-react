@@ -1,4 +1,68 @@
 /* Header Component Style */
-h1 {
-  color: red;
+.bgImg{
+  overflow-x: hidden;
+  position: relative;
+}
+.bgGirl{
+  position: absolute;
+  top: 8rem;
+  left: 23rem;
+}
+.bgImgb{
+  overflow-x: hidden;
+  position: relative;
+
+}
+.bgText{
+ position:absolute;
+ width: 70%;
+ font-weight: 600;
+ font-size: 24px;
+ color: #FFFFFF;
+}
+.bgText1{
+  position: absolute;
+  width: 70%;
+  margin-top: 2rem;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 90%;
+  text-align: center;
+  color: #FFFFFF;
+}
+.bgText2{
+  position: absolute;
+  width: 75%;
+  margin-top: 5rem;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 90%;
+  color: #FFFFFF;
+}
+.subImg{
+  position: fixed;
+  z-index: 100 !important;
+  margin-top: 6rem;
+  margin-left: 10rem;
+}
+
+.headerNav{
+ position: absolute;
+ top: 13%;
+ width: 21%;
+ height: 84%;
+ overflow: hidden;
+ overflow-y: scroll;
+ background-color: #FFFFFF;
+}
+::-webkit-scrollbar{
+  width: 5px;
+  
+}
+::-webkit-scrollbar-track {
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: #FFA1C9;; 
+  border-radius: 10px;
 }
