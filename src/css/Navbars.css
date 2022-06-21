@@ -1,31 +1,130 @@
-
-.location{
-    display: flex;
+/* .logotext{
+   color: #E60965;
+   font-size: 20px;
+   font-weight: 700;
+   margin-left: 8px;
+}
+.navimg{
+   margin-top: 10px;
+}
+.noAccess{
+    font-size: 11px;
+    margin-left: -5px;
+   }
+.setLocation{
+   font-size: 14px;
+   margin-left: -5px;
+}
+.setLocation a{
+   color: #E60965;
+   font-weight: 700;
+}
+.dropdown-toggle{
+   color: #828282;
 }
 .searchBar{
-   margin-left: 50px;
-   
+   margin-left: 40px;
+   height: 50px;
 }
 .searchBar1{
     border: none;
     background-color: #F1F1F1;
  }
  .searchsection{
-    display: flex;
     background: #F1F1F1;
     border-radius: 10px;
-    padding: 1%;
-    width: 45rem;
+    width: 40rem; 
+    margin-left: 1rem;
+    color: #828282;
  }
  .searchicon{
-    margin-left: 24rem;
+    margin-left: -2rem;
+    height: fit-content;
+    margin-top: 15px;
  }
  .dropdown{
     margin-left: -2rem;
+    padding: 1%;
  }
  .line{
     color:'black'
  }
-.navbaruser{
-   display: flex; 
+.user1{
+   font-size: 12px;
+   color: #16161E;
+   font-weight: 400;
+   margin-left: -20px;
+   position: absolute;
+   top: 21px;
+}
+.loginCss{
+   font-size: 14px;
+   color: #16161E;
+   font-weight: 600;
+   text-decoration: none;
+}
+.registerCss{
+   font-size: 14px;
+   color: #16161E;
+   font-weight: 600;
+   text-decoration: none;
+}
+
+@media only screen and(max-width:1000px){
+   .navimg{
+   }
+} */
+
+
+.main{
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   padding: 1% 10%;
+   box-shadow: 0 2px 2px -2px rgba(0,0,0,.2);
+}
+.logo{
+   display: flex;
+   align-items: center;
+}
+.logotext{
+   color: #E60965;
+   font-size: 20px;
+   font-weight: 700;
+   padding: 10%;
+}
+.navigation{
+   display: flex;
+   align-items: center;
+}
+.dropdown-toggle{
+   color: #828282;
+}
+.searchBar{
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   width: 50%;
+   background-color: #F1F1F1;
+   border-radius: 10px;
+   height:3rem;
+}
+.searchBar1{
+   border: none;
+   background-color: #F1F1F1;
+}
+.searchIcon{
+   padding: 2%;
+}
+.flag{
+   background-color: #FFFFFF;
+   padding: 0.6%;
+   width: 7%;
+   border: 2px solid #F1F1F1 ;
+   border-radius: 10px;
+}
+.avatar{
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
 }

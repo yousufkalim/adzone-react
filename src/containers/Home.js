@@ -3,7 +3,7 @@ import React from "react";
 
 // Importing Components
 import Header from "../components/Header";
-import Navbars from "./common/Navbars";
+import Navbars from "../components/common/Navbars";
 
 // Home Component
 export default function Home() {
