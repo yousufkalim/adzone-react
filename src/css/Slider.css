@@ -1,0 +1,8 @@
+.slidermain{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.slidermain1{
+    width: 3%;
+}

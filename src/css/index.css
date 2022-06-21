@@ -1,6 +1,7 @@
 /* Importing all CSS files */
 @import url("./Header.css");
 @import url("./Navbars.css");
+@import url("./Slider.css");
 
 /* Defaults */
 * {

@@ -17,9 +17,10 @@ import womenclothes from '../assets/headerImages/womenclothes.svg';
 import phone from '../assets/headerImages/phone.svg';
 import restaurants from '../assets/headerImages/restaurants.svg';
 import saloon from '../assets/headerImages/saloon.svg';
+import Slider from "./Slider";
 
 // Component
-export default function Header() {
+function Header() {
   return (
     <div>
       <div className="headerMain">
@@ -79,7 +80,13 @@ export default function Header() {
           </Nav>
         </Container>
       </div>
+      <br />
+      <div className="slider">
+        <Slider />
+
+      </div>
     </div>
 
   );
 }
+export default Header;
