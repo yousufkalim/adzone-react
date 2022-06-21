@@ -66,3 +66,14 @@
   background: #FFA1C9;; 
   border-radius: 10px;
 }
+.listItems{
+  padding: 4%;
+}
+.listItems a{
+  text-decoration: none;
+  list-style: none;
+  color: #16161E;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 60px;
+}

@@ -7,6 +7,16 @@ import bgImg from '../assets/headerImages/bgImg.svg';
 import bgImgb from '../assets/headerImages/bgImgb.svg';
 import bgGirl from '../assets/headerImages/bgGirl.svg';
 import subImg from '../assets/headerImages/subImg.svg';
+import cafe from '../assets/headerImages/cafe.svg';
+import electronics from '../assets/headerImages/electronics.svg';
+import football from '../assets/headerImages/football.svg';
+import game from '../assets/headerImages/game.svg';
+import hotels from '../assets/headerImages/hotels.svg';
+import menclothes from '../assets/headerImages/menclothes.svg';
+import womenclothes from '../assets/headerImages/womenclothes.svg';
+import phone from '../assets/headerImages/phone.svg';
+import restaurants from '../assets/headerImages/restaurants.svg';
+import saloon from '../assets/headerImages/saloon.svg';
 
 // Component
 export default function Header() {
@@ -31,33 +41,39 @@ export default function Header() {
           <Nav className="headerNav flex-column">
 
             <ul>
-              <Link to="/"><li>Women Clothes</li></Link>
-              <Link to="/"><li>Women Clothes</li></Link>
-              <Link to="/"><li>Women Clothes</li></Link>
-              <Link to="/"><li>Women Clothes</li></Link>
-              <Link to="/"><li>Women Clothes</li></Link>
-              <Link to="/"><li>Women Clothes</li></Link>
-              <Link to="/"><li>Women Clothes</li></Link>
-              <Link to="/"><li>Women Clothes</li></Link>
-              <Link to="/"><li>Women Clothes</li></Link>
-              <Link to="/"><li>Women Clothes</li></Link>
-              <Link to="/"><li>Women Clothes</li></Link>
-              <Link to="/"><li>Women Clothes</li></Link>
-              <Link to="/"><li>Women Clothes</li></Link>
-              <Link to="/"><li>Women Clothes</li></Link>
-              <Link to="/"><li>Women Clothes</li></Link>
-              <Link to="/"><li>Women Clothes</li></Link>
-              <Link to="/"><li>Women Clothes</li></Link>
-              <Link to="/"><li>Women Clothes</li></Link>
-              <Link to="/"><li>Women Clothes</li></Link>
-              <Link to="/"><li>Women Clothes</li></Link>
-              <Link to="/"><li>Women Clothes</li></Link>
-              <Link to="/"><li>Women Clothes</li></Link>
-              <Link to="/"><li>Women Clothes</li></Link>
-              <Link to="/"><li>Women Clothes</li></Link>
-              <Link to="/"><li>Women Clothes</li></Link>
-              <Link to="/"><li>Women Clothes</li></Link>
-              <Link to="/"><li>Women Clothes</li></Link>
+              <div className="listItems">
+                <Link to="/">
+                  <li> <img src={womenclothes} /> &nbsp; Women Clothes</li>
+                </Link>
+                <Link to="/">
+                  <li> <img src={menclothes} />  &nbsp; Men Clothes</li>
+                </Link>
+                <Link to="/">
+                  <li> <img src={football} /> &nbsp; Sports</li>
+                </Link>
+                <Link to="/">
+                  <li> <img src={cafe} /> &nbsp; Cafe</li>
+                </Link>
+                <Link to="/">
+                  <li> <img src={restaurants} /> &nbsp; Restaurants</li>
+                </Link>
+                <Link to="/">
+                  <li> <img src={hotels} /> &nbsp; Hotel & Resorts</li>
+                </Link>
+                <Link to="/">
+                  <li> <img src={phone} /> &nbsp; Mobiles & Laptops</li>
+                </Link>
+                <Link to="/">
+                  <li> <img src={game} /> &nbsp; Women Clothes</li>
+                </Link>
+                <Link to="/">
+                  <li> <img src={electronics} /> &nbsp; Electronics</li>
+                </Link>
+                <Link to="/">
+                  <li> <img src={saloon} /> &nbsp; Saloon & Spa</li>
+                </Link>
+
+              </div>
             </ul>
 
           </Nav>
