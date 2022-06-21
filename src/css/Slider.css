@@ -1,8 +1,16 @@
 .slidermain{
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    color: #16161E;
+    font-weight: 600;
+    font-size: 16px;
 }
 .slidermain1{
-    width: 3%;
+    width: 20%;
+}
+.MainSlider{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #E5E5E5;
 }

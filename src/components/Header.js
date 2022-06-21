@@ -80,11 +80,10 @@ function Header() {
           </Nav>
         </Container>
       </div>
-      <br />
       <div className="slider">
         <Slider />
-
       </div>
+
     </div>
 
   );
