@@ -5,6 +5,9 @@
     font-weight: 600;
     font-size: 16px;
 }
+.main1{
+    background-color:#E5E5E5 ;
+}
 .slidermain1{
     width: 20%;
 }
@@ -13,4 +16,10 @@
     align-items: center;
     justify-content: space-around;
     background-color: #E5E5E5;
+}
+.carousel-control-next-icon{
+    background-color: #E60965;
+}
+.carousel-control-prev-icon{
+    background-color: #E60965;
 }
