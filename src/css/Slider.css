@@ -4,9 +4,12 @@
     color: #16161E;
     font-weight: 600;
     font-size: 16px;
+    background-color: #FAFAFA;
+    border-radius: 20px;
+    padding: 1%;
 }
 .main1{
-    background-color:#E5E5E5 ;
+    background-color:#FFFFFF ;
 }
 .slidermain1{
     width: 20%;
@@ -15,7 +18,7 @@
     display: flex;
     align-items: center;
     justify-content: space-around;
-    background-color: #E5E5E5;
+    background-color: #FFFFFF;
 }
 .carousel-control-next-icon{
     background-color: #E60965;

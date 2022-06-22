@@ -40,7 +40,7 @@
   color: #FFFFFF;
 }
 .subImg{
-  position: fixed;
+  position: absolute;
   z-index: 100 !important;
   margin-top: 6rem;
   margin-left: 10rem;

@@ -1,0 +1,30 @@
+.popularStoreMain{
+    text-align: center;
+    margin: 7%;
+    
+}
+.popularStoreText1{
+    color: #16161E;
+    font-weight: 700;
+    font-size: 40px;
+}
+.popularStoreLine{
+    position: relative;
+    left: 24rem;
+    color: #E60965;
+    width: 20%;
+    border-radius: 50px;
+    padding: 0.3%;
+}
+.popularStoreText2{
+    font-weight: 400;
+    font-size: 18px;
+    color: #828282;
+}
+.loadMoreStore{
+    font-weight: 500;
+    font-size: 20px;
+}
+.loadMoreStore a{
+    color: #E60965;
+}

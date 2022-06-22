@@ -4,6 +4,9 @@ import React from "react";
 // Importing Components
 import Header from "../components/Header";
 import Navbars from "../components/common/Navbars";
+import Carts from "../components/Carts";
+import PopularSales from "../components/PopularSales";
+import PopularStore from "../components/PopularStore";
 
 // Home Component
 export default function Home() {
@@ -11,6 +14,9 @@ export default function Home() {
     <div>
       <Navbars />
       <Header />
+      <Carts />
+      <PopularSales />
+      <PopularStore />
     </div>
   );
 }
