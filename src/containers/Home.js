@@ -7,6 +7,7 @@ import Navbars from "../components/common/Navbars";
 import Carts from "../components/Carts";
 import PopularSales from "../components/PopularSales";
 import PopularStore from "../components/PopularStore";
+import AppAdd from "../components/AppAdd";
 
 // Home Component
 export default function Home() {
@@ -17,6 +18,7 @@ export default function Home() {
       <Carts />
       <PopularSales />
       <PopularStore />
+      <AppAdd />
     </div>
   );
 }
