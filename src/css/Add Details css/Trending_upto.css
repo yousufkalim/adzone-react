@@ -1,0 +1,83 @@
+.tagimg{
+    /* margin-top: -168%; */
+    position: absolute;
+    left: 0;
+    top: 3%;
+   
+ }
+ .mainimgpes{
+position: relative;
+ }
+ .uptotext{
+     font-weight: 700;
+     font-size: 40px;
+     line-height: 60px; 
+     color: #E60965;
+     font-style: normal;
+ }
+ .summerdate{
+     color: #828282;
+     font-style: normal;
+ font-weight: 600;
+ font-size: 18px;
+ line-height: 27px;
+ margin-left: 13px;
+     margin-top: 15px;
+ }
+ .celender{
+     display: flex;
+     margin-top: -5px;
+ 
+ }
+ .vectoraro{
+     margin-left: 20px;
+ 
+ }
+ .JunaidJamshaid{
+     font-style: normal;
+ font-weight: 700;
+ font-size: 22px;
+ line-height: 30px;
+ color: #16161E;
+ margin-left: 2%;
+ margin-top: 1%;
+ 
+ }
+ .clothing{
+    font-weight: 500;
+ font-size: 18px;
+ line-height: 27px;
+ color: #828282;
+ margin-left: 2%;
+ }
+ .clothingdiv{
+     margin-left: 12%;
+     margin-top: -5%;
+ }
+ .iconsstr{
+     margin-left: 1%;
+     margin-top: -3%;
+ }
+ .loremsummer{
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    color: #828282;
+ }
+ .pia{
+    width: 234px;
+    height: 66px;
+    margin-left: 4%;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 33px;
+    color: #828282;
+ }
+ .vectorAR{
+     margin-left: -4%;
+ }
+ .piabox{
+     width: 90%;
+ }

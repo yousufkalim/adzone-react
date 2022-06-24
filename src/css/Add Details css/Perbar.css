@@ -1,0 +1,15 @@
+.perbar{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+   font-weight: 400;
+font-size: 14px;
+line-height: 21px;
+width: 50% !important;
+
+}
+.perbarrepo{
+    width: 70%;
+    /* border: 3px solid; */
+    display: flex;
+}

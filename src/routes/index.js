@@ -8,12 +8,14 @@ import Home from "../containers/Home.js";
 
 const index = () => {
   return (
-    <div>
-      <Ad_details/>
-    </div>
-    // <Switch>
-    //   <Route exact path="/" component={Home} />
-    // </Switch>
+    // <div>
+    //   <Ad_details/>
+    // </div>
+    <Switch>
+      <Route exact path="/" component={Home} />
+      <Route exact path="/adddetails" component={Ad_details} />
+
+    </Switch>
     
   );
 };

@@ -1,0 +1,29 @@
+/* ----------------------- */
+@media screen and (max-width: 848px){
+    .perbarrepo{
+        width: 100%;
+}
+}
+
+@media screen and (max-width: 991px){
+    .tagimg {
+        margin-top: -47%;
+        margin-left: -64.2%;
+    }
+}
+
+
+@media screen and (max-device-width: 1060px) and (min-device-width: 992px) { 
+   
+
+    .mainimgpes{
+        margin-left: -20%;
+        margin-top: 10%;
+        width: 122%;
+        border: 2px solid red;
+}
+.clothingdiv {
+    margin-left: 17%;
+    margin-top: -8%;
+}
+} 
