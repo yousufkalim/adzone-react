@@ -1,6 +1,5 @@
 import React , {useState} from 'react'
-import AddetailsSideMenu from '../components/Ad Details/AddetailsSideMenu'
-import CrossIcon from '../components/Ad Details/AddetailsSideMenu'
+import AddetailsSideMenu from '../components/Ad Details/AddDetailsSideMenu'
 import LoactionSlider from '../components/Ad Details/LoactionSlider'
 import Perbar from '../components/Ad Details/Perbar'
 import RelatedStoreSlider from '../components/Ad Details/RelatedStoreSlider'
@@ -19,7 +18,7 @@ function Ad_details() {
 
   return (
     <>
-     <Perbar/>
+    <Perbar/>
     <Trending_uptooff/>
     <LoactionSlider  passData ={passData} setState={setState}  />
     <RelatedStoreSlider passData ={passData} setState={setState} /> 

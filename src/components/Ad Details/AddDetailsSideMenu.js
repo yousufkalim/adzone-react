@@ -2,8 +2,8 @@ import * as React from 'react';
 import Box from '@mui/material/Box';
 import Drawer from '@mui/material/Drawer';
 import Button from '@mui/material/Button';
-import Addetails from "../../components/Ad Details/addetailsdata"
-import LoactionSlider from "../../components/Ad Details/LoactionSlider"
+import Addetails from "./add_Details_Data"
+import LoactionSlider from "./LoactionSlider"
 
 export default function TemporaryDrawer(props) {
   const {setState,state}=props

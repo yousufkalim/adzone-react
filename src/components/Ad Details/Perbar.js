@@ -1,5 +1,5 @@
 import React from 'react'
-import Addetsilddata from "./addetailsdata"
+import Addetsilddata from "./add_Details_Data"
 
 const Perbar = () => {
   return (

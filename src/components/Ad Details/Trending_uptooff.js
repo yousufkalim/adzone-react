@@ -1,5 +1,5 @@
 import React from 'react'
-import Perbar from './addetailsdata';
+import Perbar from './add_Details_Data';
 function Trending_uptooff() {
   return (
     <>
@@ -10,7 +10,7 @@ function Trending_uptooff() {
         {/* ---------TRENDING PICTURE AND TAG--------------- */}
         <div className='col-lx-5 col-lg-5 col-md-12 col-sm-12 col-12  '>
           <div className='mainimgpes'>
-        <img src={Perbar[1].trendingimg} className="img-fluid border" alt="..."/>
+        <img src={Perbar[1].trendingimg} className="img-fluid mainimgpes" alt="..."/>
         <img src={Perbar[1].tag} className="img-fluid tagimg " alt="..."/>
         </div>
         </div>

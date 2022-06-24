@@ -1,10 +1,10 @@
 import React, { useEffect, useState } from 'react';
 import Carousel from 'react-multi-carousel';
 import 'react-multi-carousel/lib/styles.css';
-import Relatedstoredata from './Relatedstordata';
-import Locationdata from "../../components/Ad Details/Locationcarddata"
+import Relatedstoredata from './RelatedStorData';
+import Locationdata from "./LocationCardData"
 import Box from '@mui/material/Box';
-import Addetails from "../../components/Ad Details/addetailsdata"
+import Addetails from "./add_Details_Data"
 import Drawer from '@mui/material/Drawer';
 
 
