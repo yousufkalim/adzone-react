@@ -13,10 +13,10 @@ import Addetails from "./add_Details_Data"
 const Sliderlocation = (props) => {
   let [reviews, setReviews] = useState([]);
   const ref = React.useRef();
-  
+
   const [state, setState] = React.useState({});
-  
-   
+
+
   const toggleDrawer = (anchor, open) => (event) => {
     if (event.type === 'keydown' && (event.key === 'Tab' || event.key === 'Shift')) {
       return;
@@ -32,7 +32,7 @@ const Sliderlocation = (props) => {
       // the naming can be any, depends on you.
       breakpoint: { max: 4000, min: 3000 },
       items: 5,
-      partialVisibilityGutter: 1000 
+      partialVisibilityGutter: 1000
     },
     desktop: {
       breakpoint: { max: 3000, min: 1438 },
@@ -60,22 +60,22 @@ const Sliderlocation = (props) => {
   };
 
 
- return (
+  return (
     <>
-    <div className='container-fluid  mt-5'>
-     <div className='row'>
-      <div className='col-1'></div>
-      <div className='col'>
-      <p className='youmay'>You may also like</p>
+      <div className='container-fluid  mt-5'>
+        <div className='row'>
+          <div className='col-1'></div>
+          <div className='col'>
+            <p className='youmay'>You may also like</p>
+          </div>
+        </div>
       </div>
-     </div>
-    </div>
       <div className='Customerreviewcaruseldiv1'>
-      <div className='opactity'></div>
-      
+        <div className='opactity'></div>
+
         <Carousel
-        // customRightArrow={<CustomRightArrow />}
-        partialVisible={true} 
+          // customRightArrow={<CustomRightArrow />}
+          partialVisible={true}
           responsive={responsive}
           infinite={true}
           arrows={true}
@@ -83,65 +83,65 @@ const Sliderlocation = (props) => {
           autoPlay={true}
           className='CustomerreviewCarousel   py-3'
         >
-          {Locationdata.map((obj,index) => (
-                
-               <div className='container '>
-             
-                <div class="card border" 
-                 onClick={()=>{
+          {Locationdata.map((obj, index) => (
+
+            <div className='container '>
+
+              <div class="card border"
+                onClick={() => {
                   console.log("abc")
                   props.setState(true);
                 }}
-                  
-                 
-                 style={{
+
+
+                style={{
                   width: '260px',
-                  height: '325px', 
-                
-              
-             }}>
-              <img src={obj.heart} class="cardheart" alt="..."/>
-              <img src={obj.tag} class="trendss"/>
-
-              <img src={obj.Cardimg1} class="card-img-top" alt="..."/>
-
-              <p className="card-text upptoo" style={{marginLeft:'3%'}}>{obj.upto}</p>
-              <p className="card-text datee" style={{marginLeft:'3%'}}>{obj.date}</p>
-
-              
+                  height: '325px',
 
 
-              <div className="card-body j">
-                <p  className="card-text"style={{marginTop:'-1%',fontSize:'19px'}}>{obj.JJunaidJamshaid}</p>
-              <div className='d-flex ppiaa'>
-              <img src={obj.vectorlocation} class="" alt="..."/>
-              <p className="card-text" style={{marginLeft:'3%'}}>{obj.pia}</p>
+                }}>
+                <img src={obj.heart} class="cardheart" alt="..." />
+                <img src={obj.tag} class="trendss" />
+
+                <img src={obj.Cardimg1} class="card-img-top" alt="..." />
+
+                <p className="card-text upptoo" style={{ marginLeft: '3%' }}>{obj.upto}</p>
+                <p className="card-text datee" style={{ marginLeft: '3%' }}>{obj.date}</p>
+
+
+
+
+                <div className="card-body j">
+                  <p className="card-text" style={{ marginTop: '-1%', fontSize: '19px' }}>{obj.JJunaidJamshaid}</p>
+                  <div className='d-flex ppiaa'>
+                    <img src={obj.vectorlocation} class="" alt="..." />
+                    <p className="card-text" style={{ marginLeft: '3%' }}>{obj.pia}</p>
+                  </div>
+                </div>
+
               </div>
-              </div>
-              
-           </div> 
 
-           </div>
+            </div>
 
 
-      
+
           ))}
 
         </Carousel>
 
         <div className='opactity2'></div>
       </div>
-      
+
 
 
       <div className='mt-5'></div>
       <Drawer
-            anchor={"K"}
-            open={state["K"]}
-            onClose={toggleDrawer("K",false)}
-          >
-        
-          </Drawer>
+        anchor={"K"}
+        open={state["K"]}
+        onClose={toggleDrawer("K", false)}
+      >
+
+      </Drawer>
     </>
   );
 };

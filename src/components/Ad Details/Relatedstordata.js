@@ -17,67 +17,67 @@ import locationgrey from "../../assets/locationgrey.svg"
 import pinkarrow from "../../assets/pinkarrow.svg"
 
 
-const Relatedstoredata=[
+const Relatedstoredata = [
     {
-        storeimage:[Storeimg1],
-        heart:[hearticon],
-        bandlogo:[band1],
-        bandname:'J. Johar Town',
-        locationicongrey:[locationgrey],
-        G1MarketJoharTown:'G1 Market, Johar Town',
-        pinkarrow:[pinkarrow],
+        storeimage: [Storeimg1],
+        heart: [hearticon],
+        bandlogo: [band1],
+        bandname: 'J. Johar Town',
+        locationicongrey: [locationgrey],
+        G1MarketJoharTown: 'G1 Market, Johar Town',
+        pinkarrow: [pinkarrow],
 
     },
     {
-        storeimage:[Storeimg2],
-        heart:[hearticon],
-        bandlogo:[band2],
-        bandname:'Breakout',
-        locationicongrey:[locationgrey],
-        G1MarketJoharTown:'G1 Market, Johar Town',
-        pinkarrow:[pinkarrow],
+        storeimage: [Storeimg2],
+        heart: [hearticon],
+        bandlogo: [band2],
+        bandname: 'Breakout',
+        locationicongrey: [locationgrey],
+        G1MarketJoharTown: 'G1 Market, Johar Town',
+        pinkarrow: [pinkarrow],
 
     },
     {
-        storeimage:[Storeimg3],
-        heart:[hearticon],
-        bandlogo:[band3],
-        bandname:'FRED PERRY',
-        locationicongrey:[locationgrey],
-        G1MarketJoharTown:'G1 Market, Johar Town',
-        pinkarrow:[pinkarrow],
+        storeimage: [Storeimg3],
+        heart: [hearticon],
+        bandlogo: [band3],
+        bandname: 'FRED PERRY',
+        locationicongrey: [locationgrey],
+        G1MarketJoharTown: 'G1 Market, Johar Town',
+        pinkarrow: [pinkarrow],
 
     },
     {
-        storeimage:[Storeimg4],
-        heart:[hearticon],
-        bandlogo:[band4],
-        bandname:'Bond Street',
-        locationicongrey:[locationgrey],
-        G1MarketJoharTown:'G1 Market, Johar Town',
-        pinkarrow:[pinkarrow],
+        storeimage: [Storeimg4],
+        heart: [hearticon],
+        bandlogo: [band4],
+        bandname: 'Bond Street',
+        locationicongrey: [locationgrey],
+        G1MarketJoharTown: 'G1 Market, Johar Town',
+        pinkarrow: [pinkarrow],
 
     },
     {
-        storeimage:[Storeimg5],
-        heart:[hearticon],
-        bandlogo:[band5],
-        bandname:'Bonton',
-        locationicongrey:[locationgrey],
-        G1MarketJoharTown:'G1 Market, Johar Town',
-        pinkarrow:[pinkarrow],
+        storeimage: [Storeimg5],
+        heart: [hearticon],
+        bandlogo: [band5],
+        bandname: 'Bonton',
+        locationicongrey: [locationgrey],
+        G1MarketJoharTown: 'G1 Market, Johar Town',
+        pinkarrow: [pinkarrow],
 
     },
     {
-        storeimage:[Storeimg6],
-        heart:[hearticon],
-        bandlogo:[band6],
-        bandname:'J. Johar Town',
-        locationicongrey:[locationgrey],
-        G1MarketJoharTown:'G1 Market, Johar Town',
-        pinkarrow:[pinkarrow],
+        storeimage: [Storeimg6],
+        heart: [hearticon],
+        bandlogo: [band6],
+        bandname: 'J. Johar Town',
+        locationicongrey: [locationgrey],
+        G1MarketJoharTown: 'G1 Market, Johar Town',
+        pinkarrow: [pinkarrow],
 
     },
 
 ]
- export default Relatedstoredata
+export default Relatedstoredata
