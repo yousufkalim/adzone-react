@@ -1,5 +1,7 @@
 /* Importing all CSS files */
 @import url("./Header.css");
+@import url("./Addetails.css");
+
 
 /* Defaults */
 * {
@@ -11,4 +13,8 @@
 /* Primary Variables */
 :root {
   --primary: "green";
+}
+
+body{
+ 
 }

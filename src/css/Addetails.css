@@ -1,0 +1,408 @@
+.perbar{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+   font-weight: 400;
+font-size: 14px;
+line-height: 21px;
+width: 50% !important;
+
+}
+.perbarrepo{
+    width: 70%;
+    /* border: 3px solid; */
+    display: flex;
+}
+.tagimg{
+   margin-top: -168%;
+   
+}
+.uptotext{
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 60px; 
+    color: #E60965;
+    font-style: normal;
+}
+.summerdate{
+    color: #828282;
+    font-style: normal;
+font-weight: 600;
+font-size: 18px;
+line-height: 27px;
+margin-left: 13px;
+    margin-top: 15px;
+}
+.celender{
+    display: flex;
+    margin-top: -5px;
+
+}
+.vectoraro{
+    margin-left: 20px;
+
+}
+.JunaidJamshaid{
+    font-style: normal;
+font-weight: 700;
+font-size: 22px;
+line-height: 30px;
+color: #16161E;
+margin-left: 2%;
+margin-top: 1%;
+
+}
+.clothing{
+    font-weight: 500;
+font-size: 18px;
+line-height: 27px;
+color: #828282;
+margin-left: 2%;
+}
+.clothingdiv{
+    margin-left: 12%;
+    margin-top: -5%;
+}
+.iconsstr{
+    margin-left: 1%;
+    margin-top: -3%;
+}
+.loremsummer{
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 30px;
+color: #828282;
+}
+.pia{
+    width: 234px;
+height: 66px;
+margin-left: 4%;
+
+font-style: normal;
+font-weight: 400;
+font-size: 22px;
+line-height: 33px;
+
+/* Black Lite */
+
+color: #828282;
+}
+.vectorAR{
+    margin-left: -4%;
+}
+.piabox{
+    width: 90%;
+}
+
+.youmay{
+    font-style: normal;
+font-weight: 600;
+font-size: 32px;
+line-height: 48px;
+/* identical to box height */
+
+display: flex;
+align-items: center;
+
+/* Black */
+
+color: #16161E;
+}
+
+
+
+
+/* ---------------------------- */
+
+          /* cards */
+
+/* -------------------------------*/
+.locationyou{
+    width: 285px;
+height: 48px;
+font-style: normal;
+font-weight: 600;
+font-size: 32px;
+line-height: 48px;
+display: flex;
+align-items: center;
+color: #16161E;
+}
+.loctioncardsediting{
+display: flex;
+justify-content: space-around;
+flex-wrap: wrap;
+margin-top: 10px;
+}
+.j{
+    font-style: normal;
+font-weight: 500;
+font-size: 14px;
+line-height: 30px;
+
+
+color: #16161E;
+
+}
+.trendss{
+    width: 47%;
+    position: absolute;
+    top: 6%;
+}
+.ppiaa{
+    margin-top: -11%;
+}
+.card{
+    border-radius: 20px;
+    box-shadow: 0px 3px 12px rgba(140, 138, 138, 0.15);
+    border: none;
+}
+.cardheart{
+    position: absolute;
+    left: 80%;
+    right: -3%;
+    top: 9%;
+    bottom: 0%;
+    width: 35px;
+}
+.upptoo{
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 36px;
+    text-align: center;
+    color: #FFFFFF;
+    position: absolute;
+    left: -42%;
+    right: -2%;
+    top: 48%;
+    bottom: 0%;
+}
+.datee{
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    color: #FFFFFF;
+    flex: none;
+    order: 1;
+    flex-grow: 0;
+    position: absolute;
+    left: -108%;
+    right: -2%;
+    top: 59%;
+    bottom: 0%;
+}
+
+/* ____________________________________ */
+/* store card. */
+/* ------------------------------------- */
+.bandnam{
+    font-style: normal;
+    font-weight: 670;
+    font-size: 20px;
+    line-height: 36px;
+    display: flex;
+    align-items: center;
+    color: #16161E;
+    margin-left: 5%;
+    margin-top: -4%;
+}
+.locattioon{
+    margin-left: 5%;
+    margin-top: -9%;
+}
+.locimg{
+    width: 13px;
+    /* margin-top: -13%; */
+}
+.g1market{
+    
+
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 27px;
+    color: #828282;
+    margin-left: 0%;
+    /* margin-top: -5%; */
+
+}
+.pinkk{
+    margin-top: -14%;
+}
+
+/* ------------------------------------------ */
+.sidemenuimg{
+    position: absolute;
+    width: 810px;
+    height: 353px;
+    left: 24px;
+    top: 28px;
+    
+   
+}
+
+.trendsmenu{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 6px 26px;
+    gap: 10px;
+    position: absolute;
+    width: 186px;
+    height: 42px;
+    left: -14px;
+    top: 24px;
+
+
+}
+.sammerbox{
+    margin-top: 50%;
+}
+.sammermenu{
+    width: 20%;
+    margin-left: 2%;
+}
+.uptotextt{
+    font-weight: 700;
+    font-size: 25px;
+    line-height: 60px; 
+    color: #E60965;
+    font-style: normal;
+    
+    margin-left: 2%;
+    margin-top: 1%;
+
+}
+.summerdatee{
+    color: #828282;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 20px;
+    /* line-height: 27px; */
+    /* margin-left: -13px; */
+    margin-top: -26px;
+}
+.JunaidJamshaidd{
+    font-style: normal;
+font-weight: 700;
+font-size: 22px;
+line-height: 30px;
+color: #828282;
+
+margin-left: 2%;
+margin-top: 1%;
+
+}
+.clothing{
+    font-weight: 500;
+font-size: 18px;
+line-height: 27px;
+color: #828282;
+margin-left: 1%;
+}
+.clothingdiv{
+    margin-left: 10%;
+    margin-top: -4%;
+    width: 75%;
+}
+.iconsstr{
+    margin-left: 1%;
+    margin-top: -3%;
+}
+.loremsummerr{
+    width: 723px;
+    height: 150px;
+    margin-left: 4%;
+    margin-top: 3%;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    color: #828282;
+}
+.piaboxx{
+    width: 90%;
+    margin-top: 12%;
+}
+.locationbox{
+    margin-left: 10%;
+}
+.piaa{
+    width: 291px;
+    height: 66px;
+    margin-left: 4%;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 33px;
+    color: #828282;
+}
+.opactity{
+    position: absolute;
+width: 142px;
+height: 356px;
+    /* border: 3px solid red; */
+    z-index: 100;
+    background: linear-gradient(259.5deg, #FFFFFF 23.68%, rgba(255, 255, 255, 0.97) 57.91%, rgba(255, 255, 255, 0.95) 63.31%, rgba(255, 255, 255, 0.94) 69.63%, rgba(255, 255, 255, 0.93) 76.43%, rgba(255, 255, 255, 0.91) 83.33%, rgba(255, 255, 255, 0.87) 87.05%, rgba(255, 255, 255, 0.87) 91.36%, rgba(255, 255, 255, 0.87) 95.64%, rgba(255, 255, 255, 0.87) 104.03%, rgba(255, 255, 255, 0.87) 109.29%);
+transform: rotate(-180deg);
+}
+.opactity2{
+    position: absolute;
+    top: 85.5%;
+    left: 91%;
+width: 142px;
+height: 356px;
+    /* border: 3px solid red; */
+    z-index: 100;
+    background: linear-gradient(259.5deg, #FFFFFF 23.68%, rgba(255, 255, 255, 0.97) 57.91%, rgba(255, 255, 255, 0.95) 63.31%, rgba(255, 255, 255, 0.94) 69.63%, rgba(255, 255, 255, 0.93) 76.43%, rgba(255, 255, 255, 0.91) 83.33%, rgba(255, 255, 255, 0.87) 87.05%, rgba(255, 255, 255, 0.87) 91.36%, rgba(255, 255, 255, 0.87) 95.64%, rgba(255, 255, 255, 0.87) 104.03%, rgba(255, 255, 255, 0.87) 109.29%);
+transform: rotate(-180deg);
+}
+.opactity3{
+    position: absolute;
+    top: 140.5%;
+    left: 90%;
+width: 142px;
+height: 356px;
+    /* border: 3px solid red; */
+    z-index: 100;
+    background: linear-gradient(259.5deg, #FFFFFF 23.68%, rgba(255, 255, 255, 0.97) 57.91%, rgba(255, 255, 255, 0.95) 63.31%, rgba(255, 255, 255, 0.94) 69.63%, rgba(255, 255, 255, 0.93) 76.43%, rgba(255, 255, 255, 0.91) 83.33%, rgba(255, 255, 255, 0.87) 87.05%, rgba(255, 255, 255, 0.87) 91.36%, rgba(255, 255, 255, 0.87) 95.64%, rgba(255, 255, 255, 0.87) 104.03%, rgba(255, 255, 255, 0.87) 109.29%);
+transform: rotate(-180deg);
+}
+.storeslider{
+    width: 90%;
+    margin-left: 9%;
+}
+
+
+/* ----------------------- */
+@media screen and (max-width: 848px){
+    .perbarrepo{
+        width: 100%;
+}
+}
+
+@media screen and (max-width: 991px){
+    .tagimg {
+        margin-top: -47%;
+        margin-left: -64.2%;
+    }
+}
+
+
+@media screen and (max-device-width: 1060px) and (min-device-width: 992px) { 
+   
+
+    .mainimgpes{
+        margin-left: -20%;
+        margin-top: 10%;
+        width: 122%;
+        border: 2px solid red;
+}
+.clothingdiv {
+    margin-left: 17%;
+    margin-top: -8%;
+}
+} 
