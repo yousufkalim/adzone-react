@@ -1,0 +1,75 @@
+import React from 'react'
+import Perbar from './addetailsdata';
+function Trending_uptooff() {
+  return (
+    <>
+    <div className='container-fluid mt-3 '>
+      <div className='row '>
+        <div className='col-1 '></div>
+
+        {/* ---------TRENDING PICTURE AND TAG--------------- */}
+        <div className='col-lx-5 col-lg-5 col-md-12 col-sm-12 col-12  '>
+          <div className='mainimgpes'>
+        <img src={Perbar[1].trendingimg} className="img-fluid border" alt="..."/>
+        <img src={Perbar[1].tag} className="img-fluid tagimg " alt="..."/>
+        </div>
+        </div>
+        {/* ------------------------------------------------------- */}
+
+
+          {/* ---------------SUMMER SALES AND DETAILS---------------- */}
+        <div className='col-lx-6 col-lg-6 col-md-12 col-sm-12 col-12 '>
+
+        <img src={Perbar[1].summer} className="img-fluid mb-4 " alt="..."/>
+        
+        <p className='uptotext'>{Perbar[1].upto}</p>
+        {/* ---------------------------------------------------- */}
+        <div className='celender'>
+          <div className='celender' >
+        <img src={Perbar[1].summerIcon} className="img-fluid " alt="..."/>
+        <p className='summerdate'>{Perbar[1].summerdate}</p>
+        </div>
+        <div className='celender' >
+        <img src={Perbar[1].Vectorfull} className="img-fluid vectoraro " alt="..."/>
+        <p className='summerdate'>{Perbar[1].two_km}</p>
+          </div>
+          </div>
+        {/* ----------------------------------------------------- */}
+
+
+        <div className='d-flex'>
+        <img src={Perbar[1].Jj} className="img-fluid " alt="..."/>
+        <p className='JunaidJamshaid'>{Perbar[1].J_junaid}</p>
+        </div>
+
+        <div className='d-flex clothingdiv'>
+         
+         <img src={Perbar[1].iconstri} className="img-fluid iconsstr " alt="..."/>
+         <p className='clothing'>{Perbar[1].Clothing}</p>
+         </div>
+
+        
+       
+
+        <p className='loremsummer'>{Perbar[1].para}</p>
+
+        <div className='d-flex justify-content-between piabox '>
+        <div className='d-flex'>
+        <img src={Perbar[1].Locationicons} className="img-fluid " alt="..."/>
+        <p className='pia'>{Perbar[1].PIARoadJoharTownLahore} <p style={{ fontWeight:'600'}}>Lahore</p></p>
+       
+        </div>
+        <img src={Perbar[1].VEctorarrow} className="img-fluid vectorAR  " alt="..."/>
+
+        </div>
+
+
+        </div>
+
+      </div>
+    </div>
+    </>
+  )
+}
+
+export default Trending_uptooff;
