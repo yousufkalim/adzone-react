@@ -1,15 +1,15 @@
-.main{
+.navbar_Main{
    display: flex;
    align-items: center;
    justify-content: space-between;
    padding: 1% 10%;
    box-shadow: 0 2px 2px -2px rgba(0,0,0,.2);
 }
-.logo{
+.navbar_Logo{
    display: flex;
    align-items: center;
 }
-.logotext{
+.logo_Text{
    color: #E60965;
    font-size: 20px;
    font-weight: 700;
@@ -22,7 +22,7 @@
 .dropdown-toggle{
    color: #828282;
 }
-.searchBar{
+.navbar_Search_Bar{
    display: flex;
    align-items: center;
    justify-content: space-between;
@@ -31,7 +31,7 @@
    border-radius: 10px;
    height:3rem;
 }
-.searchBar1{
+.navbar_Search_Bar_Field{
    border: none;
    background-color: #F1F1F1;
 }

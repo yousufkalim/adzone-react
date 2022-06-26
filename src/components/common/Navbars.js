@@ -9,11 +9,11 @@ import user from '../../assets/user.svg';
 import flagicon from '../../assets/flagicon.svg';
 function Navbars() {
     return (
-        <div className='main'>
+        <div className='navbar_Main'>
             <div style={{ width: '22%', display: 'flex', justifyContent: 'space-between' }}>
-                <div className='logo'>
+                <div className='navbar_Logo'>
                     <img src={Logo} />
-                    <div className='logotext'>
+                    <div className='logo_Text'>
                         AdZone
                     </div>
                 </div>
@@ -33,13 +33,13 @@ function Navbars() {
                     </div>
                 </div>
             </div>
-            <div className='searchBar'>
+            <div className='navbar_Search_Bar'>
                 <Form className="d-flex">
                     <NavDropdown className="dropdown" title="All" id="navbarScrollingDropdown">
 
                     </NavDropdown>
                     <img src={Line1} />
-                    <FormControl className="searchBar1"
+                    <FormControl className="navbar_Search_Bar_Field"
                         type="search"
                         placeholder="Search Sales and Stores"
                         aria-label="Search" />

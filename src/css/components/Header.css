@@ -1,9 +1,9 @@
 /* Header Component Style */
-.bgImg{
+.bg_Img_Top{
   overflow-x: hidden;
   position: relative;
 }
-.bgGirl{
+.bg_Girl{
   position: absolute;
   top: 8rem;
   left: 23rem;
@@ -13,14 +13,14 @@
   position: relative;
 
 }
-.bgText{
+.bg_Tittle{
  position:absolute;
  width: 70%;
  font-weight: 600;
  font-size: 24px;
  color: #FFFFFF;
 }
-.bgText1{
+.bg_Description{
   position: absolute;
   width: 70%;
   margin-top: 2rem;
@@ -30,7 +30,7 @@
   text-align: center;
   color: #FFFFFF;
 }
-.bgText2{
+.bg_Description2{
   position: absolute;
   width: 75%;
   margin-top: 5rem;
@@ -46,7 +46,7 @@
   margin-left: 10rem;
 }
 
-.headerNav{
+.header_Nav{
  position: absolute;
  top: 13%;
  width: 21%;
@@ -66,10 +66,10 @@
   background: #FFA1C9;; 
   border-radius: 10px;
 }
-.listItems{
+.list_Items{
   padding: 4%;
 }
-.listItems a{
+.list_Items a{
   text-decoration: none;
   list-style: none;
   color: #16161E;

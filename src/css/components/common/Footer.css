@@ -1,0 +1,8 @@
+.footer_Main{
+    display: block;
+    height: 50vh;
+    background-image: url('../../../assets/footer/footerImgb.svg');
+    background-repeat: repeat-x;
+    background-size: contain;
+    background-position: center center;
+}

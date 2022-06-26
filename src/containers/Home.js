@@ -8,6 +8,7 @@ import Carts from "../components/Carts";
 import PopularSales from "../components/PopularSales";
 import PopularStore from "../components/PopularStore";
 import AppAdd from "../components/AppAdd";
+import Footer from "../components/common/Footer";
 
 // Home Component
 export default function Home() {
@@ -19,6 +20,7 @@ export default function Home() {
       <PopularSales />
       <PopularStore />
       <AppAdd />
+      <Footer />
     </div>
   );
 }

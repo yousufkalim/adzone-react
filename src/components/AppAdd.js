@@ -9,7 +9,7 @@ function AppAdd() {
         <div className='appAddMain'>
             <Container>
                 <div className='appMain'>
-                    <div>
+                    <div className=''>
                         <img className='mobileImage1' src={mobilePic} />
                     </div>
                     <div className='appText'>

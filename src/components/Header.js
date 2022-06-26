@@ -23,15 +23,15 @@ import Slider from "./Slider";
 function Header() {
   return (
     <div>
-      <div className="headerMain">
-        <div className="bgImg">
+      <div className="header_Main">
+        <div className="bg_Img_Top">
           <img src={bgImg} />
         </div>
-        <div className="bgGirl">
+        <div className="bg_Girl">
           <img src={bgGirl} />
-          <span className="bgText">END OF SEASON</span>
-          <span className="bgText1">SALE</span>
-          <span className="bgText2">50% OFF</span>
+          <span className="bg_Tittle">END OF SEASON</span>
+          <span className="bg_Description">SALE</span>
+          <span className="bg_Description2">50% OFF</span>
           <img className="subImg" src={subImg} />
         </div>
 
@@ -39,10 +39,10 @@ function Header() {
           <img src={bgImgb} />
         </div>
         <Container>
-          <Nav className="headerNav flex-column">
+          <Nav className="header_Nav flex-column">
 
             <ul>
-              <div className="listItems">
+              <div className="list_Items">
                 <Link to="/">
                   <li> <img src={womenclothes} /> &nbsp; Women Clothes</li>
                 </Link>
@@ -80,7 +80,7 @@ function Header() {
           </Nav>
         </Container>
       </div>
-      <div className="slider">
+      <div className="header_Slider">
         <Slider />
       </div>
 
