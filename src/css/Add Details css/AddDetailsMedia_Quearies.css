@@ -6,7 +6,7 @@
 }
 
 @media screen and (max-width: 991px) {
-    .tagimg {
+    .tag_Img {
         margin-top: -47%;
         margin-left: -64.2%;
     }
@@ -23,7 +23,7 @@
         border: 2px solid red;
     }
 
-    .clothingdiv {
+    .clothing_Div {
         margin-left: 17%;
         margin-top: -8%;
     }
@@ -63,7 +63,7 @@
         margin-left: 8%;
     }
 
-    .clothingdiv {
+    .clothing_Div {
         margin-left: 20%;
     }
 
@@ -112,6 +112,30 @@
         margin-left: 15%;
     }
 
+    .css-7sw0g {
+        width: 550px !important;
+    }
+
+    .sidemenuimg {
+        position: absolute;
+        width: 504px;
+        height: 255px;
+    }
+
+    .loremsummerr {
+        width: 512px;
+        height: 150px;
+
+    }
+
+    .piaboxx {
+        width: 90%;
+        margin-top: 30%;
+    }
+
+    .sammermenu {
+        width: 26%;
+    }
 }
 
 @media screen and (max-device-width: 375px) and (min-device-width:320px) {
@@ -145,7 +169,7 @@
         margin-top: 4%;
     }
 
-    .clothingdiv {
+    .clothing_Div {
         margin-left: 23%;
         margin-top: -12%;
     }
@@ -188,12 +212,139 @@
         margin-top: 4%;
     }
 
-    .clothingdiv {
+    .clothing_div {
         margin-left: 29%;
         margin-top: -12%;
     }
 
     .card_Using_in_media {
         margin-left: 13%;
+    }
+
+    .css-7sw0g {
+        width: 396px !important;
+    }
+
+    .sidemenuimg {
+
+        width: 374px;
+        top: -2%;
+    }
+
+    .trendsmenu {
+
+        width: 146px;
+        top: 53px;
+    }
+
+    .uptotextt {
+        font-weight: 700;
+        font-size: 15px;
+    }
+
+    .summerdatee {
+        color: #828282;
+        font-style: normal;
+        font-weight: 600;
+        font-size: 15px;
+        /* line-height: 27px; */
+        /* margin-left: -13px; */
+        margin-top: -18px;
+    }
+
+    .JunaidJamshaidd {
+        font-style: normal;
+        font-weight: 700;
+        font-size: 18px;
+    }
+
+    .clothing {
+        font-weight: 500;
+        font-size: 15px;
+    }
+
+    .iconsstr {
+        margin-left: -9%;
+        margin-top: -6%;
+        width: 7%;
+    }
+
+
+
+    .loremsummerr {
+
+        width: 384px;
+
+        margin-left: 4%;
+        margin-top: 3%;
+        font-style: normal;
+        font-weight: 400;
+        font-size: 15px;
+        line-height: 23px;
+        color: #828282;
+    }
+
+    .piaa {
+        width: 291px;
+        height: 66px;
+        margin-left: 4%;
+        font-style: normal;
+        font-weight: 400;
+        font-size: 15px;
+        margin-top: 6%;
+    }
+
+    .locationbox {
+        margin-left: 10%;
+        width: 19%;
+    }
+}
+
+@media screen and (max-device-width: 375px) and (min-device-width:320px) {
+    .css-7sw0g {
+        width: 313px !important;
+    }
+
+    .sidemenuimg {
+        width: 299px;
+        top: -10%;
+    }
+
+    .trendsmenu {
+        width: 134px;
+        top: 117px;
+    }
+
+    .sammermenu {
+        width: 37%;
+        margin-left: 3%;
+    }
+
+    .clothing_Div {
+        margin-left: 32%;
+        margin-top: -15%;
+    }
+
+    .loremsummerr {
+        width: 294px;
+        margin-left: 4%;
+        margin-top: 3%;
+        font-style: normal;
+        font-weight: 400;
+        font-size: 13px;
+    }
+
+    .piaa {
+        width: 226px;
+        height: 66px;
+        margin-left: 4%;
+        font-style: normal;
+        font-weight: 400;
+        font-size: 11px;
+        margin-top: 25%;
+    }
+
+    .lahore {
+        margin-top: -11%;
     }
 }

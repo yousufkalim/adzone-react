@@ -1,4 +1,4 @@
-.tagimg {
+.tag_Img {
     /* margin-top: -168%; */
     position: absolute;
     left: 0;
@@ -18,7 +18,7 @@
     font-style: normal;
 }
 
-.summerdate {
+.summer_Date {
     color: #828282;
     font-style: normal;
     font-weight: 600;
@@ -34,7 +34,7 @@
 
 }
 
-.vectoraro {
+.vectorArroww {
     margin-left: 20px;
 
 }
@@ -58,12 +58,12 @@
     margin-left: 2%;
 }
 
-.clothingdiv {
+.clothing_Div {
     margin-left: 12%;
     margin-top: -5%;
 }
 
-.triangleicon {
+.triangle_Icon {
     margin-left: 1%;
     margin-top: -3%;
 }

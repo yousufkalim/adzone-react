@@ -1,7 +1,7 @@
 /* ____________________________________ */
 /* store card. */
 /* ------------------------------------- */
-.bandName {
+.band_Name {
     font-style: normal;
     font-weight: 670;
     font-size: 20px;
@@ -23,7 +23,7 @@
 
 }
 
-.g1market {
+.g1Market {
 
 
     font-style: normal;
@@ -203,4 +203,8 @@
     top: 9%;
     bottom: 0%;
     width: 35px;
+}
+
+.lahore {
+    font-weight: 600;
 }
