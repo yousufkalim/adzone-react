@@ -116,24 +116,24 @@
         width: 550px !important;
     }
 
-    .sidemenuimg {
+    .side_Menuimg {
         position: absolute;
         width: 504px;
         height: 255px;
     }
 
-    .loremsummerr {
+    .LoremSummerr {
         width: 512px;
         height: 150px;
 
     }
 
-    .piaboxx {
+    .PIA_box {
         width: 90%;
         margin-top: 30%;
     }
 
-    .sammermenu {
+    .sammer_Menu {
         width: 26%;
     }
 }
@@ -225,24 +225,24 @@
         width: 396px !important;
     }
 
-    .sidemenuimg {
+    .side_Menuimg {
 
         width: 374px;
         top: -2%;
     }
 
-    .trendsmenu {
+    .trends_Menu {
 
         width: 146px;
         top: 53px;
     }
 
-    .uptotextt {
+    .upto_Text {
         font-weight: 700;
         font-size: 15px;
     }
 
-    .summerdatee {
+    .Summer_Date {
         color: #828282;
         font-style: normal;
         font-weight: 600;
@@ -271,7 +271,7 @@
 
 
 
-    .loremsummerr {
+    .LoremSummerr {
 
         width: 384px;
 
@@ -294,7 +294,7 @@
         margin-top: 6%;
     }
 
-    .locationbox {
+    .location_Box {
         margin-left: 10%;
         width: 19%;
     }
@@ -305,17 +305,17 @@
         width: 313px !important;
     }
 
-    .sidemenuimg {
+    .side_Menuimg {
         width: 299px;
         top: -10%;
     }
 
-    .trendsmenu {
+    .trends_Menu {
         width: 134px;
         top: 117px;
     }
 
-    .sammermenu {
+    .sammer_Menu {
         width: 37%;
         margin-left: 3%;
     }
@@ -325,7 +325,7 @@
         margin-top: -15%;
     }
 
-    .loremsummerr {
+    .LoremSummerr {
         width: 294px;
         margin-left: 4%;
         margin-top: 3%;

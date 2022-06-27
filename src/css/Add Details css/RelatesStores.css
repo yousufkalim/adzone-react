@@ -37,7 +37,7 @@
 }
 
 /* ------------------------------------------ */
-.sidemenuimg {
+.side_Menuimg {
     position: absolute;
     width: 810px;
     height: 353px;
@@ -47,7 +47,7 @@
 
 }
 
-.trendsmenu {
+.trends_Menu {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
@@ -63,16 +63,16 @@
 
 }
 
-.sammerbox {
+.sammer_Box {
     margin-top: 50%;
 }
 
-.sammermenu {
+.sammer_Menu {
     width: 20%;
     margin-left: 2%;
 }
 
-.uptotextt {
+.upto_Text {
     font-weight: 700;
     font-size: 25px;
     line-height: 60px;
@@ -84,7 +84,7 @@
 
 }
 
-.summerdatee {
+.Summer_Date {
     color: #828282;
     font-style: normal;
     font-weight: 600;
@@ -114,7 +114,7 @@
     margin-left: 1%;
 }
 
-.clothingdiv {
+.clothing_Div {
     margin-left: 10%;
     margin-top: -4%;
     width: 75%;
@@ -125,7 +125,7 @@
     margin-top: -3%;
 }
 
-.loremsummerr {
+.LoremSummerr {
     width: 723px;
     height: 150px;
     margin-left: 4%;
@@ -137,12 +137,12 @@
     color: #828282;
 }
 
-.piaboxx {
+.PIA_Box {
     width: 90%;
     margin-top: 12%;
 }
 
-.locationbox {
+.location_Box {
     margin-left: 10%;
 }
 

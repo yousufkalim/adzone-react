@@ -18,38 +18,38 @@ export default function TemporaryDrawer(props) {
 
 
       <div className='container-fluid '>
-        <div className='row  sidemenuimg '>
+        <div className='row  side_Menuimg '>
           <img src={Addetails[1].sidemenubannerr} className="sidemenubanner" alt="..." />
-          <img src={Addetails[1].tag} className="trendsmenu" alt="..." />
+          <img src={Addetails[1].tag} className="trends_Menu" alt="..." />
         </div>
       </div>
 
-      <div className='container-fluid bdanger sammerbox  -danger'>
+      <div className='container-fluid bdanger sammer_Box'>
         <div className='row  '>
-          <img src={Addetails[1].summer} className="img-fluid sammermenu  -danger" alt="..." />
+          <img src={Addetails[1].summer} className="img-fluid sammer_Menu " alt="..." />
         </div>
       </div>
 
-      <div className='container-fluid  -danger '>
+      <div className='container-fluid '>
         <div className='row  '>
           <div className='d-flex justify-content-between'>
-            <p className='uptotextt'>{Addetails[1].upto}</p>
+            <p className='upto_Text'>{Addetails[1].upto}</p>
             <div>
               <img src={Addetails[1].summerIcon} className="img-fluid celender " style={{ marginLeft: '-35%', marginTop: '18%' }} alt="..." />
-              <p className='summerdatee'>{Addetails[1].summerdate}</p>
+              <p className='Summer_Date'>{Addetails[1].summerdate}</p>
             </div>
           </div>
         </div>
       </div>
 
-      <div className='container-fluid   -danger'>
+      <div className='container-fluid '>
         <div className='row  '>
           <div className='d-flex'>
             <img src={Addetails[1].Jj} className="img-fluid " alt="..." />
             <p className='JunaidJamshaidd'>{Addetails[1].J_junaid}</p>
           </div>
 
-          <div className='d-flex clothingdiv  -danger'>
+          <div className='d-flex Clothing_Div'>
 
             <img src={Addetails[1].iconstri} className="img-fluid iconsstr " alt="..." />
             <p className='clothing  -danger'>{Addetails[1].Clothing}</p>
@@ -57,10 +57,10 @@ export default function TemporaryDrawer(props) {
 
         </div>
       </div>
-      <p className='loremsummerr '>{Addetails[1].para2}</p>
-      <div className='d-flex justify-content-between piaboxx '>
+      <p className='LoremSummerr '>{Addetails[1].para2}</p>
+      <div className='d-flex justify-content-between PIA_Box '>
         <div className='d-flex'>
-          <img src={Addetails[1].Locationicons} className="img-fluid locationbox " alt="..." />
+          <img src={Addetails[1].Locationicons} className="img-fluid location_Box " alt="..." />
           <p className='piaa'>{Addetails[1].PIARoadJoharTownLahore}
             <p className='Lahore'>Lahore</p>
           </p>
