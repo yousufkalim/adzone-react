@@ -99,7 +99,7 @@ const Sliderlocation = (props) => {
 
 
                 }}>
-                <img src={obj.heart} class="cardheart" alt="..." />
+                <img src={obj.heart} class="card_Heart" alt="..." />
                 <img src={obj.tag} class="trending_Card_Tags" />
 
                 <img src={obj.Cardimg1} class="card-img-top" alt="..." />

@@ -11,7 +11,7 @@ function Trending_uptooff() {
           <div className='col-lx-5 col-lg-5 col-md-12 col-sm-12 col-12  '>
             <div className='Banner_MAin_Image'>
               <img src={Perbar[1].trendingimg} className="img-fluid Banner_MAin_Image" alt="..." />
-              <img src={Perbar[1].tag} className="img-fluid tagimg " alt="..." />
+              <img src={Perbar[1].tag} className="img-fluid tag_Img " alt="..." />
             </div>
           </div>
           {/* ------------------------------------------------------- */}
@@ -27,11 +27,11 @@ function Trending_uptooff() {
             <div className='calender'>
               <div className='calender' >
                 <img src={Perbar[1].summerIcon} className="img-fluid " alt="..." />
-                <p className='summerdate'>{Perbar[1].summerdate}</p>
+                <p className='summer_Date'>{Perbar[1].summerdate}</p>
               </div>
               <div className='calender' >
-                <img src={Perbar[1].Vectorfull} className="img-fluid vectoraro " alt="..." />
-                <p className='summerdate'>{Perbar[1].two_km}</p>
+                <img src={Perbar[1].Vectorfull} className="img-fluid vectorArroww " alt="..." />
+                <p className='summer_Date'>{Perbar[1].two_km}</p>
               </div>
             </div>
             {/* ----------------------------------------------------- */}
@@ -42,9 +42,9 @@ function Trending_uptooff() {
               <p className='JunaidJamshaid'>{Perbar[1].J_junaid}</p>
             </div>
 
-            <div className='d-flex clothingdiv'>
+            <div className='d-flex clothing_Div'>
 
-              <img src={Perbar[1].iconstri} className="img-fluid triangleicon " alt="..." />
+              <img src={Perbar[1].iconstri} className="img-fluid triangle_Icon " alt="..." />
               <p className='clothingText'>{Perbar[1].Clothing}</p>
             </div>
 

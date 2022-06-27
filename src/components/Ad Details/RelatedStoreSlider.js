@@ -2,9 +2,6 @@ import React, { useEffect, useState } from 'react';
 import Carousel from 'react-multi-carousel';
 import 'react-multi-carousel/lib/styles.css';
 import Relatedstoredata from './RelatedStorData';
-import Locationdata from "./LocationCardData"
-import Box from '@mui/material/Box';
-import Addetails from "./add_Details_Data"
 import Drawer from '@mui/material/Drawer';
 
 
@@ -81,7 +78,7 @@ const RelatedStoreSlider = (props) => {
           {Relatedstoredata.map((obj, index) => (
             <div class="card RelatedCard "
               onClick={() => {
-                console.log("abc")
+
                 props.setState(true);
               }}
 
@@ -100,14 +97,13 @@ const RelatedStoreSlider = (props) => {
 
 
               <div class="card-body " style={{ marginTop: '2%', display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-                {/* <div style={{display:"flex",alignItems:"center"}}> */}
                 <div className='d-flex '>
                   <img src={obj.bandlogo} alt="..." />
                 </div>
                 <div style={{ width: "70%" }}>
                   <p
                     class="card-text"
-                    className='bandName'
+                    className='band_Name'
                   >{obj.bandname}</p>
                   <div
                     style={{ display: "flex", alignItems: 'center' }}
@@ -118,7 +114,7 @@ const RelatedStoreSlider = (props) => {
                       class="location_Icons "
                       alt="..." />
                     <p
-                      class="card-text g1market"
+                      class="card-text g1Market"
                     >{obj.G1MarketJoharTown}</p>
                   </div>
                 </div>

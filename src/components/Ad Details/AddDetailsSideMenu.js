@@ -1,9 +1,7 @@
 import * as React from 'react';
 import Box from '@mui/material/Box';
 import Drawer from '@mui/material/Drawer';
-import Button from '@mui/material/Button';
 import Addetails from "./add_Details_Data"
-import LoactionSlider from "./LoactionSlider"
 
 export default function TemporaryDrawer(props) {
   const { setState, state } = props
@@ -20,15 +18,15 @@ export default function TemporaryDrawer(props) {
 
 
       <div className='container-fluid '>
-        <div className='row = sidemenuimg'>
+        <div className='row  sidemenuimg '>
           <img src={Addetails[1].sidemenubannerr} className="sidemenubanner" alt="..." />
           <img src={Addetails[1].tag} className="trendsmenu" alt="..." />
         </div>
       </div>
 
-      <div className='container-fluid b-danger sammerbox'>
+      <div className='container-fluid bdanger sammerbox  -danger'>
         <div className='row  '>
-          <img src={Addetails[1].summer} className="img-fluid sammermenu" alt="..." />
+          <img src={Addetails[1].summer} className="img-fluid sammermenu  -danger" alt="..." />
         </div>
       </div>
 
@@ -44,7 +42,7 @@ export default function TemporaryDrawer(props) {
         </div>
       </div>
 
-      <div className='container-fluid  -danger'>
+      <div className='container-fluid   -danger'>
         <div className='row  '>
           <div className='d-flex'>
             <img src={Addetails[1].Jj} className="img-fluid " alt="..." />
@@ -63,14 +61,16 @@ export default function TemporaryDrawer(props) {
       <div className='d-flex justify-content-between piaboxx '>
         <div className='d-flex'>
           <img src={Addetails[1].Locationicons} className="img-fluid locationbox " alt="..." />
-          <p className='piaa'>{Addetails[1].PIARoadJoharTownLahore} <p style={{ fontWeight: '600' }}>Lahore</p></p>
+          <p className='piaa'>{Addetails[1].PIARoadJoharTownLahore}
+            <p className='Lahore'>Lahore</p>
+          </p>
 
         </div>
         <img src={Addetails[1].VEctorarrow} className="img-fluid vectorAR" alt="..." />
 
       </div>
       <p style={{ marginTop: '3%' }}></p>
-    </Box>
+    </Box >
   );
 
   return (
