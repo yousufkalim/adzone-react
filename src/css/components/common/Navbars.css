@@ -1,13 +1,12 @@
-.navbar_Main{
+.navbar{
    display: flex;
    align-items: center;
-   justify-content: space-between;
    padding: 1% 10%;
-   box-shadow: 0 2px 2px -2px rgba(0,0,0,.2);
+   box-shadow: 0 4px 2px -2px rgba(0,0,0,.2);
 }
 .navbar_Logo{
    display: flex;
-   align-items: center;
+   align-items: center;;
 }
 .logo_Text{
    color: #E60965;
@@ -15,9 +14,24 @@
    font-weight: 700;
    padding: 10%;
 }
+.locationIcon{
+   color: #828282;
+   cursor: pointer;
+}
 .navigation{
    display: flex;
    align-items: center;
+}
+.navigationText1{
+   font-size: 11px;
+   color: #828282;
+}
+.navigationText2{
+   font-size: 14px;
+   font-weight: 600;
+}
+.navigationText2 a{
+   color: #E60965;
 }
 .dropdown-toggle{
    color: #828282;
@@ -36,17 +50,80 @@
    background-color: #F1F1F1;
 }
 .searchIcon{
-   padding: 2%;
+   color: #828282;
+   position: relative;
+   right: 4%;
+   cursor: pointer;
 }
 .flag{
+   display: flex;
+   align-items: center;
    background-color: #FFFFFF;
    padding: 0.6%;
    width: 7%;
    border: 2px solid #F1F1F1 ;
    border-radius: 10px;
 }
+.pakistan_Flag_Arrow{
+   color: #828282;
+   cursor: pointer;
+}
 .avatar{
    display: flex;
    align-items: center;
    justify-content: space-between;
 }
+.avatar_Text1{
+   color:#16161E;
+   font-size: 12px;
+}
+.avatar_Text2{
+   font-size: 14px;
+   font-weight: 600;
+}
+.avatar_Text2 a{
+   color: #16161E;
+   text-decoration: none;
+}
+
+
+@media  screen and (max-width: 991px){
+   .nav1{
+     display: none;
+  
+   }
+ }
+
+
+
+
+
+
+ .navbar_Slider{
+   display: none;
+  }
+  @media  screen and (max-width: 991px){
+   .navbar_Slider{
+     display: block;
+     height: 30vh;
+     overflow: hidden;
+     overflow-y: scroll;
+   }
+   .list_Items_Navbar{
+      padding: 0%;
+   }
+   .list_Items_Navbar a{
+      text-decoration: none;
+      list-style: none;
+      color: #16161E;
+      font-weight: 600;
+      font-size: 16px;
+      line-height: 50px;
+   }
+   .navbar_Search_Bar{
+      width: 100%;
+   }
+}
+ 
+
+  

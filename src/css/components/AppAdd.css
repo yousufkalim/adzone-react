@@ -1,33 +1,34 @@
-.appAddMain{
+.app_Add_Main{
     background-color: #FAFAFA;
 }
-.appMain{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    
-}
-.mobileImage1{
+.mobile_Image1{
    height: 30rem;
-   width: 35rem;
 }
-.appText{
+.app_Text{
     position: relative;
-    top: -3rem;
+    top: 4rem;
+    /* position: relative;
+    top: -3rem; */
 }
-.appText1{
+.app_Text1{
     color: #E60965;
     font-weight: 700;
     font-size: 40px;
 }
-.appText2{
+.app_Text2{
     font-weight: 300;
     font-size: 16px;
 }
-.logoImage{
+.logo_Image{
     display: flex;
     align-items: center;
 }
 
 /* Media_Query */
+
+@media  screen and (max-width: 991px){
+    .mobile_Image1{
+        width: 100%;
+    }
+    }
 

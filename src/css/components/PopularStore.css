@@ -1,14 +1,14 @@
-.popularStoreMain{
+.popular_Store_Main{
     text-align: center;
     margin: 7%;
     
 }
-.popularStoreText1{
+.popular_Store_Text1{
     color: #16161E;
     font-weight: 700;
     font-size: 40px;
 }
-.popularStoreLine{
+.popular_Store_Line{
     position: relative;
     left: 24rem;
     color: #E60965;
@@ -16,15 +16,19 @@
     border-radius: 50px;
     padding: 0.3%;
 }
-.popularStoreText2{
+.popular_Store_Text2{
     font-weight: 400;
     font-size: 18px;
     color: #828282;
 }
-.loadMoreStore{
+.load_More_Store_Icon{
+    color: #E60965;
+    cursor: pointer;
+}
+.load_More_Store{
     font-weight: 500;
     font-size: 20px;
 }
-.loadMoreStore a{
+.load_More_Store a{
     color: #E60965;
 }

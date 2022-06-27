@@ -1,14 +1,14 @@
-.popularSalesMain{
+.popular_Sales_Main{
     text-align: center;
     margin: 7%;
     
 }
-.popularText1{
+.popular_Sales_Text1{
     color: #16161E;
     font-weight: 700;
     font-size: 40px;
 }
-.popularLine{
+.popular_Sales_Line{
     position: relative;
     left: 24rem;
     color: #E60965;
@@ -16,15 +16,19 @@
     border-radius: 50px;
     padding: 0.3%;
 }
-.popularText2{
+.popular_Sales_Text2{
     font-weight: 400;
     font-size: 18px;
     color: #828282;
 }
-.loadMore{
+.load_More_Sales_Icon{
+    color: #E60965;
+    cursor: pointer;
+}
+.load_More_Sales{
     font-weight: 500;
     font-size: 20px;
 }
-.loadMore a{
+.load_More_Sales a{
     color: #E60965;
 }

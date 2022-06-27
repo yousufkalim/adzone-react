@@ -1,70 +1,155 @@
 import React from 'react'
-import { NavDropdown, Form, FormControl } from 'react-bootstrap';
-import Logo from '../../assets/Logo.svg';
-import navigation from '../../assets/navigation.svg';
-import searchicon from '../../assets/searchicon.svg';
-import Line1 from '../../assets/Line1.svg';
-import pakistanflag from '../../assets/pakistanflag.svg';
-import user from '../../assets/user.svg';
-import flagicon from '../../assets/flagicon.svg';
+import { Typography } from '@mui/material';
+import { Navbar, NavDropdown, Nav, Form, FormControl, Container } from 'react-bootstrap';
+import { Link } from 'react-router-dom'
+
+//Importing Pictures
+import Logo from '../../assets/navbar/Logo.svg';
+import Line1 from '../../assets/navbar/Line1.svg';
+import pakistanflag from '../../assets//navbar/pakistanflag.svg';
+
+import cafe from '../../assets/headerImages/cafe.svg';
+import electronics from '../../assets/headerImages/electronics.svg';
+import football from '../../assets/headerImages/football.svg';
+import game from '../../assets/headerImages/game.svg';
+import hotels from '../../assets/headerImages/hotels.svg';
+import menclothes from '../../assets/headerImages/menclothes.svg';
+import womenclothes from '../../assets/headerImages/womenclothes.svg';
+import phone from '../../assets/headerImages/phone.svg';
+import restaurants from '../../assets/headerImages/restaurants.svg';
+import saloon from '../../assets/headerImages/saloon.svg';
+
+//Importing Icons
+import LocationOffIcon from '@mui/icons-material/LocationOff';
+import SearchIcon from '@mui/icons-material/Search';
+import KeyboardArrowDownIcon from '@mui/icons-material/KeyboardArrowDown';
+
+//Importing Avatar
+import Avatar from '@mui/material/Avatar';
+import Stack from '@mui/material/Stack';
+
 function Navbars() {
     return (
-        <div className='navbar_Main'>
-            <div style={{ width: '22%', display: 'flex', justifyContent: 'space-between' }}>
+
+        <Navbar expand="lg" className='navbar'>
+            <div>
                 <div className='navbar_Logo'>
                     <img src={Logo} />
                     <div className='logo_Text'>
                         AdZone
                     </div>
                 </div>
+            </div>
+            &nbsp;&nbsp;&nbsp;&nbsp;
+            <Navbar.Toggle aria-controls="basic-navbar-nav" style={{ color: '#E60965' }} />
+            <Navbar.Collapse id="basic-navbar-nav">
+                <Nav.Link className='nav1'>
+                    <div className='navigation'>
+                        <LocationOffIcon className='locationIcon' />
 
-                <div className='navigation'>
-                    <img src={navigation} />&nbsp;
-                    <div className='navigationText'>
-                        <span className='navigationText1' style={{
-                            color: '#828282', fontSize: '11px', padding: '4%'
-                        }}>
-                            No Access
-                        </span>
-                        <br />
-                        <span style={{ color: '#E60965', fontSize: '14px', fontWeight: '600' }}>
-                            Set Location
-                        </span>
+                        <Typography>
+                            <div className='navigationText'>
+                                <div className='navigationText1'>
+                                    No Access
+                                </div>
+                                <div className='navigationText2'>
+                                    <a href="#">Set Location</a>
+                                </div>
+                            </div>
+                        </Typography>
+
+                    </div>
+                </Nav.Link>
+                &nbsp;&nbsp;&nbsp;&nbsp;
+                <div className='navbar_Search_Bar'>
+                    <Form className="d-flex">
+                        <NavDropdown className="dropdown" title="All" id="navbarScrollingDropdown">
+
+                        </NavDropdown>
+                        <img src={Line1} />
+                        <FormControl className="navbar_Search_Bar_Field"
+                            type="search"
+                            placeholder="Search Sales and Stores"
+                            aria-label="Search" />
+
+                    </Form>
+                    <SearchIcon className='searchIcon nav1' />
+                </div>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <div className='flag nav1'>
+                    <div className='flagPakistan'>
+                        <img src={pakistanflag} />
+                    </div>
+                    <div className='pakistan_Flag_Arrow'>
+                        <KeyboardArrowDownIcon />
                     </div>
                 </div>
-            </div>
-            <div className='navbar_Search_Bar'>
-                <Form className="d-flex">
-                    <NavDropdown className="dropdown" title="All" id="navbarScrollingDropdown">
+                &nbsp;&nbsp;&nbsp;&nbsp;
+                <Nav.Link className='nav1'>
+                    <div className='avatar'>
+                        <Stack direction="row" spacing={2}>
+                            <Avatar alt="Remy Sharp" />
+                        </Stack>
+                        &nbsp;
+                        <Typography>
+                            <div className='avatar_Text'>
+                                <div className='avatar_Text1'>
+                                    Hello!
+                                </div>
+                                <div className='avatar_Text2'>
+                                    <a href="#">Login/</a>
+                                    <a href="#">Register</a>
+                                </div>
+                            </div>
+                        </Typography>
+                    </div>
+                </Nav.Link>
 
-                    </NavDropdown>
-                    <img src={Line1} />
-                    <FormControl className="navbar_Search_Bar_Field"
-                        type="search"
-                        placeholder="Search Sales and Stores"
-                        aria-label="Search" />
 
-                </Form>
-                <img className="searchIcon" src={searchicon} />
-            </div>
+                <Nav className="navbar_Slider flex-column">
 
-            <div className='flag'>
-                <img src={pakistanflag} />&nbsp;
-                <img src={flagicon} />
-            </div>
-            <div className='avatar'>
-                <img src={user} alt="/" />&nbsp;
-                <div className='user1'>
-                    <span style={{ color: '#828282', fontSize: '12px', fontWeight: '400', padding: '4%' }}>
-                        Hello!</span>
-                    <br />
-                    <span style={{ color: '#16161E', fontSize: '14px', fontWeight: '500', padding: '4%' }}>
-                        Login/Register
-                    </span>
-                </div>
-            </div>
+                    <ul>
+                        <div className="list_Items_Navbar">
+                            <Link to="/">
+                                <li> <img src={womenclothes} /> &nbsp; Women Clothes</li>
+                            </Link>
+                            <Link to="/">
+                                <li> <img src={menclothes} />  &nbsp; Men Clothes</li>
+                            </Link>
+                            <Link to="/">
+                                <li> <img src={football} /> &nbsp; Sports</li>
+                            </Link>
+                            <Link to="/">
+                                <li> <img src={cafe} /> &nbsp; Cafe</li>
+                            </Link>
+                            <Link to="/">
+                                <li> <img src={restaurants} /> &nbsp; Restaurants</li>
+                            </Link>
+                            <Link to="/">
+                                <li> <img src={hotels} /> &nbsp; Hotel & Resorts</li>
+                            </Link>
+                            <Link to="/">
+                                <li> <img src={phone} /> &nbsp; Mobiles & Laptops</li>
+                            </Link>
+                            <Link to="/">
+                                <li> <img src={game} /> &nbsp; Women Clothes</li>
+                            </Link>
+                            <Link to="/">
+                                <li> <img src={electronics} /> &nbsp; Electronics</li>
+                            </Link>
+                            <Link to="/">
+                                <li> <img src={saloon} /> &nbsp; Saloon & Spa</li>
+                            </Link>
 
-        </div>
+                        </div>
+                    </ul>
+
+                </Nav>
+
+            </Navbar.Collapse>
+
+
+        </Navbar>
     )
 }
 

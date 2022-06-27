@@ -3,6 +3,7 @@ import React from "react";
 import { Nav, Container } from "react-bootstrap";
 import { Link } from "react-router-dom";
 
+//Importing Pictures
 import bgImg from '../assets/headerImages/bgImg.svg';
 import bgImgb from '../assets/headerImages/bgImgb.svg';
 import bgGirl from '../assets/headerImages/bgGirl.svg';
@@ -17,6 +18,8 @@ import womenclothes from '../assets/headerImages/womenclothes.svg';
 import phone from '../assets/headerImages/phone.svg';
 import restaurants from '../assets/headerImages/restaurants.svg';
 import saloon from '../assets/headerImages/saloon.svg';
+
+//Importing Slider from Slider.js
 import Slider from "./Slider";
 
 // Component
@@ -39,6 +42,7 @@ function Header() {
           <img src={bgImgb} />
         </div>
         <Container>
+
           <Nav className="header_Nav flex-column">
 
             <ul>
