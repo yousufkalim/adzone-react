@@ -25,20 +25,23 @@ const Sliderlocation = (props) => {
   const responsive = {
     superLargeDesktop: {
       // the naming can be any, depends on you.
-      breakpoint: { max: 4000, min: 3000 },
+      breakpoint: { max: 2000, min: 1440 },
       items: 5,
       partialVisibilityGutter: 1000
     },
     desktop: {
-      breakpoint: { max: 3000, min: 1438 },
-      items: 5,
+      breakpoint: { max: 1440, min: 1024 },
+      items: 3,
       partialVisibilityGutter: 10
 
       //   slidesToSlide: 5,
     },
     tablet: {
-      breakpoint: { max: 1438, min: 641 },
-      items: 3,
+      breakpoint: {
+        max: 1024
+        , min: 641
+      },
+      items: 2,
     },
     mobile: {
       breakpoint: { max: 641, min: 0 },
@@ -80,11 +83,11 @@ const Sliderlocation = (props) => {
         >
           {Locationdata.map((obj, index) => (
 
-            <div className='container '>
+            <div className='container  '>
 
-              <div class="card border"
+              <div class="card card_Using_in_media"
                 onClick={() => {
-                  console.log("abc")
+
                   props.setState(true);
                 }}
 
@@ -92,6 +95,7 @@ const Sliderlocation = (props) => {
                 style={{
                   width: '260px',
                   height: '325px',
+
 
 
                 }}>
@@ -125,7 +129,7 @@ const Sliderlocation = (props) => {
         </Carousel>
 
         <div className='opacity2'></div>
-      </div>
+      </div >
 
 
 

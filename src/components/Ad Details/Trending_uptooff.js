@@ -20,7 +20,7 @@ function Trending_uptooff() {
           {/* ---------------SUMMER SALES AND DETAILS---------------- */}
           <div className='col-lx-6 col-lg-6 col-md-12 col-sm-12 col-12 '>
 
-            <img src={Perbar[1].summer} className="img-fluid mb-4 " alt="..." />
+            <img src={Perbar[1].summer} className="img-fluid mb-4 summer_tag_Sale " alt="..." />
 
             <p className='upto_50'>{Perbar[1].upto}</p>
             {/* ---------------------------------------------------- */}
@@ -37,7 +37,7 @@ function Trending_uptooff() {
             {/* ----------------------------------------------------- */}
 
 
-            <div className='d-flex'>
+            <div className='d-flex band'>
               <img src={Perbar[1].Jj} className="img-fluid " alt="..." />
               <p className='JunaidJamshaid'>{Perbar[1].J_junaid}</p>
             </div>

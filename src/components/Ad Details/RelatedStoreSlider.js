@@ -29,19 +29,19 @@ const RelatedStoreSlider = (props) => {
   const responsive = {
     superLargeDesktop: {
       // the naming can be any, depends on you.
-      breakpoint: { max: 4000, min: 3000 },
+      breakpoint: { max: 2000, min: 1440 },
       items: 3,
     },
     desktop: {
-      breakpoint: { max: 3000, min: 1438 },
-      items: 3,
+      breakpoint: { max: 1440, min: 1024 },
+      items: 2,
 
 
       //   slidesToSlide: 5,
     },
     tablet: {
-      breakpoint: { max: 1438, min: 641 },
-      items: 2,
+      breakpoint: { max: 1024, min: 641 },
+      items: 1,
     },
     mobile: {
       breakpoint: { max: 641, min: 0 },
@@ -49,10 +49,10 @@ const RelatedStoreSlider = (props) => {
     },
   };
   const CustomRightArrow = ({ onClick, ...rest }) => {
-    const {
-      onMove,
-      carouselState: { currentSlide, deviceType }
-    } = rest;
+    // const {
+    //   onMove,
+    //   carouselState: { currentSlide, deviceType }
+    // } = rest;
     // onMove means if dragging or swiping in progress.
     return <button onClick={() => onClick()} />;
   };
@@ -79,7 +79,7 @@ const RelatedStoreSlider = (props) => {
           className='CustomerreviewCarousel  py-3'
         >
           {Relatedstoredata.map((obj, index) => (
-            <div class="card"
+            <div class="card RelatedCard "
               onClick={() => {
                 console.log("abc")
                 props.setState(true);

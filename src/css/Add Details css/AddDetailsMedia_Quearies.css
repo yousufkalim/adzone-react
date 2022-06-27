@@ -1,11 +1,11 @@
 /* ----------------------- */
-@media screen and (max-width: 848px){
-    .perbarrepo{
+@media screen and (max-width: 848px) {
+    .perbarrepo {
         width: 100%;
-}
+    }
 }
 
-@media screen and (max-width: 991px){
+@media screen and (max-width: 991px) {
     .tagimg {
         margin-top: -47%;
         margin-left: -64.2%;
@@ -13,17 +13,187 @@
 }
 
 
-@media screen and (max-device-width: 1060px) and (min-device-width: 992px) { 
-   
+@media screen and (max-device-width: 1060px) and (min-device-width: 992px) {
 
-    .mainimgpes{
+
+    .mainimgpes {
         margin-left: -20%;
         margin-top: 10%;
         width: 122%;
         border: 2px solid red;
+    }
+
+    .clothingdiv {
+        margin-left: 17%;
+        margin-top: -8%;
+    }
 }
-.clothingdiv {
-    margin-left: 17%;
-    margin-top: -8%;
+
+
+
+
+@media screen and (max-device-width: 768px) and (min-device-width: 425px) {
+    .Banner_MAin_Image {
+        position: relative;
+
+        display: flex;
+        justify-content: center;
+    }
+
+
+    .pre_bar_Items {
+        width: 111%;
+        display: flex;
+    }
+
+    .summer_tag_Sale {
+        margin-left: 9%;
+        margin-top: 4%;
+    }
+
+    .upto_50 {
+        margin-left: 9%;
+    }
+
+    .calender {
+        margin-left: 5%;
+    }
+
+    .band {
+        margin-left: 8%;
+    }
+
+    .clothingdiv {
+        margin-left: 20%;
+    }
+
+    .lorem_Text_in_Summer_sale {
+
+        margin-left: 11%;
+    }
+
+
+    .PIA_box {
+        width: 90%;
+        margin-left: 9%;
+    }
+
+    .opacity2 {
+        position: absolute;
+        top: 140%;
+        left: 89.5%;
+        width: 82px;
+
+
+    }
+
+    .opacity {
+        position: absolute;
+        width: 82px;
+
+    }
+
+    .card_Using_in_media {
+        margin-left: -1%;
+    }
+
+    .opacity3 {
+        position: absolute;
+        top: 190.5%;
+        left: 89%;
+        width: 82px;
+
+    }
+
+    .RelatedCard {
+        width: 403px;
+        height: 300px;
+        margin-top: 3%;
+        margin-left: 15%;
+    }
+
 }
-} 
+
+@media screen and (max-device-width: 375px) and (min-device-width:320px) {
+    .opacity {
+        position: absolute;
+        width: 66px;
+    }
+
+    .opacity2 {
+        position: absolute;
+        top: 124.5%;
+        left: 82%;
+        width: 66px;
+    }
+
+    .opacity3 {
+        position: absolute;
+        top: 175.5%;
+        left: 82%;
+        width: 66px;
+    }
+
+    .pre_bar_Items {
+        width: 115%;
+        display: flex;
+        font-size: 9px;
+        margin-left: -8%;
+    }
+
+    .summer_tag_Sale {
+        margin-top: 4%;
+    }
+
+    .clothingdiv {
+        margin-left: 23%;
+        margin-top: -12%;
+    }
+
+    .card_Using_in_media {
+        margin-left: 13%;
+    }
+}
+
+
+
+@media screen and (max-device-width: 425px) and (min-device-width:320px) {
+    .opacity {
+        position: absolute;
+        width: 66px;
+    }
+
+    .opacity2 {
+        position: absolute;
+        top: 124.5%;
+        left: 84%;
+        width: 66px;
+    }
+
+    .opacity3 {
+        position: absolute;
+        top: 175.5%;
+        left: 84%;
+        width: 66px;
+    }
+
+    .pre_bar_Items {
+        width: 115%;
+        display: flex;
+        font-size: 9px;
+        margin-left: -8%;
+    }
+
+    .summer_tag_Sale {
+        margin-top: 4%;
+    }
+
+    .clothingdiv {
+        margin-left: 29%;
+        margin-top: -12%;
+    }
+
+    .card_Using_in_media {
+        margin-left: 13%;
+    }
+}
