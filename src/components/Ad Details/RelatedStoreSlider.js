@@ -31,12 +31,11 @@ const RelatedStoreSlider = (props) => {
       // the naming can be any, depends on you.
       breakpoint: { max: 4000, min: 3000 },
       items: 3,
-      partialVisibilityGutter: 1000
     },
     desktop: {
       breakpoint: { max: 3000, min: 1438 },
       items: 3,
-      partialVisibilityGutter: 10
+
 
       //   slidesToSlide: 5,
     },
@@ -63,7 +62,7 @@ const RelatedStoreSlider = (props) => {
         <div className='row'>
           <div className='col-1'></div>
           <div className='col'>
-            <p className='youmay'>Related Stores</p>
+            <p className='you_May'>Related Stores</p>
           </div>
         </div>
       </div>
@@ -71,7 +70,7 @@ const RelatedStoreSlider = (props) => {
 
         <Carousel
           // customRightArrow={<CustomRightArrow />}
-          partialVisible={true}
+          partialVisible={false}
           responsive={responsive}
           infinite={true}
           arrows={true}
@@ -88,13 +87,13 @@ const RelatedStoreSlider = (props) => {
 
 
               style={{
-                width: '430px',
-                height: '325px',
+                width: '400px',
+                height: '300px',
                 marginTop: '3%'
               }}>
               <div>
 
-                <img src={obj.heart} class="cardheart" alt="..." />
+                <img src={obj.heart} class="cardHeartStore" alt="..." />
                 <img src={obj.storeimage} class="card-img-top" alt="..." />
               </div>
 
@@ -108,15 +107,15 @@ const RelatedStoreSlider = (props) => {
                 <div style={{ width: "70%" }}>
                   <p
                     class="card-text"
-                    className='bandnam'
+                    className='bandName'
                   >{obj.bandname}</p>
                   <div
                     style={{ display: "flex", alignItems: 'center' }}
-                    className='d-flex locattioon'
+                    className='d-flex location_related_store_div '
                   >
                     <img src={obj.locationicongrey}
                       style={{ marginRight: "2%" }}
-                      class="locimg"
+                      class="location_Icons "
                       alt="..." />
                     <p
                       class="card-text g1market"
@@ -129,7 +128,7 @@ const RelatedStoreSlider = (props) => {
 
 
                   <img src={obj.pinkarrow}
-                    // class="pinkk" 
+
                     style={{ width: "100%", marginTop: '78%' }}
                     alt="..." />
                 </div>
@@ -141,7 +140,7 @@ const RelatedStoreSlider = (props) => {
 
           ))}
         </Carousel>
-        <div className='opactity3'></div>
+        <div className='opacity3'></div>
       </div>
       <div className='mt-5'></div>
       <Drawer

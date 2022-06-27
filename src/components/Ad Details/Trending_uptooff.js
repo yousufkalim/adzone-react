@@ -9,8 +9,8 @@ function Trending_uptooff() {
 
           {/* ---------TRENDING PICTURE AND TAG--------------- */}
           <div className='col-lx-5 col-lg-5 col-md-12 col-sm-12 col-12  '>
-            <div className='mainimgpes'>
-              <img src={Perbar[1].trendingimg} className="img-fluid mainimgpes" alt="..." />
+            <div className='Banner_MAin_Image'>
+              <img src={Perbar[1].trendingimg} className="img-fluid Banner_MAin_Image" alt="..." />
               <img src={Perbar[1].tag} className="img-fluid tagimg " alt="..." />
             </div>
           </div>
@@ -22,14 +22,14 @@ function Trending_uptooff() {
 
             <img src={Perbar[1].summer} className="img-fluid mb-4 " alt="..." />
 
-            <p className='uptotext'>{Perbar[1].upto}</p>
+            <p className='upto_50'>{Perbar[1].upto}</p>
             {/* ---------------------------------------------------- */}
-            <div className='celender'>
-              <div className='celender' >
+            <div className='calender'>
+              <div className='calender' >
                 <img src={Perbar[1].summerIcon} className="img-fluid " alt="..." />
                 <p className='summerdate'>{Perbar[1].summerdate}</p>
               </div>
-              <div className='celender' >
+              <div className='calender' >
                 <img src={Perbar[1].Vectorfull} className="img-fluid vectoraro " alt="..." />
                 <p className='summerdate'>{Perbar[1].two_km}</p>
               </div>
@@ -44,22 +44,21 @@ function Trending_uptooff() {
 
             <div className='d-flex clothingdiv'>
 
-              <img src={Perbar[1].iconstri} className="img-fluid iconsstr " alt="..." />
-              <p className='clothing'>{Perbar[1].Clothing}</p>
+              <img src={Perbar[1].iconstri} className="img-fluid triangleicon " alt="..." />
+              <p className='clothingText'>{Perbar[1].Clothing}</p>
             </div>
 
 
 
 
-            <p className='loremsummer'>{Perbar[1].para}</p>
-
-            <div className='d-flex justify-content-between piabox '>
+            <p className='lorem_Text_in_Summer_sale'>{Perbar[1].para}</p>
+            <div className='d-flex justify-content-between PIA_box '>
               <div className='d-flex'>
                 <img src={Perbar[1].Locationicons} className="img-fluid " alt="..." />
-                <p className='pia'>{Perbar[1].PIARoadJoharTownLahore} <p style={{ fontWeight: '600' }}>Lahore</p></p>
+                <p className='PIA_Text'>{Perbar[1].PIARoadJoharTownLahore} <p style={{ fontWeight: '600' }}>Lahore</p></p>
 
               </div>
-              <img src={Perbar[1].VEctorarrow} className="img-fluid vectorAR  " alt="..." />
+              <img src={Perbar[1].VEctorarrow} className="img-fluid vector_Arrow_pink  " alt="..." />
 
             </div>
 

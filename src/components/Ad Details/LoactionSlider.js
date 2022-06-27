@@ -4,11 +4,6 @@ import Carousel from 'react-multi-carousel';
 import 'react-multi-carousel/lib/styles.css';
 import Drawer from '@mui/material/Drawer';
 import Locationdata from "./LocationCardData"
-import Box from '@mui/material/Box';
-import Addetails from "./add_Details_Data"
-
-
-
 
 const Sliderlocation = (props) => {
   let [reviews, setReviews] = useState([]);
@@ -43,7 +38,7 @@ const Sliderlocation = (props) => {
     },
     tablet: {
       breakpoint: { max: 1438, min: 641 },
-      items: 2,
+      items: 3,
     },
     mobile: {
       breakpoint: { max: 641, min: 0 },
@@ -66,16 +61,16 @@ const Sliderlocation = (props) => {
         <div className='row'>
           <div className='col-1'></div>
           <div className='col'>
-            <p className='youmay'>You may also like</p>
+            <p className='you_May'>You may also like</p>
           </div>
         </div>
       </div>
       <div className='Customerreviewcaruseldiv1'>
-        <div className='opactity'></div>
+        <div className='opacity'></div>
 
         <Carousel
           // customRightArrow={<CustomRightArrow />}
-          partialVisible={true}
+          partialVisible={false}
           responsive={responsive}
           infinite={true}
           arrows={true}
@@ -101,19 +96,19 @@ const Sliderlocation = (props) => {
 
                 }}>
                 <img src={obj.heart} class="cardheart" alt="..." />
-                <img src={obj.tag} class="trendss" />
+                <img src={obj.tag} class="trending_Card_Tags" />
 
                 <img src={obj.Cardimg1} class="card-img-top" alt="..." />
 
-                <p className="card-text upptoo" style={{ marginLeft: '3%' }}>{obj.upto}</p>
-                <p className="card-text datee" style={{ marginLeft: '3%' }}>{obj.date}</p>
+                <p className="card-text UptoText_White" style={{ marginLeft: '3%' }}>{obj.upto}</p>
+                <p className="card-text Card_Date" style={{ marginLeft: '3%' }}>{obj.date}</p>
 
 
 
 
                 <div className="card-body j">
                   <p className="card-text" style={{ marginTop: '-1%', fontSize: '19px' }}>{obj.JJunaidJamshaid}</p>
-                  <div className='d-flex ppiaa'>
+                  <div className='d-flex PIA_Card'>
                     <img src={obj.vectorlocation} class="" alt="..." />
                     <p className="card-text" style={{ marginLeft: '3%' }}>{obj.pia}</p>
                   </div>
@@ -129,7 +124,7 @@ const Sliderlocation = (props) => {
 
         </Carousel>
 
-        <div className='opactity2'></div>
+        <div className='opacity2'></div>
       </div>
 
 

@@ -1,7 +1,7 @@
 /* ____________________________________ */
 /* store card. */
 /* ------------------------------------- */
-.bandnam{
+.bandName {
     font-style: normal;
     font-weight: 670;
     font-size: 20px;
@@ -12,16 +12,19 @@
     margin-left: 5%;
     margin-top: -4%;
 }
-.locattioon{
+
+.location_related_store_div {
     margin-left: 5%;
     margin-top: -9%;
 }
-.locimg{
+
+.location_Icons {
     width: 13px;
-    /* margin-top: -13%; */
+
 }
-.g1market{
-    
+
+.g1market {
+
 
     font-style: normal;
     font-weight: 500;
@@ -32,22 +35,19 @@
     /* margin-top: -5%; */
 
 }
-.pinkk{
-    margin-top: -14%;
-}
 
 /* ------------------------------------------ */
-.sidemenuimg{
+.sidemenuimg {
     position: absolute;
     width: 810px;
     height: 353px;
     left: 24px;
     top: 28px;
-    
-   
+
+
 }
 
-.trendsmenu{
+.trendsmenu {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
@@ -62,25 +62,29 @@
 
 
 }
-.sammerbox{
+
+.sammerbox {
     margin-top: 50%;
 }
-.sammermenu{
+
+.sammermenu {
     width: 20%;
     margin-left: 2%;
 }
-.uptotextt{
+
+.uptotextt {
     font-weight: 700;
     font-size: 25px;
-    line-height: 60px; 
+    line-height: 60px;
     color: #E60965;
     font-style: normal;
-    
+
     margin-left: 2%;
     margin-top: 1%;
 
 }
-.summerdatee{
+
+.summerdatee {
     color: #828282;
     font-style: normal;
     font-weight: 600;
@@ -89,34 +93,39 @@
     /* margin-left: -13px; */
     margin-top: -26px;
 }
-.JunaidJamshaidd{
+
+.JunaidJamshaidd {
     font-style: normal;
-font-weight: 700;
-font-size: 22px;
-line-height: 30px;
-color: #828282;
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 30px;
+    color: #828282;
 
-margin-left: 2%;
-margin-top: 1%;
+    margin-left: 2%;
+    margin-top: 1%;
 
 }
-.clothing{
+
+.clothing {
     font-weight: 500;
-font-size: 18px;
-line-height: 27px;
-color: #828282;
-margin-left: 1%;
+    font-size: 18px;
+    line-height: 27px;
+    color: #828282;
+    margin-left: 1%;
 }
-.clothingdiv{
+
+.clothingdiv {
     margin-left: 10%;
     margin-top: -4%;
     width: 75%;
 }
-.iconsstr{
+
+.iconsstr {
     margin-left: 1%;
     margin-top: -3%;
 }
-.loremsummerr{
+
+.loremsummerr {
     width: 723px;
     height: 150px;
     margin-left: 4%;
@@ -127,14 +136,17 @@ margin-left: 1%;
     line-height: 30px;
     color: #828282;
 }
-.piaboxx{
+
+.piaboxx {
     width: 90%;
     margin-top: 12%;
 }
-.locationbox{
+
+.locationbox {
     margin-left: 10%;
 }
-.piaa{
+
+.piaa {
     width: 291px;
     height: 66px;
     margin-left: 4%;
@@ -144,40 +156,51 @@ margin-left: 1%;
     line-height: 33px;
     color: #828282;
 }
-.opactity{
+
+.opacity {
     position: absolute;
-width: 142px;
-height: 356px;
+    width: 142px;
+    height: 356px;
     /* border: 3px solid red; */
     z-index: 100;
     background: linear-gradient(259.5deg, #FFFFFF 23.68%, rgba(255, 255, 255, 0.97) 57.91%, rgba(255, 255, 255, 0.95) 63.31%, rgba(255, 255, 255, 0.94) 69.63%, rgba(255, 255, 255, 0.93) 76.43%, rgba(255, 255, 255, 0.91) 83.33%, rgba(255, 255, 255, 0.87) 87.05%, rgba(255, 255, 255, 0.87) 91.36%, rgba(255, 255, 255, 0.87) 95.64%, rgba(255, 255, 255, 0.87) 104.03%, rgba(255, 255, 255, 0.87) 109.29%);
-transform: rotate(-180deg);
+    transform: rotate(-180deg);
 }
-.opactity2{
+
+.opacity2 {
     position: absolute;
-    top: 97.5%;
+    top: 73.5%;
     left: 91%;
-width: 142px;
-height: 356px;
+    width: 142px;
+    height: 356px;
     /* border: 3px solid red; */
     z-index: 100;
     background: linear-gradient(259.5deg, #FFFFFF 23.68%, rgba(255, 255, 255, 0.97) 57.91%, rgba(255, 255, 255, 0.95) 63.31%, rgba(255, 255, 255, 0.94) 69.63%, rgba(255, 255, 255, 0.93) 76.43%, rgba(255, 255, 255, 0.91) 83.33%, rgba(255, 255, 255, 0.87) 87.05%, rgba(255, 255, 255, 0.87) 91.36%, rgba(255, 255, 255, 0.87) 95.64%, rgba(255, 255, 255, 0.87) 104.03%, rgba(255, 255, 255, 0.87) 109.29%);
-transform: rotate(-180deg);
+    transform: rotate(-180deg);
 }
-.opactity3{
+
+.opacity3 {
     position: absolute;
-    top: 161.5%;
+    top: 123.5%;
     left: 91%;
-width: 142px;
-height: 356px;
+    width: 142px;
+    height: 356px;
     /* border: 3px solid red; */
     z-index: 100;
     background: linear-gradient(259.5deg, #FFFFFF 23.68%, rgba(255, 255, 255, 0.97) 57.91%, rgba(255, 255, 255, 0.95) 63.31%, rgba(255, 255, 255, 0.94) 69.63%, rgba(255, 255, 255, 0.93) 76.43%, rgba(255, 255, 255, 0.91) 83.33%, rgba(255, 255, 255, 0.87) 87.05%, rgba(255, 255, 255, 0.87) 91.36%, rgba(255, 255, 255, 0.87) 95.64%, rgba(255, 255, 255, 0.87) 104.03%, rgba(255, 255, 255, 0.87) 109.29%);
-transform: rotate(-180deg);
+    transform: rotate(-180deg);
 }
-.storeslider{
+
+.storeslider {
     width: 90%;
     margin-left: 9%;
 }
 
-
+.cardHeartStore {
+    position: absolute;
+    left: 86%;
+    right: -3%;
+    top: 9%;
+    bottom: 0%;
+    width: 35px;
+}
