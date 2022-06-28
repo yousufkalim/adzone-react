@@ -85,6 +85,9 @@
    color: #16161E;
    text-decoration: none;
 }
+.navbar_Slider{
+   display: none;
+  }
 
 
 @media  screen and (max-width: 991px){
@@ -93,16 +96,7 @@
   
    }
  }
-
-
-
-
-
-
- .navbar_Slider{
-   display: none;
-  }
-  @media  screen and (max-width: 991px){
+ @media  screen and (max-width: 991px){
    .navbar_Slider{
      display: block;
      height: 30vh;
