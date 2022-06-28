@@ -19,14 +19,14 @@ export default function TemporaryDrawer(props) {
 
       <div className='container-fluid '>
         <div className='row  side_Menuimg '>
-          <img src={Addetails[1].sidemenubannerr} className="sidemenubanner" alt="..." />
+          <img src={Addetails[1].sidemenubannerr} alt="..." />
           <img src={Addetails[1].tag} className="trends_Menu" alt="..." />
         </div>
       </div>
 
-      <div className='container-fluid bdanger sammer_Box'>
+      <div className='container-fluid bdanger summer_Box'>
         <div className='row  '>
-          <img src={Addetails[1].summer} className="img-fluid sammer_Menu " alt="..." />
+          <img src={Addetails[1].summer} className="img-fluid summer_Menu " alt="..." />
         </div>
       </div>
 
@@ -51,17 +51,17 @@ export default function TemporaryDrawer(props) {
 
           <div className='d-flex Clothing_Div'>
 
-            <img src={Addetails[1].iconstri} className="img-fluid iconsstr " alt="..." />
-            <p className='clothing  -danger'>{Addetails[1].Clothing}</p>
+            <img src={Addetails[1].iconstri} className="img-fluid Side_Menu_Clothing_Icon " alt="..." />
+            <p className='clothing '>{Addetails[1].Clothing}</p>
           </div>
 
         </div>
       </div>
-      <p className='LoremSummerr '>{Addetails[1].para2}</p>
+      <p className='Side_Menu_lorem_text '>{Addetails[1].para2}</p>
       <div className='d-flex justify-content-between PIA_Box '>
         <div className='d-flex'>
           <img src={Addetails[1].Locationicons} className="img-fluid location_Box " alt="..." />
-          <p className='piaa'>{Addetails[1].PIARoadJoharTownLahore}
+          <p className='Side_Menu_PIA_text'>{Addetails[1].PIARoadJoharTownLahore}
             <p className='Lahore'>Lahore</p>
           </p>
 

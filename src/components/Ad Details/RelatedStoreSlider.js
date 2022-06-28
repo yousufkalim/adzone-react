@@ -49,9 +49,9 @@ const RelatedStoreSlider = (props) => {
     // const {
     //   onMove,
     //   carouselState: { currentSlide, deviceType }
-    // } = rest;
+    // } = rest;src/css/Add Details css/RelatesStores.css
     // onMove means if dragging or swiping in progress.
-    return <button onClick={() => onClick()} />;
+    return < button onClick={() => onClick()} />;
   };
   return (
     <>
@@ -63,7 +63,7 @@ const RelatedStoreSlider = (props) => {
           </div>
         </div>
       </div>
-      <div className='Customerreviewcaruseldiv1  storeslider'>
+      <div className='Customerreviewcaruseldiv1  store_Slider'>
 
         <Carousel
           // customRightArrow={<CustomRightArrow />}

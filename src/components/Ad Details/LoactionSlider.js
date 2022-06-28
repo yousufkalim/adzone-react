@@ -113,7 +113,7 @@ const Sliderlocation = (props) => {
                 <div className="card-body j">
                   <p className="card-text" style={{ marginTop: '-1%', fontSize: '19px' }}>{obj.JJunaidJamshaid}</p>
                   <div className='d-flex PIA_Card'>
-                    <img src={obj.vectorlocation} class="" alt="..." />
+                    <img src={obj.vectorlocation} alt="..." />
                     <p className="card-text" style={{ marginLeft: '3%' }}>{obj.pia}</p>
                   </div>
                 </div>
