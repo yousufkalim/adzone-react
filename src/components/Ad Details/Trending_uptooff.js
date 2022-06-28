@@ -9,8 +9,8 @@ function Trending_uptooff() {
 
           {/* ---------TRENDING PICTURE AND TAG--------------- */}
           <div className='col-lx-5 col-lg-5 col-md-12 col-sm-12 col-12  '>
-            <div className='Banner_MAin_Image'>
-              <img src={Perbar[1].trendingimg} className="img-fluid Banner_MAin_Image" alt="..." />
+            <div className='Banner_Main_Image'>
+              <img src={Perbar[1].trendingimg} className="img-fluid Banner_Main_Image" alt="..." />
               <img src={Perbar[1].tag} className="img-fluid tag_Img " alt="..." />
             </div>
           </div>

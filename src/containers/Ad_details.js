@@ -12,7 +12,6 @@ function Ad_details() {
   const [state, setState] = React.useState(false);
 
   const passData = (data) => {
-    console.log(data);
     setfirst(data)
   };
 

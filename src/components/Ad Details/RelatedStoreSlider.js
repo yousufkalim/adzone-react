@@ -63,7 +63,7 @@ const RelatedStoreSlider = (props) => {
           </div>
         </div>
       </div>
-      <div className='Customerreviewcaruseldiv1  store_Slider'>
+      <div className='store_Slider'>
 
         <Carousel
           // customRightArrow={<CustomRightArrow />}
@@ -73,7 +73,7 @@ const RelatedStoreSlider = (props) => {
           arrows={true}
           renderArrowNext={true}
           autoPlay={true}
-          className='CustomerreviewCarousel  py-3'
+          className='  py-3'
         >
           {Relatedstoredata.map((obj, index) => (
             <div class="card RelatedCard "

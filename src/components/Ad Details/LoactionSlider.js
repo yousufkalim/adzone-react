@@ -68,7 +68,7 @@ const Sliderlocation = (props) => {
           </div>
         </div>
       </div>
-      <div className='Customerreviewcaruseldiv1'>
+      <div >
         <div className='opacity'></div>
 
         <Carousel
@@ -79,7 +79,7 @@ const Sliderlocation = (props) => {
           arrows={true}
           renderArrowNext={true}
           autoPlay={true}
-          className='CustomerreviewCarousel   py-3'
+          className='py-3'
         >
           {Locationdata.map((obj, index) => (
 

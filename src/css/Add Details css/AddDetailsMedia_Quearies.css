@@ -1,9 +1,9 @@
 /* ----------------------- */
-@media screen and (max-width: 848px) {
+/* @media screen and (max-width: 848px) {
     .perbarrepo {
         width: 100%;
     }
-}
+} */
 
 @media screen and (max-width: 991px) {
     .tag_Img {
@@ -16,12 +16,6 @@
 @media screen and (max-device-width: 1060px) and (min-device-width: 992px) {
 
 
-    .mainimgpes {
-        margin-left: -20%;
-        margin-top: 10%;
-        width: 122%;
-        border: 2px solid red;
-    }
 
     .clothing_Div {
         margin-left: 17%;
@@ -33,7 +27,7 @@
 
 
 @media screen and (max-device-width: 768px) and (min-device-width: 425px) {
-    .Banner_MAin_Image {
+    .Banner_Main_Image {
         position: relative;
 
         display: flex;
@@ -133,9 +127,7 @@
         margin-top: 30%;
     }
 
-    .sammer_Menu {
-        width: 26%;
-    }
+
 }
 
 @media screen and (max-device-width: 375px) and (min-device-width:320px) {
