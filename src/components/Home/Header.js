@@ -4,20 +4,20 @@ import { Nav, Container } from "react-bootstrap";
 import { Link } from "react-router-dom";
 
 //Importing Pictures
-import bgImg from '../assets/headerImages/bgImg.svg';
-import bgImgb from '../assets/headerImages/bgImgb.svg';
-import bgGirl from '../assets/headerImages/bgGirl.svg';
-import subImg from '../assets/headerImages/subImg.svg';
-import cafe from '../assets/headerImages/cafe.svg';
-import electronics from '../assets/headerImages/electronics.svg';
-import football from '../assets/headerImages/football.svg';
-import game from '../assets/headerImages/game.svg';
-import hotels from '../assets/headerImages/hotels.svg';
-import menclothes from '../assets/headerImages/menclothes.svg';
-import womenclothes from '../assets/headerImages/womenclothes.svg';
-import phone from '../assets/headerImages/phone.svg';
-import restaurants from '../assets/headerImages/restaurants.svg';
-import saloon from '../assets/headerImages/saloon.svg';
+import bgImg from '../../assets/headerImages/bgImg.svg';
+import bgImgSecond from '../../assets/headerImages/bgImgSecond.svg';
+import bgGirl from '../../assets/headerImages/bgGirl.svg';
+import bgImgMultipleGirls from '../../assets/headerImages/bgImgMultipleGirls.svg';
+import cafe from '../../assets/headerImages/cafe.svg';
+import electronics from '../../assets/headerImages/electronics.svg';
+import football from '../../assets/headerImages/football.svg';
+import game from '../../assets/headerImages/game.svg';
+import hotels from '../../assets/headerImages/hotels.svg';
+import menclothes from '../../assets/headerImages/menclothes.svg';
+import womenclothes from '../../assets/headerImages/womenclothes.svg';
+import phone from '../../assets/headerImages/phone.svg';
+import restaurants from '../../assets/headerImages/restaurants.svg';
+import saloon from '../../assets/headerImages/saloon.svg';
 
 //Importing Slider from Slider.js
 import Slider from "./Slider";
@@ -35,11 +35,11 @@ function Header() {
           <span className="bg_Tittle">END OF SEASON</span>
           <span className="bg_Description">SALE</span>
           <span className="bg_Description2">50% OFF</span>
-          <img className="subImg" src={subImg} />
+          <img className="bgImgMultipleGirls" src={bgImgMultipleGirls} />
         </div>
 
-        <div className="bgImgb">
-          <img src={bgImgb} />
+        <div className="bgImgSecond">
+          <img src={bgImgSecond} />
         </div>
         <Container>
 

@@ -28,17 +28,17 @@ const Slider = () => {
                     autoPlay={true}
                 >
                     {Locationdata.map((obj, index) => (
-                        <div className='MainSlider
+                        <div className='main_Slider
                         '
                             style={{
                                 width: '200px',
                                 height: '100px'
                             }}
                         >
-                            <div className='slidermain'>
+                            <div className='slider_Data'>
                                 <img src={obj.sliderj} />
                                 &nbsp;
-                                <div className='sliderText'>
+                                <div className='slider_Data_Brand_Name'>
                                     <p>{obj.sliderText}</p>
                                 </div>
                             </div>

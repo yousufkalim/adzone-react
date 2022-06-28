@@ -1,13 +1,14 @@
-import React from 'react'
-import { Typography } from '@mui/material';
-import { Navbar, NavDropdown, Nav, Form, FormControl, Container } from 'react-bootstrap';
-import { Link } from 'react-router-dom'
+import React from 'react';
+import Typography from '@mui/material/Typography';
+import { Navbar, NavDropdown, Nav, Form, FormControl } from 'react-bootstrap';
+import { Link } from 'react-router-dom';
 
 //Importing Pictures
 import Logo from '../../assets/navbar/Logo.svg';
 import Line1 from '../../assets/navbar/Line1.svg';
 import pakistanflag from '../../assets//navbar/pakistanflag.svg';
 
+//Header Slider Images
 import cafe from '../../assets/headerImages/cafe.svg';
 import electronics from '../../assets/headerImages/electronics.svg';
 import football from '../../assets/headerImages/football.svg';
@@ -29,6 +30,8 @@ import Avatar from '@mui/material/Avatar';
 import Stack from '@mui/material/Stack';
 
 function Navbars() {
+
+
     return (
 
         <Navbar expand="lg" className='navbar'>
@@ -43,7 +46,7 @@ function Navbars() {
             &nbsp;&nbsp;&nbsp;&nbsp;
             <Navbar.Toggle aria-controls="basic-navbar-nav" style={{ color: '#E60965' }} />
             <Navbar.Collapse id="basic-navbar-nav">
-                <Nav.Link className='nav1'>
+                <Nav.Link className='navigation_Link'>
                     <div className='navigation'>
                         <LocationOffIcon className='locationIcon' />
 
@@ -76,7 +79,7 @@ function Navbars() {
                     <SearchIcon className='searchIcon nav1' />
                 </div>
                 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                <div className='flag nav1'>
+                <div className='flag navigation_Link'>
                     <div className='flagPakistan'>
                         <img src={pakistanflag} />
                     </div>
@@ -85,7 +88,7 @@ function Navbars() {
                     </div>
                 </div>
                 &nbsp;&nbsp;&nbsp;&nbsp;
-                <Nav.Link className='nav1'>
+                <Nav.Link className='navigation_Link'>
                     <div className='avatar'>
                         <Stack direction="row" spacing={2}>
                             <Avatar alt="Remy Sharp" />

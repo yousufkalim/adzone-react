@@ -1,21 +1,21 @@
 .app_Add_Main{
     background-color: #FAFAFA;
+    padding: 4%;
 }
 .mobile_Image1{
    height: 30rem;
+   z-index: 9;
+   margin-bottom: -3rem;
 }
 .app_Text{
-    position: relative;
-    top: 4rem;
-    /* position: relative;
-    top: -3rem; */
+    margin-top: 4rem;
 }
-.app_Text1{
+.app_Add_Heading{
     color: #E60965;
     font-weight: 700;
     font-size: 40px;
 }
-.app_Text2{
+.app_Add_Desc{
     font-weight: 300;
     font-size: 16px;
 }
@@ -29,6 +29,7 @@
 @media  screen and (max-width: 991px){
     .mobile_Image1{
         width: 100%;
+        margin-bottom: 0;
     }
     }
 

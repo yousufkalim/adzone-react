@@ -6,9 +6,9 @@ function PopularStore() {
     return (
         <Container>
             <div className='popular_Store_Main'>
-                <h1 className='popular_Store_Text1'>Popular Stores</h1>
+                <h1 className='popular_Store_Heading'>Popular Stores</h1>
                 <hr className='popular_Store_Line' />
-                <p className='popular_Store_Text2'>Lorem Ipsum is simply dummy text of the
+                <p className='popular_Store_Desc'>Lorem Ipsum is simply dummy text of the
                     printing and typesetting industry.<br />
                     Lorem Ipsum has been the industry's standard dummy text.</p>
 

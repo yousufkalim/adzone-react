@@ -2,9 +2,9 @@ import React from 'react'
 import { Container } from 'react-bootstrap';
 
 //Importing Images
-import sales from '../assets/cartimages/sales.svg';
-import trending from '../assets/cartimages/trending.svg';
-import Stores from '../assets/cartimages/Stores.svg';
+import sales from '../../assets/cartimages/sales.svg';
+import trending from '../../assets/cartimages/trending.svg';
+import Stores from '../../assets/cartimages/Stores.svg';
 
 import Box from '@mui/material/Box';
 import Grid from '@mui/material/Grid';
@@ -29,7 +29,7 @@ function Carts() {
                             <div className='cartSale'>
                                 <div className='saleTextMain'>
                                     <p className='saleText'>Sales</p>
-                                    <p1 className='saleText1'>Enjoy up to 70% off and more</p1>
+                                    <p1 className='sale_Text_Desc'>Enjoy up to 70% off and more</p1>
                                 </div>
                                 <div className='salesImage'>
                                     <img src={sales} />
@@ -42,7 +42,7 @@ function Carts() {
                             <div className='cartTrending'>
                                 <div className='trendingTextMain'>
                                     <p className='trendingText'>Trending</p>
-                                    <p1 className='trendingText1'>Explore the Ads and Stores <br />of users choice</p1>
+                                    <p1 className='trending_Text_Desc'>Explore the Ads and Stores <br />of users choice</p1>
                                 </div>
                                 <div className='trendingImage'>
                                     <img src={trending} />
@@ -59,7 +59,7 @@ function Carts() {
                                 <div className='cartStore'>
                                     <div className='storeTextMain'>
                                         <p className='storeText'>Stores</p>
-                                        <p1 className='storeText1'>Explore discount sales <br />before next visit!</p1>
+                                        <p1 className='store_Text_Desc'>Explore discount sales <br />before next visit!</p1>
                                     </div>
                                     <div className='storeImage'>
                                         <img src={Stores} />

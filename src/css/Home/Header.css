@@ -8,7 +8,7 @@
   top: 8rem;
   left: 23rem;
 }
-.bgImgb{
+.bgImgSecond{
   overflow-x: hidden;
   position: relative;
 
@@ -39,7 +39,7 @@
   line-height: 90%;
   color: #FFFFFF;
 }
-.subImg{
+.bgImgMultipleGirls{
   position: absolute;
   z-index: 100 !important;
   margin-top: 6rem;

@@ -1,7 +1,7 @@
-.MainSlider{
+.main_Slider{
     background-color: #FFFFFF;
 }
-.slidermain{
+.slider_Data{
     display: flex;
     align-items: center; 
     color: #16161E;
@@ -12,7 +12,7 @@
     margin-top: 2rem;
     padding: 2%;
 }
-.sliderText{
+.slider_Data_Brand_Name{
    margin-top: 1rem;
 }
 .react-multiple-carousel__arrow{
