@@ -75,7 +75,6 @@ export default function TemporaryDrawer(props) {
 
   return (
     <div>
-      {console.log(state, "state")}
       {['right'].map((anchor) => (
         <React.Fragment key={anchor}>
           <Drawer
