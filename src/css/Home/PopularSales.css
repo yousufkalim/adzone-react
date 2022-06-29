@@ -9,8 +9,7 @@
     font-size: 40px;
 }
 .popular_Sales_Line{
-    position: relative;
-    left: 24rem;
+    display: inline-block;
     color: #E60965;
     width: 20%;
     border-radius: 50px;

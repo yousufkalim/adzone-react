@@ -5,8 +5,8 @@
 }
 .bg_Girl{
   position: absolute;
-  top: 8rem;
-  left: 23rem;
+  top: 20%;
+  left: 25%;
 }
 .bgImgSecond{
   overflow-x: hidden;
@@ -23,7 +23,7 @@
 .bg_Description{
   position: absolute;
   width: 70%;
-  margin-top: 2rem;
+  margin-top: 12%;
   font-weight: 700;
   font-size: 48px;
   line-height: 90%;
@@ -33,7 +33,7 @@
 .bg_Description2{
   position: absolute;
   width: 75%;
-  margin-top: 5rem;
+  margin-top: 29%;
   font-weight: 700;
   font-size: 48px;
   line-height: 90%;
@@ -42,8 +42,8 @@
 .bgImgMultipleGirls{
   position: absolute;
   z-index: 100 !important;
-  margin-top: 6rem;
-  margin-left: 10rem;
+  margin-top: 35%;
+  margin-left: 70%;
 }
 
 .header_Nav{

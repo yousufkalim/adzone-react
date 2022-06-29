@@ -35,7 +35,8 @@ function Navbars() {
     return (
 
         <Navbar expand="lg" className='navbar'>
-            <div>
+
+            <div className='navbar_Main_Logo'>
                 <div className='navbar_Logo'>
                     <img src={Logo} />
                     <div className='logo_Text'>
@@ -43,7 +44,7 @@ function Navbars() {
                     </div>
                 </div>
             </div>
-            &nbsp;&nbsp;&nbsp;&nbsp;
+
             <Navbar.Toggle aria-controls="basic-navbar-nav" style={{ color: '#E60965' }} />
             <Navbar.Collapse id="basic-navbar-nav">
                 <Nav.Link className='navigation_Link'>
@@ -63,7 +64,7 @@ function Navbars() {
 
                     </div>
                 </Nav.Link>
-                &nbsp;&nbsp;&nbsp;&nbsp;
+
                 <div className='navbar_Search_Bar'>
                     <Form className="d-flex">
                         <NavDropdown className="dropdown" title="All" id="navbarScrollingDropdown">
@@ -78,8 +79,8 @@ function Navbars() {
                     </Form>
                     <SearchIcon className='searchIcon nav1' />
                 </div>
-                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                <div className='flag navigation_Link'>
+
+                <div className='flag flag_Link navigation_Link'>
                     <div className='flagPakistan'>
                         <img src={pakistanflag} />
                     </div>
@@ -87,7 +88,7 @@ function Navbars() {
                         <KeyboardArrowDownIcon />
                     </div>
                 </div>
-                &nbsp;&nbsp;&nbsp;&nbsp;
+
                 <Nav.Link className='navigation_Link'>
                     <div className='avatar'>
                         <Stack direction="row" spacing={2}>
@@ -150,7 +151,6 @@ function Navbars() {
                 </Nav>
 
             </Navbar.Collapse>
-
 
         </Navbar>
     )

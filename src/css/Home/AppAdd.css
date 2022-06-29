@@ -3,23 +3,26 @@
     padding: 4%;
 }
 .mobile_Image1{
-   height: 30rem;
+   height: 70vh;
    z-index: 9;
-   margin-bottom: -3rem;
+   margin-bottom: -9%;
 }
 .app_Text{
-    margin-top: 4rem;
+    margin-top: 4%;
 }
 .app_Add_Heading{
     color: #E60965;
     font-weight: 700;
-    font-size: 40px;
+    font-size: 36px;
 }
 .app_Add_Desc{
-    font-weight: 300;
+    color: #828282;
+    font-weight: 400;
+    width: 95%;
     font-size: 16px;
 }
 .logo_Image{
+    margin-top: 7%;
     display: flex;
     align-items: center;
 }
@@ -30,6 +33,10 @@
     .mobile_Image1{
         width: 100%;
         margin-bottom: 0;
+    }
+    .logo_Image{
+        display: flex;
+        flex-direction: column;
     }
     }
 

@@ -1,3 +1,4 @@
+import { textAlign } from '@mui/system';
 import React from 'react';
 import Carousel from 'react-multi-carousel';
 import 'react-multi-carousel/lib/styles.css';
@@ -9,10 +10,10 @@ const Slider = () => {
             breakpoint: { max: 1440, min: 1024 },
             items: 6,
         },
-        mobile: {
-            breakpoint: { max: 1024, min: 631 },
-            items: 1,
-        },
+        // mobile: {
+        //     breakpoint: { max: 1024, min: 631 },
+        //     items: 1,
+        // },
 
     };
     return (
@@ -28,16 +29,9 @@ const Slider = () => {
                     autoPlay={true}
                 >
                     {Locationdata.map((obj, index) => (
-                        <div className='main_Slider
-                        '
-                            style={{
-                                width: '200px',
-                                height: '100px'
-                            }}
-                        >
+                        <div className='main_Slider' style={{ width: '200px', height: '100px' }}>
                             <div className='slider_Data'>
-                                <img src={obj.sliderj} />
-                                &nbsp;
+                                <img src={obj.sliderj} />&nbsp;
                                 <div className='slider_Data_Brand_Name'>
                                     <p>{obj.sliderText}</p>
                                 </div>
