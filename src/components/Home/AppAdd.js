@@ -6,15 +6,12 @@ import mobilePic from '../../assets/add/mobilePic.svg';
 import appleLogo from '../../assets/add/appleLogo.svg';
 import googleLogo from '../../assets/add/googleLogo.svg';
 
-
 function AppAdd() {
     return (
         <div className='app_Add_Main'>
-
             <Container>
                 <div className='container'>
-                    <div className='row'>
-
+                    <div className='row app_Add_Row_Div'>
                         <div className='col-lg-6 col-xl-6 col-md-12 col-sm-12' >
                             <img className='mobile_Image1' src={mobilePic} />
                         </div>
@@ -35,7 +32,6 @@ function AppAdd() {
                                 </div>
                             </div>
                         </div>
-
                     </div>
                 </div>
             </Container>

@@ -53,9 +53,6 @@ function Carts() {
                     <Grid item xs={12} md={4}>
                         <Item style={{ boxShadow: 'none' }}>
                             <div className='cartMain'>
-
-
-
                                 <div className='cartStore'>
                                     <div className='storeTextMain'>
                                         <p className='storeText'>Stores</p>
@@ -68,11 +65,9 @@ function Carts() {
                             </div>
                         </Item>
                     </Grid>
-
                 </Grid>
             </Box>
         </Container>
     )
 }
-
 export default Carts;

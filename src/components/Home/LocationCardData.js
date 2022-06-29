@@ -1,49 +1,50 @@
 //Importing images
-import sliderj from '../../assets/headerImages/sliderj.svg';
+import junaidJamshed from '../../assets/headerImages/junaidJamshed.svg';
 import HnM from '../../assets/headerImages/HnM.svg';
 import aquiliq from '../../assets/headerImages/aquiliq.svg';
 import champion from '../../assets/headerImages/champion.svg';
-const Locationcard = [
+
+const LocationCard = [
     {
-        sliderj: [sliderj],
+        sliderImage: [junaidJamshed],
         sliderText: 'Junaid Jamshed',
 
     },
     {
-        sliderj: [HnM],
+        sliderImage: [HnM],
         sliderText: 'H&M',
 
     },
     {
-        sliderj: [aquiliq],
+        sliderImage: [aquiliq],
         sliderText: 'Aqualic',
 
     },
     {
-        sliderj: [champion],
+        sliderImage: [champion],
         sliderText: 'Champion',
 
     },
     {
-        sliderj: [sliderj],
+        sliderImage: [junaidJamshed],
         sliderText: 'Junaid Jamshed',
 
     },
     {
-        sliderj: [HnM],
+        sliderImage: [HnM],
         sliderText: 'H&M',
 
     },
     {
-        sliderj: [aquiliq],
+        sliderImage: [aquiliq],
         sliderText: 'Aqualic',
 
     },
     {
-        sliderj: [champion],
+        sliderImage: [champion],
         sliderText: 'Champion',
 
     },
 
 ]
-export default Locationcard
+export default LocationCard

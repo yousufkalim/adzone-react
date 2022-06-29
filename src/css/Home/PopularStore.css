@@ -31,3 +31,11 @@
 .load_More_Store a{
     color: #E60965;
 }
+@media  screen and (max-width: 600px){
+    .popular_Store_Heading{
+        font-size: 28px;
+    }
+    .popular_Store_Desc{
+        font-size: 14px;
+    }
+}

@@ -74,3 +74,15 @@
     line-height: 16px;
     color: #FFFFFF   
 }
+
+@media  screen and (max-width: 600px){
+    .cartSale{
+        height: 20vh;
+    }
+    .cartTrending{
+        height: 20vh;
+    }
+    .cartStore{
+        height: 20vh;
+    }
+}

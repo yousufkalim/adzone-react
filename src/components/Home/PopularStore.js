@@ -11,8 +11,6 @@ function PopularStore() {
                 <p className='popular_Store_Desc'>Lorem Ipsum is simply dummy text of the
                     printing and typesetting industry.<br />
                     Lorem Ipsum has been the industry's standard dummy text.</p>
-
-
                 <div className='load_More_Store'>
                     <LoopIcon className='load_More_Store_Icon' />&nbsp;&nbsp;
                     <a href='#'>Load More</a>

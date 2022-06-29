@@ -30,12 +30,8 @@ import Avatar from '@mui/material/Avatar';
 import Stack from '@mui/material/Stack';
 
 function Navbars() {
-
-
     return (
-
         <Navbar expand="lg" className='navbar'>
-
             <div className='navbar_Main_Logo'>
                 <div className='navbar_Logo'>
                     <img src={Logo} />
@@ -44,13 +40,11 @@ function Navbars() {
                     </div>
                 </div>
             </div>
-
             <Navbar.Toggle aria-controls="basic-navbar-nav" style={{ color: '#E60965' }} />
             <Navbar.Collapse id="basic-navbar-nav">
                 <Nav.Link className='navigation_Link'>
                     <div className='navigation'>
                         <LocationOffIcon className='locationIcon' />
-
                         <Typography>
                             <div className='navigationText'>
                                 <div className='navigationText1'>
@@ -61,25 +55,19 @@ function Navbars() {
                                 </div>
                             </div>
                         </Typography>
-
                     </div>
                 </Nav.Link>
-
                 <div className='navbar_Search_Bar'>
                     <Form className="d-flex">
-                        <NavDropdown className="dropdown" title="All" id="navbarScrollingDropdown">
-
-                        </NavDropdown>
+                        <NavDropdown className="dropdown" title="All" id="navbarScrollingDropdown" />
                         <img src={Line1} />
                         <FormControl className="navbar_Search_Bar_Field"
                             type="search"
                             placeholder="Search Sales and Stores"
                             aria-label="Search" />
-
                     </Form>
                     <SearchIcon className='searchIcon nav1' />
                 </div>
-
                 <div className='flag flag_Link navigation_Link'>
                     <div className='flagPakistan'>
                         <img src={pakistanflag} />
@@ -88,7 +76,6 @@ function Navbars() {
                         <KeyboardArrowDownIcon />
                     </div>
                 </div>
-
                 <Nav.Link className='navigation_Link'>
                     <div className='avatar'>
                         <Stack direction="row" spacing={2}>
@@ -108,10 +95,7 @@ function Navbars() {
                         </Typography>
                     </div>
                 </Nav.Link>
-
-
                 <Nav className="navbar_Slider flex-column">
-
                     <ul>
                         <div className="list_Items_Navbar">
                             <Link to="/">
@@ -144,14 +128,10 @@ function Navbars() {
                             <Link to="/">
                                 <li> <img src={saloon} /> &nbsp; Saloon & Spa</li>
                             </Link>
-
                         </div>
                     </ul>
-
                 </Nav>
-
             </Navbar.Collapse>
-
         </Navbar>
     )
 }

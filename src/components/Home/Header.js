@@ -37,14 +37,11 @@ function Header() {
           <span className="bg_Description2">50% OFF</span>
           <img className="bgImgMultipleGirls" src={bgImgMultipleGirls} />
         </div>
-
         <div className="bgImgSecond">
           <img src={bgImgSecond} />
         </div>
         <Container>
-
           <Nav className="header_Nav flex-column">
-
             <ul>
               <div className="list_Items">
                 <Link to="/">
@@ -77,17 +74,14 @@ function Header() {
                 <Link to="/">
                   <li> <img src={saloon} /> &nbsp; Saloon & Spa</li>
                 </Link>
-
               </div>
             </ul>
-
           </Nav>
         </Container>
       </div>
       <div className="header_Slider">
         <Slider />
       </div>
-
     </div>
 
   );

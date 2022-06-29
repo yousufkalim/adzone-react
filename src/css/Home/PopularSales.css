@@ -31,3 +31,12 @@
 .load_More_Sales a{
     color: #E60965;
 }
+
+@media  screen and (max-width: 600px){
+    .popular_Sales_Heading{
+        font-size: 28px;
+    }
+    .popular_Sales_Desc{
+        font-size: 14px;
+    }
+}
