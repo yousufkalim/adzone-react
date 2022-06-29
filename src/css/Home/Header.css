@@ -45,25 +45,23 @@
   margin-top: 35%;
   margin-left: 70%;
 }
-
 .header_Nav{
  position:absolute;
- top: 13.5%;
+ top: 13.2%;
  width: 21%;
- height: 84%;
+ height: 85vh;
  overflow: hidden;
  overflow-y: scroll;
  background-color: #FFFFFF;
 }
 
-::-webkit-scrollbar{
+.header_Nav::-webkit-scrollbar{
   width: 5px;
-  
 }
-::-webkit-scrollbar-track {
+.header_Nav::-webkit-scrollbar-track{
   border-radius: 10px;
 }
-::-webkit-scrollbar-thumb {
+.header_Nav::-webkit-scrollbar-thumb{
   background: #FFA1C9;; 
   border-radius: 10px;
 }
@@ -81,7 +79,14 @@
 @media  screen and (max-width:991px){
   .header_Main{
     display: none;
-    /* border: 4px solid red !important; */
- 
+  }
+}
+@media  screen and (max-width:1230px){
+  .bgImgMultipleGirls{
+    width: 100%;
+    margin-top: 60%;
+  }
+  .list_Items li{
+    font-size: 14px;
   }
 }

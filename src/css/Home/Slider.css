@@ -23,5 +23,13 @@
 }
 
 
+@media  screen and (max-width: 991px){
+    .slider_Data{
+        font-size: 14px;
+        width: 75%;
+        height: 9vh;
+    }
+}
+
 
 

@@ -51,8 +51,6 @@
 
 .cartStore{
     padding: 1% 5%;
-    /* width: 100%;
-    height: 6.8rem; */
     background-color: #FFA1C9;
     border-radius: 20px;
     display: flex;
@@ -73,16 +71,4 @@
     font-size: 16px;
     line-height: 16px;
     color: #FFFFFF   
-}
-
-@media  screen and (max-width: 600px){
-    .cartSale{
-        height: 20vh;
-    }
-    .cartTrending{
-        height: 20vh;
-    }
-    .cartStore{
-        height: 20vh;
-    }
 }

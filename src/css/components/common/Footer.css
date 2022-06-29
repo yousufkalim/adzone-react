@@ -1,7 +1,6 @@
 .footer_Main{
     position: relative;
     overflow: hidden;
-    /* background-color: #FAFAFA; */
     z-index: 9;
     margin-top: -11%;
 }
@@ -30,8 +29,6 @@
     display: flex;
     align-items: center;
 }
-
-
 .footer_Text_Focus h2{
     font-weight: 500;
     font-size: 19px;
