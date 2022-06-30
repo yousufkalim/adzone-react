@@ -1,5 +1,5 @@
 .dull_div {
-    /* background: linear-gradient(180deg, rgba(180, 14, 14, 0) 0%, rgba(75, 12, 12, 0.8) 100%); */
+
     position: relative;
 }
 
@@ -32,11 +32,7 @@
     background: none;
 }
 
-/* .card_Image {
-    position: absolute;
-    top: -5%;
-    width: 100%;
-} */
+
 
 /* ---------------------------- */
 
@@ -101,7 +97,6 @@
 .Loaction_slider_Image_Box {
     position: relative;
 
-    /* bottom: 15%; */
 }
 
 .Loaction_slider_Image_Text {
@@ -112,7 +107,6 @@
 
 .card_Heart {
     position: absolute;
-    /* left: 80%; */
     right: 6%;
     top: 9%;
     bottom: 0%;
@@ -123,9 +117,7 @@
     font-weight: 700;
     font-size: 18px;
     line-height: 5px;
-    /* text-align: center; */
     color: #FFFFFF;
-    /* position: absolute; */
 
 }
 
@@ -135,9 +127,6 @@
     font-size: 16px;
     line-height: 5px;
     color: #FFFFFF;
-    /* order: 1; */
-    /* flex-grow: 0; */
-    /* position: absolute; */
 
 
 }
@@ -145,14 +134,13 @@
 .Loaction_Slider_Main_Div {
 
     position: relative;
-    /* width: 97%; */
-    /* : 3px solid red */
+
 }
 
 .Location_sliderMoving_div {
 
     position: relative;
-    /* width: 97%; */
+
 
 }
 
@@ -160,11 +148,9 @@
     position: absolute;
     width: 9%;
     height: 100%;
-    /* : 3px solid red; */
     z-index: 100;
     background: linear-gradient(259.5deg, #FFFFFF 23.68%, rgba(255, 255, 255, 0.97) 57.91%, rgba(255, 255, 255, 0.95) 63.31%, rgba(255, 255, 255, 0.94) 69.63%, rgba(255, 255, 255, 0.93) 76.43%, rgba(255, 255, 255, 0.91) 83.33%, rgba(255, 255, 255, 0.87) 87.05%, rgba(255, 255, 255, 0.87) 91.36%, rgba(255, 255, 255, 0.87) 95.64%, rgba(255, 255, 255, 0.87) 104.03%, rgba(255, 255, 255, 0.87) 109.29%);
     transform: rotate(-180deg);
-    /* left: 0.1%; */
 }
 
 .opacity2 {
@@ -173,7 +159,6 @@
     right: 0;
     width: 9%;
     height: 100%;
-    /* : 3px solid rgb(28, 15, 214); */
     z-index: 100;
     background: linear-gradient(259.5deg, #FFFFFF 23.68%, rgba(255, 255, 255, 0.97) 57.91%, rgba(255, 255, 255, 0.95) 63.31%, rgba(255, 255, 255, 0.94) 69.63%, rgba(255, 255, 255, 0.93) 76.43%, rgba(255, 255, 255, 0.91) 83.33%, rgba(255, 255, 255, 0.87) 87.05%, rgba(255, 255, 255, 0.87) 91.36%, rgba(255, 255, 255, 0.87) 95.64%, rgba(255, 255, 255, 0.87) 104.03%, rgba(255, 255, 255, 0.87) 109.29%);
     transform: rotate(-180deg);
@@ -186,7 +171,6 @@
     right: 0;
     width: 9%;
     height: 100%;
-    /* : 3px solid rgb(28, 15, 214); */
     z-index: 100;
     background: linear-gradient(259.5deg, #FFFFFF 23.68%, rgba(255, 255, 255, 0.97) 57.91%, rgba(255, 255, 255, 0.95) 63.31%, rgba(255, 255, 255, 0.94) 69.63%, rgba(255, 255, 255, 0.93) 76.43%, rgba(255, 255, 255, 0.91) 83.33%, rgba(255, 255, 255, 0.87) 87.05%, rgba(255, 255, 255, 0.87) 91.36%, rgba(255, 255, 255, 0.87) 95.64%, rgba(255, 255, 255, 0.87) 104.03%, rgba(255, 255, 255, 0.87) 109.29%);
     transform: rotate(-180deg);

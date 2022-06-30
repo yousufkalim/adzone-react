@@ -4,7 +4,6 @@ import Carousel from 'react-multi-carousel';
 import 'react-multi-carousel/lib/styles.css';
 import Drawer from '@mui/material/Drawer';
 import Locationdata from "./LocationCardData";
-// import Right_Arrow from "../../assets/NextButton.svg";
 import rightArrow from "../../assets/NextButton.png"
 
 const Sliderlocation = (props) => {
@@ -75,8 +74,7 @@ const Sliderlocation = (props) => {
             infinite={true}
             arrows={true}
             renderArrowNext={true}
-            // autoPlay={true}
-            // customRightArrow={rightArrow}
+            autoPlay={true}
             className='py-3'
           >
             {Locationdata.map((obj, index) => (
@@ -98,7 +96,6 @@ const Sliderlocation = (props) => {
 
                   }}>
                   <div className="Loaction_slider_Image_Box">
-                    {/* <img src={obj.EffectImage} class="dull_div " alt="..." /> */}
 
                     <img src={obj.heart} class="card_Heart " alt="..." />
                     <img src={obj.tag} class="trending_Card_Tags " />
@@ -118,7 +115,6 @@ const Sliderlocation = (props) => {
                     <p className="card-text JunaidJamshaid_Card_Text ">{obj.JJunaidJamshaid}</p>
                     <div className='d-flex PIA_Card '>
                       <img src={obj.vectorlocation} alt="..." />
-                      {/* <img src={RightArrow} alt="..." /> */}
 
                       <p className="card-text Pia_Text_with_JunaidJamshaid_Card_Text">{obj.pia}</p>
                     </div>

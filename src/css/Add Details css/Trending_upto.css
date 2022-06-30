@@ -112,7 +112,6 @@
     .Banner_Main_Image {
         position: relative !important;
         left: 7% !important;
-        /* border: 3px solid red; */
         width: 83% !important;
         height: 100% !important;
     }

@@ -6,15 +6,12 @@
     font-size: 14px;
     line-height: 21px;
     width: auto !important;
-    /* border: 2px solid red; */
 }
 
 .pre_bar_Items {
     width: 70%;
-    /* border: 2px solid red; */
     display: flex;
     justify-content: flex-start;
-    /* margin-left: 9%; */
 }
 
 
@@ -36,7 +33,6 @@
         width: 115%;
         display: flex;
         font-size: 11px;
-        /* margin-left: -8%; */
     }
 }
 
@@ -47,6 +43,5 @@
         width: 115%;
         display: flex;
         font-size: 9px;
-        /* margin-left: -8%; */
     }
 }

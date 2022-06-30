@@ -35,34 +35,6 @@ function TrendingUpToOff() {
               </div>
             </div>
             {/* ----------------------------------------------------- */}
-
-
-            {/* <div className=' band d-flex border'>
-              <div className="logo border border-danger">
-                <img src={Perbar[1].Jj} className="img-fluid  border" alt="..." />
-              </div>
-
-
-
-
-              <div class=" border" style={{
-                marginTop: '2%', display: "flex", alignItems: "center"
-              }}>
-                <div className='d-flex '>
-                  
-                  < img src={Perbar[1].iconstri} style={{ width: '90%', marginTop: '-10%' }} alt="..." />
-
-                  <div style={{ width: "85%", textAlign: "left" }}>
-                    <h5 className='clothingText'>{Perbar[1].Clothing}</h5>
-                  </div>
-                </div> */}
-
-
-
-
-            {/* </div>
-        </div> */}
-
             <div className="upTo_off_logo_box  d-flex band">
               <div className="logo ">
                 <img src={Perbar[1].Jj} className="img-fluid  " alt="..." />

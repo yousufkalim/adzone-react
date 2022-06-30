@@ -5,26 +5,19 @@
     font-style: normal;
     font-weight: 670;
     font-size: 20px;
-    /* line-height: 36px; */
-
-
 }
 
 
 
 .location_Icons {
     width: 11px;
-
-
 }
 
 .g1Market {
 
-
     font-style: normal;
     font-weight: 500;
     font-size: 16px;
-    /* line-height: 27px; */
     color: #828282;
     margin-left: 2%;
     margin-top: -2%;
@@ -45,7 +38,6 @@
 .Side_menu_heart_HeartIcons {
     position: absolute;
     z-index: 10000 !important;
-    /* margin-left: 50% !important; */
     left: 90%;
     top: 9%;
     color: #E60965;
@@ -76,8 +68,6 @@
     height: 42px;
     left: -14px;
     top: 24px;
-
-
 }
 
 .summer_Box {
@@ -95,7 +85,6 @@
     line-height: 60px;
     color: #E60965;
     font-style: normal;
-
     margin-left: 2%;
     margin-top: 1%;
 
@@ -106,8 +95,6 @@
     font-style: normal;
     font-weight: 600;
     font-size: 20px;
-    /* line-height: 27px; */
-    /* margin-left: -13px; */
     margin-top: -26px;
 }
 
@@ -175,16 +162,6 @@
     line-height: 33px;
     color: #828282;
 }
-
-
-
-
-
-
-
-
-
-
 
 .abc {
 
@@ -503,12 +480,7 @@
         left: -100% !important;
     }
 
-    .location_related_store_div {
-        /* margin-left: 5%;
-        margin-top: -6%; */
-        border: 2px solid red;
-        /* line-height: 10px; */
-    }
+
 
     .abc {
 

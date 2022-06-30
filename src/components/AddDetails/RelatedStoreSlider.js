@@ -72,7 +72,7 @@ const Sliderlocation = (props) => {
             infinite={true}
             arrows={true}
             renderArrowNext={true}
-            // autoPlay={true}
+            autoPlay={true}
             className='py-3   abc '
           >
             {Relatedstoredata.map((obj, index) => (
