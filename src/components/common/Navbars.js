@@ -64,10 +64,11 @@ function Navbars() {
                         <FormControl className="navbar_Search_Bar_Field"
                             type="search"
                             placeholder="Search Sales and Stores"
-                            aria-label="Search" />
-                    </Form>
-                    <SearchIcon className='searchIcon nav1' />
-                </div>
+                            aria-label="Search"
+                             />
+                             </Form>
+                             <SearchIcon className='searchIcon nav1' />
+                             </div>
                 <div className='flag flag_Link navigation_Link'>
                     <div className='flagPakistan'>
                         <img src={pakistanflag} />

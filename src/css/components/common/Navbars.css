@@ -94,7 +94,7 @@
 .navbar_Slider{
    display: none;
   }
-
+   
 @media  screen and (max-width: 991px){
    .navigation_Link{
      display: none;
@@ -148,6 +148,8 @@
       width: 20%;
    }
  }
+
+ 
 
  
 

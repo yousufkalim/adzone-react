@@ -9,12 +9,14 @@ const Slider = () => {
     const responsive = {
         tablet: {
             breakpoint: { max: 1440, min: 1024 },
-            items: 6,
+            items: 8,
         },
     };
     return (
         <>
-            <div>
+            <div className='carousel_Slider'>
+                <div className='left_Gradiant'></div>
+                <div className='right_Gradiant'></div>
                 <Carousel
                     partialVisible={true}
                     responsive={responsive}
@@ -24,7 +26,7 @@ const Slider = () => {
                     autoPlay={true}
                 >
                     {LocationData.map((obj, index) => (
-                        <div className='main_Slider' style={{ width: '200px', height: '95px' }}>
+                    <div className='main_Slider' style={{ width: '150px', height: '85px' }}>
                             <div className='slider_Data'>
                                 <img src={obj.sliderImage} />&nbsp;
                                 <div className='slider_Data_Brand_Name'>
@@ -32,10 +34,10 @@ const Slider = () => {
                                 </div>
                             </div>
                         </div>
-                    ))}
-                </Carousel>
-            </div>
-        </>
-    );
-};
+                        ))}
+                        </Carousel>
+                        </div>
+                        </>
+                        );
+                    };
 export default Slider;

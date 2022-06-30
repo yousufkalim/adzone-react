@@ -1,11 +1,11 @@
 /* Importing all CSS files */
-@import url("./Home/Header.css");
+@import url("./components/Home/Header.css");
 @import url("./components/common/Navbars.css");
-@import url("./Home/Slider.css");
-@import url("./Home//Carts.css");
-@import url("./Home/PopularSales.css");
-@import url("./Home/PopularStore.css");
-@import url("./Home/AppAdd.css");
+@import url("./components/Home/Slider.css");
+@import url("./components/Home/Carts.css");
+@import url("./components/Home/PopularSales.css");
+@import url("./components/Home/PopularStore.css");
+@import url("./components/Home/AppAdd.css");
 @import url("./components/common/Footer.css");
 
 /* Defaults */

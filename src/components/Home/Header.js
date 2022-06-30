@@ -27,19 +27,22 @@ function Header() {
   return (
     <div>
       <div className="header_Main">
-        <div className="bg_Img_Top">
-          <img src={bgImg} />
+        <div className="first_Background">
+          <div className="header_Sub_Div">
+            <div className="girl_Image_Div">
+              <img className="girl_Image" src={bgGirl} />
+            </div>
+            <div className="background_Text">
+              <h4>END OF SEASON</h4>
+              <h1>SALE <br /> 50% OFF</h1>
+            </div>
+          </div>
+
         </div>
-        <div className="bg_Girl">
-          <img src={bgGirl} />
-          <span className="bg_Tittle">END OF SEASON</span>
-          <span className="bg_Description">SALE</span>
-          <span className="bg_Description2">50% OFF</span>
-          <img className="bgImgMultipleGirls" src={bgImgMultipleGirls} />
+        <div>
+          <img className="multiplegirl" src={bgImgMultipleGirls} />
         </div>
-        <div className="bgImgSecond">
-          <img src={bgImgSecond} />
-        </div>
+        <div className="second_Background"></div>
         <Container>
           <Nav className="header_Nav flex-column">
             <ul>

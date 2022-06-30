@@ -1,5 +1,4 @@
 import React from 'react';
-import { Container } from 'react-bootstrap'
 import footerBackGround from '../../assets/footer/footerBackGround.svg';
 import footer_Logo from '../../assets/footer/footer_Logo.svg';
 import CopyrightIcon from '@mui/icons-material/Copyright';
@@ -69,14 +68,13 @@ function Footer() {
                         </div>
                     </Grid>
                 </Grid>
-            </div>
+                </div>
             <div className='footer_Copyrights'>
                 <div className='footer_Copyrights_Divider'></div>
                 <Typography>
-                    <Container>
                         <div className='footer_Copyrights_Text_Div'>
                             <div className='footer_Copyrights_Text'>
-                                <CopyrightIcon />
+                                <CopyrightIcon className='CopyrightIcon' />
                                 <p>2022 <span>Adzone</span>, Developed by&nbsp;
                                     <a href='#'>Falcon Consulting</a>.
                                     All rights reserved.
@@ -88,7 +86,6 @@ function Footer() {
                                 <InstagramIcon className='instagramIcon' />
                             </div>
                         </div>
-                    </Container>
                 </Typography>
             </div>
         </div>

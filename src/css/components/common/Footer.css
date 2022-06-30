@@ -13,7 +13,7 @@
     position: absolute;
     top: 10%;
     width: 100%;   
-    padding: 7%;
+    padding: 6%;
 }
 .footer_Text_Adzone h1{
     color: #FFFFFF;
@@ -41,8 +41,6 @@
     font-size: 18px;
     margin-left: -2rem;
 }
-
-
 .footer_Text_Contact_Information h2{
     font-weight: 500;
     font-size: 19px;
@@ -54,8 +52,6 @@
     font-weight: 400;
     font-size: 18px;
 }
-
-
 .footer_Text_Privacy_Policy h2{
     font-weight: 500;
     font-size: 19px;
@@ -68,7 +64,6 @@
     font-weight: 400;
     font-size: 18px;
 }
-
 .footer_Copyrights{
     background-color: #E60965;
     height: 10vh;
@@ -81,7 +76,6 @@
     color: #FAFAFA;
     font-weight: 300;
     font-size: 16px;
-    padding: 2%;
 }
 .footer_Copyrights_Text span{
     font-weight: 600;
@@ -93,18 +87,16 @@
 .footer_Copyrights_Text_Div{
     display: flex;
     justify-content: space-between;
+    padding: 6%;
+    margin-top: -4%;
 }
 .footer_Copyrights_Icons{
     color: #FAFAFA;
-    padding: 2%
 }
 
-
-/* Media_Query */
-
-@media screen and(max-width:1000px){
+@media screen and (max-width: 1072px){
     .footer_Image{
-        height: 55vh;
+        height: 60vh;
     }
 }
 
@@ -120,15 +112,14 @@
         font-size: 12px;
     }
     .footer_Logo{
-    width: 10%;
+        width: 10%;
     }
     .footer_Text_Adzone h1{
         font-size: 24px;
     }
     .footer_Text_Focus h2{
         font-size: 16px;
-        
-    }
+     }
     .footer_Text_Focus li{
         font-size: 14px;
         margin-left: -2rem; 
@@ -157,17 +148,17 @@
     }
     .footer_Text_Adzone{
         font-size: 10px;
-        margin-top: -7%;
+        margin-top: 0%;
     }
     .footer_Logo{
-    width: 8%;
+        width: 8%;
     }
     .footer_Text_Adzone h1{
         font-size: 18px;
     }
     .footer_Text_Focus h2{
         font-size: 12px;
-        margin-top: -25%;    
+        margin-top: 0%;    
     }
     .footer_Text_Focus li{
         font-size: 10px;
@@ -175,14 +166,16 @@
     }
     .footer_Text_Contact_Information h2{
         font-size: 12px;
-        margin-top: -25%;
+        margin-top: 0%;
+        margin-left: 5%;
     }
     .footer_Text_Contact_Information p{
         font-size: 10px;
+        margin-left: 5%;
     }
     .footer_Text_Privacy_Policy h2{
         font-size: 12px;
-        margin-top: -25%;
+        margin-top: 0%;
     }
     .footer_Text_Privacy_Policy li{
         font-size: 10px;
@@ -210,7 +203,8 @@
             font-size: 8px;
         }
         .footer_Logo{
-        width: 6%;
+            width: 6%;
+            margin-top: -3%;
         }
         .footer_Text_Adzone h1{
             font-size: 14px;
@@ -223,10 +217,12 @@
             margin-left: -2rem;
         }
         .footer_Text_Contact_Information h2{
+            margin-left: 15%;
             font-size: 10px;
         }
         .footer_Text_Contact_Information p{
             font-size: 8px;
+            margin-left: 15%;
         }
         .footer_Text_Privacy_Policy h2{
             font-size: 10px;
@@ -252,6 +248,10 @@
         .instagramIcon{
             font-size: 16px !important;
         }
+        .CopyrightIcon{
+            font-size: 16px !important;
+            margin-top: 1%;
+        }
         }
     
         @media screen and (max-width: 450px){
@@ -267,13 +267,18 @@
                 font-size: 6px;
             }
             .footer_Logo{
-            width: 4%;
+                width: 4%;
+            }
+            .footer_Text_Adzone{
+                margin-top: 5%;
+                margin-left: 5%;
             }
             .footer_Text_Adzone h1{
                 font-size: 12px;
             }
             .footer_Text_Focus h2{
                 font-size: 8px;
+                margin-top: 15%;
             }
             .footer_Text_Focus li{
                 font-size: 6px;
@@ -281,15 +286,19 @@
             }
             .footer_Text_Contact_Information h2{
                 font-size: 8px;
+                margin-top: 10%;
             }
             .footer_Text_Contact_Information p{
                 font-size: 6px;
             }
             .footer_Text_Privacy_Policy h2{
                 font-size: 8px;
+                margin-top: 15%;
+                margin-left: 1rem;
             }
             .footer_Text_Privacy_Policy li{
                 font-size: 6px;
+                margin-left: -1rem;
             }
             .footer_Copyrights_Text{
                 font-size: 8px;
@@ -305,6 +314,9 @@
                 font-size: 14px !important;
             }
             .instagramIcon{
+                font-size: 14px !important;
+            }
+            .CopyrightIcon{
                 font-size: 14px !important;
             }
             }

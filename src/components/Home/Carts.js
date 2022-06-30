@@ -24,7 +24,7 @@ function Carts() {
         <Container>
             <Box sx={{ flexGrow: 1 }}  >
                 <Grid container spacing={4} >
-                    <Grid item xs={12} md={4} >
+                    <Grid item xs={12} md={4} sm={12} >
                         <Item style={{ boxShadow: 'none' }}>
                             <div className='cartSale'>
                                 <div className='saleTextMain'>
@@ -37,7 +37,7 @@ function Carts() {
                             </div>
                         </Item>
                     </Grid>
-                    <Grid item xs={12} md={4}>
+                    <Grid item xs={12} md={4} sm={12}>
                         <Item style={{ boxShadow: 'none' }}>
                             <div className='cartTrending'>
                                 <div className='trendingTextMain'>
@@ -50,7 +50,7 @@ function Carts() {
                             </div>
                         </Item>
                     </Grid>
-                    <Grid item xs={12} md={4}>
+                    <Grid item xs={12} md={4} sm={12}>
                         <Item style={{ boxShadow: 'none' }}>
                             <div className='cartMain'>
                                 <div className='cartStore'>

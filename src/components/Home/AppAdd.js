@@ -35,9 +35,8 @@ function AppAdd() {
                     </div>
                 </div>
             </Container>
-
-        </div >
-    )
-}
+            </div >
+            )
+        }
 
 export default AppAdd;

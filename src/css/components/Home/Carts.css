@@ -5,6 +5,7 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
+    height: 18vh;
 }
 .saleTextMain{
     line-height: 14px;
@@ -21,16 +22,14 @@
     line-height: 16px;
     color: #FFFFFF;
 }
-
-
-
 .cartTrending{
-    padding: 8% 5%;
+    padding: 2% 5%;
     background-color: #00A3FF;
     border-radius: 20px;
     display: flex;
     align-items: center;
     justify-content: space-between;
+    height: 18vh;
 }
 .trendingTextMain{
     line-height: 14px;
@@ -47,15 +46,14 @@
     line-height: 16px;
     color: #FFFFFF   
 }
-
-
 .cartStore{
-    padding: 1% 5%;
+    padding: 2% 5%;
     background-color: #FFA1C9;
     border-radius: 20px;
     display: flex;
     align-items: center;
     justify-content: space-between;
+    height: 18vh;
 }
 .storeTextMain{
     line-height: 14px;
