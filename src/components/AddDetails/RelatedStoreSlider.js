@@ -1,0 +1,158 @@
+// RelatedStoreSlider
+import React, { useEffect, useState } from 'react';
+
+import Carousel from 'react-multi-carousel';
+import 'react-multi-carousel/lib/styles.css';
+import Drawer from '@mui/material/Drawer';
+import Relatedstoredata from './RelatedStorData';
+
+
+const Sliderlocation = (props) => {
+  let [reviews, setReviews] = useState([]);
+  const ref = React.useRef();
+
+  const [state, setState] = React.useState({});
+
+
+  const toggleDrawer = (anchor, open) => (event) => {
+    if (event.type === 'keydown' && (event.key === 'Tab' || event.key === 'Shift')) {
+      return;
+    }
+
+
+    setState({ ...state, [anchor]: open });
+  };
+
+
+  const responsive = {
+    superLargeDesktop: {
+      // the naming can be any, depends on you.
+      breakpoint: { max: 2560, min: 1024 },
+      items: 3.3
+    },
+    desktop: {
+      breakpoint: { max: 1024, min: 700 },
+      items: 2
+    },
+    tablet: {
+      breakpoint: { max: 700, min: 0 },
+      items: 1
+    },
+
+  };
+  const CustomRightArrow = ({ onClick, ...rest }) => {
+    const {
+      onMove,
+      carouselState: { currentSlide, deviceType }
+    } = rest;
+
+    return <button onClick={() => onClick()} />;
+  };
+
+
+  return (
+    <>
+      <div className='container-fluid  mt-5'>
+        <div className='row'>
+          <div className='col-1'></div>
+          <div className='col'>
+            <p className='you_May'>Related Stores</p>
+          </div>
+        </div>
+      </div>
+      <div >
+        <div className="Loaction_Slider_Main_Div  ">
+
+
+
+          <Carousel
+
+            partialVisible={false}
+            responsive={responsive}
+            infinite={true}
+            arrows={true}
+            renderArrowNext={true}
+            // autoPlay={true}
+            className='py-3   abc '
+          >
+            {Relatedstoredata.map((obj, index) => (
+
+              <div className='container   Store_Slider_one  border-danger  '>
+
+                <div className="card"
+                  onClick={() => {
+
+                    props.setState(true);
+                  }}
+
+
+                  style={{
+                    width: '100%',
+                    height: '25%',
+
+
+
+                  }}>
+                  <div>
+
+                    <img src={obj.heart} class="cardHeartStore" alt="..." />
+                    <img src={obj.storeimage} class="card-img-top" alt="..." />
+                  </div>
+
+
+
+                  <div class="card-body " style={{ marginTop: '2%', display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+                    <div className='d-flex '>
+                      <img src={obj.bandlogo} style={{ width: '90%' }} alt="..." />
+                    </div>
+                    <div style={{ width: "85%", textAlign: "left" }}>
+                      <h5 className='band_Name'>{obj.bandname}</h5>
+                      <div style={{ display: "flex", alignItems: "center" }}>
+                        <img style={{ marginTop: '-2%' }} src={obj.locationicongrey} />
+                        <p class="card-text g1Market" > {obj.G1MarketJoharTown}</p>
+
+                      </div>
+                    </div>
+
+                    <div className='d-flex justify-content-between'>
+
+
+
+                      <img src={obj.pinkarrow}
+
+                        style={{ width: "100%", marginTop: '0' }}
+                        alt="..." />
+                    </div>
+
+
+
+                  </div>
+
+                </div>
+
+              </div>
+
+
+
+            ))}
+
+          </Carousel>
+
+          <div className='opacity3'></div>
+        </div >
+      </div >
+
+
+
+      <div className='mt-5'></div>
+      <Drawer
+        anchor={"K"}
+        open={state["K"]}
+        onClose={toggleDrawer("K", false)}
+      >
+
+      </Drawer>
+    </>
+  );
+};
+export default Sliderlocation;

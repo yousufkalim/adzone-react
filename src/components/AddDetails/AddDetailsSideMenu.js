@@ -1,7 +1,8 @@
 import * as React from 'react';
 import Box from '@mui/material/Box';
+import FavoriteBorderIcon from '@mui/icons-material/FavoriteBorder';
 import Drawer from '@mui/material/Drawer';
-import Addetails from "./add_Details_Data"
+import Addetails from "../../components/AddDetails/add_Details_Data"
 
 export default function TemporaryDrawer(props) {
   const { setState, state } = props
@@ -17,15 +18,20 @@ export default function TemporaryDrawer(props) {
     >
 
 
-      <div className='container-fluid '>
-        <div className='row  side_Menuimg '>
+      <div className='container-fluid'>
+        <div className='row side_Menuimg'>
           <img src={Addetails[1].sidemenubannerr} alt="..." />
           <img src={Addetails[1].tag} className="trends_Menu" alt="..." />
+          <img src={Addetails[1].DistanceImage} className="Side_Menu_Distance_Image" alt="..." />
+          <img src={Addetails[1].heart} className="Side_menu_heart_HeartIcons" alt="..." />
+
+
+
         </div>
       </div>
 
       <div className='container-fluid bdanger summer_Box'>
-        <div className='row  '>
+        <div className='row '>
           <img src={Addetails[1].summer} className="img-fluid summer_Menu " alt="..." />
         </div>
       </div>
@@ -44,15 +50,27 @@ export default function TemporaryDrawer(props) {
 
       <div className='container-fluid '>
         <div className='row  '>
-          <div className='d-flex'>
-            <img src={Addetails[1].Jj} className="img-fluid " alt="..." />
-            <p className='JunaidJamshaidd'>{Addetails[1].J_junaid}</p>
-          </div>
+          <div className="upTo_off_logo_box box2 d-flex band">
+            <div className="logo ">
+              <img src={Addetails[1].Jj} className="img-fluid  " alt="..." />
+            </div>
+            <div className="Logo_bandName -danger w-100" >
+              <p className='JunaidJamshaid '>{Addetails[1].J_junaid}</p>
 
-          <div className='d-flex Clothing_Div'>
+              <div className='d-flex ' style={{ marginLeft: "2%", marginTop: '-4%' }}>
 
-            <img src={Addetails[1].iconstri} className="img-fluid Side_Menu_Clothing_Icon " alt="..." />
-            <p className='clothing '>{Addetails[1].Clothing}</p>
+                < img src={Addetails[1].iconstri} alt="..." />
+
+                < div style={{
+                  textAlign: "left", marginTop: '2%'
+                }}>
+                  <h5 className='clothingText'>{Addetails[1].Clothing}</h5>
+                </div>
+              </div>
+
+
+            </div>
+
           </div>
 
         </div>
@@ -75,6 +93,7 @@ export default function TemporaryDrawer(props) {
 
   return (
     <div>
+
       {['right'].map((anchor) => (
         <React.Fragment key={anchor}>
           <Drawer

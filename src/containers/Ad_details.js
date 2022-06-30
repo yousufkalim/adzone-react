@@ -1,9 +1,9 @@
 import React, { useState } from 'react'
-import AddetailsSideMenu from '../components/Ad Details/AddDetailsSideMenu'
-import LoactionSlider from '../components/Ad Details/LoactionSlider'
-import Perbar from '../components/Ad Details/Perbar'
-import RelatedStoreSlider from '../components/Ad Details/RelatedStoreSlider'
-import Trending_uptooff from '../components/Ad Details/Trending_uptooff'
+import AddetailsSideMenu from '../components/AddDetails/AddDetailsSideMenu'
+import LoactionSlider from '../components/AddDetails/LoactionSlider'
+import Perbar from '../components/AddDetails/Perbar'
+import RelatedStoreSlider from '../components/AddDetails/RelatedStoreSlider'
+import TrendingUpToOff from '../components/AddDetails/TrendingUpToOff'
 
 
 function Ad_details() {
@@ -18,7 +18,7 @@ function Ad_details() {
   return (
     <>
       <Perbar />
-      <Trending_uptooff />
+      <TrendingUpToOff />
       <LoactionSlider passData={passData} setState={setState} />
       <RelatedStoreSlider passData={passData} setState={setState} />
       <AddetailsSideMenu setState={setState} state={state} />

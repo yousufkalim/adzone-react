@@ -8,11 +8,8 @@ const Perbar = () => {
       <div className='container-fluid   '>
         <div className='row '>
           <div className='col-1'></div>
-          <div className='col pt-4 pre_bar'>
+          <div className='col pt-4 pre_bar '>
             <div className='pre_bar_Items'>
-
-
-              {/* -------------------Items------------------- */}
 
               <p style={{ fontWeight: '500' }}>{Addetsilddata[0].Home}</p>
               <img className='mb-3 ' style={{ marginLeft: '1%' }} src={Addetsilddata[0].vectorimage}></img>

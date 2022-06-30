@@ -1,4 +1,3 @@
-import Vector from "../../assets/Vector.svg"
 import trendingimg1 from "../../assets/trendingimg1.svg"
 import trendingtag from "../../assets/trendingTAG.svg"
 import summersale from "../../assets/Summaer sale tag.svg"
@@ -9,17 +8,23 @@ import traicon from "../../assets/Vectortriangle.svg"
 import locationicons from "../../assets/Icon Location.svg"
 import vectorarow from "../../assets/Vectorarrow.svg"
 import sidemenubanner from "../../assets/sidemenubanner.svg"
+import Distance_Image from "../../assets/distanceimage.svg"
+import hearticon from "../../assets/Hearticon.svg"
+import vectorimage from "../../assets/Vector.svg"
+
 const Perbar = [
     {
         Home: 'Home',
         TrendingAds: 'Trending Ads',
         AdsDetails: 'Ads Details',
         FiveStarPrintedEmbroideredLawn: 'Five Star Printed & Embroidered Lawn',
-        vectorimage: [Vector],
+        vectorimage: [vectorimage]
     },
     {
         trendingimg: [trendingimg1],
         tag: [trendingtag],
+        DistanceImage: [Distance_Image],
+        heart: [hearticon],
         summer: [summersale],
         sidemenubannerr: [sidemenubanner],
         upto: 'Up to 50% off',
