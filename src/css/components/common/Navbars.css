@@ -93,13 +93,27 @@
 }
 .navbar_Slider{
    display: none;
-  }
-@media  screen and (max-width: 991px){
-   .navigation_Link{
-     display: none;
+}
+
+@media  screen and (max-width: 1230px){
+   .navbar_Main_Logo{
+     width: 13%;
+   }
+   .navigationText{
+      width: 100%;
+   }
+   .navbar_Search_Bar{
+      width: 100%;
+   }
+   .flag{
+      width: 20%;
    }
  }
+
  @media  screen and (max-width: 991px){
+   .navigation_Link{
+      display: none;
+    }
    .navbar_Slider{
      display: block;
      height: 30vh;
@@ -133,20 +147,7 @@
     }
 }
 
-@media  screen and (max-width: 1230px){
-   .navbar_Main_Logo{
-     width: 13%;
-   }
-   .navigationText{
-      width: 100%;
-   }
-   .navbar_Search_Bar{
-      width: 100%;
-   }
-   .flag{
-      width: 20%;
-   }
- }
+
 
  
 

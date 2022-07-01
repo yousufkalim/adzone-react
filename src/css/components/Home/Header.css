@@ -56,7 +56,6 @@
  overflow-y: scroll;
  background-color: #FFFFFF;
 }
-
 .header_Nav::-webkit-scrollbar{
   width: 5px;
 }

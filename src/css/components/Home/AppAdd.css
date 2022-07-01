@@ -3,7 +3,6 @@
     padding: 4%;
 }
 .mobile_Image_Div{
-    /* height: 100%; */
     width: 45%
 }
 .mobile_Image1{
@@ -34,8 +33,6 @@
     justify-content: space-between;
     width: 100%;
 }
-
-/* Media_Query */
 @media  screen and (max-width: 1200px){
     .app_Text{
         width: 50%;

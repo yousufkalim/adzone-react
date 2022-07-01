@@ -37,8 +37,7 @@ function Header() {
               <h1>SALE <br /> 50% OFF</h1>
             </div>
           </div>
-
-        </div>
+          </div>
         <div className="multiple_Girl_Div">
           <img className="multiple_Girl" src={bgImgMultipleGirls} />
         </div>
@@ -77,9 +76,7 @@ function Header() {
                 <Link to="/">
                   <li> <img src={saloon} /> &nbsp; Saloon & Spa</li>
                 </Link>
-                
-                
-              </div>
+                </div>
             </ul>
           </Nav>
         </Container>
@@ -88,7 +85,6 @@ function Header() {
         <Slider />
       </div>
     </div>
-
-  );
-}
+    );
+  }
 export default Header;
