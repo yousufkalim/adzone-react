@@ -57,5 +57,11 @@
 }
 }
 
+@media  screen and (max-width: 420px){
+    .react-multiple-carousel__arrow{
+        margin-top: 3%;
+    }
+}
+
 
 
