@@ -32,7 +32,7 @@ function Carts() {
                                     <p1 className='sale_Text_Desc'>Enjoy up to 70% off and more</p1>
                                 </div>
                                 <div className='salesImage'>
-                                    <img src={sales} />
+                                    <img style={{objectFit:"cover"}} src={sales} />
                                 </div>
                             </div>
                         </Item>

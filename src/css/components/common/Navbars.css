@@ -20,17 +20,25 @@
 .locationIcon{
    color: #828282;
    cursor: pointer;
+   /* width:15%; */
 }
+/* .navigationClass{
+width:80%;
+} */
 .navigation{
    display: flex;
    align-items: center;
+   /* width: 100%; */
 }
+/* .navigationText{
+   width: 100%;
+} */
 .navigationText1{
    font-size: 11px;
    color: #828282;
 }
 .navigationText2{
-   font-size: 14px;
+   font-size: 12px;
    font-weight: 600;
 }
 .navigationText2 a{
@@ -94,7 +102,17 @@
 .navbar_Slider{
    display: none;
   }
-   
+
+/* @media  screen and (max-width:1342px){
+   .navigationText2{
+      font-size: 10px;
+   }
+} */
+/* @media  screen and (max-width:1238px){
+   .navigationText2{
+      font-size: 8px;
+   }
+} */
 @media  screen and (max-width: 991px){
    .navigation_Link{
      display: none;

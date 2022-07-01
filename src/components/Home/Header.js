@@ -39,8 +39,8 @@ function Header() {
           </div>
 
         </div>
-        <div>
-          <img className="multiplegirl" src={bgImgMultipleGirls} />
+        <div className="multiple_Girl_Div">
+          <img className="multiple_Girl" src={bgImgMultipleGirls} />
         </div>
         <div className="second_Background"></div>
         <Container>

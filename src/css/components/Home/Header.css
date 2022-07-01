@@ -34,10 +34,12 @@
   position: relative;
   width: 100%;
   }
-.multiplegirl{
+.multiple_Girl_Div{
   position: absolute;
   top: 40%;
-  left: 68%;
+  right: 5%;
+}
+.multiple_Girl{
   height: 40vh;
 }
 .header_Sub_Div{
@@ -76,12 +78,27 @@
   font-size: 18px;
   line-height: 60px;
 }
-
+@media  screen and (max-width:1250px){
+  .multiple_Girl{
+    height: 30vh;
+  }
+}
+@media  screen and (max-width:1200px){
+  .multiple_Girl{
+    height: 30vh;
+    margin-top: 10%;
+  }
+}
+@media  screen and (max-width:1080px){
+  .multiple_Girl{
+    margin-top: 20%;
+  }
+}
 @media  screen and (max-width:991px){
   .header_Nav{
     display: none;
   }
-  .multiplegirl{
+  .multiple_Girl_Div{
     display: none;
   }
   .second_Background{
