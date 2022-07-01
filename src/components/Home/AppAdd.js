@@ -2,7 +2,7 @@ import React from 'react'
 import { Container } from 'react-bootstrap';
 
 //Importing Images
-import mobilePic from '../../assets/add/mobilePic.svg';
+import mobilePic from '../../assets/add/mobilePic.png';
 import appleLogo from '../../assets/add/appleLogo.svg';
 import googleLogo from '../../assets/add/googleLogo.svg';
 

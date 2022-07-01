@@ -236,6 +236,9 @@
         .footer_Copyrights_Text p{
             margin-top: 1%;
         }
+        .footer_Copyrights{
+            height: 6vh;
+        }
         .footer_Copyrights_Icons{
             margin-top: 1%;
         }
@@ -301,22 +304,26 @@
                 margin-left: -1rem;
             }
             .footer_Copyrights_Text{
-                font-size: 8px;
+                font-size: 7px;
+            }
+            .footer_Copyrights{
+                height: 6vh;
             }
             .footer_Copyrights_Icons{
-                width: 26%;
+                width: 12%;
                 margin-top: 1%;
+                margin-left: 10%
             }
             .facebookIcon{
-                font-size: 14px !important;
+                font-size: 10px !important;
             }
             .twitterIcon{
-                font-size: 14px !important;
+                font-size: 10px !important;
             }
             .instagramIcon{
-                font-size: 14px !important;
+                font-size: 10px !important;
             }
             .CopyrightIcon{
-                font-size: 14px !important;
+                font-size: 10px !important;
             }
             }
