@@ -74,7 +74,7 @@ const Sliderlocation = (props) => {
             infinite={true}
             arrows={true}
             renderArrowNext={true}
-            autoPlay={true}
+            // autoPlay={true}
             className='py-3'
           >
             {Locationdata.map((obj, index) => (
@@ -89,13 +89,12 @@ const Sliderlocation = (props) => {
 
 
                   style={{
-                    width: '100%',
-                    height: '32%',
 
 
 
                   }}>
                   <div className="Loaction_slider_Image_Box">
+                    <div style={{ position: "absolute", width: "100%", height: "100%", background: " linear-gradient(180deg, rgba(196, 196, 196, 0) 0%, rgba(0, 0, 0, 0.8) 100%)" }}></div>
 
                     <img src={obj.heart} class="card_Heart " alt="..." />
                     <img src={obj.tag} class="trending_Card_Tags " />

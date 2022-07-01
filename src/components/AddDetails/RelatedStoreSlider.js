@@ -73,29 +73,25 @@ const Sliderlocation = (props) => {
             arrows={true}
             renderArrowNext={true}
             autoPlay={true}
-            className='py-3   abc '
+            className='py-3   Store_Carousel '
           >
             {Relatedstoredata.map((obj, index) => (
 
               <div className='container   Store_Slider_one  border-danger  '>
 
-                <div className="card"
+                <div className=" StoreCard_Card"
                   onClick={() => {
 
                     props.setState(true);
                   }}
 
-
-                  style={{
-                    width: '100%',
-                    height: '25%',
-
-
-
-                  }}>
-                  <div>
+                >
+                  <div style={{ position: "relative" }}>
+                    <div style={{ position: "absolute", width: "100%", height: "100%", background: " linear-gradient(180deg, rgba(196, 196, 196, 0) 0%, rgba(0, 0, 0, 0.8) 100%)" }}></div>
 
                     <img src={obj.heart} class="cardHeartStore" alt="..." />
+                    <img src={obj.tag} class="trending_Card_Tag" />
+
                     <img src={obj.storeimage} class="card-img-top" alt="..." />
                   </div>
 

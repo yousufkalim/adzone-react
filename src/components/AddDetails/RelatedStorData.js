@@ -4,6 +4,7 @@ import Storeimg3 from "../../assets/cardstoreimg3.svg"
 import Storeimg4 from "../../assets/cardstoreimg4.svg"
 import Storeimg5 from "../../assets/cardstoreimg5.svg"
 import Storeimg6 from "../../assets/cardstoreimg6.svg"
+import trendingtag from "../../assets/trendingTAG.svg"
 
 import band1 from "../../assets/Profilejj.svg"
 import band2 from "../../assets/breakout.svg"
@@ -41,6 +42,7 @@ const Relatedstoredata = [
     {
         storeimage: [Storeimg3],
         heart: [hearticon],
+        tag: [trendingtag],
         bandlogo: [band3],
         bandname: 'FRED PERRY',
         locationicongrey: [locationgrey],

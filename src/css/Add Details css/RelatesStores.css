@@ -13,6 +13,12 @@
     width: 11px;
 }
 
+.trending_Card_Tag {
+    width: 30%;
+    position: absolute;
+    top: 6%;
+}
+
 .g1Market {
 
     font-style: normal;
@@ -24,14 +30,18 @@
 
 }
 
+.StoreCard_Card {
+    width: 100%;
+    height: 25%;
+}
+
 /* ------------------------------------------ */
 .side_Menuimg {
-    position: absolute;
-    width: 810px;
-    height: 353px;
-    left: 24px;
-    top: 28px;
+    position: relative;
+    width: 100%;
 
+
+    top: 6%;
 
 }
 
@@ -42,7 +52,8 @@
     top: 9%;
     color: #E60965;
     font-size: 10px !important;
-    width: 60px !important;
+    width: 55px !important;
+    /* border: 2px solid red; */
     height: 40px !important;
 }
 
@@ -51,31 +62,27 @@
     width: 16%;
     margin-top: -9%;
     margin-left: 4%;
-
+    /* border: 2px solid red; */
 }
 
 
 
 .trends_Menu {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: flex-start;
-    padding: 6px 26px;
-    gap: 10px;
-    position: absolute;
-    width: 186px;
-    height: 42px;
-    left: -14px;
-    top: 24px;
+
+    width: 20%;
+    position: absolute !important;
+    left: -0.3%;
+    top: 5%;
+
 }
 
 .summer_Box {
-    margin-top: 50%;
+    margin-top: 5%;
 }
 
 .summer_Menu {
     width: 20%;
+
     margin-left: 2%;
 }
 
@@ -86,6 +93,7 @@
     color: #E60965;
     font-style: normal;
     margin-left: 2%;
+
     margin-top: 1%;
 
 }
@@ -163,7 +171,7 @@
     color: #828282;
 }
 
-.abc {
+.Store_Carousel {
 
     width: 92% !important;
     margin-left: 8% !important;
@@ -175,14 +183,19 @@
     right: 7%;
     top: 8%;
     bottom: 0%;
-
+    width: 8%;
 }
 
 .lahore {
     font-weight: 600;
 }
 
+.CancelIcon {
+    margin-left: 93% !important;
+    margin-top: 2%;
+    display: flex;
 
+}
 
 
 
@@ -200,11 +213,7 @@
         width: 479px !important;
     }
 
-    .side_Menuimg {
-        position: absolute;
-        width: 450px !important;
-        height: 255px;
-    }
+
 
     .Side_Menu_lorem_text {
         width: 457px;
@@ -221,17 +230,12 @@
         height: 40px !important;
     }
 
-    .trends_Menu {
-
-        width: 158px !important;
-        margin-top: 3%;
-    }
 
     .Side_Menu_Distance_Image {
         width: 18%;
         position: absolute;
         top: 92%;
-        /* left: 1%; */
+
     }
 
     .summer_Menu {
@@ -263,15 +267,12 @@
         margin-top: 33% !important;
     }
 
+
     .css-7sw0g {
         width: 479px !important;
     }
 
-    .side_Menuimg {
-        position: absolute;
-        width: 504px;
-        height: 255px;
-    }
+
 
     .Side_Menu_lorem_text {
         width: 512px;
@@ -312,17 +313,7 @@
         width: 396px !important;
     }
 
-    .side_Menuimg {
 
-        width: 374px;
-        top: -2%;
-    }
-
-    .trends_Menu {
-
-        width: 146px;
-        top: 53px;
-    }
 
 
     .JunaidJamshaidd {
@@ -377,14 +368,10 @@
         width: 313px !important;
     }
 
-    .side_Menuimg {
-        width: 299px;
-        top: -10%;
-    }
 
     .trends_Menu {
-        width: 134px;
-        top: 117px;
+        /* width: 134px;
+        top: 117px; */
     }
 
     .summer_Menu {
@@ -444,59 +431,22 @@
         height: 379px;
     }
 
-
-
-
-
-    .cardHeartStore {
-        position: absolute;
-        left: 63%;
-        right: -3%;
-        top: 14%;
-        bottom: 0%;
-        width: 35px;
-    }
-
-
-    .abc {
-
-        width: 100% !important;
-        margin-left: 0 !important;
-
-    }
-
-}
-
-@media screen and (width: 1024px) {
-    .Store_Slider_one {
-        margin-left: 36% !important;
-    }
-}
-
-@media screen and (width: 700px) {
-    .Store_Slider_one {
-        position: relative;
-        width: 100%;
-        left: -100% !important;
-    }
-
-
-
-    .abc {
-
-        width: 100% !important;
-        margin-left: 0% !important;
+    .StoreCard_Card {
+        margin-left: -1%;
+        width: 85% !important;
 
     }
 }
+
+
+
+@media screen and (width: 700px) {}
 
 @media screen and (width: 500px) {
-    .Store_Slider_one {
-        position: relative;
-        width: 100% !important;
-        left: -1% !important;
-    }
-
+    /* .side_Menuimg {
+        width: 98% !important;
+        top: 3% !important;
+    } */
 }
 
 @media screen and (width: 1064px) {
@@ -534,4 +484,21 @@
         width: 90%;
         margin-top: 33% !important;
     }
+
+
 }
+
+@media screen and (width: 833px) {
+    .CancelIcon {
+        margin-left: 86% !important;
+        margin-top: 5%;
+    }
+
+    .side_Menuimg {
+
+        top: -1% !important;
+    }
+
+}
+
+@media screen and (width: 600px) {}
