@@ -77,6 +77,8 @@ function Header() {
                 <Link to="/">
                   <li> <img src={saloon} /> &nbsp; Saloon & Spa</li>
                 </Link>
+                
+                
               </div>
             </ul>
           </Nav>

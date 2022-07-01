@@ -12,10 +12,10 @@ function AppAdd() {
             <Container>
                 <div className='container'>
                     <div className='row app_Add_Row_Div'>
-                        <div className='col-lg-6 col-xl-6 col-md-12 col-sm-12' >
+                        <div className='mobile_Image_Div col-lg-5 col-xl-6 col-md-12 col-sm-12'>
                             <img className='mobile_Image1' src={mobilePic} />
                         </div>
-                        <div className='app_Text col-lg-6 col-xl-6 col-md-12 col-sm-12'>
+                        <div className='app_Text col-lg-5 col-xl-6 col-md-12 col-sm-12'>
                             <h1 className='app_Add_Heading'>Download AdZone App Now</h1>
                             <p className='app_Add_Desc'>It is a long established fact that a reader will
                                 be distracted by the readable.

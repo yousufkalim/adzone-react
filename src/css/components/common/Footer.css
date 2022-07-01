@@ -93,17 +93,9 @@
 .footer_Copyrights_Icons{
     color: #FAFAFA;
 }
-
-@media screen and (max-width: 1072px){
-    .footer_Image{
-        height: 60vh;
-    }
-}
-
 @media screen and (max-width: 900px){
     .footer_Image{
         width: 100%;
-        height: 50vh;
     }
     .footer_Grid{
         margin-top: 2%;

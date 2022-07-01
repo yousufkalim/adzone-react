@@ -26,7 +26,7 @@ function Footer() {
             </div>
             <div className='footer_Grid'>
                 <Grid container spacing={2} className="footer_Container">
-                    <Grid item xs={6}>
+                    <Grid item xs={5}>
                         <div className='footer_Text_Adzone'>
                             <div className='footer_Logo_Div'>
                                 <img className='footer_Logo' src={footer_Logo} />
@@ -49,7 +49,7 @@ function Footer() {
                             </ul>
                         </div>
                     </Grid>
-                    <Grid item xs={2}>
+                    <Grid item xs={3}>
                         <div className='footer_Text_Contact_Information'>
                             <h2>Contact Information</h2>
                             <p> Al Imam Saud Ibn Abdul Aziz Branch Rd,
