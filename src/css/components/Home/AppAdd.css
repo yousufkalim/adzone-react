@@ -1,0 +1,87 @@
+.app_Add_Main{
+    background-color: #FAFAFA;
+    padding: 4%;
+}
+.mobile_Image_Div{
+    width: 45%
+}
+.mobile_Image1{
+    width: 100%;
+    z-index: 8;
+}
+.app_Text{
+    margin-top: 2%;
+}
+.app_Add_Heading{
+    color: #E60965;
+    font-weight: 700;
+    font-size: 36px;
+}
+.app_Add_Desc{
+    color: #828282;
+    font-weight: 400;
+    width: 95%;
+    font-size: 16px;
+}
+.logo_Image{
+    margin-top: 7%;
+    display: flex;
+    align-items: center;
+}
+.app_Add_Row_Div{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+@media  screen and (max-width: 1200px){
+    .app_Text{
+        width: 50%;
+    }
+    .mobile_Image_Div{
+        width: 50%;
+    }
+}
+@media  screen and (max-width: 1024px){
+    .app_Text{
+        width: 50%;
+    }
+    .mobile_Image_Div{
+        width: 50%;
+    }
+}
+@media  screen and (max-width: 991px){
+    .mobile_Image_Div{
+        width: 100%;
+    }
+    .mobile_Image1{
+        width: 100%;
+        margin-bottom: 0;
+    }
+    .logo_Image{
+        display: flex;
+        flex-direction: column;
+    }
+    .app_Add_Row_Div{
+        margin-bottom: 15%;
+    }
+    .app_Add_Heading{
+        text-align: center;
+    }
+    .app_Add_Desc{
+        text-align: center;
+    }
+    .app_Text{
+        width: 100%;
+    }
+}
+@media  screen and (max-width: 600px){
+    .app_Add_Heading{
+        font-size: 28px;
+        text-align: center;
+    }
+    .app_Add_Desc{
+        font-size: 14px;
+        text-align: center;
+    }
+}
+

@@ -1,5 +1,12 @@
 /* Importing all CSS files */
-@import url("./Header.css");
+@import url("./components/Home/Header.css");
+@import url("./components/common/Navbars.css");
+@import url("./components/Home/Slider.css");
+@import url("./components/Home/Carts.css");
+@import url("./components/Home/PopularSales.css");
+@import url("./components/Home/PopularStore.css");
+@import url("./components/Home/AppAdd.css");
+@import url("./components/common/Footer.css");
 
 /* Defaults */
 * {
