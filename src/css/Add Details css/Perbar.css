@@ -1,0 +1,47 @@
+.pre_bar {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21px;
+    width: auto !important;
+}
+
+.pre_bar_Items {
+    width: 70%;
+    display: flex;
+    justify-content: flex-start;
+}
+
+
+@media screen and (max-device-width: 768px) and (min-device-width: 425px) {
+
+
+
+    .pre_bar_Items {
+        width: 111%;
+        display: flex;
+    }
+
+}
+
+@media screen and (max-device-width: 575px) and (min-device-width:471px) {
+
+
+    .pre_bar_Items {
+        width: 115%;
+        display: flex;
+        font-size: 11px;
+    }
+}
+
+@media screen and (max-device-width: 471px) and (min-device-width:320px) {
+
+
+    .pre_bar_Items {
+        width: 115%;
+        display: flex;
+        font-size: 9px;
+    }
+}
