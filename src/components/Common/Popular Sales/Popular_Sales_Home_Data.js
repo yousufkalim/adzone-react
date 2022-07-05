@@ -10,6 +10,7 @@ import cardImageI from '../../../assets/Popular_Sales_Home_Data/cardImageI.svg';
 import heartIcon from "../../../assets//Popular_Sales_Home_Data/heartIcon.svg";
 import locationIconCard from "../../../assets/Popular_Sales_Home_Data/locationIconCard.svg";
 import trendingTag from "../../../assets/Popular_Sales_Home_Data/trendingTag.svg";
+import distanceImage from "../../../assets/Popular_Sales_Home_Data/distanceImage.svg";
 
 
 const Popular_Sales_Home_Data = [
@@ -22,7 +23,8 @@ const Popular_Sales_Home_Data = [
         cardDate: '15-23 March',
         description: 'J. Junaid Jamshaid',
         locationIconCard: [locationIconCard],
-        locationCard: "PIA Johar Town"
+        locationCard: "PIA Johar Town",
+        distance:[distanceImage]
     },
     {
         cardImage: [cardImageB],

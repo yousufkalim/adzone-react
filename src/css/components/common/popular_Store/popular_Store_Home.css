@@ -1,19 +1,25 @@
-.cardImageMain{
+.storeMain:hover{
+    cursor: pointer;
+    transform: scale(1);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    border-radius: 20px;
+    transition: 0.2s;
+}
+.storeImageMain{
     position: relative;   
 }
-.cardImageGradient{
+.storeImageGradient{
     position: absolute;
     height: 100%;
     width: 100%;
-     background: linear-gradient(180deg, rgba(196, 196, 196, 0) 0%, rgba(0, 0, 0, 0.8) 100%); 
 }
-.cardImageDiv{
+.storeImageDiv{
     width: 100%; 
 }
-.cardImage{
+.storeImage{
     width: 100%;
 }
-.cardImageIcons{
+.storeImageIcons{
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -21,36 +27,23 @@
     top: 10%;
     width: 100%;
 }
-.cardTagDiv{
+.storeTagDiv{
     width: 50%;
 }
-.cardTag{
+.storeTag{
     width: 100%;
 }
-.cardHeartIconDiv{
-    width: 20%;
+.storeHeartIconDiv{
+    width: 15%;
     padding-right: 2%;
 
 }
-.cardHeartIcon{
+.storeHeartIcon{
    width: 100%;
-}
-.discountText{
-    position: absolute;
-    top: 60%;
-    color: #FFFFFF;
-    padding: 5%;
-    text-align: left;
-}
-.discountTextDiv h1{
-    font-size: 22px;
-    font-weight: 600;
-}
-.discountTextDiv h2{
-    font-weight: 500;
-    font-size: 14px;
-}
-.cardText{
+}   
+.storeCardText{
+    display: flex;
+    align-items: center;
     width: 100%;
     padding: 5% 0% 10% 5%;
     background-color: #FFFFFF;
@@ -58,19 +51,28 @@
     border-radius: 0px 0px 20px 20px;
     text-align: left;
 }
-.cardTextDiv{
-    width: 90%;
+.storeIcon{
+    width: 100%;
 }
-.cardText h1{
+.storeCardTextDiv{
+    width: 90%;
+    margin-left: 2%;
+}
+.storeCardText h1{
     font-size: 20px;
     font-weight: 500;
     color: #16161E
 }
-.card_Text_Location_Icon{
+.storeCard_Text_Location_Icon{
     display: flex;
     align-items: center;
 }
-.card_Text_Location_Text{
+.storeCard_Text_Location_Text{
+    color: #828282;
     font-size: 16px;
-    font-weight: 500;
+    font-weight: 600;
+}
+.storeArrowImg{
+    width: 100%;
+    margin-left: -20%;
 }

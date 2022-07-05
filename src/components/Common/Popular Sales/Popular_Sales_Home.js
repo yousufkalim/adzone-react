@@ -19,7 +19,8 @@ const Popualar_Sales_Home = (props) => {
     <Container>
     <Grid container spacing={2} >
             {Popular_Sales_Home_Data.map((obj, index) => (
-    <Grid item sx={12} md={2.4}>
+    <Grid item sx={12} md={2.4} lg={2.4}>
+      <div className='salesMain'>
         <div className='cardImageMain'>
         <div className='cardImageGradient'>
               </div>
@@ -37,7 +38,14 @@ const Popualar_Sales_Home = (props) => {
               <div className='discountText'>
                 <div className='discountTextDiv'>
                     <h1>{obj.discount}</h1>
+                    <div className='distanceDiv'>
+                      <div className='date'>
                     <h2>{obj.cardDate}</h2>
+                    </div>
+                      <div className='distance'>
+                      <img src={obj.distance} />
+                      </div>
+                    </div>
                 </div>
               </div>
               
@@ -52,6 +60,7 @@ const Popualar_Sales_Home = (props) => {
                     </div>
                 </div>
                 </div>
+              </div>
               </div>
               </Grid>
             ))}
