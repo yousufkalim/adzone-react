@@ -3,15 +3,17 @@ import React from "react";
 
 // Importing Components
 import Appbar from "../components/common/Navbars";
-import Sale from "../components/summer_Sale/Sale";
 import Footer from "../components/common/Footer";
+import Popular_Sales_Home from "../components/common/Popular Sales/Popular_Sales_Home";
+import Sale_Header from "../components/summer_Sale/sale_Header";
 
 // Home Component
 function summer_Sale() {
   return (
     <div>
       <Appbar />
-      <Sale />
+      <Sale_Header />
+      <Popular_Sales_Home />
       <Footer />
     </div>
   );

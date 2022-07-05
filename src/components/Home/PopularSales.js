@@ -1,4 +1,3 @@
-import LoopIcon from '@mui/icons-material/Loop';
 import Popualar_Sales_Home from '../common/Popular Sales/Popular_Sales_Home'
 
 function PopularSales () {
@@ -12,10 +11,6 @@ function PopularSales () {
                      <div>
                     <Popualar_Sales_Home />
                         </div>  
-                    <div className='load_More_Sales'>
-                        <LoopIcon className='load_More_Sales_Icon' />&nbsp;&nbsp;
-                        <a href='#'>Load More</a>
-                        </div>
                         </div>
 
                         )

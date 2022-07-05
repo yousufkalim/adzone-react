@@ -14,10 +14,6 @@ function PopularStore() {
                     <div>
                         <Popular_Store_Home />
                     </div>
-                <div className='load_More_Store'>
-                    <LoopIcon className='load_More_Store_Icon' />&nbsp;&nbsp;
-                    <a href='#'>Load More</a>
-                </div>
             </div>
         </>
     )
