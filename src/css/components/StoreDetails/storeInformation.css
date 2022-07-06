@@ -1,0 +1,77 @@
+.storeInformationLeftGrid{
+ 
+    background: #FAFAFA;
+border-radius: 0px 0px 15px 15px;
+}
+.storeLogo{
+display: flex;
+justify-content: center;
+flex-direction: column;
+position: relative;
+bottom: 6%;
+}
+.storeInformationDiv{
+    padding: 2% 5%;
+}
+.storeTitle{
+    font-weight: 600;
+font-size: 24px;
+color: #E60965;
+margin: 0;
+padding: 2% 0 0 4%;
+}
+.storeDomain{
+    margin: 0;
+    font-weight: 500;
+font-size: 16px;
+color: #828282;
+margin-left: 10px;
+}
+.storeData{
+    display: flex;
+    align-items: center;
+    /* padding-left: 4%; */
+   
+}
+.saleData{
+margin: 0 0 0 15px;
+font-weight: 500;
+font-size: 18px;
+color: #16161E;
+}
+.saleType{
+    font-weight: 400;
+    font-size: 14px;
+color: #828282;
+margin: 0 0 0 5px;
+}
+.aboutUsSection{
+    margin-top: 12%;
+}
+.AboutUsDetails{
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 20px;    
+    color: #828282; 
+}
+.storeAboutUs{
+    font-weight: 600 !important;
+font-size: 28px !important;
+line-height: 42px !important;
+/* identical to box height */
+
+
+/* Black */
+
+color: #16161E;
+}
+.saleHeading{
+    margin: 0;
+    font-weight: 600;
+font-size: 24px;
+margin: 3% 0 0% 3%;
+color: #16161E;
+}
+.react-multi-carousel-item{
+    /* width: 100% !important; */
+}

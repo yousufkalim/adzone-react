@@ -98,13 +98,13 @@
 
 }
 
-.Summer_Date {
+/* .Summer_Date {
     color: #828282;
     font-style: normal;
     font-weight: 600;
     font-size: 20px;
     margin-top: -26px;
-}
+} */
 
 .JunaidJamshaidd {
     font-style: normal;
@@ -146,14 +146,14 @@
     margin-top: 3%;
     font-style: normal;
     font-weight: 400;
-    font-size: 20px;
+    font-size: 16px;
     line-height: 30px;
     color: #828282;
 }
 
 .PIA_Box {
     width: 90%;
-    margin-top: 12%;
+    margin-top: 6%;
 }
 
 .location_Box {
@@ -166,7 +166,7 @@
     margin-left: 4%;
     font-style: normal;
     font-weight: 400;
-    font-size: 22px;
+    font-size: 18px;
     line-height: 33px;
     color: #828282;
 }
@@ -209,9 +209,9 @@
         margin-left: 1% !important
     }
 
-    .css-7sw0g {
+    /* .css-7sw0g {
         width: 479px !important;
-    }
+    } */
 
 
 
@@ -267,10 +267,10 @@
         margin-top: 33% !important;
     }
 
-
+/* 
     .css-7sw0g {
         width: 479px !important;
-    }
+    } */
 
 
 
@@ -309,9 +309,9 @@
 
 
 
-    .css-7sw0g {
+    /* .css-7sw0g {
         width: 396px !important;
-    }
+    } */
 
 
 
@@ -364,9 +364,9 @@
 }
 
 @media screen and (max-device-width: 375px) and (min-device-width:320px) {
-    .css-7sw0g {
+    /* .css-7sw0g {
         width: 313px !important;
-    }
+    } */
 
 
     .trends_Menu {
