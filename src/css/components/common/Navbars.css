@@ -24,14 +24,15 @@
 .navigation{
    display: flex;
    align-items: center;
+   width: 100px;
 }
 .navigationText1{
    font-size: 11px;
    color: #828282;
 }
 .navigationText2{
-   font-size: 12px;
-   font-weight: 600;
+   font-size: 12 px;
+   font-weight: 700;
 }
 .navigationText2 a{
    color: #E60965;
@@ -66,7 +67,7 @@
    align-items: center;
    background-color: #FFFFFF;
    padding: 0.6%;
-   width: 7%;
+   /* width: 7%; */
    border: 2px solid #F1F1F1 ;
    border-radius: 10px;
 }
@@ -93,6 +94,10 @@
 }
 .navbar_Slider{
    display: none;
+}
+.navbar_form{
+   display: flex !important;
+   width: 80% !important;
 }
 
 @media  screen and (max-width: 1230px){
