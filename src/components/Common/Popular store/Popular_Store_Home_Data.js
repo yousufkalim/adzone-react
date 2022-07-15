@@ -72,6 +72,33 @@ const Popular_Store_Home_Data = [
         storelocation: "G1 Market Johar Town",
         cardStoreArrow:[cardStoreArrow],
     },
+    {
+        storeImage: [cardStoreImageD],
+        cardStoreHeart: [cardStoreHeart],
+        cardStoreIcon:[cardStoreIconC],
+        locationStoreIcon: [locationStoreIcon],
+        storeDescription: 'Bond Street',
+        storelocation: "G1 Market Johar Town",
+        cardStoreArrow:[cardStoreArrow],
+    },
+    {
+        storeImage: [cardStoreImageA],
+        cardStoreHeart: [cardStoreHeart],
+        cardStoreIcon:[cardStoreIconA],
+        locationStoreIcon: [locationStoreIcon],
+        storeDescription: 'J. Johar Town',
+        storelocation: "G1 Market Johar Town",
+        cardStoreArrow:[cardStoreArrow],
+    },
+    {
+        storeImage: [cardStoreImageD],
+        cardStoreHeart: [cardStoreHeart],
+        cardStoreIcon:[cardStoreIconC],
+        locationStoreIcon: [locationStoreIcon],
+        storeDescription: 'Bond Street',
+        storelocation: "G1 Market Johar Town",
+        cardStoreArrow:[cardStoreArrow],
+    },
     
     
 

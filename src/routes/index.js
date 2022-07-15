@@ -7,6 +7,8 @@ import { Route, Switch } from "react-router-dom";
 import Home from "../containers/Home.js";
 import Ad_details from "../containers/Ad_details.js";
 import summer_Sale from "../containers/summer_Sale.js";
+import favorite_Sales from "../containers/favorite_Sales.js";
+import favorite_Stores from "../containers/favorite_Stores.js";
 
 const index = () => {
   return (
@@ -14,6 +16,8 @@ const index = () => {
       <Route exact path="/" component={Home} />
       <Route exact path="/adddetails" component={Ad_details} />
       <Route exact path="/summersales" component={summer_Sale} />
+      <Route exact path="/favoritesales" component={favorite_Sales} />
+      <Route exact path="/favoritestores" component={favorite_Stores} />
 
     </Switch>
     

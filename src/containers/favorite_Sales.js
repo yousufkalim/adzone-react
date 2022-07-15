@@ -1,0 +1,21 @@
+// Init
+import React from "react";
+
+// Importing Components
+import Appbar from "../components/common/Navbars";
+import Footer from "../components/common/Footer";
+import Favorite_Sale_Header from "../components/favorite_Sale/Favorite_Sale_Header"
+import Popular_Sales_Home from "../components/common/Popular Sales/Popular_Sales_Home";
+
+// Home Component
+function favorite_Sales() {
+  return (
+    <div>
+      <Appbar />
+      <Favorite_Sale_Header />
+      <Popular_Sales_Home />
+      <Footer />
+    </div>
+  );
+}
+export default favorite_Sales;

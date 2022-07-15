@@ -14,12 +14,21 @@ const Item = styled(Paper)(({ theme }) => ({
     textAlign: 'center',
     color: theme.palette.text.secondary,
   }));
+  const checkFunctionStore=(data)=>{
+    if(window.location.pathname=="/favoritestores"){
+      return Popular_Store_Home_Data
+    }
+    else
+    {
+      return Popular_Store_Home_Data.slice(0,6)
+    }
+  }
 
 const Popualar_Store_Home = (props) => {
   return (
     <Container>
     <Grid container spacing={2} >
-            {Popular_Store_Home_Data.map((obj, index) => (
+            {checkFunctionStore(Popular_Store_Home_Data).map((obj, index) => (
     <Grid item sx={12} md={4} lg={4}>
         <div className='storeMain'>
         <div className='storeImageMain'>

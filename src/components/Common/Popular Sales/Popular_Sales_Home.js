@@ -14,10 +14,15 @@ const Item = styled(Paper)(({ theme }) => ({
     textAlign: 'center',
     color: theme.palette.text.secondary,
   }));
-  const checkfunction=(data)=>{
+  const checkFunctionSales=(data)=>{
     if(window.location.pathname=="/summersales"){
       return Popular_Sales_Home_Data
-    }else{
+    }
+    else if(window.location.pathname=="/favoritesales"){
+      return Popular_Sales_Home_Data.slice(0,15)
+    }
+    else
+    {
       return Popular_Sales_Home_Data.slice(0,10)
     }
   }
@@ -26,7 +31,7 @@ const Popualar_Sales_Home = (props) => {
   return (
     <Container>
     <Grid container spacing={2} >
-            {checkfunction(Popular_Sales_Home_Data).map((obj, index) => (
+            {checkFunctionSales(Popular_Sales_Home_Data).map((obj, index) => (
     <Grid item sx={12} md={2.4} lg={2.4}>
       <div className='salesMain'>
         <div className='cardImageMain'>
