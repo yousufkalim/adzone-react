@@ -19,18 +19,6 @@
     font-size: 18px;
     color: #828282;
 }
-.load_More_Header_Icon{
-    color: #E60965;
-    cursor: pointer;
-}
-.load_More_Header{
-    font-weight: 500;
-    font-size: 20px;
-}
-.load_More_Header a{
-    color: #E60965;
-}
-
 @media  screen and (max-width: 600px){
     .favorite_Store_Header_Heading{
         font-size: 28px;

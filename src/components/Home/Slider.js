@@ -33,6 +33,7 @@ const Slider = () => {
                     arrows={true}
                     renderArrowNext={true}
                     autoPlay={true}
+                    className="sliderCarousal"
                 >
                     {LocationData.map((obj, index) => (
                     <div className='main_Slider' style={{ width: '150px', height: '85px' }}>

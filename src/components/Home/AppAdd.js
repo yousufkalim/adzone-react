@@ -8,7 +8,8 @@ import googleLogo from '../../assets/add/googleLogo.svg';
 
 function AppAdd() {
     return (
-        <div className='app_Add_Main'>
+        <>
+        {/* <div className='app_Add_Main'>
             <Container>
                 <div className='container'>
                     <div className='row app_Add_Row_Div'>
@@ -35,7 +36,8 @@ function AppAdd() {
                     </div>
                 </div>
             </Container>
-            </div >
+            </div > */}
+            </>
             )
         }
 

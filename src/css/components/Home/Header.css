@@ -87,6 +87,9 @@
     height: 30vh;
     margin-top: 10%;
   }
+  .list_Items a{
+    font-size: 15px;
+  }
 }
 @media  screen and (max-width:1080px){
   .multiple_Girl{

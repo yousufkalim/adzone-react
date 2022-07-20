@@ -4,7 +4,7 @@ import { styled } from '@mui/material/styles';
 import Paper from '@mui/material/Paper';
 import Grid from '@mui/material/Grid';
 import { Container } from '@mui/system';
-import LoopIcon from '@mui/icons-material/Loop';
+import LoadMore from '../LoadMore';
 
 
 const Item = styled(Paper)(({ theme }) => ({
@@ -79,10 +79,7 @@ const Popualar_Sales_Home = (props) => {
               
             ))}
       </Grid>
-      <div className='load_More_Header' style={{textAlign:'center', paddingTop:'4%'}}>
-                <LoopIcon className='load_More_Header_Icon' />&nbsp;&nbsp;
-                <a href='#'>Load More</a>
-                </div>
+      <LoadMore/>
       </Container>
   );
 };

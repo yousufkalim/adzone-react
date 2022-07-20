@@ -46,11 +46,12 @@
    width: 59%;
    background-color: #F1F1F1;
    border-radius: 10px;
-   height:8vh;
+   /* height:8vh; */
 }
 .navbar_Search_Bar_Field{
    border: none;
    background-color: #F1F1F1;
+   padding: 4%;
 }
 .searchIcon{
    color: #828282;

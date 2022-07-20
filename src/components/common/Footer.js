@@ -1,6 +1,5 @@
 import React from 'react';
 import footerBackGround from '../../assets/footer/footerBackGround.svg';
-import background from '../../assets/footer/background.svg';
 import footer_Logo from '../../assets/footer/footer_Logo.svg';
 import CopyrightIcon from '@mui/icons-material/Copyright';
 import FacebookIcon from '@mui/icons-material/Facebook';
@@ -10,6 +9,10 @@ import { Typography } from '@mui/material';
 import { styled } from '@mui/material/styles';
 import Paper from '@mui/material/Paper';
 import Grid from '@mui/material/Grid';
+import mobilePic from '../../assets/add/mobilePic.png';
+import appleLogo from '../../assets/add/appleLogo.svg';
+import googleLogo from '../../assets/add/googleLogo.svg';
+import { Container } from 'react-bootstrap';
 
 const Item = styled(Paper)(({ theme }) => ({
     backgroundColor: theme.palette.mode === 'dark' ? '#1A2027' : '#fff',
@@ -19,11 +22,42 @@ const Item = styled(Paper)(({ theme }) => ({
     color: theme.palette.text.secondary,
 }));
 
-function Footer() {
+function Footer(props) {
     return (
+        <>
+        {props.footerAdd &&(
+            <div className='app_Add_Main' style={{marginBottom:"-8%"}}>
+            <Container>
+                <div className='container'>
+                    <div className='row app_Add_Row_Div'>
+                        <div className='mobile_Image_Div col-lg-5 col-xl-6 col-md-12 col-sm-12'>
+                            <img className='mobile_Image1' src={mobilePic} />
+                        </div>
+                        <div className='app_Text col-lg-5 col-xl-6 col-md-12 col-sm-12'>
+                            <h1 className='app_Add_Heading'>Download AdZone App Now</h1>
+                            <p className='app_Add_Desc'>It is a long established fact that a reader will
+                                be distracted by the readable.
+                                It is a long established fact that a reader will
+                                be distracted by the readable.
+                                It is a long established fact that a reader will
+                                be distracted by the readable.</p>
+                            <div className='logo_Image'>
+                                <div className='applePic'>
+                                    <img src={appleLogo} />
+                                </div>&nbsp;&nbsp;
+                                <div className='googlePic'>
+                                    <img src={googleLogo} />
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </Container>
+            </div >
+        )}
         <div className='footer_Main'>
-            <div >
-                <img className='footer_Image' src={background} />
+            <div>
+                <img className='footer_Image' src={footerBackGround} />
             </div>
             <div className='footer_Grid'>
                 <Grid container spacing={2} className="footer_Container">
@@ -90,6 +124,7 @@ function Footer() {
                 </Typography>
             </div>
         </div>
+        </>
     )
 }
 
