@@ -1,5 +1,6 @@
 import React from 'react';
 import footerBackGround from '../../assets/footer/footerBackGround.svg';
+import background from '../../assets/footer/background.svg';
 import footer_Logo from '../../assets/footer/footer_Logo.svg';
 import CopyrightIcon from '@mui/icons-material/Copyright';
 import FacebookIcon from '@mui/icons-material/Facebook';
@@ -22,7 +23,7 @@ function Footer() {
     return (
         <div className='footer_Main'>
             <div >
-                <img className='footer_Image' src={footerBackGround} />
+                <img className='footer_Image' src={background} />
             </div>
             <div className='footer_Grid'>
                 <Grid container spacing={2} className="footer_Container">

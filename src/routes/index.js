@@ -9,7 +9,7 @@ import Ad_details from "../containers/Ad_details.js";
 import summer_Sale from "../containers/summer_Sale.js";
 import favorite_Sales from "../containers/favorite_Sales.js";
 import favorite_Stores from "../containers/favorite_Stores.js";
-import choose_Interest from "../containers/choose_Interest.js";
+import Choose_Interest from "../containers/Choose_Interest.js";
 
 const index = () => {
   return (
@@ -19,7 +19,7 @@ const index = () => {
       <Route exact path="/summersales" component={summer_Sale} />
       <Route exact path="/favoritesales" component={favorite_Sales} />
       <Route exact path="/favoritestores" component={favorite_Stores} />
-      <Route exact path="/chooseinterest" component={choose_Interest} />
+      <Route exact path="/chooseinterest" component={Choose_Interest} />
 
     </Switch>
     
