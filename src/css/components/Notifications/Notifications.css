@@ -1,84 +1,87 @@
-.Notifications_Div{
-    width: 100%;
-    padding: 5% 20%;
+.Notifications_Div {
+  width: 100%;
+  padding: 5% 20%;
 }
-.Notifications_Sub_Div{
-    width: 100%;
+.Notifications_Sub_Div {
+  width: 100%;
 }
-.Notifications_Heading{
-    font-weight: 600;
-    font-size: 32px;
-    color: #000000;
+.Notifications_Heading {
+  font-weight: 600;
+  font-size: 32px;
+  color: #000000;
 }
-.Notifications_Sub_Heading{
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+.Notifications_Sub_Heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 }
-.Notifications_Sub_Heading span{
-    font-weight: 500;
-    font-size: 18px;
-    color: #828282
+.Notifications_Sub_Heading span {
+  font-weight: 500;
+  font-size: 18px;
+  color: #828282;
 }
-.Notifications_Button.MuiButton-root{
-    font-weight: 600;
-    color: #E60965;
-    border-color: #C0C0C0;
-    text-transform: capitalize;
+.Notifications_Button.MuiButton-root {
+  font-weight: 600;
+  color: #e60965;
+  border-color: #c0c0c0;
+  text-transform: capitalize;
 }
-.Notifications_Line{
-    color: #C0C0C0;
+.Notifications_Line {
+  color: #c0c0c0;
+  padding: 2%;
+  margin-left: -4%;
+  margin-right: -4%;
 }
-.Notifications_Cards_Div{
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    width: 100%;
-    border: 1.5px solid #C0C0C0;
-    border-radius: 10px;
-    padding: 1%;
-    margin-top: 2%;
+.Notifications_Cards_Div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  border: 1.5px solid #c0c0c0;
+  border-radius: 10px;
+  padding: 1%;
+  margin-top: 2%;
 }
-.Notifications_Cards_Sub_Div{
-    display: flex;
-    align-items: center;
-    width: 80%;
+.Notifications_Cards_Sub_Div {
+  display: flex;
+  align-items: center;
+  width: 80%;
 }
-.Notifications_Cards_Heading p{
-    font-weight: 500;
-    font-size: 24px;
-    color: #828282;
+.Notifications_Card_Image {
+  width: 90%;
 }
-.Notifications_Text{
-    margin-left: 2%;
+.Notifications_Cards_Heading p {
+  font-weight: 500;
+  font-size: 24px;
+  color: #828282;
 }
-.Notifications_Text h4{
-    font-weight: 600;
-    font-size: 22px;
-    color: #16161E;
+.Notifications_Text h4 {
+  font-weight: 600;
+  font-size: 22px;
+  color: #16161e;
 }
-.Notifications_Text span{
-    font-weight: 400;
-    font-size: 15px;
-    color: #828282;
+.Notifications_Text span {
+  font-weight: 400;
+  font-size: 15px;
+  color: #828282;
 }
-.Notifications_Review p{
-    font-weight: 700;
-    font-size: 18px;
-    color: #E60965;
+.Notifications_Review p {
+  font-weight: 700;
+  font-size: 18px;
+  color: #e60965;
 }
 
 @media screen and (max-width: 1040px) {
-    .Notifications_Sub_Heading{
-        display: flex;
-        flex-direction: column;
-    }
+  .Notifications_Sub_Heading {
+    display: flex;
+    flex-direction: column;
+  }
 }
 @media screen and (max-width: 660px) {
-    .Notifications_Text h4{
-       font-size: 16px;
-    }
-    .Notifications_Text span{
-        font-size: 12px;
-    }
+  .Notifications_Text h4 {
+    font-size: 16px;
+  }
+  .Notifications_Text span {
+    font-size: 12px;
+  }
 }
