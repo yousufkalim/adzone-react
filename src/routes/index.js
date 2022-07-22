@@ -12,6 +12,7 @@ import favorite_Stores from "../containers/favorite_Stores.js";
 import Choose_Interest from "../containers/Choose_Interest.js";
 import SearchAds from "../containers/SearchAds.js";
 import SearchStores from "../containers/SearchStores.js";
+import Notification from "../containers/Notification.js";
 
 const index = () => {
   return (
@@ -24,6 +25,7 @@ const index = () => {
       <Route exact path="/chooseinterest" component={Choose_Interest} />
       <Route exact path="/searchads" component={SearchAds} />
       <Route exact path="/searchstores" component={SearchStores} />
+      <Route exact path="/notification" component={Notification} />
 
     </Switch>
     
