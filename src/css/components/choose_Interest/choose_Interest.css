@@ -12,11 +12,6 @@
     font-size: 40px;
     line-height: 60px;
 }
-.description p span{
-    font-family: 'Edu TAS Beginner', cursve;
-    font-family: 'Pacifico', cursive;
-    color: #E60965;
-}
 .pageNumber{
     font-weight: 600;
     font-size: 24px;
@@ -28,6 +23,11 @@
     line-height: 30px;
     color: #0D0C0C;
     opacity: 0.5;
+}
+.description p span{
+    font-family: 'Edu TAS Beginner', cursve;
+    font-family: 'Pacifico', cursive;
+    color: #E60965;
 }
 .subDetail{
     display: flex;
@@ -43,6 +43,7 @@
 }
 .cartsDiv{
     width: 100%;
+    position: relative;
 }
 .subDiv{
     display: flex;
@@ -97,8 +98,8 @@
 .checkIcon{
     position: absolute;
     color: #E60965;
-    margin-top: -15%;
-    margin-left: 12%;
+    margin-top: -17%;
+    margin-left: 14%;
 
 }
 
@@ -110,6 +111,45 @@
 @media screen and (max-width: 1050px) {
     .subDiv {
         flex-direction: column;
+    }
+  }
+@media screen and (max-width: 900px) {
+    .mainDiv {
+        height: 70vh;
+        overflow-y: scroll;
+    }
+  }
+  @media screen and (max-width: 600px) {
+    .mainDiv {
+        height: 70vh;
+        overflow-y: scroll;
+    }
+    .description p{
+        font-size: 16x;
+    }
+    .headingDescription p{
+        font-size: 16px;
+    }
+    .subDetail p{
+        font-size: 20px;
+    }
+  }
+  @media screen and (max-width: 400px) {
+    .mainDiv {
+        height: 50vh;
+        overflow-y: scroll;
+    }
+    .description p{
+        font-size: 16px;
+    }
+    .headingDescription p{
+        font-size: 16px;
+    }
+    .subDetail p{
+        font-size: 18px;
+    }
+    .pageNumber{
+        font-size: 18px;
     }
   }
   @media screen and (max-width: 600px) {

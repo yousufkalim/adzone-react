@@ -9,6 +9,7 @@ import PopularSales from "../components/Home/PopularSales";
 import PopularStore from "../components/Home/PopularStore";
 import Footer from "../components/common/Footer";
 
+
 // Home Component
 export default function Home() {
   return (

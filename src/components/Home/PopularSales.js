@@ -1,4 +1,5 @@
-import Popualar_Sales_Home from '../common/Popular Sales/Popular_Sales_Home'
+import Popualar_Sales_Cards from '../common/Popular Sales/Popular_Sales_Cards';
+import {Popular_Sales_Home_Data} from "../common/Popular Sales/Popular_Sales_Cards_Data";
 
 function PopularSales () {
     return (
@@ -9,7 +10,7 @@ function PopularSales () {
                     printing and typesetting industry.<br />
                     Lorem Ipsum has been the industry's standard dummy text.</p>
                      <div>
-                    <Popualar_Sales_Home />
+                    <Popualar_Sales_Cards data={Popular_Sales_Home_Data} />
                         </div>  
                         </div>
 

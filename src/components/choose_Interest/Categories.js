@@ -19,9 +19,7 @@ const Item = styled(Paper)(({ theme }) => ({
 
 const Categories = () => {
   const [select, setSelect] = useState(false);
-  const selectHandler=()=>{
-    setSelect(true);
-  }
+  const selectHandler=()=>{ setSelect(true); }
   const val = 30;
   return (
     <>

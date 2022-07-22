@@ -1,6 +1,6 @@
 import React from 'react';
-import LoopIcon from '@mui/icons-material/Loop';
-import Popular_Store_Home from '../common/Popular store/Popular_Store_Home';
+import Popular_Store_Cards from '../common/Popular store/Popular_Store_Cards';
+import {Popular_Store_Home_Data} from '../common/Popular store/Popular_Store_Cards_Data';
 
 function PopularStore() {
     return (
@@ -12,7 +12,7 @@ function PopularStore() {
                     printing and typesetting industry.<br />
                     Lorem Ipsum has been the industry's standard dummy text.</p>
                     <div>
-                        <Popular_Store_Home />
+                        <Popular_Store_Cards data={Popular_Store_Home_Data} />
                     </div>
             </div>
         </>

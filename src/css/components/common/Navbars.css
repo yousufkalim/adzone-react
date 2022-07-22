@@ -1,8 +1,21 @@
-.navbar{
+.navbar_{
    display: flex;
    align-items: center;
-   padding: 1% 10%;
+   /* justify-content: center; */
+   padding: 1% 3% 1% 16%;
    box-shadow: 0 4px 2px -2px rgba(0,0,0,.2);
+   /* margin-left: 7%; */
+}
+
+/* .abc{
+   display: flex !important;
+   justify-content: space-between !important;
+} */
+.navbarSubDiv{
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   width: 100%;
 }
 .navbar_Main_Logo{
    width: 10%;
@@ -32,6 +45,7 @@
 .navigationText2{
    font-size: 12px;
    font-weight: 600;
+   /* width: 100px; */
 }
 .navigationText2 a{
    color: #E60965;
@@ -46,12 +60,11 @@
    width: 59%;
    background-color: #F1F1F1;
    border-radius: 10px;
-   /* height:8vh; */
+   padding: 0.3%;
 }
 .navbar_Search_Bar_Field{
    border: none;
    background-color: #F1F1F1;
-   padding: 4%;
 }
 .searchIcon{
    color: #828282;
@@ -95,12 +108,17 @@
 .navbar_Slider{
    display: none;
 }
-
+@media  screen and (max-width: 1380px){
+.navbar_{
+   padding: 1% 3% 1% 9%;
+}
+}
 @media  screen and (max-width: 1230px){
+
    .navbar_Main_Logo{
      width: 13%;
    }
-   .navigationText{
+   .navigation{
       width: 100%;
    }
    .navbar_Search_Bar{
@@ -115,6 +133,10 @@
    .navigation_Link{
       display: none;
     }
+/* .abc{
+   display: flex !important;
+   flex-direction: column !important;
+} */
    .navbar_Slider{
      display: block;
      height: 30vh;

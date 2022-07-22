@@ -54,7 +54,7 @@ return (
         aria-labelledby="modal-modal-title"
         aria-describedby="modal-modal-description"
       >
-        <Box sx={style}>
+        <Box sx={style} className="interestModal">
         <Carousel className='interestCarousal'
         partialVisible={true}
         responsive={responsive}

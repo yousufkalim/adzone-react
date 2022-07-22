@@ -1,12 +1,11 @@
 // Init
 import React from "react";
-import LoadMore from "../components/common/LoadMore";
-
 // Importing Components
 import Appbar from "../components/common/Navbars";
 import Footer from "../components/common/Footer";
-import Popular_Sales_Home from "../components/common/Popular Sales/Popular_Sales_Home";
+import Popular_Sales_Cards from "../components/common/Popular Sales/Popular_Sales_Cards";
 import Sale_Header from "../components/summer_Sale/sale_Header";
+import {Summer_Sale_Data} from '../components/common/Popular Sales/Popular_Sales_Cards_Data';
 
 // Home Component
 function summer_Sale() {
@@ -14,7 +13,7 @@ function summer_Sale() {
     <div>
       <Appbar />
       <Sale_Header />
-      <Popular_Sales_Home />
+      <Popular_Sales_Cards data={Summer_Sale_Data} />
       <Footer />
     </div>
   );
