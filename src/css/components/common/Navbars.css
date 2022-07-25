@@ -1,3 +1,22 @@
+.navbarModalTextField .MuiOutlinedInput-notchedOutline {
+  border: none;
+}
+.navbarModalTextField {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  background: #ffffff;
+  box-shadow: 0px 2px 10px 8px rgba(249, 72, 146, 0.05);
+  border-radius: 10px;
+  border: none;
+  padding: 1%;
+}
+.navbarModal span {
+  font-weight: 600;
+  font-size: 22px;
+  color: #16161e;
+}
 .navbar_ {
   display: flex;
   align-items: center;
@@ -35,11 +54,9 @@
   font-size: 11px;
   color: #828282;
 }
-.navigationText2 {
-  font-size: 12px;
-  font-weight: 600;
-}
 .navigationText2 a {
+  font-size: 14px;
+  font-weight: 600;
   color: #e60965;
 }
 .dropdown-toggle {
