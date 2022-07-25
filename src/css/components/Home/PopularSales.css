@@ -1,41 +1,50 @@
-.popular_Sales_Main{
+.popular_Sales_Main {
     text-align: center;
     margin: 7%;
 }
-.popular_Sales_Heading{
+
+.popular_Sales_Heading {
     color: #16161E;
     font-weight: 700;
     font-size: 40px;
 }
-.popular_Sales_Line{
+
+.popular_Sales_Line {
     display: inline-block;
     color: #E60965;
     width: 20%;
     border-radius: 50px;
     padding: 0.3%;
 }
-.popular_Sales_Desc{
+
+.popular_Sales_Desc {
     font-weight: 400;
     font-size: 18px;
     color: #828282;
 }
-.load_More_Sales_Icon{
+
+.load_More_Sales_Icon {
     color: #E60965;
     cursor: pointer;
 }
-.load_More_Sales{
+
+.load_More_Sales {
     font-weight: 500;
     font-size: 20px;
+    text-align: center;
+    margin-top: 5%;
 }
-.load_More_Sales a{
+
+.load_More_Sales a {
     color: #E60965;
 }
 
-@media  screen and (max-width: 600px){
-    .popular_Sales_Heading{
+@media screen and (max-width: 600px) {
+    .popular_Sales_Heading {
         font-size: 28px;
     }
-    .popular_Sales_Desc{
+
+    .popular_Sales_Desc {
         font-size: 14px;
     }
 }

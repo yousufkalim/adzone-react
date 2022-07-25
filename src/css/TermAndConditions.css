@@ -1,0 +1,46 @@
+/* @import url('../assets/backgroundlogo.svg'); */
+
+.MainPage {
+    background-image: url('../assets/backgroundlogo.svg');
+    background-size: cover;
+    height: auto;
+    width: 100%;
+    background-size: 40%;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.TermsAndConditions {
+    font-weight: bolder;
+    font-size: 2.5rem;
+    display: flex;
+    justify-content: center;
+    /* text-align: center; */
+    width: 100%;
+    padding-top: 5%;
+}
+
+.Question {
+    font-size: 1.7rem;
+    font-weight: bolder;
+}
+
+.Answer {
+    color: #828282;
+    width: 91%;
+    font-size: 1.5rem;
+}
+
+.Privacy_Text {
+    text-align: center;
+    display: flex;
+    width: 55%;
+}
+
+.privacy_Div {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 5%;
+    color: #828282;
+    font-size: 1.5rem;
+}

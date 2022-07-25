@@ -1,7 +1,7 @@
 import React from 'react';
 import { Container } from 'react-bootstrap';
 import LoopIcon from '@mui/icons-material/Loop';
-
+import Popular_Store_card from "../Common/Popular_Store/Popular_store_card"
 function PopularStore() {
     return (
         <Container>
@@ -11,12 +11,17 @@ function PopularStore() {
                 <p className='popular_Store_Desc'>Lorem Ipsum is simply dummy text of the
                     printing and typesetting industry.<br />
                     Lorem Ipsum has been the industry's standard dummy text.</p>
-                <div className='load_More_Store'>
-                    <LoopIcon className='load_More_Store_Icon' />&nbsp;&nbsp;
-                    <a href='#'>Load More</a>
-                </div>
+
             </div>
-        </Container>
+
+            <Popular_Store_card />
+            <div className='load_More_Sales'>
+                <LoopIcon className='load_More_Store_Icon' />&nbsp;&nbsp;
+                <a href='#'>Load More</a>
+            </div>
+            <div className='mt-5'></div>
+        </Container >
+
     )
 }
 

@@ -1,0 +1,94 @@
+.heading {
+    display: flex;
+    width: 100%;
+    padding: 8% 8% 2% 8%;
+    justify-content: space-between;
+}
+
+.content {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+}
+
+.Buttonbox {
+    width: 50%;
+    /* padding: 5% ; */
+    display: flex;
+    justify-content: center;
+    align-self: flex-end;
+    line-height: 2;
+}
+
+.Buttonbox button {
+    padding: 3% 5%;
+    color: #E60965;
+    font-weight: 600;
+    background-color: #fff;
+    border-radius: 10px;
+    border: 2px solid #CCCCCC;
+    outline: none;
+    margin-right: 5%;
+}
+
+.address {
+    color: #000000;
+    font-weight: 600;
+    font-size: 30px;
+}
+
+.addressDesc {
+    font-weight: 500;
+    color: #828282;
+}
+
+
+.Profile_Notification_Phone_Number_div {
+
+    margin-left: 7%;
+    display: flex;
+    justify-content: space-between;
+    /* margin-top: 4%; */
+}
+
+label {
+    display: flex;
+    align-items: center;
+}
+
+.Phone_Number {
+    font-style: normal;
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 33px;
+    color: #16161E;
+}
+
+.Phone_Number_Text {
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    /* line-height: 18px; */
+    color: #828282;
+}
+
+@media screen and (max-width:600px) {
+    .heading {
+        flex-direction: column;
+    }
+
+    .Buttonbox {
+        width: 100%;
+        display: flex;
+        justify-content: flex-start;
+    }
+
+    .Profile_Notification_Phone_Number_div {
+        flex-direction: column;
+    }
+
+    label {
+        width: fit-content;
+        margin: 0;
+    }
+}

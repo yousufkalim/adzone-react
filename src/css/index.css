@@ -16,10 +16,11 @@
 @import url("../css/Add Details css/AddDetailsMedia_Quearies.css");
 @import url("./components/StoreDetails/storeInformation.css");
 @import url("./components/salepage/salesPageHeader.css");
-
-
-
-
+@import url("../css/Cards/Sale_Card.css");
+@import url('../css/TermAndConditions.css');
+@import url('../css/Profiles//Profile.css');
+@import url('../css/Profiles//Profile_Password.css');
+@import url('../css/Profiles//Profile_Notification.css');
 
 
 
@@ -33,10 +34,14 @@
 
 /* Defaults */
 * {
-  padding: 0;
-  margin: 0;
-  box-sizing: border-box;
-  font-family: 'Poppins';
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins';
+}
+
+body {
+    overflow-x: hidden !important;
 }
 
 /* Primary Variables */

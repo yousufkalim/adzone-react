@@ -1,0 +1,631 @@
+/* ---------------------------------------------------
+    SIDEBAR STYLE
+----------------------------------------------------- */
+#sidebar {
+    width: auto;
+    position: relative;
+    top: 1px;
+    left: -4%;
+    height: 180vh;
+    z-index: 999;
+    background-color: rgba(250, 250, 250, 1);
+    text-align: center;
+    color: #fff;
+    transition: all 0.3s;
+}
+
+
+
+#sidebar .sidebar-header {
+    padding: 20px;
+
+
+}
+
+#sidebar ul.components {
+    padding: 20px 0;
+
+}
+
+#sidebar ul p {
+    color: #fff;
+    padding: 10px;
+    /* font-size: 20px; */
+    /* display: flex; */
+    text-align: center;
+    /* justify-content:center; */
+    letter-spacing: 2px;
+}
+
+#sidebar ul li a {
+    padding: 10px;
+    /* font-size: 1.1em; */
+    display: block;
+    color: rgba(130, 130, 130, 1);
+    text-decoration: none;
+}
+
+#sidebar li a:hover {
+    color: rgba(230, 9, 101, 1);
+    background-color: rgba(255, 255, 255, 1);
+}
+
+
+
+
+
+#sidebar ul li.active>a,
+a[aria-expanded="true"] {
+    color: #fff;
+    /* background: #6d7fcc; */
+    background-color: #1C7584;
+
+}
+
+
+a[data-toggle="collapse"] {
+    position: relative;
+}
+
+a[aria-expanded="false"]::before,
+a[aria-expanded="true"]::before {
+    content: '\e259';
+    display: block;
+    position: absolute;
+    right: 20px;
+    font-family: 'Glyphicons Halflings';
+    font-size: 0.6em;
+}
+
+a[aria-expanded="true"]::before {
+    content: '\e260';
+}
+
+
+ul ul a {
+    font-size: 0.9em !important;
+    padding-left: 30px !important;
+    background: #6d7fcc;
+}
+
+ul.CTAs {
+    padding: 20px;
+}
+
+ul.CTAs a {
+    text-align: center;
+    font-size: 0.9em !important;
+    display: block;
+    border-radius: 5px;
+    margin-bottom: 5px;
+}
+
+a.download {
+    background: #fff;
+    color: #7386D5;
+}
+
+a.article,
+a.article:hover {
+    background: #6d7fcc !important;
+    color: #fff !important;
+}
+
+.Profile_Text {
+    color: #16161E;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 28px;
+    line-height: 42px;
+    margin-left: -40%;
+    margin-top: 10%;
+}
+
+.Profile_Text1 {
+    color: #16161E;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 28px;
+    line-height: 42px;
+    margin-left: -40%;
+    margin-top: 10%;
+}
+
+.List_div {
+    width: 120%;
+
+}
+
+.Account {
+    font-style: normal;
+    font-weight: 600;
+    font-size: 20px;
+    width: 100%;
+
+}
+
+.icons {
+    margin: 10px;
+    margin-left: -40%;
+}
+
+.icons2 {
+    margin: 10px;
+    margin-left: -42%;
+}
+
+.icons3 {
+    margin: 10px;
+    margin-left: -33%;
+}
+
+.icons4 {
+    margin: 10px;
+    margin-left: -38%;
+}
+
+.icons5 {
+    margin: 10px;
+    margin-left: -48%;
+}
+
+.User {
+    margin-top: 13%;
+}
+
+.User_Name {
+    font-style: normal;
+    font-weight: 600;
+    font-size: 2rem;
+    line-height: 60px;
+    color: #202020;
+}
+
+.Member {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 1rem;
+    /* line-height: 30px; */
+    color: #5E5C5F;
+    margin-top: -5%;
+}
+
+.col-6 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40vh;
+
+}
+
+.User_Image {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* margin-top: 10%; */
+}
+
+.User_Pic {
+    font-size: 12rem !important;
+    /* margin-left: 33%;
+    margin-top: 14%; */
+    /* position: relative; */
+}
+
+.ProfileImg {
+    display: flex;
+    /* justify-content: center; */
+    flex-direction: column;
+    align-items: center;
+    /* width: auto; */
+}
+
+.UserEdit {
+    width: 20%;
+    margin-top: -35%;
+    margin-left: 50%;
+}
+
+.Delete_div {
+    display: flex;
+    justify-content: space-between;
+    width: 85%;
+}
+
+.Remove {
+    font-style: normal;
+    font-weight: 600;
+    font-size: 15px;
+    line-height: 60px;
+    text-align: center;
+    color: #E60965;
+
+
+}
+
+.form-group {
+    width: 48%;
+}
+
+
+
+label {
+
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 33px;
+    /* identical to box height */
+
+
+    /* Black Lite */
+
+    color: #828282;
+}
+
+.form_Input {
+    width: 100%;
+    margin-top: 2%;
+    border: none;
+    background: #FFFFFF;
+    box-shadow: 0px 2px 10px 8px rgba(249, 72, 146, 0.05);
+    border-radius: 10px !important;
+    height: 8vh;
+    padding-left: 1%;
+}
+
+.Linked_Account {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 900;
+    font-size: 21px;
+    line-height: 33px;
+    color: #16161E;
+}
+
+.Linked_Account_Text {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 15px;
+    margin-top: -1%;
+    color: #828282;
+}
+
+.Google_Facebook_text {
+    color: white;
+    margin-left: 30% !important;
+}
+
+.googleButton {
+    width: 75%;
+    height: 5vh;
+}
+
+.Delete {
+    font-weight: 700;
+    font-size: 18px;
+    margin-top: 5.5%;
+    color: #E60965;
+}
+
+.Save_btn {
+    margin-top: 8% !important;
+    color: white;
+    background: rgb(230, 9, 101);
+    margin-left: 68% !important;
+    padding: 21px 16px !important;
+}
+
+.ProfileBox {
+    text-align: center;
+
+}
+
+.Connected.MuiButton-root {
+    color: rgba(230, 9, 101, 1) !important;
+    border-color: #828282;
+    margin-left: 20%;
+    height: 6.8vh;
+    margin-top: 20%;
+    border-radius: 10px;
+    font-weight: 700;
+
+}
+
+@media screen and (max-width: 771px) {
+    .Hidden {
+        display: none !important;
+    }
+
+    .Profile_Text {
+        display: none !important;
+    }
+
+    #sidebar {
+
+        height: 210vh;
+    }
+
+    .icons {
+        margin: 10px;
+        margin-left: -7%;
+    }
+
+    .icons2 {
+        margin: 10px;
+        margin-left: -9%;
+    }
+
+    .icons3 {
+        margin: 10px;
+        margin-left: -11%;
+    }
+
+    .icons4 {
+        margin: 10px;
+        margin-left: -10%;
+    }
+
+    .icons5 {
+        margin: 10px;
+        margin-left: -15%;
+    }
+
+    .Linked_Account {
+        margin-left: 6%;
+    }
+
+    .Linked_Account_Text {
+        margin-left: 6%;
+    }
+
+    .googleIcon {
+        margin-left: 6%;
+
+    }
+
+    .form-row {
+        flex-direction: column;
+        /* width: 100% !important; */
+    }
+
+    .form-group {
+        width: auto;
+        margin-left: -10%;
+    }
+}
+
+
+@media screen and (max-device-width:2560px) and (min-device-width: 769px) {
+    .Visible {
+        visibility: hidden;
+    }
+
+    .Profile_Text1 {
+        visibility: hidden;
+    }
+}
+
+@media screen and (max-width: 1140px) {
+    #sidebar {
+        width: auto;
+        position: relative;
+        top: 1px;
+        left: -6% !important;
+    }
+
+    .icons {
+        margin: 10px;
+        margin-left: -30%;
+    }
+
+    .icons2 {
+        margin: 10px;
+        margin-left: -33%;
+    }
+
+    .icons3 {
+        margin: 10px;
+        margin-left: -18%;
+    }
+
+    .icons4 {
+        margin: 10px;
+        margin-left: -25%;
+    }
+
+    .icons5 {
+        margin: 10px;
+        margin-left: -40%;
+    }
+
+}
+
+
+@media screen and (max-width: 686px) {
+    .googleButton p {
+        margin-left: -2% !important;
+        margin-bottom: 0 !important;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    #sidebar {
+
+        height: 230vh !important;
+        left: -8% !important;
+    }
+
+    .icons {
+
+        margin-left: -30%;
+    }
+
+    .icons2 {
+
+        margin-left: -30%;
+    }
+
+    .icons3 {
+
+        margin-left: -20% !important;
+    }
+
+    .icons4 {
+
+        margin-left: -20% !important;
+
+    }
+
+    .icons5 {
+        margin-left: -20% !important;
+
+
+    }
+}
+
+@media screen and (max-width: 594px) {
+    .Save_btn {
+        font-size: 0.7rem !important;
+    }
+
+
+    #sidebar {
+        width: auto;
+        position: relative;
+        top: 1px;
+        left: -24% !important;
+    }
+
+}
+
+@media screen and (max-width: 496px) {
+    .Save_btn {
+        font-size: 0.5rem !important;
+    }
+
+    #sidebar {
+        width: auto;
+        position: relative;
+        top: 1px;
+        left: -24%;
+    }
+
+
+}
+
+@media screen and (max-width: 400px) {
+    #sidebar {
+        width: auto;
+        position: relative;
+        top: 1px;
+        left: -20% !important;
+        height: 250vh !important;
+    }
+
+}
+
+
+
+
+@media screen and (max-width: 600px) {
+    .Sign_In_Facebook {
+
+        width: 100% !important;
+        flex-direction: column;
+        align-items: center;
+        margin: 0% !important;
+    }
+
+    .Connected.MuiButton-root {
+        margin-left: 0%;
+        margin-top: 5%;
+    }
+
+    .icons {
+
+        margin-left: 1% !important;
+    }
+
+    .icons2 {
+
+        margin-left: -1% !important;
+    }
+
+    .icons3 {
+
+        margin-left: -1% !important;
+    }
+
+    .icons4 {
+
+        margin-left: -1% !important;
+
+    }
+
+    .icons5 {
+        margin-left: -1% !important;
+
+
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+    .form_Input {
+        width: 145%;
+        margin-top: 2%;
+        margin-left: -20%;
+    }
+
+    label {
+
+        margin-left: -19%;
+    }
+
+    .Linked_Account_Text {
+
+        width: 100% !important;
+    }
+}
+
+/* @media screen and (max-width: 800px) {} */
+
+@media screen and (max-width: 950px) {
+    #sidebar {
+        width: auto;
+        position: relative;
+        top: 1px;
+        left: -7%;
+        /* height: 175vh !important; */
+    }
+
+    .icons {
+
+        margin-left: -16% !important;
+    }
+
+    .icons2 {
+
+        margin-left: -20%;
+    }
+
+    .icons3 {
+
+        margin-left: -1%;
+    }
+
+    .icons4 {
+
+        margin-left: -7%;
+    }
+
+    .icons5 {
+
+        margin-left: -30%;
+    }
+}

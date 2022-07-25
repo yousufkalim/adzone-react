@@ -1,12 +1,12 @@
 import React from 'react'
-import PopularStores from "./Popularstorecarddata"
+import PopularStores from "../Popular_Store/PopularStoreCardData"
 function Popular_store_card() {
   return (
     <>
-      <div className='container-fluid border'>
-        <div className='row border'>
-          <div className='col-1'></div>
-          <div className='col-10'>
+      <div className='container-fluid '>
+        <div className='row '>
+
+          <div className='col-12'>
             <div className='loctioncardsediting '>
 
               {PopularStores.map((obj, index) => {
@@ -19,7 +19,7 @@ function Popular_store_card() {
                     }}>
                     <div>
 
-                      <img src={obj.heart} class="cardheart" alt="..." />
+                      <img src={obj.heart} class="Home_Card_Heart_popular_store" alt="..." />
                       <img src={obj.storeimage} class="card-img-top" alt="..." />
                     </div>
 
@@ -69,7 +69,7 @@ function Popular_store_card() {
 
             </div>
           </div>
-          <div className='col-1'></div>
+
 
 
         </div>
