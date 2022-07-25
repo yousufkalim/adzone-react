@@ -71,6 +71,7 @@
     border: 2px solid #E60965 ;
     color:#16161E ;
 }
+
 .add.MuiButton-root{
     background-color:#E60965;
 }
@@ -122,23 +123,4 @@
 .descr{
     font-size: 10px;
 } */
-}
-
-@media screen and (max-width:400px) {
-    /* .popupBox{
-        width: 70% !important;
-        height: 55vh;
-    } */
-    /* #modal-modal-title{
-        font-size: 16px;
-    } */
-    /* .descr{
-        font-size: 10px;
-    } */
-    /* .form-select{
-        font-size: .45em ;
-    } */
-    /* .form-control::placeholder{
-        font-size: .45em;
-    } */
 }
