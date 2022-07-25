@@ -9,9 +9,9 @@ import Login from "../containers/Login";
 import StoreDetails from "../containers/Store_details";
 import Sales from "../containers/Sales";
 import Stores from "../containers/Stores";
-import SearchAll from "../containers/Search_All.js";
-import Search404 from "../containers/Search_404"
-import ProfileAdress from "../containers/Profile_Address"
+import SearchAll from "../containers/SearchAll.js";
+import Search404 from "../containers/Search404"
+import ProfileAdress from "../containers/ProfileAddress"
 // Routes
 import Home from "../containers/Home.js";
 
