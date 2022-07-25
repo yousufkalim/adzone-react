@@ -16,10 +16,10 @@
 @import url("../css/Add Details css/AddDetailsMedia_Quearies.css");
 @import url("./components/StoreDetails/storeInformation.css");
 @import url("./components/salepage/salesPageHeader.css");
-@import url("./container/Search_All.css");
-@import url("./container/Search_404.css");
+@import url("./container/SearchAll.css");
+@import url("./container/Search404.css");
 @import url("./components/common/Profile/Profile_Slidebar.css");
-@import url("./container/Profile_Address.css");
+@import url("./container/ProfileAddress.css");
 @import url("./components/Popup.css");
 
 
