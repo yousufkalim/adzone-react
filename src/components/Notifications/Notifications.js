@@ -37,7 +37,11 @@ const Notifications = () => {
           <div className="Notifications_Cards_Div">
             <div className="Notifications_Cards_Sub_Div">
               <div className="Notifications_Image">
-                <img className="Notifications_Card_Image" src={JunaidJamshed} />
+                <img
+                  className="Notifications_Card_Image"
+                  src={JunaidJamshed}
+                  alt="/"
+                />
               </div>
               <div className="Notifications_Text">
                 <Typography>
@@ -50,13 +54,17 @@ const Notifications = () => {
               </div>
             </div>
             <div className="Notifications_Review">
-              <p>Review</p>
+              <span>Review</span>
             </div>
           </div>
           <div className="Notifications_Cards_Div">
             <div className="Notifications_Cards_Sub_Div">
               <div className="Notifications_Image">
-                <img className="Notifications_Card_Image" src={Breakout} />
+                <img
+                  className="Notifications_Card_Image"
+                  src={Breakout}
+                  alt="/"
+                />
               </div>
               <div className="Notifications_Text">
                 <Typography>
@@ -69,13 +77,17 @@ const Notifications = () => {
               </div>
             </div>
             <div className="Notifications_Review">
-              <p>Review</p>
+              <span>Review</span>
             </div>
           </div>
           <div className="Notifications_Cards_Div">
             <div className="Notifications_Cards_Sub_Div">
               <div className="Notifications_Image">
-                <img className="Notifications_Card_Image" src={JhonsonParks} />
+                <img
+                  className="Notifications_Card_Image"
+                  src={JhonsonParks}
+                  alt="/"
+                />
               </div>
               <div className="Notifications_Text">
                 <Typography>
@@ -88,7 +100,7 @@ const Notifications = () => {
               </div>
             </div>
             <div className="Notifications_Review">
-              <p>Review</p>
+              <span>Review</span>
             </div>
           </div>
         </div>
@@ -102,7 +114,7 @@ const Notifications = () => {
           <div className="Notifications_Cards_Div">
             <div className="Notifications_Cards_Sub_Div">
               <div className="Notifications_Image">
-                <img className="Notifications_Card_Image" src={Shoes} />
+                <img className="Notifications_Card_Image" src={Shoes} alt="/" />
               </div>
               <div className="Notifications_Text">
                 <Typography>
@@ -115,13 +127,13 @@ const Notifications = () => {
               </div>
             </div>
             <div className="Notifications_Review">
-              <p>Review</p>
+              <span>Review</span>
             </div>
           </div>
           <div className="Notifications_Cards_Div">
             <div className="Notifications_Cards_Sub_Div">
               <div className="Notifications_Image">
-                <img className="Notifications_Card_Image" src={Shirt} />
+                <img className="Notifications_Card_Image" src={Shirt} alt="/" />
               </div>
               <div className="Notifications_Text">
                 <Typography>
@@ -134,13 +146,17 @@ const Notifications = () => {
               </div>
             </div>
             <div className="Notifications_Review">
-              <p>Review</p>
+              <span>Review</span>
             </div>
           </div>
           <div className="Notifications_Cards_Div">
             <div className="Notifications_Cards_Sub_Div">
               <div className="Notifications_Image">
-                <img className="Notifications_Card_Image" src={Clothes} />
+                <img
+                  className="Notifications_Card_Image"
+                  src={Clothes}
+                  alt="/"
+                />
               </div>
               <div className="Notifications_Text">
                 <Typography>
@@ -153,7 +169,7 @@ const Notifications = () => {
               </div>
             </div>
             <div className="Notifications_Review">
-              <p>Review</p>
+              <span>Review</span>
             </div>
           </div>
         </div>

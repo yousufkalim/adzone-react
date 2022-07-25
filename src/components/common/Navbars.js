@@ -33,7 +33,6 @@ function Navbars() {
   return (
     <div className="navbarMainDiv">
       <Navbar expand="lg" className="navbar_">
-    {/* <div className="navbarSubDiv"> */}
         <div className="navbar_Main_Logo">
           <div className="navbar_Logo">
             <img src={Logo} />
@@ -167,7 +166,6 @@ function Navbars() {
             </ul>
           </Nav>
         </Navbar.Collapse>
-    {/* </div> */}
       </Navbar>
     </div>
   );

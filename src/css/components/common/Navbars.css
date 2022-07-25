@@ -1,179 +1,158 @@
-.navbar_{
-   display: flex;
-   align-items: center;
-   /* justify-content: center; */
-   padding: 1% 3% 1% 16%;
-   box-shadow: 0 4px 2px -2px rgba(0,0,0,.2);
-   /* margin-left: 7%; */
+.navbar_ {
+  display: flex;
+  align-items: center;
+  padding: 1% 3% 1% 16%;
+  box-shadow: 0 4px 2px -2px rgba(0, 0, 0, 0.2);
+}
+.navbarSubDiv {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+.navbar_Main_Logo {
+  width: 10%;
+}
+.navbar_Logo {
+  display: flex;
+  align-items: center;
+}
+.logo_Text {
+  color: #e60965;
+  font-size: 20px;
+  font-weight: 700;
+  padding: 10%;
+}
+.locationIcon {
+  color: #828282;
+  cursor: pointer;
+}
+.navigation {
+  display: flex;
+  align-items: center;
+}
+.navigationText1 {
+  font-size: 11px;
+  color: #828282;
+}
+.navigationText2 {
+  font-size: 12px;
+  font-weight: 600;
+}
+.navigationText2 a {
+  color: #e60965;
+}
+.dropdown-toggle {
+  color: #828282;
+}
+.navbar_Search_Bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 59%;
+  background-color: #f1f1f1;
+  border-radius: 10px;
+  padding: 0.3%;
+}
+.navbar_Search_Bar_Field {
+  border: none;
+  background-color: #f1f1f1;
+}
+.searchIcon {
+  color: #828282;
+  position: relative;
+  right: 4%;
+  cursor: pointer;
+}
+.flag_Link {
+  margin-left: 1%;
+}
+.flag {
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 0.6%;
+  width: 7%;
+  border: 2px solid #f1f1f1;
+  border-radius: 10px;
+}
+.pakistan_Flag_Arrow {
+  color: #828282;
+  cursor: pointer;
+}
+.avatar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.avatar_Text1 {
+  color: #16161e;
+  font-size: 12px;
+}
+.avatar_Text2 {
+  font-size: 14px;
+  font-weight: 600;
+}
+.avatar_Text2 a {
+  color: #16161e;
+  text-decoration: none;
+}
+.navbar_Slider {
+  display: none;
+}
+@media screen and (max-width: 1380px) {
+  .navbar_ {
+    padding: 1% 3% 1% 9%;
+  }
+}
+@media screen and (max-width: 1230px) {
+  .navbar_Main_Logo {
+    width: 13%;
+  }
+  .navigation {
+    width: 100%;
+  }
+  .navbar_Search_Bar {
+    width: 100%;
+  }
+  .flag {
+    width: 20%;
+  }
 }
 
-/* .abc{
-   display: flex !important;
-   justify-content: space-between !important;
-} */
-.navbarSubDiv{
-   display: flex;
-   align-items: center;
-   justify-content: space-between;
-   width: 100%;
+@media screen and (max-width: 991px) {
+  .navigation_Link {
+    display: none;
+  }
+  .navbar_Slider {
+    display: block;
+    height: 30vh;
+    overflow: hidden;
+    overflow-y: scroll;
+  }
+  .list_Items_Navbar {
+    padding: 0%;
+  }
+  .list_Items_Navbar a {
+    text-decoration: none;
+    list-style: none;
+    color: #16161e;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 50px;
+  }
+  .navbar_Search_Bar {
+    width: 100%;
+    margin-top: 2%;
+  }
+  .navbar_Slider::-webkit-scrollbar {
+    width: 5px;
+  }
+  .navbar_Slider::-webkit-scrollbar-track {
+    border-radius: 10px;
+  }
+  .navbar_Slider::-webkit-scrollbar-thumb {
+    background: #ffa1c9;
+    border-radius: 10px;
+  }
 }
-.navbar_Main_Logo{
-   width: 10%;
-}
-.navbar_Logo{
-   display: flex;
-   align-items: center;
-}
-.logo_Text{
-   color: #E60965;
-   font-size: 20px;
-   font-weight: 700;
-   padding: 10%;
-}
-.locationIcon{
-   color: #828282;
-   cursor: pointer;
-}
-.navigation{
-   display: flex;
-   align-items: center;
-}
-.navigationText1{
-   font-size: 11px;
-   color: #828282;
-}
-.navigationText2{
-   font-size: 12px;
-   font-weight: 600;
-   /* width: 100px; */
-}
-.navigationText2 a{
-   color: #E60965;
-}
-.dropdown-toggle{
-   color: #828282;
-}
-.navbar_Search_Bar{
-   display: flex;
-   align-items: center;
-   justify-content: space-between;
-   width: 59%;
-   background-color: #F1F1F1;
-   border-radius: 10px;
-   padding: 0.3%;
-}
-.navbar_Search_Bar_Field{
-   border: none;
-   background-color: #F1F1F1;
-}
-.searchIcon{
-   color: #828282;
-   position: relative;
-   right: 4%;
-   cursor: pointer;
-}
-.flag_Link{
-   margin-left: 1%;
-}
-.flag{
-   display: flex;
-   align-items: center;
-   background-color: #FFFFFF;
-   padding: 0.6%;
-   width: 7%;
-   border: 2px solid #F1F1F1 ;
-   border-radius: 10px;
-}
-.pakistan_Flag_Arrow{
-   color: #828282;
-   cursor: pointer;
-}
-.avatar{
-   display: flex;
-   align-items: center;
-   justify-content: space-between;
-}
-.avatar_Text1{
-   color:#16161E;
-   font-size: 12px;
-}
-.avatar_Text2{
-   font-size: 14px;
-   font-weight: 600;
-}
-.avatar_Text2 a{
-   color: #16161E;
-   text-decoration: none;
-}
-.navbar_Slider{
-   display: none;
-}
-@media  screen and (max-width: 1380px){
-.navbar_{
-   padding: 1% 3% 1% 9%;
-}
-}
-@media  screen and (max-width: 1230px){
-
-   .navbar_Main_Logo{
-     width: 13%;
-   }
-   .navigation{
-      width: 100%;
-   }
-   .navbar_Search_Bar{
-      width: 100%;
-   }
-   .flag{
-      width: 20%;
-   }
- }
-
- @media  screen and (max-width: 991px){
-   .navigation_Link{
-      display: none;
-    }
-/* .abc{
-   display: flex !important;
-   flex-direction: column !important;
-} */
-   .navbar_Slider{
-     display: block;
-     height: 30vh;
-     overflow: hidden;
-     overflow-y: scroll;
-   }
-   .list_Items_Navbar{
-      padding: 0%;
-   }
-   .list_Items_Navbar a{
-      text-decoration: none;
-      list-style: none;
-      color: #16161E;
-      font-weight: 600;
-      font-size: 16px;
-      line-height: 50px;
-   }
-   .navbar_Search_Bar{
-      width: 100%;
-      margin-top: 2%;
-   }
-   .navbar_Slider::-webkit-scrollbar{
-      width: 5px;
-    }
-    .navbar_Slider::-webkit-scrollbar-track{
-      border-radius: 10px;
-    }
-    .navbar_Slider::-webkit-scrollbar-thumb{
-      background: #FFA1C9;; 
-      border-radius: 10px;
-    }
-}
-
-
-
- 
-
- 
-
-  

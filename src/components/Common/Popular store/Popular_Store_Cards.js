@@ -26,8 +26,6 @@ const Item = styled(Paper)(({ theme }) => ({
               </div>
               <div className='storeImageDiv'>
                 <img className='storeImage' src={obj?.storeImage} />
-              </div>
-              <div className='storeImageIcons'>
                 <div className='storeTagDiv'>
                 <img className='storeTag' src={obj?.storeTrendingTag} />
                 </div>

@@ -24,7 +24,7 @@
   font-weight: 600;
   color: #e60965;
   border-color: #c0c0c0;
-  text-transform: capitalize;
+  text-transform: initial;
 }
 .Notifications_Line {
   color: #c0c0c0;
@@ -45,7 +45,7 @@
 .Notifications_Cards_Sub_Div {
   display: flex;
   align-items: center;
-  width: 80%;
+  width: 85%;
 }
 .Notifications_Card_Image {
   width: 90%;
@@ -65,16 +65,34 @@
   font-size: 15px;
   color: #828282;
 }
-.Notifications_Review p {
+.Notifications_Review {
+  width: 15%;
+}
+.Notifications_Review span {
   font-weight: 700;
   font-size: 18px;
   color: #e60965;
+  padding-right: -20%;
 }
 
 @media screen and (max-width: 1040px) {
+  .Notifications_Cards_Div {
+    flex-direction: column;
+    text-align: center;
+  }
+  .Notifications_Cards_Sub_Div {
+    flex-direction: column;
+  }
+  .Notifications_Card_Image {
+    width: 60%;
+  }
+  .Notifications_Heading {
+    text-align: center;
+  }
   .Notifications_Sub_Heading {
     display: flex;
     flex-direction: column;
+    text-align: center;
   }
 }
 @media screen and (max-width: 660px) {

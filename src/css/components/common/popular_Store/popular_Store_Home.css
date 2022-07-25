@@ -1,78 +1,79 @@
-.storeMain:hover{
-    cursor: pointer;
-    transform: scale(1);
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
-    border-radius: 20px;
-    transition: 0.2s;
+.storeMain {
+  margin-top: 15%;
 }
-.storeImageMain{
-    position: relative;   
+.storeMain:hover {
+  cursor: pointer;
+  transform: scale(1);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  border-radius: 20px;
+  transition: 0.2s;
 }
-.storeImageGradient{
-    position: absolute;
-    height: 100%;
-    width: 100%;
+.storeImageMain {
+  position: relative;
 }
-.storeImageDiv{
-    width: 100%; 
+.storeImageGradient {
+  position: absolute;
+  height: 100%;
+  width: 100%;
 }
-.storeImage{
-    width: 100%;
+.storeImageDiv {
+  width: 100%;
+  position: relative;
 }
-.storeImageIcons{
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    position: absolute;
-    top: 10%;
-    width: 100%;
+.storeImage {
+  width: 100%;
 }
-.storeTagDiv{
-    width: 50%;
+.storeTagDiv {
+  width: 30%;
+  position: absolute;
+  top: 0;
 }
-.storeTag{
-    width: 100%;
+.storeTag {
+  width: 100%;
 }
-.storeHeartIconDiv{
-    width: 15%;
-    padding-right: 2%;
-
+.storeHeartIconDiv {
+  width: 17%;
+  position: absolute;
+  right: 0;
+  top: 0;
+  padding-right: 5%;
+  padding-top: 5%;
 }
-.storeHeartIcon{
-   width: 100%;
-}   
-.storeCardText{
-    display: flex;
-    align-items: center;
-    width: 100%;
-    padding: 5% 0% 10% 5%;
-    background-color: #FFFFFF;
-    box-shadow: 0px 3px 12px rgba(140, 138, 138, 0.15);
-    border-radius: 0px 0px 20px 20px;
-    text-align: left;
+.storeHeartIcon {
+  width: 100%;
 }
-.storeIcon{
-    width: 100%;
+.storeCardText {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 5% 0% 10% 5%;
+  background-color: #ffffff;
+  box-shadow: 0px 3px 12px rgba(140, 138, 138, 0.15);
+  border-radius: 0px 0px 20px 20px;
+  text-align: left;
 }
-.storeCardTextDiv{
-    width: 90%;
-    margin-left: 2%;
+.storeIcon {
+  width: 100%;
 }
-.storeCardText h1{
-    font-size: 20px;
-    font-weight: 500;
-    color: #16161E
+.storeCardTextDiv {
+  width: 90%;
+  margin-left: 2%;
 }
-.storeCard_Text_Location_Icon{
-    display: flex;
-    align-items: center;
+.storeCardText h1 {
+  font-size: 20px;
+  font-weight: 500;
+  color: #16161e;
 }
-.storeCard_Text_Location_Text{
-    color: #828282;
-    font-size: 16px;
-    font-weight: 600;
+.storeCard_Text_Location_Icon {
+  display: flex;
+  align-items: center;
 }
-.storeArrowImg{
-    width: 100%;
-    margin-left: -20%;
+.storeCard_Text_Location_Text {
+  color: #828282;
+  font-size: 16px;
+  font-weight: 600;
+}
+.storeArrowImg {
+  width: 100%;
+  margin-left: -20%;
 }
