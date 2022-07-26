@@ -1,6 +1,9 @@
+.Popualar_Sales_Cards_Main_Div {
+  padding: 0% 6%;
+}
 .salesMain {
   text-align: center;
-  margin-top: 20%;
+  margin-top: 5%;
 }
 .salesMain:hover {
   cursor: pointer;
@@ -99,4 +102,10 @@
 .card_Text_Location_Text {
   font-size: 16px;
   font-weight: 500;
+}
+@media screen and (max-width: 900px) {
+  .Popualar_Sales_Cards_Div {
+    display: flex;
+    justify-content: center;
+  }
 }

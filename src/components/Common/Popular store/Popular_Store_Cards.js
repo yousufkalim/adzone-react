@@ -1,63 +1,66 @@
-import React from 'react';
-import { styled } from '@mui/material/styles';
-import Paper from '@mui/material/Paper';
-import Grid from '@mui/material/Grid';
-import { Container } from '@mui/system';
-import LoadMore from '../LoadMore';
+import React from "react";
+import { styled } from "@mui/material/styles";
+import Paper from "@mui/material/Paper";
+import Grid from "@mui/material/Grid";
+import { Container } from "@mui/system";
+import LoadMore from "../LoadMore";
 
 const Item = styled(Paper)(({ theme }) => ({
-    backgroundColor: theme.palette.mode === 'dark' ? '#1A2027' : '#fff',
-    ...theme.typography.body2,
-    padding: theme.spacing(1),
-    textAlign: 'center',
-    color: theme.palette.text.secondary,
-  }));
+  backgroundColor: theme.palette.mode === "dark" ? "#1A2027" : "#fff",
+  ...theme.typography.body2,
+  padding: theme.spacing(1),
+  textAlign: "center",
+  color: theme.palette.text.secondary,
+}));
 
-  const Popualar_Store_Cards = (props) => {
+const Popualar_Store_Cards = (props) => {
   return (
-    <Container>
-    <Grid container spacing={2} >
-            {props.data?.map((obj, index) => {
-              return(
-    <Grid item sx={12} md={4} lg={4}>
-        <div className='storeMain'>
-        <div className='storeImageMain'>
-        <div className='storeImageGradient'>
-              </div>
-              <div className='storeImageDiv'>
-                <img className='storeImage' src={obj?.storeImage} />
-                <div className='storeTagDiv'>
-                <img className='storeTag' src={obj?.storeTrendingTag} />
-                </div>
-                <div className='storeHeartIconDiv'>
-                    <img className="storeHeartIcon" src={obj?.cardStoreHeart} />
-                </div>
-              </div>
-              </div>
-              <div className='storeCardText'>
-                <div className='storeIconDiv'>
-                    <img className='storeIcon' src={obj?.cardStoreIcon} />
-                </div>
-                <div className='storeCardTextDiv'>
-                <h1>{obj?.storeDescription}</h1>
-                <div className='storeCard_Text_Location_Icon'>
-                    <img src={obj?.locationStoreIcon} />&nbsp;
-                    <div className='storeCard_Text_Location_Text'>
-                       {obj?.storelocation}
+    <div className="Popualar_Store_Cards_Main_Div">
+      <Grid container spacing={2} className="Popualar_Stores_Cards_Div">
+        {props.data?.map((obj, index) => {
+          return (
+            <Grid item sx={12} md={3} lg={4}>
+              <div className="storeMain">
+                <div className="storeImageMain">
+                  <div className="storeImageGradient"></div>
+                  <div className="storeImageDiv">
+                    <img className="storeImage" src={obj?.storeImage} />
+                    <div className="storeTagDiv">
+                      <img className="storeTag" src={obj?.storeTrendingTag} />
                     </div>
+                    <div className="storeHeartIconDiv">
+                      <img
+                        className="storeHeartIcon"
+                        src={obj?.cardStoreHeart}
+                      />
+                    </div>
+                  </div>
                 </div>
-                </div>
-                <div className='storeArrow'>
-                    <img className='storeArrowImg' src={obj?.cardStoreArrow} />
+                <div className="storeCardText">
+                  <div className="storeIconDiv">
+                    <img className="storeIcon" src={obj?.cardStoreIcon} />
+                  </div>
+                  <div className="storeCardTextDiv">
+                    <h1>{obj?.storeDescription}</h1>
+                    <div className="storeCard_Text_Location_Icon">
+                      <img src={obj?.locationStoreIcon} />
+                      &nbsp;
+                      <div className="storeCard_Text_Location_Text">
+                        {obj?.storelocation}
+                      </div>
+                    </div>
+                  </div>
+                  <div className="storeArrow">
+                    <img className="storeArrowImg" src={obj?.cardStoreArrow} />
+                  </div>
                 </div>
               </div>
-              </div>
-              </Grid>
-              )
-              })}
+            </Grid>
+          );
+        })}
       </Grid>
-      <LoadMore/>
-      </Container>
+      <LoadMore />
+    </div>
   );
 };
 export default Popualar_Store_Cards;

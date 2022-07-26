@@ -110,21 +110,23 @@ function Navbars() {
               </div>
             </Nav.Link>
             <div className="navbar_Search_Bar">
-              <Form className="d-flex">
-                <NavDropdown
-                  className="dropdown"
-                  title="All"
-                  id="navbarScrollingDropdown"
-                />
-                <img src={Line1} />
-                <FormControl
-                  className="navbar_Search_Bar_Field"
-                  type="search"
-                  placeholder="Search Sales and Stores"
-                  aria-label="Search"
-                />
+              <Form className="d-flex navbarSearchBarForm">
+                <div className="navbarFormControlDiv">
+                  <NavDropdown
+                    className="dropdown"
+                    title="All"
+                    id="navbarScrollingDropdown"
+                  />
+                  <img src={Line1} />
+                  <FormControl
+                    className="navbar_Search_Bar_Field"
+                    type="search"
+                    placeholder="Search Sales and Stores"
+                    aria-label="Search"
+                  />
+                  <SearchIcon className="searchIcon nav1" />
+                </div>
               </Form>
-              <SearchIcon className="searchIcon nav1" />
             </div>
             <div className="flag flag_Link navigation_Link">
               <div className="flagPakistan">

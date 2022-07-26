@@ -1,5 +1,8 @@
+.Popualar_Store_Cards_Main_Div {
+  padding: 0% 6%;
+}
 .storeMain {
-  margin-top: 15%;
+  margin-top: 5%;
 }
 .storeMain:hover {
   cursor: pointer;
@@ -76,4 +79,10 @@
 .storeArrowImg {
   width: 100%;
   margin-left: -20%;
+}
+@media screen and (max-width: 900px) {
+  .Popualar_Stores_Cards_Div {
+    display: flex;
+    justify-content: center;
+  }
 }

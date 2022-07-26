@@ -63,6 +63,9 @@
   font-weight: 400;
   font-size: 16px;
 }
+.CopyrightIcon {
+  font-size: 20px !important;
+}
 .footer_Copyrights {
   background-color: #e60965;
   height: 10vh;
@@ -74,7 +77,7 @@
   display: flex;
   color: #fafafa;
   font-weight: 300;
-  font-size: 16px;
+  font-size: 14px;
 }
 .footer_Copyrights_Text span {
   font-weight: 600;
@@ -241,7 +244,7 @@
     font-size: 16px !important;
   }
   .CopyrightIcon {
-    font-size: 16px !important;
+    font-size: 14px !important;
     margin-top: 1%;
   }
 }

@@ -19,6 +19,7 @@ const style = {
   bgcolor: "background.paper",
   borderRadius: "20px",
   boxShadow: 24,
+  overFlow: "hidden",
   outline: "none",
 };
 
@@ -47,12 +48,12 @@ function Choose_Interest(props) {
     return (
       <div
         className="carousel-button-group"
-        style={{ position: "absolute", right: "5%", top: "33%" }}
+        style={{ position: "absolute", right: "5%", top: "29%" }}
       >
         {currentSlide === 4 ? (
           <>
             <Fab
-              className="CarouselRightArrow"
+              className="rightIcon"
               onClick={() => {
                 props.setOpen(false);
               }}
@@ -63,7 +64,7 @@ function Choose_Interest(props) {
         ) : (
           <>
             <Fab
-              className="CarouselRightArrow"
+              className="rightIcon"
               onClick={() => {
                 goToSlide(currentSlide + 1);
               }}
@@ -83,9 +84,8 @@ function Choose_Interest(props) {
         aria-labelledby="modal-modal-title"
         aria-describedby="modal-modal-description"
       >
-        <Box sx={style} className="interestModal">
+        <Box sx={style}>
           <Carousel
-            className="interestCarousal"
             partialVisible={true}
             responsive={responsive}
             infinite={true}

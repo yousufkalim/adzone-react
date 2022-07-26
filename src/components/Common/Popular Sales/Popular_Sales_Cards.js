@@ -15,11 +15,11 @@ const Item = styled(Paper)(({ theme }) => ({
 
 const Popualar_Sales_Cards = (props) => {
   return (
-    <Container>
-      <Grid container spacing={2}>
+    <div className="Popualar_Sales_Cards_Main_Div">
+      <Grid container spacing={2} className="Popualar_Sales_Cards_Div">
         {props.data?.map((obj, index) => {
           return (
-            <Grid item sx={12} md={2.4} lg={2.4}>
+            <Grid item sx={12} md={3} lg={2.4}>
               <div className="salesMain">
                 <div className="cardImageMain">
                   <div className="cardImageGradient"></div>
@@ -66,7 +66,7 @@ const Popualar_Sales_Cards = (props) => {
         })}
       </Grid>
       <LoadMore />
-    </Container>
+    </div>
   );
 };
 export default Popualar_Sales_Cards;

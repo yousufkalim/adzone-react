@@ -98,6 +98,11 @@
   margin-top: -17%;
   margin-left: 14%;
 }
+@media screen and (max-width: 1366px) {
+  .carousel-button-group {
+    margin-top: 3%;
+  }
+}
 @media screen and (max-width: 1200px) {
   .imageTextDescription p {
     font-size: 16px;
@@ -113,6 +118,21 @@
     height: 70vh;
     overflow-y: scroll;
   }
+  .carousel-button-group {
+    margin-top: -12%;
+  }
+  .imageText {
+    margin-top: -12%;
+  }
+  .imageTextDescription span {
+    font-size: 20px;
+  }
+  .imageTextIcon {
+    width: 10%;
+  }
+  .carousel-button-group {
+    margin-top: -7%;
+  }
 }
 @media screen and (max-width: 832px) {
   .cartsSubDiv .MuiGrid-root {
@@ -125,13 +145,48 @@
     overflow-y: scroll;
   }
   .description p {
-    font-size: 16x;
+    font-size: 22px !important;
+  }
+  .pageNumber p {
+    font-size: 22px !important;
   }
   .headingDescription p {
     font-size: 16px;
   }
   .subDetail p {
     font-size: 20px;
+  }
+  .carousel-button-group {
+    margin-top: -15%;
+  }
+}
+@media screen and (max-width: 600px) {
+  .imageTextDescription p {
+    font-size: 10px;
+    margin-top: 15%;
+  }
+  .imageTextIcon {
+    width: 14%;
+  }
+}
+@media screen and (max-width: 480px) {
+  .carousel-button-group {
+    margin-top: 4%;
+  }
+}
+@media screen and (max-width: 450px) {
+  .imageTextDescription p {
+    font-size: 8px;
+    margin-top: 20%;
+  }
+  .imageTextIcon {
+    width: 12%;
+  }
+  .carousel-button-group {
+    margin-top: 22%;
+  }
+  .imageText {
+    margin-top: -15%;
   }
 }
 @media screen and (max-width: 400px) {
@@ -150,23 +205,5 @@
   }
   .pageNumber {
     font-size: 18px;
-  }
-}
-@media screen and (max-width: 600px) {
-  .imageTextDescription p {
-    font-size: 10px;
-    margin-top: 15%;
-  }
-  .imageTextIcon {
-    width: 14%;
-  }
-}
-@media screen and (max-width: 450px) {
-  .imageTextDescription p {
-    font-size: 8px;
-    margin-top: 20%;
-  }
-  .imageTextIcon {
-    width: 12%;
   }
 }

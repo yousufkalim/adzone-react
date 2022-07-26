@@ -1,3 +1,9 @@
+.carts_Main_Div {
+  padding: 0% 10%;
+}
+.cartsImage {
+  height: 110px;
+}
 .cartSale {
   padding: 2% 5%;
   background-color: #ff9900;
@@ -5,7 +11,6 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 18vh;
 }
 .saleTextMain {
   line-height: 14px;
@@ -29,7 +34,6 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 18vh;
 }
 .trendingTextMain {
   line-height: 14px;
@@ -53,7 +57,6 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 18vh;
 }
 .storeTextMain {
   line-height: 14px;

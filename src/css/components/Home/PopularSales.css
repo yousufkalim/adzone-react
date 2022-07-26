@@ -14,10 +14,11 @@
   border-radius: 50px;
   padding: 0.3%;
 }
-.popular_Sales_Desc {
-  font-weight: 400;
+.popular_Sales_Description {
   font-size: 18px;
+  font-weight: 400;
   color: #828282;
+  margin-bottom: 5%;
 }
 .load_More_Sales_Icon {
   color: #e60965;
