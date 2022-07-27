@@ -24,7 +24,6 @@
     width: 11%;
   }
 }
-
 @media screen and (max-width: 600px) {
   .favorite_Header_Heading {
     font-size: 28px;

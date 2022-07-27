@@ -12,9 +12,7 @@ function PopularSales() {
         <br />
         Lorem Ipsum has been the industry's standard dummy text.
       </p>
-      <div className="">
-        <Popualar_Sales_Cards data={Popular_Sales_Home_Data} />
-      </div>
+      <Popualar_Sales_Cards data={Popular_Sales_Home_Data} />
     </div>
   );
 }
