@@ -9,97 +9,109 @@ import { Link, } from "react-router-dom";
 const Profile_Slidebar = () => {
     return (
         <>
-            <div className="wrapper">
-                <nav id="sidebar">
-                    <div class="sidebar-header">
-                        <p className='Profile_Text P_text '>PROFILE</p>
-                    </div>
-                    <ul class="list-unstyled components Hidden  pt-5">
-                        <div className="Hover_Div d-flex justify-content-center  ">
-                            <li className='d-flex justify-content-center  List_div  -danger' >
-                                <Link className='Account ' to="/profile">
-                                    <HouseIcon className='icons' />
-                                    Account
-                                </Link>
-                            </li>
+            <>
+                <div className="wrapper">
+                    <nav id="sidebar">
+                        <div class="sidebar-header">
+                            <p className='Profile_Text P_text '>PROFILE</p>
                         </div>
-                        <div className="Hover_Div d-flex justify-content-center  ">
-                            <li className='d-flex justify-content-center  List_div'>
-
-                                <Link className='Account ' to="/profileedit">
-                                    <FmdGoodIcon className='icons2' />
-                                    Address
-                                </Link>
-
-                            </li>
+                        <ul class="list-unstyled components Hidden ">
+                            <div className="align">
+                                {/* <div className="Hover_Div "> */}
+                                <li className='  List_div' >
+                                    <Link className='Account ' to="/profile">
+                                        <div className='Icondesc' >
+                                            <HouseIcon className='icons' />
+                                            Account
+                                        </div>
+                                    </Link>
+                                </li>
+                                {/* </div> */}
+                                {/* <div className="Hover_Div   "> */}
+                                <li className='  List_div'>
+                                    <Link className='Account' to="/profileedit">
+                                        <div className='Icondesc' >
+                                            <FmdGoodIcon className='icons2' />
+                                            Address
+                                        </div>
+                                    </Link>
+                                </li>
+                                {/* </div> */}
+                                {/* <div className="Hover_Div   "> */}
+                                <li className='  List_div'>
+                                    <Link className='Account' to="/profilenotification">
+                                        <div className='Icondesc' >
+                                            <NotificationsIcon className='icons3' />
+                                            Notification
+                                        </div>
+                                    </Link>
+                                </li>
+                                {/* </div> */}
+                                {/* <div className="Hover_Div   "> */}
+                                <li className='  List_div '>
+                                    <Link className='Account' to="/profilepassword">
+                                        <div className="Icondesc">
+                                            <PasswordIcon className='icons4' />
+                                            Password
+                                        </div>
+                                    </Link>
+                                </li>
+                                {/* </div> */}
+                                {/* <div className="Hover_Div   "> */}
+                                <li className=' List_div'>
+                                    <a className='Account' href="">
+                                        <div className="Icondesc">
+                                            <InfoOutlinedIcon className='icons5' />
+                                            About
+                                        </div>
+                                    </a>
+                                </li>
+                                {/* </div> */}
+                            </div>
+                        </ul>
+                        <div class="sidebar-header ">
+                            <p className='Profile_Text1 RP'>PR</p>
                         </div>
-                        <div className="Hover_Div d-flex justify-content-center  ">
-                            <li className='d-flex justify-content-center  List_div'>
-                                <Link className='Account ' to="/profilenotification">
-                                    <NotificationsIcon className='icons3' />
-                                    Notification
-                                </Link>
-                            </li>
-                        </div>
-                        <div className="Hover_Div d-flex justify-content-center  ">
-                            <li className='d-flex justify-content-center  List_div '>
-                                <Link className='Account ' to="/profilepassword">
-                                    <PasswordIcon className='icons4' />
-                                    Password
-                                </Link>
-                            </li>
-                        </div>
-                        <div className="Hover_Div d-flex justify-content-center  ">
-                            <li className='d-flex justify-content-center  List_div'>
-                                <a className='Account' href="">
-                                    <InfoOutlinedIcon className='icons5' />
-                                    About
-                                </a>
-                            </li>
-                        </div>
-                    </ul>
-                    <div class="sidebar-header ">
-                        <p className='Profile_Text1 RP'>PR</p>
-                    </div>
-                    <ul class="list-unstyled components Visible pt-5">
-                        <div className="Hover_Div d-flex justify-content-center  ">
-                            <li className='d-flex justify-content-center  List_div'>
-                                <a className='Account ' href="">
-                                    <HouseIcon className='icons' />
-                                </a>
-                            </li>
-                        </div>
-                        <div className="Hover_Div d-flex justify-content-center  ">
-                            <li className='d-flex justify-content-center  List_div'>
-                                <a className='Account ' href="">
-                                    <FmdGoodIcon className='icons2' />
-                                </a>
-                            </li>
-                        </div>
-                        <div className="Hover_Div d-flex justify-content-center  ">
-                            <li className='d-flex justify-content-center  List_div'>
-                                <a className='Account ' href="">
-                                    <NotificationsIcon className='icons3' />
-                                </a>
-                            </li>
-                        </div>
-                        <div className="Hover_Div d-flex justify-content-center  ">
-                            <li className='d-flex justify-content-center  List_div '>
-                                <a className='Account ' href="">
-                                    <PasswordIcon className='icons4' />
-                                </a>
-                            </li>
-                        </div>
-                        <div className="Hover_Div d-flex justify-content-center  ">
-                            <li className='d-flex justify-content-center  List_div'>
-                                <a className='Account' href="">
-                                    <InfoOutlinedIcon className='icons5' />
-                                </a>
-                            </li>
-                        </div>
-                    </ul>
-                </nav >
-            </div >
+                        <ul class="list-unstyled components Visible pt-5 border-danger">
+                            <div className="Hover_Div d-flex justify-content-center  ">
+                                <li className='d-flex justify-content-center List_div'>
+                                    <Link className='Account ' to="profile">
+                                        <HouseIcon className='icons' />
+                                    </Link>
+                                </li>
+                            </div>
+                            <div className="Hover_Div d-flex justify-content-center  ">
+                                <li className='d-flex justify-content-center List_div'>
+                                    <Link className='Account' to="/profileedit">
+                                        <FmdGoodIcon className='icons2' />
+                                    </Link>
+                                </li>
+                            </div>
+                            <div className="Hover_Div d-flex justify-content-center  ">
+                                <li className='d-flex justify-content-center List_div'>
+                                    <Link className='Account' to="/profilenotification">
+                                        <NotificationsIcon className='icons3' />
+                                    </Link>
+                                </li>
+                            </div>
+                            <div className="Hover_Div d-flex justify-content-center  ">
+                                <li className='d-flex justify-content-center List_div '>
+                                    <Link className='Account' to="/profilepassword">
+                                        <PasswordIcon className='icons4' />
+                                    </Link>
+                                </li>
+                            </div>
+                            <div className="Hover_Div d-flex justify-content-center  ">
+                                <li className='d-flex justify-content-center List_div'>
+                                    <a className='Account' href="">
+                                        <InfoOutlinedIcon className='icons5' />
+                                    </a>
+                                </li>
+                            </div>
+                        </ul>
+                    </nav >
+                </div >
+            </>
         </>
     )
 }

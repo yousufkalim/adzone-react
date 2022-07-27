@@ -89,6 +89,19 @@ label {
 
     label {
         width: fit-content;
-        margin: 0;
+        margin: 0 !important;
+    }
+
+
+    .First_Name {
+        margin-left: -17% !important;
+        margin-top: 5% !important;
+    }
+
+    .Switch {
+
+        /* margin: 0 !important;
+         */
+        margin-left: 5% !important;
     }
 }

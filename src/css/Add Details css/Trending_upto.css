@@ -45,6 +45,10 @@
 
 }
 
+.logo {
+    margin-left: -1%;
+}
+
 .vectorArroww {
     margin-left: 20px;
 
@@ -66,7 +70,7 @@
     font-size: 14px;
     line-height: 27px;
     color: #828282;
-    margin-left: 2%;
+    margin-left: 12%;
 }
 
 .clothing_Div {
@@ -75,14 +79,15 @@
 }
 
 .triangle_Icon {
-    margin-left: 1%;
+    margin-left: 2%;
     margin-top: -3%;
 }
+
 
 .lorem_Text_in_Summer_sale {
     font-style: normal;
     font-weight: 400;
-    font-size: 14px;
+
     line-height: 30px;
     color: #828282;
     width: 86%;
@@ -131,9 +136,7 @@
         margin-left: 4%;
     }
 
-    .band {
-        margin-left: 7%;
-    }
+
 
     .clothing_Div {
         margin-left: 17%;
@@ -151,6 +154,10 @@
 
     .PIA_box {
         width: 80%;
+        margin-left: 8%;
+    }
+
+    .logo {
         margin-left: 8%;
     }
 

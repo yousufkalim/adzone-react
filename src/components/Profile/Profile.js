@@ -24,18 +24,18 @@ const USerProfile = () => {
                         <div className="ProfileBox container  mt-5 ">
                             <div className="row">
                                 <div className="col-12 col-ms-6 col-md-6 col-xl-6 col-lg-6   ">
-                                    <div className="User   ">
+                                    <div className="User    ">
                                         <p className='User_Name '>Elisha Lazar  </p>
                                         <p className="Member">Member Since: 2021</p>
                                     </div>
                                 </div>
                                 <div className="col-12 col-ms-6 col-md-6 col-xl-6 col-lg-6 ">
-                                    <div className="User_Image">
+                                    <div className="User_Image ">
                                         <div className='ProfileImg  '>
                                             < AccountCircleOutlinedIcon className="User_Pic " />
                                             <img className='UserEdit ' src={Edit} />
                                         </div>
-                                        <p className='Remove '>Remove</p>
+                                        <p className='Remove mt-3'>Remove</p>
                                     </div>
                                 </div>
                             </div>
@@ -46,15 +46,15 @@ const USerProfile = () => {
                             {/* <form> */}
                             <div class="form-row d-flex justify-content-between mt-4">
                                 <div class="form-group col-md-6">
-                                    <label for="inputEmail4">First Name</label>
+                                    <label className='First_Name' for="inputEmail4">First Name</label>
                                     <div>
-                                        <input type="text" className="form_Input" id="inputEmail4" placeholder="  First Name" />
+                                        <input type="text" className="form_Input Form_Input" id="inputEmail4" placeholder="  First Name" />
                                     </div>
                                 </div>
                                 <div class="form-group col-md-6">
-                                    <label for="inputPassword4">Last Name</label>
+                                    <label className='First_Name' for="inputPassword4">Last Name</label>
                                     <div>
-                                        <input type="text" className="form_Input" id="inputPassword4" placeholder="  Last Name" />
+                                        <input type="text" className="form_Input Form_Input" id="inputPassword4" placeholder="  Last Name" />
                                     </div>
                                 </div>
                             </div>
@@ -64,15 +64,15 @@ const USerProfile = () => {
 
                             <div class="form-row d-flex justify-content-between mt-4">
                                 <div class="form-group col-md-5">
-                                    <label for="inputEmail4">Email</label>
+                                    <label className='First_Name' for="inputEmail4">Email</label>
                                     <div>
-                                        <input type="email" className="form_Input" id="inputEmail4" placeholder="  Email" />
+                                        <input type="email" className="form_Input Form_Input" id="inputEmail4" placeholder="  Email" />
                                     </div>
                                 </div>
                                 <div class="form-group col-md-5">
-                                    <label for="inputPassword4">Phone number</label>
+                                    <label className='First_Name' for="inputPassword4">Phone number</label>
                                     <div>
-                                        <input type="number" className="form_Input" id="inputPassword4" placeholder="  Phone number" />
+                                        <input type="number" className="form_Input Form_Input" id="inputPassword4" placeholder="  Phone number" />
                                     </div>
                                 </div>
                             </div>
@@ -86,14 +86,16 @@ const USerProfile = () => {
                         <hr style={{ width: '95%', marginTop: '5%' }} />
 
 
-                        <p className=' container Linked_Account mt-5  w-75'>Linked Account</p>
-                        <p className=' container Linked_Account_Text  w-75'>Lorem Ipsum is simply dummy text of the printing and typesetting industry</p>
+                        <div className="abd">
+                            <p className=' container Linked_Account mt-5  w-75'>Linked Account</p>
+                            <p className=' container Linked_Account_Text  w-75'>Lorem Ipsum is simply dummy text of the printing and typesetting industry</p>
+                        </div>
                         <div className="w-75 d-flex Sign_In_Facebook  border-danger" style={{ textAlign: 'center', marginLeft: '15%' }}>
 
                             <Button
                                 variant="contained"
                                 startIcon={<GoogleIcon className="googleIcon" />}
-                                className="googleButton mt-4 "
+                                className="googleButton mt-3 "
 
                             >
                                 <p className='Google_Facebook_text'>Sign in with Google</p>
@@ -108,7 +110,7 @@ const USerProfile = () => {
 
 
 
-                        <div className="w-75 d-flex  Sign_In_Facebook mt-4 border-danger" style={{ textAlign: 'center', marginLeft: '15%' }}>
+                        <div className="w-75 d-flex  Sign_In_Facebook   " style={{ textAlign: 'center', marginLeft: '15%' }}>
                             <Button
                                 variant="contained"
                                 startIcon={<Facebook className="googleIcon" />}
@@ -127,10 +129,10 @@ const USerProfile = () => {
                         </div>
                         <hr style={{ width: '95%', marginTop: '5%' }} />
                         <div className="Delete_div  border-danger ">
-                            <p className='container Linked_Account mt-5  w-75'>Delete Account</p>
+                            <p className='container Linked_Account_Delete mt-5  w-75'>Delete Account</p>
                             <p className='Delete'>Delete</p>
                         </div>
-                        <p className='container Linked_Account_Text  w-75'>Lorem Ipsum is simply dummy text of the printing and typesetting industry</p>
+                        <p className='container Linked_Account_Text1  w-75'>Lorem Ipsum is simply dummy text of the printing and typesetting industry</p>
 
                     </div>
 

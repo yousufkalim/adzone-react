@@ -25,18 +25,19 @@ const Perbar = () => {
   ];
   return (
     <>
-      <Stack classNam="" style={{
-        marginLeft: '9%', marginTop: '3%', fontSize: "10px",
-      }} spacing={1} >
+
+      <Stack className=" Size  "
+        spacing={1} >
 
 
-        <Breadcrumbs
-          separator={<NavigateNextIcon fontSize="10px" />}
+        <Breadcrumbs className='Breadcrumbs '
+          separator={<NavigateNextIcon className='GreaterSign' />}
           aria-label="breadcrumb"
         >
           {breadcrumbs}
         </Breadcrumbs>
       </Stack >
+
     </>
   )
 }

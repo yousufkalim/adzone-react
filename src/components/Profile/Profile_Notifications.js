@@ -43,7 +43,7 @@ const Profile_Notifications = () => {
                                         <p className='Phone_Number_Text'>Lorem Ipsum is simply dummy text of the printing</p>
                                     </div>
 
-                                    <Switch className="Switch" />
+                                    <Switch className="Switch border border-danger" />
                                 </div>
 
                                 <div className="Profile_Notification_Phone_Number_div   w-75 ">

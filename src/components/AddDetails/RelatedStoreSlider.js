@@ -67,7 +67,7 @@ const Sliderlocation = (props) => {
             {props.data.map((obj, index) => (
               <div className="container   Store_Slider_one  border-danger  ">
                 <div
-                  className=" StoreCard_Card"
+                  className=" StoreCard_Card "
                   onClick={() => {
                     props.setState(true);
                   }}

@@ -4,6 +4,8 @@
 @import url("./components/Home/Header.css");
 @import url("./components/common/Navbars.css");
 @import url("./components/Home/Slider.css");
+@import url("../css/Add Details css/SlideMenu.css");
+
 @import url("./components/Home/Carts.css");
 @import url("./components/Home/PopularSales.css");
 @import url("./components/Home/PopularStore.css");
@@ -25,12 +27,7 @@
 
 
 
-/* Defaults */
-* {
-    padding: 0;
-    margin: 0;
-    box-sizing: border-box;
-}
+
 
 /* Defaults */
 * {
