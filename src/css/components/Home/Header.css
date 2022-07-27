@@ -156,9 +156,6 @@
   .first_Background {
     height: 50vh;
   }
-  .girl_Image {
-    height: 40vh;
-  }
   .background_Text h4 {
     font-size: 20px;
   }
@@ -181,16 +178,7 @@
   .first_Background {
     height: 40vh;
   }
-  .girl_Image {
-    height: 35vh;
-  }
   .background_Text {
     margin-left: 0;
   }
-  /* .background_Text h4 {
-    font-size: 16px;
-  }
-  .background_Text h1 {
-    font-size: 36px;
-  } */
 }
