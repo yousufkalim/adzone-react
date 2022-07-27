@@ -1,5 +1,5 @@
 .Popualar_Store_Cards_Main_Div {
-  padding: 0% 6%;
+  padding: 0% 4%;
 }
 .storeMain {
   margin-top: 5%;
@@ -27,7 +27,7 @@
   width: 100%;
 }
 .storeTagDiv {
-  width: 30%;
+  width: 25%;
   position: absolute;
   top: 0;
 }

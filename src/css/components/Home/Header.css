@@ -24,7 +24,7 @@
 }
 .background_Text {
   text-align: center;
-  margin-top: -15%;
+  margin-top: -10%;
 }
 .background_Text h4 {
   color: #ffffff;
@@ -33,7 +33,7 @@
 }
 .background_Text h1 {
   color: #ffffff;
-  font-size: 60px;
+  font-size: 64px;
   font-weight: 700;
   line-height: 96%;
 }
@@ -43,31 +43,31 @@
 }
 .multiple_Girl_Div {
   position: absolute;
-  top: 45%;
+  top: 40%;
   right: 20%;
 }
 .multiple_Girl {
-  height: 20vh;
+  height: 25vh;
 }
 .header_Sub_Div {
-  width: 44%;
+  width: 52%;
   height: 100%;
-  padding-top: 5%;
+  padding-top: 3%;
   display: flex;
   align-items: center;
 }
 .header_Nav {
   position: absolute;
-  top: 0.1%;
+  top: 0%;
   left: 11%;
-  width: 21%;
+  width: 16%;
   height: 100%;
   overflow: hidden;
   overflow-y: scroll;
   background-color: #ffffff;
 }
 .header_Nav::-webkit-scrollbar {
-  width: 5px;
+  width: 8px;
 }
 .header_Nav::-webkit-scrollbar-track {
   border-radius: 10px;
@@ -77,42 +77,66 @@
   border-radius: 10px;
 }
 .list_Items {
-  padding: 4%;
+  padding: 1%;
 }
 .list_Items a {
   text-decoration: none;
   list-style: none;
   color: #16161e;
-  font-weight: 600;
+  font-weight: 700;
   font-size: 18px;
   line-height: 60px;
 }
-@media screen and (max-width: 1366px) {
+@media screen and (max-width: 1440px) {
   .header_Sub_Div {
-    width: 40%;
+    width: 50%;
+  }
+  .header_Nav {
+    width: 19%;
   }
   .background_Text h1 {
-    font-size: 32px;
+    font-size: 40px;
   }
-}
-@media screen and (max-width: 1250px) {
+  .multiple_Girl_Div {
+    right: 10%;
+    top: 35%;
+  }
   .multiple_Girl {
-    /* height: 30vh; */
+    height: 20vh;
   }
 }
-@media screen and (max-width: 1200px) {
-  /* .multiple_Girl {
-    height: 30vh;
-    margin-top: 10%;
-  } */
-  .list_Items a {
-    font-size: 15px;
+@media screen and (max-width: 1366px) {
+  .header_Sub_Div {
+    width: 47%;
+  }
+  .background_Text h1 {
+    font-size: 40px;
+  }
+  .multiple_Girl_Div {
+    right: 20%;
+  }
+  .multiple_Girl {
+    height: 28vh;
+  }
+}
+@media screen and (max-width: 1280px) {
+  .multiple_Girl_Div {
+    right: 15%;
   }
 }
 @media screen and (max-width: 1080px) {
-  /* .multiple_Girl {
-    margin-top: 20%;
-  } */
+  .header_Sub_Div {
+    width: 48%;
+  }
+  .header_Nav {
+    width: 22%;
+  }
+  .background_Text h1 {
+    font-size: 40px;
+  }
+  .multiple_Girl_Div {
+    right: 5%;
+  }
 }
 @media screen and (max-width: 991px) {
   .header_Nav {
@@ -142,6 +166,17 @@
     font-size: 40px;
   }
 }
+@media screen and (max-width: 420px) {
+  .background_Text {
+    margin-left: -10%;
+  }
+  .background_Text h4 {
+    font-size: 16px;
+  }
+  .background_Text h1 {
+    font-size: 30px;
+  }
+}
 @media screen and (max-width: 400px) {
   .first_Background {
     height: 40vh;
@@ -149,10 +184,13 @@
   .girl_Image {
     height: 35vh;
   }
-  .background_Text h4 {
+  .background_Text {
+    margin-left: 0;
+  }
+  /* .background_Text h4 {
     font-size: 16px;
   }
   .background_Text h1 {
     font-size: 36px;
-  }
+  } */
 }

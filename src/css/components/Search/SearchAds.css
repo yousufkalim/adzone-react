@@ -1,8 +1,11 @@
 .Search_Ads_Heading {
-  padding: 5% 8%;
-  margin-bottom: -8%;
+  padding: 5% 10.5%;
+  margin-bottom: -5%;
 }
 .Search_Ads_Heading h1 {
   font-weight: 700;
   font-size: 32px;
+}
+.cardsPaddingCssz {
+  padding: 0% 5%;
 }

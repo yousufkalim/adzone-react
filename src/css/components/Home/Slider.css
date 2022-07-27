@@ -86,9 +86,11 @@
 }
 @media screen and (max-width: 420px) {
   .left_Gradiant {
-    width: 30%;
+    width: 25%;
+    height: 5vh;
   }
   .right_Gradiant {
-    width: 30%;
+    width: 25%;
+    height: 5vh;
   }
 }

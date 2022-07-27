@@ -5,7 +5,7 @@ import Appbar from "../components/common/Navbars";
 import Footer from "../components/common/Footer";
 import Popular_Sales_Cards from "../components/common/Popular Sales/Popular_Sales_Cards";
 import Sale_Header from "../components/summer_Sale/sale_Header";
-import {Summer_Sale_Data} from '../components/common/Popular Sales/Popular_Sales_Cards_Data';
+import { Summer_Sale_Data } from "../components/common/Popular Sales/Popular_Sales_Cards_Data";
 
 // Home Component
 function summer_Sale() {
@@ -13,7 +13,9 @@ function summer_Sale() {
     <div>
       <Appbar />
       <Sale_Header />
-      <Popular_Sales_Cards data={Summer_Sale_Data} />
+      <div className="cardsPaddingCss">
+        <Popular_Sales_Cards data={Summer_Sale_Data} />
+      </div>
       <Footer />
     </div>
   );

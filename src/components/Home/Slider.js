@@ -8,13 +8,13 @@ import LocationData from "./LocationCardData.js";
 const Slider = () => {
   const responsive = {
     desktop: {
-      breakpoint: { max: 3000, min: 1440 },
+      breakpoint: { max: 3000, min: 1250 },
       items: 8,
       partialVisibilityGutter: 8,
     },
     tablet: {
-      breakpoint: { max: 1440, min: 641 },
-      items: 8,
+      breakpoint: { max: 1250, min: 641 },
+      items: 6,
     },
     mobile: {
       breakpoint: { max: 641, min: 0 },

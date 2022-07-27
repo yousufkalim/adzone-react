@@ -79,6 +79,7 @@
   .Notifications_Cards_Div {
     flex-direction: column;
     text-align: center;
+    padding: 2%;
   }
   .Notifications_Cards_Sub_Div {
     flex-direction: column;
@@ -94,6 +95,12 @@
     flex-direction: column;
     text-align: center;
   }
+  .Notifications_Button_Div {
+    margin-top: 2%;
+  }
+  .Notifications_Text {
+    margin-top: 2%;
+  }
 }
 @media screen and (max-width: 660px) {
   .Notifications_Text h4 {
@@ -101,5 +108,11 @@
   }
   .Notifications_Text span {
     font-size: 12px;
+  }
+  .Notifications_Cards_Div {
+    padding: 4%;
+  }
+  .Notifications_Text {
+    margin-top: 3%;
   }
 }

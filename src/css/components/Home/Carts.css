@@ -73,3 +73,9 @@
   line-height: 16px;
   color: #ffffff;
 }
+@media screen and (max-width: 500px) {
+  .Popualar_Stores_Cards_Div {
+    display: flex;
+    justify-content: center;
+  }
+}

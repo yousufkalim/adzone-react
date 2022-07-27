@@ -10,14 +10,20 @@
 .favorite_Store_Header_Line {
   display: inline-block;
   color: #e60965;
-  width: 12%;
+  width: 8%;
   border-radius: 50px;
   padding: 0.3%;
 }
-.favorite_Store_Header_Desc {
-  font-weight: 400;
+.favorite_Store_Description {
   font-size: 18px;
+  font-weight: 400;
   color: #828282;
+  margin-bottom: 3%;
+}
+@media screen and (max-width: 1366px) {
+  .favorite_Store_Header_Line {
+    width: 11%;
+  }
 }
 @media screen and (max-width: 600px) {
   .favorite_Store_Header_Heading {

@@ -93,7 +93,7 @@ function Navbars() {
             aria-controls="basic-navbar-nav"
             style={{ color: "#E60965" }}
           />
-          <Navbar.Collapse id="basic-navbar-nav" className="">
+          <Navbar.Collapse id="basic-navbar-nav">
             <Nav.Link className="navigation_Link">
               <div className="navigation">
                 <LocationOffIcon className="locationIcon" />

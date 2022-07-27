@@ -4,9 +4,9 @@ import React from "react";
 // Importing Components
 import Appbar from "../components/common/Navbars";
 import Footer from "../components/common/Footer";
-import Favorite_Sale_Header from "../components/favorite_Sale/Favorite_Sale_Header"
+import Favorite_Sale_Header from "../components/favorite_Sale/Favorite_Sale_Header";
 import Popular_Sales_Cards from "../components/common/Popular Sales/Popular_Sales_Cards";
-import {Favorite_Sale_Data} from "../components/common/Popular Sales/Popular_Sales_Cards_Data";
+import { Favorite_Sale_Data } from "../components/common/Popular Sales/Popular_Sales_Cards_Data";
 
 // Home Component
 function favorite_Sales() {
@@ -14,7 +14,9 @@ function favorite_Sales() {
     <div>
       <Appbar />
       <Favorite_Sale_Header />
-      <Popular_Sales_Cards data={Favorite_Sale_Data}/>
+      <div className="cardsPaddingCss">
+        <Popular_Sales_Cards data={Favorite_Sale_Data} />
+      </div>
       <Footer />
     </div>
   );
