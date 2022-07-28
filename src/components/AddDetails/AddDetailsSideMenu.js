@@ -10,10 +10,11 @@ export default function TemporaryDrawer(props) {
   const list = (anchor) => (
     <Box
 
+
       sx={{ marginTop: "1px" }}
       role="presentation"
     >
-      <div className="container-fluid ">
+      <div className="container-fluid  " >
         <div className="Cancel_Div">
           <img
             onClick={() => {
@@ -55,11 +56,11 @@ export default function TemporaryDrawer(props) {
 
         <div className="container-fluid   ">
           <div className="row  ">
-            <div className="upTo_off_logo_box box2 d-flex band">
+            <div className="upTo_off_logo_box  box2 d-flex band">
               <div className="logo1 ">
                 <img src={Addetails[1].Jj} className="img-fluid  " alt="..." />
               </div>
-              <div className="Logo_bandName -danger w-100">
+              <div className="Logo_bandName  border-danger w-100">
                 <p className="JunaidJamshaid ">{Addetails[1].J_junaid}</p>
 
                 <div className="d-flex " style={{ marginLeft: "2%", marginTop: "-4%" }}>
@@ -99,7 +100,7 @@ export default function TemporaryDrawer(props) {
     <div>
       {["right"].map((anchor) => (
         <React.Fragment key={anchor}>
-          <Drawer
+          <Drawer className="elisha border border-danger" style={{ width: '50%' }}
             anchor={anchor}
             open={state}
           >
