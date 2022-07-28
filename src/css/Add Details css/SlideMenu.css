@@ -9,6 +9,14 @@
     color: #828282;
 }
 
+.upTo_off_logo_box {
+    margin-left: 1%;
+}
+
+.css-1160xiw-MuiPaper-root-MuiDrawer-paper {
+    width: 60%;
+}
+
 .Side_menu_heart_HeartIcons {
     position: absolute;
     z-index: 10000 !important;
@@ -45,11 +53,13 @@
 .celender {
     width: 20%;
     margin-left: -5%;
+    margin-top: -8% !important;
 }
 
 .Summer_Date {
     margin-top: 17%;
     margin-left: 4%;
+
 }
 
 .summer_Menu {
@@ -101,7 +111,7 @@
 }
 
 .Side_Menu_lorem_text {
-    width: 900px;
+    width: 92%;
     height: auto;
     margin-left: 4%;
     margin-top: 3%;
@@ -163,6 +173,14 @@
         font-size: 14px;
         line-height: 25px;
     }
+
+    .side_Menuimg {
+        position: relative;
+        width: 100% !important;
+        top: 7%;
+        left: 2%;
+    }
+
 }
 
 @media screen and (max-width: 800px) {
@@ -184,9 +202,7 @@
         width: 4%;
         margin-left: 3%;
     }
-}
 
-@media screen and (max-width: 800px) {
     .trends_Menu {
         width: 30%;
 
@@ -201,6 +217,12 @@
 
     }
 
+    .Side_Menu_lorem_text {
+        padding-right: 3%;
+        font-size: 14px;
+        line-height: 25px;
+    }
+
     .Side_Menu_Distance_Image {
         width: 23%;
         margin-top: -9%;
@@ -211,5 +233,28 @@
     .summer_Menu {
         width: 28%;
         margin-left: 2%;
+    }
+}
+
+@media screen and (max-width: 450px) {
+    .celender {
+        margin-top: -1%;
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+    .css-1160xiw-MuiPaper-root-MuiDrawer-paper {
+        width: 90%;
+    }
+}
+
+@media screen and (max-width: 1336px) {
+    .Celender_width {
+        width: 30% !important;
+    }
+
+    .celender {
+        width: 10% !important;
     }
 }
