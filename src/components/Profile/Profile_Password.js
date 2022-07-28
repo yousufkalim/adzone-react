@@ -73,7 +73,7 @@ const Profile_Password = () => {
                             {/* <form> */}
                             <div class="form-row mt-4  w-100">
                                 <div class="form-group col-md-6  ">
-                                    <label className='First_Name' for="inputEmail4">Old Password</label>
+                                    <label className='First_Name1' for="inputEmail4">Old Password</label>
 
 
                                     <div className='password_input'>
@@ -96,7 +96,7 @@ const Profile_Password = () => {
                                     </div>
                                 </div>
                                 <div class="form-group col-md-6 mt-3">
-                                    <label className='First_Name' for="inputPassword4">New Password</label>
+                                    <label className='First_Name1' for="inputPassword4">New Password</label>
                                     <div className='password_input'>
                                         <Input className="form_Input  Form_Input_Password"
                                             type={values.shownewpassword ? "text" : "password"
@@ -118,7 +118,7 @@ const Profile_Password = () => {
                                     </div>
                                 </div>
                                 <div class="form-group col-md-6 mt-3">
-                                    <label className='First_Name' for="inputPassword4">Password</label>
+                                    <label className='First_Name1' for="inputPassword4">Password</label>
                                     <div className='password_input'>
 
                                         <Input className="form_Input  Form_Input_Password"
@@ -141,7 +141,7 @@ const Profile_Password = () => {
                                 </div>
                             </div>
 
-                            <Button className='Save_btn_in_Password' variant=" " style={{ color: ' white', background: "rgba(230, 9, 101, 1)", height: '4.5vh' }}>Change</Button>
+                            <Button className='Save_btn_in_Password' variant=" " style={{ color: ' white', background: "rgba(230, 9, 101, 1)" }}>Change</Button>
 
 
 
