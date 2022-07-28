@@ -17,13 +17,15 @@
     display: flex;
     justify-content: center;
     align-self: flex-end;
+    /* font-weight: 700 !important; */
     line-height: 2;
+
 }
 
 .Buttonbox button {
-    padding: 3% 5%;
+    padding: 2% 7%;
     color: #E60965;
-    font-weight: 600;
+    font-weight: 700 !important;
     background-color: #fff;
     border-radius: 10px;
     border: 2px solid #CCCCCC;
@@ -49,6 +51,7 @@
     display: flex;
     justify-content: space-between;
     /* margin-top: 4%; */
+    width: 73% !important;
 }
 
 label {
@@ -62,6 +65,8 @@ label {
     font-size: 22px;
     line-height: 33px;
     color: #16161E;
+    margin: 0;
+    padding-bottom: 1%;
 }
 
 .Phone_Number_Text {
@@ -92,10 +97,8 @@ label {
         margin: 0 !important;
     }
 
-
-    .First_Name {
-        margin-left: -17% !important;
-        margin-top: 5% !important;
+    .First_Name1 {
+        margin-left: -20% !important;
     }
 
     .Switch {
@@ -104,4 +107,35 @@ label {
          */
         margin-left: 5% !important;
     }
+
+    .Phone_Number {
+        font-style: normal;
+        font-weight: 600;
+        font-size: 18px;
+        line-height: 33px;
+        color: #16161E;
+        margin: 0;
+        padding-bottom: 1%;
+    }
+
+    .Phone_Number_Text {
+        font-style: normal;
+        font-weight: 400;
+        font-size: 14px;
+        /* line-height: 18px; */
+        color: #828282;
+    }
+
+    .address {
+        color: #000000;
+        font-weight: 700;
+        font-size: 25px;
+    }
+
+    .addressDesc {
+        font-weight: 500;
+        font-size: 16px;
+        color: #828282;
+    }
+
 }
