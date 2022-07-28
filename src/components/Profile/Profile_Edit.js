@@ -5,6 +5,7 @@ import Button from "@mui/material/Button";
 import { ReactComponent as Facebook } from "../../assets/facebookIcon.svg"
 import { ReactComponent as GoogleIcon } from "../../assets/images/googleIcon.svg";
 import Edit from "../../assets/Edit.svg"
+import Input from "@material-ui/core/Input";
 import Profile_Slidebar from '../Common/Profile/Profile_Slide_Bar';
 const Profile_Edit = () => {
     return (
@@ -44,34 +45,31 @@ const Profile_Edit = () => {
 
                             {/* <form> */}
                             <div class="form-row d-flex justify-content-between mt-4 ">
-                                <div class="form-group col-md-6 ">
+                                <div class="form-group Form_Group col-md-6 ">
                                     <label className='First_Name' for="inputEmail4">First Name</label>
-                                    <div>
-                                        <input type="text" className="form_Input Form_Input" id="inputEmail4" placeholder="  First Name" />
-                                    </div>
+                                    <Input className="form_Input  Form_Input_Password"
+                                        placeholder='First Name' />
                                 </div>
-                                <div class="form-group col-md-6">
+                                <div class="form-group Form_Group col-md-6">
                                     <label className='First_Name' for="inputPassword4">Last Name</label>
-                                    <div>
-                                        <input type="text" className="form_Input Form_Input" id="inputPassword4" placeholder="  Last Name" />
-                                    </div>
+                                    <Input className="form_Input  Form_Input_Password"
+                                        placeholder='Last Name' />
+
                                 </div>
                             </div>
 
 
 
                             <div class="form-row d-flex justify-content-between mt-4">
-                                <div class="form-group col-md-5">
+                                <div class="form-group Form_Group col-md-5">
                                     <label className='First_Name' for="inputEmail4">Email</label>
-                                    <div>
-                                        <input type="email" className="form_Input Form_Input" id="inputEmail4" placeholder="  Email" />
-                                    </div>
+                                    <Input className="form_Input  Form_Input_Password"
+                                        placeholder='Email' />
                                 </div>
-                                <div class="form-group col-md-5">
+                                <div class="form-group Form_Group col-md-5">
                                     <label className='First_Name' for="inputPassword4">Phone number</label>
-                                    <div>
-                                        <input type="number" className="form_Input Form_Input" id="inputPassword4" placeholder="  Phone number" />
-                                    </div>
+                                    <Input className="form_Input  Form_Input_Password"
+                                        placeholder='Phone' />
                                 </div>
                             </div>
 
