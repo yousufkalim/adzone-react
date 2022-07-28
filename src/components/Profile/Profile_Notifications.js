@@ -29,7 +29,7 @@ const Profile_Notifications = () => {
                                 </div>
                                 <hr style={{ width: '90%', marginLeft: "2%" }} />
 
-                                <div className="Profile_Notification_Phone_Number_div mt-5  w-75 ">
+                                <div className="Profile_Notification_Phone_Number_div mt-5   ">
                                     <div>
                                         <p className='Phone_Number'>Phone Number</p>
                                         <p className='Phone_Number_Text'>Lorem Ipsum is simply dummy text of the printing</p>
@@ -37,7 +37,7 @@ const Profile_Notifications = () => {
                                     <Switch className="Switch" />
                                 </div>
 
-                                <div className="Profile_Notification_Phone_Number_div   w-75 ">
+                                <div className="Profile_Notification_Phone_Number_div    ">
                                     <div>
                                         <p className='Phone_Number mt-4'>Email</p>
                                         <p className='Phone_Number_Text'>Lorem Ipsum is simply dummy text of the printing</p>
@@ -46,7 +46,7 @@ const Profile_Notifications = () => {
                                     <Switch className="Switch border border-danger" />
                                 </div>
 
-                                <div className="Profile_Notification_Phone_Number_div   w-75 ">
+                                <div className="Profile_Notification_Phone_Number_div    ">
                                     <div>
                                         <p className='Phone_Number mt-4'>Sales</p>
                                         <p className='Phone_Number_Text'>Lorem Ipsum is simply dummy text of the printing</p>
@@ -55,7 +55,7 @@ const Profile_Notifications = () => {
                                     <Switch className="Switch" />
                                 </div>
 
-                                <div className="Profile_Notification_Phone_Number_div   w-75 ">
+                                <div className="Profile_Notification_Phone_Number_div    ">
                                     <div>
                                         <p className='Phone_Number mt-4'>Stores/Companies</p>
                                         <p className='Phone_Number_Text'>Lorem Ipsum is simply dummy text of the printing</p>
