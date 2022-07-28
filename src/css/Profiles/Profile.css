@@ -6,6 +6,11 @@
     /* margin-left: -4%; */
 }
 
+.roow {
+    padding-left: 0 !important;
+
+}
+
 #sidebar {
     width: 100%;
     position: relative;
@@ -160,15 +165,19 @@ a.article:hover {
 
 .User {
     margin-top: 13%;
-    margin-left: -5%;
+    /* margin-left: -5%; */
+    width: 90%;
+
 }
 
 .User_Name {
     font-style: normal;
-    font-weight: 600;
+    font-weight: 700 !important;
     font-size: 2rem;
     line-height: 60px;
     color: #202020;
+    /* padding-left:1 -5%; */
+    /* margin-left: -5% !important; */
 }
 
 .Member {
@@ -239,8 +248,6 @@ label {
     font-weight: 700;
     font-size: 16px;
     line-height: 33px;
-    /* identical to box height */
-    /* Black Lite */
     color: #828282;
 }
 
@@ -261,7 +268,7 @@ label {
     font-weight: 900;
     font-size: 21px;
     line-height: 33px;
-    margin-left: 13%;
+    /* margin-left: 13%; */
     color: #16161E;
 }
 
@@ -270,9 +277,9 @@ label {
     font-style: normal;
     font-weight: 400;
     font-size: 15px;
-    margin-top: -1%;
+    /* margin-top: -1%; */
     color: #828282;
-    margin-left: 13%;
+    /* margin-left: 13%; */
 }
 
 .Linked_Account_Delete {
@@ -299,6 +306,7 @@ label {
     color: white;
     margin-left: 28% !important;
     text-align: center;
+    font-weight: 600 !important;
 }
 
 .googleButton {
@@ -331,68 +339,19 @@ label {
     color: rgba(230, 9, 101, 1) !important;
     border-color: #828282;
     margin-left: 20%;
-    height: 6.6vh;
-    margin-top: 17%;
+    /* margin-top: 17%; */
     border-radius: 10px;
     font-weight: 700;
+    padding: 10% 20% !important;
+    text-transform: initial;
 }
 
-.Sign_In_Facebook {
-    align-items: center;
-}
+
 
 .Hidden {
     margin-top: -10% !important;
 }
 
-
-@media screen and (max-device-width:2582px) and (min-device-width: 770px) {
-    .Visible {
-        visibility: hidden;
-    }
-
-    .Profile_Text1 {
-        visibility: hidden;
-    }
-}
-
-@media screen and (max-width: 770px) {
-    .Hidden {
-        display: none;
-    }
-
-    .Profile_Text {
-        display: none !important;
-    }
-
-    #sidebar {
-        padding-top: 40%;
-    }
-}
-
-.User {
-    margin-top: 13%;
-    margin-left: -5%;
-}
-
-.User_Name {
-    font-style: normal;
-    font-weight: 600;
-    font-size: 2rem;
-    line-height: 60px;
-    color: #202020;
-}
-
-.Member {
-    font-family: 'Poppins';
-    font-style: normal;
-    font-weight: 400;
-    font-size: 1rem;
-    /* line-height: 30px; */
-    color: #5E5C5F;
-    margin-top: -4% !important;
-    margin-left: -5%;
-}
 
 .col-6 {
     display: flex;
@@ -417,10 +376,10 @@ label {
 
 .ProfileImg {
     display: flex;
-    /* justify-content: center; */
+
     flex-direction: column;
     align-items: center;
-    /* width: auto; */
+
 }
 
 .UserEdit {
@@ -459,11 +418,6 @@ label {
     font-weight: 700;
     font-size: 16px;
     line-height: 33px;
-    /* identical to box height */
-
-
-    /* Black Lite */
-
     color: #828282;
 }
 
@@ -474,8 +428,13 @@ label {
     background: #FFFFFF;
     box-shadow: 0px 2px 10px 8px rgba(249, 72, 146, 0.05);
     border-radius: 10px !important;
-    height: 9vh;
-    padding-left: 1%;
+    /* height: 9vh; */
+    padding-left: 3%;
+    outline: none;
+}
+
+.form_Input :focus {
+    border: #E60965 !important;
 }
 
 .Linked_Account {
@@ -519,12 +478,6 @@ label {
 }
 
 
-.Google_Facebook_text {
-    color: white;
-
-    margin-left: 28% !important;
-    text-align: center;
-}
 
 .googleButton {
     width: 75%;
@@ -554,36 +507,22 @@ label {
 
 }
 
-.Connected.MuiButton-root {
-    color: rgba(230, 9, 101, 1) !important;
-    border-color: #828282;
-    margin-left: 20%;
-    height: 6.6vh;
-    margin-top: 17%;
-    border-radius: 10px;
-    font-weight: 700;
 
-}
 
 .Sign_In_Facebook {
     align-items: center;
+    margin-bottom: 1%;
 }
 
 .Hidden {
     margin-top: -10% !important;
 }
 
-@media screen and (max-width: 771px) {
+@media screen and (max-width: 768px) {
 
 
 
-    .Linked_Account {
-        margin-left: 6%;
-    }
 
-    .Linked_Account_Text {
-        margin-left: 6%;
-    }
 
     .googleIcon {
         margin-left: 6%;
@@ -599,6 +538,40 @@ label {
         width: auto;
         /* margin-left: -10%; */
     }
+
+    .Hidden {
+        display: none;
+    }
+
+    .Profile_Text {
+        display: none !important;
+    }
+
+    #sidebar {
+        padding-top: 40%;
+    }
+
+    .Input_width {
+        width: 90% !important;
+    }
+
+    .Sign_In_Facebook {
+
+        width: 100% !important;
+        flex-direction: column;
+        align-items: center;
+        margin: 0% !important;
+        margin-top: 3% !important;
+
+    }
+
+
+
+    .Connected.MuiButton-root {
+        margin-top: 15% !important;
+        margin-left: 0% !important;
+    }
+
 }
 
 
@@ -611,6 +584,7 @@ label {
     .googleButton p {
         margin-left: -2% !important;
         margin-bottom: 0 !important;
+
     }
 }
 
@@ -637,9 +611,8 @@ label {
 }
 
 @media screen and (max-width: 600px) {
-    .Form_Input {
-        width: 142% !important;
-        margin-left: -41px !important;
+    .Input_width {
+        width: 85% !important;
     }
 
     .Save_btn {
@@ -652,25 +625,57 @@ label {
         margin-bottom: 5%;
     }
 
-    label {
-
-        margin-left: -19% !important;
+    .Google_Facebook_text {
+        font-size: 10px !important;
     }
+
+    .Form_Group {
+        margin-left: -20% !important;
+
+    }
+
+    .First_Name {
+        /* margin-left: -17% !important; */
+        margin-top: 5% !important;
+    }
+
+
 
     .Linked_Account_Text {
 
         width: 100% !important;
+        font-size: 14px;
+        margin: 0;
+
+    }
+
+    .Linked_Account_Delete {
+
+        font-size: 18px;
+        margin: 0;
+        width: 100% !important;
+
+    }
+
+    .Linked_Account {
+        margin: 0;
+        font-size: 20px;
+
+    }
+
+    .form-row {
+        margin-top: 0 !important;
+    }
+
+    .Linked_Account_Text1 {
+        margin: 0;
+        font-size: 14px;
+        width: 100% !important;
     }
 
     .Sign_In_Facebook {
-
-        width: 100% !important;
-        flex-direction: column;
-        align-items: center;
-        margin: 0% !important;
+        margin-left: -6% !important;
     }
-
-
 
     .Connected.MuiButton-root {
         margin-left: 0%;
@@ -678,3 +683,15 @@ label {
     }
 
 }
+
+@media screen and (max-device-width:2582px) and (min-device-width: 768px) {
+    .Visible {
+        visibility: hidden;
+    }
+
+    .Profile_Text1 {
+        visibility: hidden;
+    }
+}
+
+@media screen and (max-width: 770px) {}
