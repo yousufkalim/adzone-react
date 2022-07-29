@@ -1,4 +1,6 @@
 /* Importing all CSS files */
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+@import url("./container/index.css");
 @import url("./components/Home/Header.css");
 @import url("./components/common/Navbars.css");
 @import url("./components/Home/Slider.css");
@@ -22,15 +24,34 @@
 @import url("./components//Search/SearchAds.css");
 @import url("./components//Search/SearchStores.css");
 @import url("./components/Notifications/Notifications.css");
+@import url("./components/StoreDetails/storeInformation.css");
+@import url("./components/salepage/salesPageHeader.css");
+
+
+
+
+
+
+
+
+
 
 /* Defaults */
 * {
   padding: 0;
   margin: 0;
   box-sizing: border-box;
+  font-family: 'Poppins';
 }
 
 /* Primary Variables */
 :root {
-  --primary: "green";
+
+    --primary: "green";
 }
+
+/* input:-webkit-autofill,
+input:-webkit-autofill:focus, 
+input:-webkit-autofill:active{
+    -webkit-box-shadow: 0px 2px 10px 8px rgba(249, 72, 146, 0.05) inset !important;
+} */

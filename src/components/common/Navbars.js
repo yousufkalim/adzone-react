@@ -1,8 +1,9 @@
-import * as React from "react";
+import React, { useState } from "react";
 import Box from "@mui/material/Box";
 import Button from "@mui/material/Button";
 import Typography from "@mui/material/Typography";
 import Modal from "@mui/material/Modal";
+
 import { Navbar, NavDropdown, Nav, Form, FormControl } from "react-bootstrap";
 import { Link } from "react-router-dom";
 
@@ -29,6 +30,7 @@ import TextField from "@mui/material/TextField";
 import LocationOffIcon from "@mui/icons-material/LocationOff";
 import SearchIcon from "@mui/icons-material/Search";
 import KeyboardArrowDownIcon from "@mui/icons-material/KeyboardArrowDown";
+import LoginPage from "../../containers/Login";
 
 //Importing Avatar
 import Avatar from "@mui/material/Avatar";
@@ -51,8 +53,13 @@ function Navbars() {
   const [open, setOpen] = React.useState(false);
   const handleOpen = () => setOpen(true);
   const handleClose = () => setOpen(false);
+  const [openLogin, setOpenLogin] = useState(false);
+  const handleOpen = () => {};
   return (
     <>
+       {/* {openLogin ? (
+        <LoginPage openLogin={openLogin} setOpenLogin={setOpenLogin} />
+      ) : ( */}
       <div>
         <Modal
           open={open}
@@ -145,10 +152,12 @@ function Navbars() {
                 <Typography>
                   <div className="avatar_Text">
                     <div className="avatar_Text1">Hello!</div>
+                     <Link to="/login" style={{ textDecorationLine: "none" }}>
                     <div className="avatar_Text2">
                       <a href="#">Login/</a>
                       <a href="#">Register</a>
                     </div>
+                  </Link>
                   </div>
                 </Typography>
               </div>
@@ -222,6 +231,7 @@ function Navbars() {
           </Navbar.Collapse>
         </Navbar>
       </div>
+
     </>
   );
 }
