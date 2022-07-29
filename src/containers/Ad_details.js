@@ -4,9 +4,11 @@ import LoactionSlider from "../components/AddDetails/LoactionSlider";
 import Perbar from "../components/AddDetails/Perbar";
 import RelatedStoreSlider from "../components/AddDetails/RelatedStoreSlider";
 import TrendingUpToOff from "../components/AddDetails/TrendingUpToOff";
+
 import Appbar from "../components/common/Navbars";
 import Footer from "../components/common/Footer";
 import { Relatedstoredata } from "../components/AddDetails/RelatedStorData";
+
 
 function Ad_details() {
   const [first, setfirst] = useState("");

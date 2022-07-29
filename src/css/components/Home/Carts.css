@@ -1,72 +1,81 @@
-.cartSale{
-    padding: 2% 5%;
-    background-color: #FF9900;
-    border-radius: 20px;
+.carts_Main_Div {
+  padding: 0% 10%;
+}
+.cartsImage {
+  height: 110px;
+}
+.cartSale {
+  padding: 2% 5%;
+  background-color: #ff9900;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.saleTextMain {
+  line-height: 14px;
+  text-align: left;
+}
+.saleText {
+  font-weight: 700;
+  font-size: 24px;
+  color: #ffffff;
+}
+.sale_Text_Desc {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 16px;
+  color: #ffffff;
+}
+.cartTrending {
+  padding: 2% 5%;
+  background-color: #00a3ff;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.trendingTextMain {
+  line-height: 14px;
+  text-align: left;
+}
+.trendingText {
+  font-weight: 700;
+  font-size: 24px;
+  color: #ffffff;
+}
+.trending_Text_Desc {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 16px;
+  color: #ffffff;
+}
+.cartStore {
+  padding: 2% 5%;
+  background-color: #ffa1c9;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.storeTextMain {
+  line-height: 14px;
+  text-align: left;
+}
+.storeText {
+  font-weight: 700;
+  font-size: 24px;
+  color: #ffffff;
+}
+.store_Text_Desc {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 16px;
+  color: #ffffff;
+}
+@media screen and (max-width: 500px) {
+  .Popualar_Stores_Cards_Div {
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    height: 18vh;
-}
-.saleTextMain{
-    line-height: 14px;
-    text-align: left;
-}
-.saleText{
-    font-weight: 700;
-    font-size: 24px;
-    color: #FFFFFF;
-}
-.sale_Text_Desc{
-    font-weight: 400;
-    font-size: 16px;
-    line-height: 16px;
-    color: #FFFFFF;
-}
-.cartTrending{
-    padding: 2% 5%;
-    background-color: #00A3FF;
-    border-radius: 20px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    height: 18vh;
-}
-.trendingTextMain{
-    line-height: 14px;
-    text-align: left;
-}
-.trendingText{
-    font-weight: 700;
-    font-size: 24px;
-    color: #FFFFFF
-}
-.trending_Text_Desc{
-    font-weight: 400;
-    font-size: 16px;
-    line-height: 16px;
-    color: #FFFFFF   
-}
-.cartStore{
-    padding: 2% 5%;
-    background-color: #FFA1C9;
-    border-radius: 20px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    height: 18vh;
-}
-.storeTextMain{
-    line-height: 14px;
-    text-align: left;
-}
-.storeText{
-    font-weight: 700;
-    font-size: 24px;
-    color: #FFFFFF
-}
-.store_Text_Desc{
-    font-weight: 400;
-    font-size: 16px;
-    line-height: 16px;
-    color: #FFFFFF   
+    justify-content: center;
+  }
 }

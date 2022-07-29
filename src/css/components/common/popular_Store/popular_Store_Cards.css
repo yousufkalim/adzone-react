@@ -1,0 +1,88 @@
+.Popualar_Store_Cards_Main_Div {
+  padding: 0% 4%;
+}
+.storeMain {
+  margin-top: 5%;
+}
+.storeMain:hover {
+  cursor: pointer;
+  transform: scale(1);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  border-radius: 20px;
+  transition: 0.2s;
+}
+.storeImageMain {
+  position: relative;
+}
+.storeImageGradient {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+}
+.storeImageDiv {
+  width: 100%;
+  position: relative;
+}
+.storeImage {
+  width: 100%;
+}
+.storeTagDiv {
+  width: 25%;
+  position: absolute;
+  top: 0;
+}
+.storeTag {
+  width: 100%;
+}
+.storeHeartIconDiv {
+  width: 17%;
+  position: absolute;
+  right: 0;
+  top: 0;
+  padding-right: 5%;
+  padding-top: 5%;
+}
+.storeHeartIcon {
+  width: 100%;
+}
+.storeCardText {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 5% 0% 10% 5%;
+  background-color: #ffffff;
+  box-shadow: 0px 3px 12px rgba(140, 138, 138, 0.15);
+  border-radius: 0px 0px 20px 20px;
+  text-align: left;
+}
+.storeIcon {
+  width: 100%;
+}
+.storeCardTextDiv {
+  width: 90%;
+  margin-left: 2%;
+}
+.storeCardText h1 {
+  font-size: 20px;
+  font-weight: 500;
+  color: #16161e;
+}
+.storeCard_Text_Location_Icon {
+  display: flex;
+  align-items: center;
+}
+.storeCard_Text_Location_Text {
+  color: #828282;
+  font-size: 16px;
+  font-weight: 600;
+}
+.storeArrowImg {
+  width: 100%;
+  margin-left: -20%;
+}
+@media screen and (max-width: 900px) {
+  .Popualar_Stores_Cards_Div {
+    display: flex;
+    justify-content: center;
+  }
+}

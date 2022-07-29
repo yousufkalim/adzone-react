@@ -14,6 +14,16 @@
 @import url("../css/Add Details css/Trending_upto.css");
 @import url("../css/Add Details css/LocationSlider.css");
 @import url("../css/Add Details css/AddDetailsMedia_Quearies.css");
+@import url("./components/common/popular_Sales/Popular_Sales_Cards.css");
+@import url("./components/common/popular_Store/popular_Store_Cards.css");
+@import url("./components/summer_Sale/sale_Header.css");
+@import url("./components/favorite_Sale/favorite_Sale_Header.css");
+@import url("./components/favorite_Store/favorite_Store_Header.css");
+@import url("./components/choose_Interest/choose_Interest.css");
+@import url("./components/common/LoadMore.css");
+@import url("./components//Search/SearchAds.css");
+@import url("./components//Search/SearchStores.css");
+@import url("./components/Notifications/Notifications.css");
 @import url("./components/StoreDetails/storeInformation.css");
 @import url("./components/salepage/salesPageHeader.css");
 
@@ -24,12 +34,7 @@
 
 
 
-/* Defaults */
-* {
-    padding: 0;
-    margin: 0;
-    box-sizing: border-box;
-}
+
 
 /* Defaults */
 * {
@@ -41,6 +46,7 @@
 
 /* Primary Variables */
 :root {
+
     --primary: "green";
 }
 
