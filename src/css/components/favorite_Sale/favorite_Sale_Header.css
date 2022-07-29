@@ -12,23 +12,29 @@
   color: #e60965;
   width: 8%;
   border-radius: 50px;
-  padding: 0.3%;
+  padding: 0.2%;
 }
-.favorite_Header_Desc {
+.favorite_Header_Description {
   font-weight: 400;
   font-size: 18px;
   color: #828282;
+  margin-bottom: 3%;
 }
 @media screen and (max-width: 1366px) {
   .favorite_Header_Line {
     width: 11%;
   }
 }
+@media screen and (max-width: 900px) {
+  .favorite_Header_Line {
+    width: 20%;
+  }
+}
 @media screen and (max-width: 600px) {
   .favorite_Header_Heading {
     font-size: 28px;
   }
-  .favorite_Header_Desc {
+  .favorite_Header_Description {
     font-size: 14px;
   }
 }

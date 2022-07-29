@@ -19,7 +19,6 @@ const style = {
   bgcolor: "background.paper",
   borderRadius: "20px",
   boxShadow: 24,
-  overFlow: "hidden",
   outline: "none",
 };
 

@@ -6,7 +6,7 @@ const Favorite_Sale_Header = () => {
       <div className="favorite_Header_Main">
         <h1 className="favorite_Header_Heading">Favorite Sales</h1>
         <hr className="favorite_Header_Line" />
-        <p className="favorite_Sale_Description">
+        <p className="favorite_Header_Description">
           Lorem Ipsum is simply dummy text of the printing and typesetting
           industry.
           <br />

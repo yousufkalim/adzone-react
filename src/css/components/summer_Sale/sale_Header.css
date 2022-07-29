@@ -12,9 +12,9 @@
   color: #e60965;
   width: 8%;
   border-radius: 50px;
-  padding: 0.3%;
+  padding: 0.2%;
 }
-.favorite_Sale_Description {
+.sales_Header_Desc {
   font-size: 18px;
   font-weight: 400;
   color: #828282;
@@ -32,7 +32,11 @@
     width: 11%;
   }
 }
-
+@media screen and (max-width: 900px) {
+  .sales_Header_Line {
+    width: 20%;
+  }
+}
 @media screen and (max-width: 600px) {
   .sales_Header_Heading {
     font-size: 28px;

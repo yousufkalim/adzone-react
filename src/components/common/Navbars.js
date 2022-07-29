@@ -36,8 +36,8 @@ import Stack from "@mui/material/Stack";
 
 const style = {
   position: "absolute",
-  top: "24%",
-  left: "40%",
+  top: "19%",
+  left: "38%",
   transform: "translate(-50%, -50%)",
   width: "40%",
   bgcolor: "background.paper",
