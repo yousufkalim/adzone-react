@@ -33,13 +33,13 @@
     margin-right: 5%;
 }
 
-.address {
+.Notifications_Title {
     color: #000000;
     font-weight: 600;
     font-size: 30px;
 }
 
-.addressDesc {
+.Notifications_Sub_Title {
     font-weight: 500;
     color: #828282;
 }
@@ -59,7 +59,7 @@ label {
     align-items: center;
 }
 
-.Phone_Number {
+.Notification_List_heading {
     font-style: normal;
     font-weight: 600;
     font-size: 22px;
@@ -69,7 +69,7 @@ label {
     padding-bottom: 1%;
 }
 
-.Phone_Number_Text {
+.Notification_List_Sub_heading {
     font-style: normal;
     font-weight: 400;
     font-size: 18px;
@@ -102,13 +102,10 @@ label {
     }
 
     .Switch {
-
-        /* margin: 0 !important;
-         */
         margin-left: 5% !important;
     }
 
-    .Phone_Number {
+    .Notification_List_heading {
         font-style: normal;
         font-weight: 600;
         font-size: 18px;
@@ -118,21 +115,20 @@ label {
         padding-bottom: 1%;
     }
 
-    .Phone_Number_Text {
+    .Notification_List_Sub_heading {
         font-style: normal;
         font-weight: 400;
         font-size: 14px;
-        /* line-height: 18px; */
         color: #828282;
     }
 
-    .address {
+    .Notifications_Title {
         color: #000000;
         font-weight: 700;
         font-size: 25px;
     }
 
-    .addressDesc {
+    .Notifications_Sub_Title {
         font-weight: 500;
         font-size: 16px;
         color: #828282;

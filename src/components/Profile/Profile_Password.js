@@ -1,14 +1,8 @@
 import React from 'react'
-import { useState } from "react";
-
 import IconButton from "@material-ui/core/IconButton";
-import InputLabel from "@material-ui/core/InputLabel";
 import Visibility from "@material-ui/icons/Visibility";
-import InputAdornment from "@material-ui/core/InputAdornment";
 import VisibilityOff from "@material-ui/icons/VisibilityOff";
 import Input from "@material-ui/core/Input";
-// import VisibilityOffIcon from '@mui/icons-material/VisibilityOff';
-
 import Button from "@mui/material/Button";
 
 import Profile_Slidebar from '../Common/Profile/Profile_Slide_Bar';
@@ -24,7 +18,6 @@ const Profile_Password = () => {
 
 
     const handleClickShowPassword = (value) => {
-        //setValues({ ...values, showPassword: !values.showPassword });
         if (value == 'password') {
             setValues({
                 showPassword: !values?.showPassword,
@@ -55,28 +48,28 @@ const Profile_Password = () => {
     console.log(values);
     return (
         <>
-            <div className="container-fluid  -danger ">
+            <div className="container-fluid ">
 
-                <div className="row  -danger ">
+                <div className="row Profile_Main_Box">
 
-                    <div className='col-xl-3 col-lg-3 col-md-3 col-sm-3 col-3  -danger '>
+                    <div className='col-xl-3 col-lg-3 col-md-3 col-sm-3 col-3 Profile_SideBar_Coloum '>
                         <Profile_Slidebar />
 
                     </div>
 
-                    <div className=" col-xl-9 col-lg-9 col-md-9 col-sm-9 col-9 ">
+                    <div className=" col-xl-9 col-lg-9 col-md-9 col-sm-9 col-9 Profile_Coloum">
 
-                        <div className="container  -danger  w-75 ">
+                        <div className="container  w-75 ">
                             <p className='Change_Password'>Change Password</p>
                             <p className='Chanage_Password_P'>Enter your new password and login</p>
 
                             {/* <form> */}
                             <div class="form-row mt-4  w-100">
                                 <div class="form-group col-md-6  ">
-                                    <label className='First_Name1' for="inputEmail4">Old Password</label>
+                                    <label className='Input_Label ' for="inputEmail4">Old Password</label>
 
 
-                                    <div className='password_input'>
+                                    <div className='Password_input_Div'>
                                         <Input className="form_Input  Form_Input_Password"
                                             placeholder='Old Password'
                                             type={values.showoldpassword ? "text" : "password"}
@@ -96,8 +89,8 @@ const Profile_Password = () => {
                                     </div>
                                 </div>
                                 <div class="form-group col-md-6 mt-3">
-                                    <label className='First_Name1' for="inputPassword4">New Password</label>
-                                    <div className='password_input'>
+                                    <label className='Input_Label' for="inputPassword4">New Password</label>
+                                    <div className='Password_input_Div '>
                                         <Input className="form_Input  Form_Input_Password"
                                             type={values.shownewpassword ? "text" : "password"
                                             }
@@ -108,7 +101,6 @@ const Profile_Password = () => {
 
                                                 <IconButton
                                                     onClick={() => handleClickShowPassword('newpassword')}
-
                                                 >
                                                     {values.shownewpassword ? <Visibility /> : <VisibilityOff />}
                                                 </IconButton>
@@ -118,8 +110,8 @@ const Profile_Password = () => {
                                     </div>
                                 </div>
                                 <div class="form-group col-md-6 mt-3">
-                                    <label className='First_Name1' for="inputPassword4">Password</label>
-                                    <div className='password_input'>
+                                    <label className='Input_Label' for="inputPassword4">Password</label>
+                                    <div className='Password_input_Div'>
 
                                         <Input className="form_Input  Form_Input_Password"
                                             type={values.showPassword ? "text" : "password"}

@@ -33,7 +33,7 @@ const Popular_sale_card = () => {
                       >
                       </div>
                       <div className="Card_Image_Text" style={{
-                        marginTop: '-4%'
+
                       }}>
                         <p className="card-text UptoText_White   ">{obj.upto}</p>
                         <p className="card-text Card_Date ">{obj.date}</p>

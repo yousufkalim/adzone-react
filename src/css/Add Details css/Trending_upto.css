@@ -45,7 +45,7 @@
 
 }
 
-.logo {
+.upto_off_logo {
     margin-left: -1%;
 }
 
@@ -54,7 +54,8 @@
 
 }
 
-.JunaidJamshaid {
+
+.BandTitle {
     font-style: normal;
     font-weight: 700;
     font-size: 18px;
@@ -157,7 +158,7 @@
         margin-left: 8%;
     }
 
-    .logo {
+    .upto_off_logo {
         margin-left: 8%;
     }
 

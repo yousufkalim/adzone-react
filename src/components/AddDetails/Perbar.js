@@ -26,7 +26,7 @@ const Perbar = () => {
   return (
     <>
 
-      <Stack className=" Size  "
+      <Stack className=" Perbar_Text_Size  "
         spacing={1} >
 
 
