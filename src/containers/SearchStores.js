@@ -1,8 +1,8 @@
 import React from "react";
-import Appbar from "../components/common/Navbars";
+import Appbar from "../components/Common/Navbars";
 import SearchStoresHeader from "../components/Search/SearchStoresHeader";
-import Popular_Store_Cards from "../components/common/Popular store/Popular_Store_Cards";
-import { Search_Store_Header_Data } from "../components/common/Popular store/Popular_Store_Cards_Data";
+import Popular_Store_Cards from "../components/Common/Popular_store/Popular_Store_Cards";
+import { Search_Store_Header_Data } from "../components/Common/Popular_store/Popular_Store_Cards_Data";
 
 const SearchAds = () => {
   return (
