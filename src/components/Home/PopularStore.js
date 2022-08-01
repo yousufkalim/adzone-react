@@ -1,6 +1,8 @@
 import React from 'react';
-import Popular_Store_Cards from '../common/Popular store/Popular_Store_Cards';
-import {Popular_Store_Home_Data} from '../common/Popular store/Popular_Store_Cards_Data';
+import PopularStoreCards from '../Common/Popular_store/Popular_Store_Cards';
+import {
+    Popular_Store_Home_Data
+} from '../Common/Popular_store/Popular_Store_Cards_Data';
 
 function PopularStore() {
     return (
@@ -11,9 +13,9 @@ function PopularStore() {
                 <p className='popular_Store_Desc'>Lorem Ipsum is simply dummy text of the
                     printing and typesetting industry.<br />
                     Lorem Ipsum has been the industry's standard dummy text.</p>
-                    <div>
-                        <Popular_Store_Cards data={Popular_Store_Home_Data} />
-                    </div>
+                <div>
+                    <PopularStoreCards data={Popular_Store_Home_Data} />
+                </div>
             </div>
         </>
     )

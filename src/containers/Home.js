@@ -4,12 +4,12 @@ import { useEffect } from "react";
 
 // Importing Components
 import Header from "../components/Home/Header";
-import Navbars from "../components/common/Navbars";
+import Navbars from "../components/Common/Navbars";
 import Carts from "../components/Home/Carts";
 import PopularSales from "../components/Home/PopularSales";
 import PopularStore from "../components/Home/PopularStore";
-import Footer from "../components/common/Footer";
-import ChooseInterest from "./Choose_Interest";
+import Footer from "../components/Common/Footer";
+import ChooseInterest from "./choose_Interest";
 
 // Home Component
 export default function Home() {

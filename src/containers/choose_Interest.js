@@ -1,6 +1,6 @@
 import * as React from "react";
 import Categories from "../components/choose_Interest/Categories";
-import StoreCompanies from "../components/choose_Interest/StoreCompanies";
+import StoreCompanies from "../components/choose_Interest/storeCompanies";
 import InterestSales from "../components/choose_Interest/InterestSales";
 import Carousel from "react-multi-carousel";
 import "react-multi-carousel/lib/styles.css";

@@ -1,5 +1,5 @@
-import Popualar_Sales_Cards from "../common/Popular Sales/Popular_Sales_Cards";
-import { Popular_Sales_Home_Data } from "../common/Popular Sales/Popular_Sales_Cards_Data";
+import Popualar_Sales_Cards from "../Common/Popular_Sales/Popular_Sales_Cards";
+import { Popular_Sales_Home_Data } from "../Common/Popular_Sales/Popular_Sales_Cards_Data";
 
 function PopularSales() {
   return (

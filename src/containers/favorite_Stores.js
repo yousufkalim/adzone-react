@@ -2,11 +2,11 @@
 import React from "react";
 
 // Importing Components
-import Appbar from "../components/common/Navbars";
-import Footer from "../components/common/Footer";
+import Appbar from "../components/Common/Navbars";
+import Footer from "../components/Common/Footer";
 import Favorite_Store_Header from "../components/favorite_Store/Favorite_Store_Header";
-import Popualar_Store_Cards from "../components/common/Popular store/Popular_Store_Cards";
-import { Favorite_Stores_Data } from "../components/common/Popular store/Popular_Store_Cards_Data";
+import Popualar_Store_Cards from "../components/Common/Popular_store/Popular_Store_Cards";
+import { Favorite_Stores_Data } from "../components/Common/Popular_store/Popular_Store_Cards_Data";
 
 // Home Component
 function favorite_Stores() {
