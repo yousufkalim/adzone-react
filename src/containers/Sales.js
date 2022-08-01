@@ -1,7 +1,7 @@
 import React from "react";
-import SalesPageHeader from "../components/common/PageHeader";
-import Appbar from "../components/common/Navbars";
-import Footer from "../components/common/Footer";
+import SalesPageHeader from "../components/Common/PageHeader";
+import Appbar from "../components/Common/Navbars";
+import Footer from "../components/Common/Footer";
 import StoreDetailCarousel from "../components/StoreDetails/StoreDetailCarousel";
 import { SalesCardData } from "../components/AddDetails/LocationCardData";
 
