@@ -1,7 +1,7 @@
 import React from "react";
-import StoresPageHeader from "../components/common/PageHeader";
-import Appbar from "../components/common/Navbars";
-import Footer from "../components/common/Footer";
+import StoresPageHeader from "../components/Common/PageHeader";
+import Appbar from "../components/Common/Navbars";
+import Footer from "../components/Common/Footer";
 import StoreSlider from "../components/AddDetails/RelatedStoreSlider";
 import { ClothStores } from "../components/AddDetails/RelatedStorData";
 import { Restaurants } from "../components/AddDetails/RelatedStorData";
