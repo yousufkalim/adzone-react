@@ -9,23 +9,23 @@ export default function TemporaryDrawer(props) {
 
   const list = (anchor) => (
     <Box
-      // className="-danger"
-      // sx={{ width: anchor === "top" || anchor === "bottom" ? "auto" : 830 }}
+
+
       sx={{ marginTop: "1px" }}
       role="presentation"
     >
-      <div className="container-fluid ">
-        {/* {console.log(state, "state")} */}
-        <img
-          onClick={() => {
-            // console.log("innnn")
-            setState(false);
-          }}
-          className="CancelIcon"
-          src={Cancel_Icon}
-          alt="..."
-        />
+      <div className="container-fluid  " >
+        <div className="Cancel_Div">
+          <img
+            onClick={() => {
 
+              setState(false);
+            }}
+            className="CancelIcon"
+            src={Cancel_Icon}
+            alt="..."
+          />
+        </div>
         <div className="row side_Menuimg">
           <img src={Addetails[1].sidemenubannerr} alt="..." />
           <img src={Addetails[1].tag} className="trends_Menu" alt="..." />
@@ -40,18 +40,15 @@ export default function TemporaryDrawer(props) {
           </div>
         </div>
 
-        <div className="container-fluid  ">
+        <div className="container-fluid   ">
           <div className="row  ">
-            <div className="d-flex justify-content-between">
-              <p className="upto_Text">{Addetails[1].upto}</p>
-              <div>
-                <img
-                  src={Addetails[1].summerIcon}
-                  className="img-fluid celender "
-                  style={{ marginLeft: "-35%", marginTop: "18%" }}
-                  alt="..."
-                />
-                <p className="Summer_Date">{Addetails[1].summerdate}</p>
+            <div className="d-flex justify-content-between  Upto_and_Date ">
+              <p className="upto_Text ">{Addetails[1].upto}</p>
+
+
+              <div className=" d-flex Celender_width" style={{ width: '18%' }}>
+                <img className="img-fluid celender  " src={Addetails[1].summerIcon} alt="" />
+                <p className="Summer_Date  ">{Addetails[1].summerdate}</p>
               </div>
             </div>
           </div>
@@ -59,11 +56,11 @@ export default function TemporaryDrawer(props) {
 
         <div className="container-fluid   ">
           <div className="row  ">
-            <div className="upTo_off_logo_box box2 d-flex band">
-              <div className="logo ">
+            <div className="upTo_off_logo_box  box2 d-flex band">
+              <div className="logo1 ">
                 <img src={Addetails[1].Jj} className="img-fluid  " alt="..." />
               </div>
-              <div className="Logo_bandName -danger w-100">
+              <div className="Logo_bandName  border-danger w-100">
                 <p className="JunaidJamshaid ">{Addetails[1].J_junaid}</p>
 
                 <div className="d-flex " style={{ marginLeft: "2%", marginTop: "-4%" }}>
@@ -96,17 +93,16 @@ export default function TemporaryDrawer(props) {
       </div>
 
       <p style={{ marginTop: "3%" }}></p>
-    </Box>
+    </Box >
   );
 
   return (
     <div>
       {["right"].map((anchor) => (
         <React.Fragment key={anchor}>
-          <Drawer
+          <Drawer className="elisha border border-danger" style={{ width: '50%' }}
             anchor={anchor}
             open={state}
-            // onClose={() => setState(true)}
           >
             {list(anchor)}
           </Drawer>

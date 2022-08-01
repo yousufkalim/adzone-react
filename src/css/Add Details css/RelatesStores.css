@@ -8,10 +8,10 @@
 }
 
 
-
 .location_Icons {
     width: 11px;
 }
+
 
 .trending_Card_Tag {
     width: 30%;
@@ -33,143 +33,19 @@
 .StoreCard_Card {
     width: 100%;
     height: 25%;
+    border-radius: 10px;
+    border-radius: 20px;
+    box-shadow: 0px 3px 12px rgba(140, 138, 138, 0.15);
+    border: none;
+
 }
+
 
 /* ------------------------------------------ */
-.side_Menuimg {
-    position: relative;
-    width: 100%;
-
-
-    top: 6%;
-
-}
-
-.Side_menu_heart_HeartIcons {
-    position: absolute;
-    z-index: 10000 !important;
-    left: 90%;
-    top: 9%;
-    color: #E60965;
-    font-size: 10px !important;
-    width: 55px !important;
-    /* border: 2px solid red; */
-    height: 40px !important;
-}
-
-
-.Side_Menu_Distance_Image {
-    width: 16%;
-    margin-top: -9%;
-    margin-left: 4%;
-    /* border: 2px solid red; */
-}
 
 
 
-.trends_Menu {
 
-    width: 20%;
-    position: absolute !important;
-    left: -0.3%;
-    top: 5%;
-
-}
-
-.summer_Box {
-    margin-top: 5%;
-}
-
-.summer_Menu {
-    width: 20%;
-
-    margin-left: 2%;
-}
-
-.upto_Text {
-    font-weight: 700;
-    font-size: 25px;
-    line-height: 60px;
-    color: #E60965;
-    font-style: normal;
-    margin-left: 2%;
-
-    margin-top: 1%;
-
-}
-
-/* .Summer_Date {
-    color: #828282;
-    font-style: normal;
-    font-weight: 600;
-    font-size: 20px;
-    margin-top: -26px;
-} */
-
-.JunaidJamshaidd {
-    font-style: normal;
-    font-weight: 700;
-    font-size: 22px;
-    line-height: 30px;
-    color: #828282;
-
-    margin-left: 2%;
-    margin-top: 1%;
-
-}
-
-.clothing {
-    font-weight: 500;
-    font-size: 18px;
-    line-height: 27px;
-    color: #828282;
-    margin-left: 1%;
-    margin-top: -4%;
-}
-
-.clothing_Div {
-    margin-left: 10%;
-    margin-top: -4%;
-    width: 75%;
-
-}
-
-.Side_Menu_Clothing_Icon {
-    margin-left: 12%;
-    margin-top: -6%;
-}
-
-.Side_Menu_lorem_text {
-    width: 723px;
-    height: 150px;
-    margin-left: 4%;
-    margin-top: 3%;
-    font-style: normal;
-    font-weight: 400;
-    font-size: 16px;
-    line-height: 30px;
-    color: #828282;
-}
-
-.PIA_Box {
-    width: 90%;
-    margin-top: 6%;
-}
-
-.location_Box {
-    margin-left: 10%;
-}
-
-.Side_Menu_PIA_text {
-    width: 291px;
-    height: 66px;
-    margin-left: 4%;
-    font-style: normal;
-    font-weight: 400;
-    font-size: 18px;
-    line-height: 33px;
-    color: #828282;
-}
 
 .Store_Carousel {
 
@@ -178,71 +54,16 @@
 
 }
 
-.cardHeartStore {
-    position: absolute;
-    right: 7%;
-    top: 8%;
-    bottom: 0%;
-    width: 8%;
-}
 
-.lahore {
-    font-weight: 600;
-}
-
-.CancelIcon {
-    margin-left: 93% !important;
-    margin-top: 2%;
-    display: flex;
-
-}
 
 
 
 @media screen and (max-device-width: 832px) and (min-device-width:300px) {
-    .PIA_Box {
-        width: 90%;
-        margin-top: 40% !important;
-    }
 
     .box2 {
         margin-left: 1% !important
     }
 
-    /* .css-7sw0g {
-        width: 479px !important;
-    } */
-
-
-
-    .Side_Menu_lorem_text {
-        width: 457px;
-        height: 150px;
-    }
-
-
-    .Side_menu_heart_HeartIcons {
-
-        left: 85% !important;
-        top: 14% !important;
-
-        width: 54px !important;
-        height: 40px !important;
-    }
-
-
-    .Side_Menu_Distance_Image {
-        width: 18%;
-        position: absolute;
-        top: 92%;
-
-    }
-
-    .summer_Menu {
-        width: 28%;
-        margin-left: 3%;
-        margin-top: 6%;
-    }
 }
 
 
@@ -261,25 +82,6 @@
         width: 82px;
 
     }
-
-    .PIA_Box {
-        width: 90%;
-        margin-top: 33% !important;
-    }
-
-/* 
-    .css-7sw0g {
-        width: 479px !important;
-    } */
-
-
-
-    .Side_Menu_lorem_text {
-        width: 512px;
-        height: 150px;
-
-    }
-
 
 }
 
@@ -306,103 +108,9 @@
 
         width: 66px;
     }
-
-
-
-    /* .css-7sw0g {
-        width: 396px !important;
-    } */
-
-
-
-
-    .JunaidJamshaidd {
-        font-style: normal;
-        font-weight: 700;
-        font-size: 18px;
-    }
-
-
-
-    .Side_Menu_Clothing_Icon {
-        margin-left: -9%;
-        margin-top: -6%;
-        width: 7%;
-    }
-
-
-
-    .Side_Menu_lorem_text {
-
-        width: 384px;
-
-        margin-left: 4%;
-        margin-top: 3%;
-        font-style: normal;
-        font-weight: 400;
-        font-size: 15px;
-        line-height: 23px;
-        color: #828282;
-    }
-
-    .Side_Menu_PIA_text {
-        width: 291px;
-        height: 66px;
-        margin-left: 4%;
-        font-style: normal;
-        font-weight: 400;
-        font-size: 15px;
-        margin-top: 6%;
-    }
-
-    .location_Box {
-        margin-left: 10%;
-        width: 19%;
-    }
-
-
 }
 
-@media screen and (max-device-width: 375px) and (min-device-width:320px) {
-    /* .css-7sw0g {
-        width: 313px !important;
-    } */
 
-
-    .trends_Menu {
-        /* width: 134px;
-        top: 117px; */
-    }
-
-    .summer_Menu {
-        width: 37%;
-        margin-left: 3%;
-    }
-
-
-    .Side_Menu_lorem_text {
-        width: 294px;
-        margin-left: 4%;
-        margin-top: 3%;
-        font-style: normal;
-        font-weight: 400;
-        font-size: 13px;
-    }
-
-    .Side_Menu_PIA_text {
-        width: 226px;
-        height: 66px;
-        margin-left: 4%;
-        font-style: normal;
-        font-weight: 400;
-        font-size: 11px;
-        margin-top: 25%;
-    }
-
-    .lahore {
-        margin-top: -11%;
-    }
-}
 
 @media screen and (max-device-width: 1440px) and (min-device-width: 1024px) {
 
@@ -413,7 +121,7 @@
     }
 }
 
-@media screen and (width: 900px) {
+@media screen and (max-width: 900px) {
 
 
     .opacity2 {
@@ -428,6 +136,7 @@
     .opacity {
         position: absolute;
         width: 92px;
+
         height: 379px;
     }
 
@@ -440,37 +149,33 @@
 
 
 
-@media screen and (width: 700px) {}
+@media screen and (max-width: 700px) {
+    .Store_Carousel {
 
-@media screen and (width: 500px) {
-    /* .side_Menuimg {
-        width: 98% !important;
-        top: 3% !important;
-    } */
-}
+        width: 100% !important;
+        margin-left: -3% !important;
 
-@media screen and (width: 1064px) {
-    .band_Name {
-        margin-top: -20%;
     }
 
-    .g1Market {
-        font-style: normal;
-        font-weight: 500;
-        font-size: 12px;
+    .StoreCard_Card {
+        width: 100% !important;
+        height: 25%;
     }
+
 }
 
-@media screen and (width: 1071px) {
+@media screen and (max-width: 630px) {
+    .Store_Carousel {
 
-    .g1Market {
-        font-style: normal;
-        font-weight: 500;
-        font-size: 11px;
+        width: 100% !important;
+        margin-left: 1% !important;
+
     }
 }
 
-@media screen and (width: 1081px) {
+@media screen and (max-width: 1071px) {}
+
+@media screen and (max-width: 1081px) {
 
     .g1Market {
         font-style: normal;
@@ -478,27 +183,3 @@
         font-size: 11px;
     }
 }
-
-@media screen and (width: 600px) {
-    .PIA_Box {
-        width: 90%;
-        margin-top: 33% !important;
-    }
-
-
-}
-
-@media screen and (width: 833px) {
-    .CancelIcon {
-        margin-left: 86% !important;
-        margin-top: 5%;
-    }
-
-    .side_Menuimg {
-
-        top: -1% !important;
-    }
-
-}
-
-@media screen and (width: 600px) {}

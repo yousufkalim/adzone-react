@@ -36,11 +36,11 @@ function TrendingUpToOff() {
             </div>
             {/* ----------------------------------------------------- */}
             <div className="upTo_off_logo_box  d-flex band">
-              <div className="logo ">
+              <div className="upto_off_logo  ">
                 <img src={Perbar[1].Jj} className="img-fluid  " alt="..." />
               </div>
-              <div className="Logo_bandName -danger w-100" >
-                <p className='JunaidJamshaid '>{Perbar[1].J_junaid}</p>
+              <div className="Logo_bandName  -danger w-100" >
+                <p className='BandTitle '>{Perbar[1].J_junaid}</p>
 
                 <div className='d-flex ' style={{ marginLeft: "2%", marginTop: '-4%' }}>
 

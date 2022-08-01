@@ -1,47 +1,61 @@
 // Init
-import React from "react";
-import { Route, Switch } from "react-router-dom";
+import React from 'react';
+import { Route, Switch } from 'react-router-dom';
 
+import Signup from '../containers/Signup.js';
+import ChangePassword from '../components/Login/ChangePassword';
+import Login from '../containers/Login';
+import StoreDetails from '../containers/Store_details';
+import Sales from '../containers/Sales';
+import Stores from '../containers/Stores';
+import SearchAll from '../containers/SearchAll.js';
+import Search404 from '../containers/Search404';
+import ProfileAdress from '../containers/ProfileAddress';
 
-import Signup from "../containers/Signup.js";
-import ChangePassword from "../components/Login/ChangePassword";
-import Login from "../containers/Login";
-import StoreDetails from "../containers/Store_details";
-import Sales from "../containers/Sales";
-import Stores from "../containers/Stores";
-import SearchAll from "../containers/SearchAll.js";
-import Search404 from "../containers/Search404"
-import ProfileAdress from "../containers/ProfileAddress"
 // Routes
-import Home from "../containers/Home.js";
-import Ad_details from "../containers/Ad_details.js";
-import summer_Sale from "../containers/summer_Sale.js";
-import favorite_Sales from "../containers/favorite_Sales.js";
-import favorite_Stores from "../containers/favorite_Stores.js";
-import SearchAds from "../containers/SearchAds.js";
-import SearchStores from "../containers/SearchStores.js";
-import Notification from "../containers/Notification.js";
+import Home from '../containers/Home.js';
+import Ad_details from '../containers/Ad_details.js';
+import summer_Sale from '../containers/summer_Sale.js';
+import favorite_Sales from '../containers/favorite_Sales.js';
+import favorite_Stores from '../containers/favorite_Stores.js';
+import SearchAds from '../containers/SearchAds.js';
+import SearchStores from '../containers/SearchStores.js';
+import Notification from '../containers/Notification.js';
+
+import Terms_And_Contitions from '../containers/Terms_And_Contitions.js';
+import Privacy_Policy from '../containers/Privacy';
+import Profile from '../containers/Profile.js';
+import ProEdit from '../containers/ProfileEdit';
+import ProfilePassword from '../containers/ProfilePassword.js';
+import ProfileNotifications from '../containers/ProfileNotifications.js';
 
 const index = () => {
   return (
     <Switch>
-      <Route exact path="/" component={Home} />
-      <Route exact path="/adddetails" component={Ad_details} />
-      <Route exact path="/summersales" component={summer_Sale} />
-      <Route exact path="/favoritesales" component={favorite_Sales} />
-      <Route exact path="/favoritestores" component={favorite_Stores} />
-      <Route exact path="/searchads" component={SearchAds} />
-      <Route exact path="/searchstores" component={SearchStores} />
-      <Route exact path="/notification" component={Notification} />
-      <Route exact path="/storedetail" component={StoreDetails} />
-      <Route exact path="/sales" component={Sales} />
-      <Route exact path="/stores" component={Stores} />
-      <Route exact path="/login" component={Login} />
-      <Route exact path="/signup" component={Signup} />
-      <Route exact path="/Change-password" component={ChangePassword} />
-      <Route exact path="/search-all" component={SearchAll} />
-      <Route exact path="/search-404" component={Search404} />
-      <Route exact path="/profile-address" component={ProfileAdress} />
+      <Route exact path='/' component={Home} />
+      <Route exact path='/adddetails' component={Ad_details} />
+      <Route exact path='/summersales' component={summer_Sale} />
+      <Route exact path='/favoritesales' component={favorite_Sales} />
+      <Route exact path='/favoritestores' component={favorite_Stores} />
+      <Route exact path='/searchads' component={SearchAds} />
+      <Route exact path='/searchstores' component={SearchStores} />
+      <Route exact path='/notification' component={Notification} />
+      <Route exact path='/storedetail' component={StoreDetails} />
+      <Route exact path='/sales' component={Sales} />
+      <Route exact path='/stores' component={Stores} />
+      <Route exact path='/termsandconditions' component={Terms_And_Contitions} />
+      <Route exact path='/privacy' component={Privacy_Policy} />
+      <Route exact path='/profile' component={Profile} />
+      <Route exact path='/profileedit' component={ProEdit} />
+      <Route exact path='/profilepassword' component={ProfilePassword} />
+      <Route exact path='/profilenotification' component={ProfileNotifications} />
+
+      <Route exact path='/login' component={Login} />
+      <Route exact path='/signup' component={Signup} />
+      <Route exact path='/Change-password' component={ChangePassword} />
+      <Route exact path='/search-all' component={SearchAll} />
+      <Route exact path='/search-404' component={Search404} />
+      <Route exact path='/profile-address' component={ProfileAdress} />
     </Switch>
   );
 };

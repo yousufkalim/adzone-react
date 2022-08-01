@@ -1,0 +1,19 @@
+.Home_Card_Heart {
+    position: absolute;
+    right: 5%;
+    width: 13%;
+    top: 5%;
+}
+
+.Card_Image_Text {
+    position: absolute;
+    bottom: 35%;
+    left: 5%;
+}
+
+.Home_Card_Heart_popular_store {
+    position: absolute;
+    right: 5%;
+    width: 9%;
+    top: 5%;
+}

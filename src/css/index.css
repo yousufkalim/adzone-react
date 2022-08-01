@@ -4,6 +4,8 @@
 @import url("./components/Home/Header.css");
 @import url("./components/common/Navbars.css");
 @import url("./components/Home/Slider.css");
+@import url("../css/Add Details css/SlideMenu.css");
+
 @import url("./components/Home/Carts.css");
 @import url("./components/Home/PopularSales.css");
 @import url("./components/Home/PopularStore.css");
@@ -28,13 +30,17 @@
 @import url("./components/salepage/salesPageHeader.css");
 @import url("./container/SearchAll.css");
 @import url("./container/Search404.css");
-@import url("./components/common/Profile/Profile_Slidebar.css");
 @import url("./container/ProfileAddress.css");
 @import url("./components/Popup.css");
 
 
 
-
+@import url("../css/Cards/Sale_Card.css");
+@import url('../css/TermAndConditions.css');
+@import url('../css/Profiles//Profile.css');
+@import url('../css/Profiles//Profile_Password.css');
+@import url('../css/Profiles//Profile_Notification.css');
+@import url('../css/Profiles//Side_Bar_Menu_ProfileSection.css');
 
 
 
@@ -43,10 +49,13 @@
 
 /* Defaults */
 * {
-  padding: 0;
-  margin: 0;
-  box-sizing: border-box;
-  font-family: 'Poppins';
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden !important;
 }
 
 /* Primary Variables */
