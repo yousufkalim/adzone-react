@@ -1,6 +1,6 @@
 import React, { useState } from "react";
-import Appbar from "../components/common/Navbars";
-import Footer from "../components/common/Footer";
+import Appbar from "../components/Common/Navbars";
+import Footer from "../components/Common/Footer";
 import StoreDetailHeader from "../components/StoreDetails/StoreDetailHeader";
 import StoreInformation from "../components/StoreDetails/StoreInformation";
 import Map from "../components/StoreDetails/GoogleMap";
