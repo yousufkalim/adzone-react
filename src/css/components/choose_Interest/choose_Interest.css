@@ -1,0 +1,208 @@
+.mainDiv {
+  padding: 4%;
+}
+.mainHeading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+.description p {
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 60px;
+}
+.pageNumber {
+  font-weight: 600;
+  font-size: 24px;
+  color: #e60965;
+}
+.headingDescription p {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 30px;
+  color: #0d0c0c;
+  opacity: 0.5;
+}
+.description p span {
+  font-family: "Edu TAS Beginner", cursve;
+  font-family: "Pacifico", cursive;
+  color: #e60965;
+}
+.subDetail {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.subDetail p {
+  font-weight: 400;
+  font-size: 32px;
+  font-family: "Edu TAS Beginner", cursve;
+  font-family: "Pacifico", cursive;
+  color: #e60965;
+}
+.cartsDiv {
+  width: 100%;
+  position: relative;
+}
+.cartsSubDiv {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+.column {
+  width: 100%;
+}
+.imageDiv {
+  width: 100%;
+}
+.divImage {
+  width: 100%;
+}
+.imageText {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin-top: -5%;
+  margin-left: 1%;
+}
+.imageTextDescription span {
+  font-weight: 600;
+  font-size: 12px;
+  color: #ffffff;
+}
+.image-shadow {
+  position: absolute;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(0, 0, 0, 0.5) 90.08%
+  );
+  border-radius: 10px;
+}
+.column img {
+  cursor: pointer;
+  object-fit: cover !important;
+  width: 100%;
+  height: 100%;
+}
+.progress-bar {
+  background-color: #f94892;
+}
+.checkIcon {
+  position: absolute;
+  color: #e60965;
+  margin-top: -17%;
+  margin-left: 14%;
+}
+@media screen and (max-width: 1366px) {
+  .carousel-button-group {
+    margin-top: 3%;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .imageTextDescription p {
+    font-size: 16px;
+  }
+}
+@media screen and (max-width: 1050px) {
+  .cartsSubDiv {
+    flex-direction: column;
+  }
+}
+@media screen and (max-width: 900px) {
+  .mainDiv {
+    height: 70vh;
+    overflow-y: scroll;
+  }
+  .carousel-button-group {
+    margin-top: -12%;
+  }
+  .imageText {
+    margin-top: -12%;
+  }
+  .imageTextDescription span {
+    font-size: 20px;
+  }
+  .imageTextIcon {
+    width: 10%;
+  }
+  .carousel-button-group {
+    margin-top: -7%;
+  }
+}
+@media screen and (max-width: 832px) {
+  .cartsSubDiv .MuiGrid-root {
+    display: block;
+  }
+}
+@media screen and (max-width: 600px) {
+  .mainDiv {
+    height: 70vh;
+    overflow-y: scroll;
+  }
+  .description p {
+    font-size: 22px !important;
+  }
+  .pageNumber p {
+    font-size: 22px !important;
+  }
+  .headingDescription p {
+    font-size: 16px;
+  }
+  .subDetail p {
+    font-size: 20px;
+  }
+  .carousel-button-group {
+    margin-top: -15%;
+  }
+}
+@media screen and (max-width: 600px) {
+  .imageTextDescription p {
+    font-size: 10px;
+    margin-top: 15%;
+  }
+  .imageTextIcon {
+    width: 14%;
+  }
+}
+@media screen and (max-width: 480px) {
+  .carousel-button-group {
+    margin-top: 4%;
+  }
+}
+@media screen and (max-width: 450px) {
+  .imageTextDescription p {
+    font-size: 8px;
+    margin-top: 20%;
+  }
+  .imageTextIcon {
+    width: 12%;
+  }
+  .carousel-button-group {
+    margin-top: 22%;
+  }
+  .imageText {
+    margin-top: -15%;
+  }
+}
+@media screen and (max-width: 400px) {
+  .mainDiv {
+    height: 50vh;
+    overflow-y: scroll;
+  }
+  .description p {
+    font-size: 16px;
+  }
+  .headingDescription p {
+    font-size: 16px;
+  }
+  .subDetail p {
+    font-size: 18px;
+  }
+  .pageNumber {
+    font-size: 18px;
+  }
+}

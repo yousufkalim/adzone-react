@@ -1,67 +1,96 @@
-.carousel_Slider{
-    position: relative;
+.carousel_Slider {
+  position: relative;
+  width: 100%;
+  margin-bottom: 5%;
 }
-.left_Gradiant{
-    position: absolute;
-    background: linear-gradient(130.91deg, #FFFFFF 60.24%, rgba(255, 255, 255, 0) 94.35%);
-    left: 0;
-    z-index: 100;
-    margin-top: 2%;
-    width: 12%;
-    height: 9vh;
+.carousel_Slider_Sub_Div {
+  margin-top: 1%;
 }
-.right_Gradiant{
-    position: absolute;
-    background: linear-gradient(268.91deg, #FFFFFF 60.24%, rgba(255, 255, 255, 0) 94.35%);
-    right: 0;
-    margin-top: 2%;
-    z-index: 100;
-    width: 12%;
-    height: 9vh;
+.left_Gradiant {
+  position: absolute;
+  background: linear-gradient(
+    268.91deg,
+    #ffffff 40.24%,
+    rgba(255, 255, 255, 0) 94.35%
+  );
+  transform: matrix(-1, 0, 0, 1, 0, 0);
+  left: 0;
+  z-index: 100;
+  width: 15%;
+  height: 7vh;
 }
-.slider_Data{
-    display: flex;
-    align-items: center; 
-    color: #16161E;
-    font-weight: 700;
-    font-size: 14px;
-    background-color: #FAFAFA;
-    border-radius: 20px;
-    margin-top: 20%;
-    padding: 2%;
+.right_Gradiant {
+  position: absolute;
+  background: linear-gradient(
+    268.91deg,
+    #ffffff 60.24%,
+    rgba(255, 255, 255, 0) 94.35%
+  );
+  right: 0;
+  z-index: 100;
+  width: 11%;
+  height: 7vh;
 }
-.slider_Data_Brand_Name{
-   margin-top: 7%;
+.slider_Data {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fafafa;
+  border-radius: 20px;
+  color: #16161e;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 3%;
 }
-.react-multiple-carousel__arrow{
-    background: none;
+.sliderCarousal .react-multiple-carousel__arrow {
+  background: none;
+  box-shadow: none;
 }
-.react-multiple-carousel__arrow:hover{
-    background: none;
+.sliderCarousal .react-multiple-carousel__arrow--left {
+  display: block;
 }
-.react-multiple-carousel__arrow::before{
-    color: #E60965;
+.sliderCarousal .react-multiple-carousel__arrow:hover {
+  background: none;
 }
-
-@media  screen and (max-width: 991px){
-    .slider_Data{
-        font-size: 12px;
-        width: 90%;
-        height: 9vh;
-    }
-.left_Gradiant{
-    height: 13vh;
-}
-.right_Gradiant{
-    height: 13vh;
-}
-}
-
-@media  screen and (max-width: 420px){
-    .react-multiple-carousel__arrow{
-        margin-top: 3%;
-    }
+.sliderCarousal .react-multiple-carousel__arrow::before {
+  color: #e60965;
 }
 
-
-
+@media screen and (max-width: 1150px) {
+  .slider_Data_Image {
+    width: 15%;
+  }
+  .slider_Data_Brand_Name {
+    font-size: 13px;
+  }
+}
+@media screen and (max-width: 991px) {
+  .slider_Data_Brand_Name {
+    font-size: 11px;
+  }
+}
+@media screen and (max-width: 800px) {
+  .slider_Data_Brand_Name {
+    font-size: 9px;
+  }
+}
+@media screen and (max-width: 800px) {
+  .slider_Data_Brand_Name {
+    font-size: 8px;
+  }
+}
+@media screen and (max-width: 650px) {
+  .slider_Data_Brand_Name {
+    font-size: 12px;
+  }
+}
+@media screen and (max-width: 420px) {
+  .left_Gradiant {
+    width: 25%;
+    height: 5vh;
+  }
+  .right_Gradiant {
+    width: 25%;
+    height: 5vh;
+  }
+}

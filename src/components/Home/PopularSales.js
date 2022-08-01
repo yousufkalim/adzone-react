@@ -1,23 +1,19 @@
-import React from 'react'
-import { Container } from 'react-bootstrap';
-import LoopIcon from '@mui/icons-material/Loop';
+import Popualar_Sales_Cards from "../Common/Popular_Sales/Popular_Sales_Cards";
+import { Popular_Sales_Home_Data } from "../Common/Popular_Sales/Popular_Sales_Cards_Data";
 
 function PopularSales() {
-    return (
-        <Container>
-            <div className='popular_Sales_Main'>
-                <h1 className='popular_Sales_Heading'>Popular Sales</h1>
-                <hr className='popular_Sales_Line' />
-                <p className='popular_Sales_Desc'>Lorem Ipsum is simply dummy text of the
-                    printing and typesetting industry.<br />
-                    Lorem Ipsum has been the industry's standard dummy text.</p>
-                <div className='load_More_Sales'>
-                    <LoopIcon className='load_More_Sales_Icon' />&nbsp;&nbsp;
-                    <a href='#'>Load More</a>
-                </div>
-            </div>
-        </Container>
-    )
+  return (
+    <div className="popular_Sales_Main">
+      <h1 className="popular_Sales_Heading">Popular Sales</h1>
+      <hr className="popular_Sales_Line" />
+      <p className="popular_Sales_Description">
+        Lorem Ipsum is simply dummy text of the printing and typesetting
+        industry.
+        <br />
+        Lorem Ipsum has been the industry's standard dummy text.
+      </p>
+      <Popualar_Sales_Cards data={Popular_Sales_Home_Data} />
+    </div>
+  );
 }
-
 export default PopularSales;
