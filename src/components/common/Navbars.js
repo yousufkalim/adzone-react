@@ -54,10 +54,9 @@ function Navbars() {
   const handleOpen = () => setOpen(true);
   const handleClose = () => setOpen(false);
   const [openLogin, setOpenLogin] = useState(false);
-  const handleOpen = () => {};
   return (
     <>
-       {/* {openLogin ? (
+      {/* {openLogin ? (
         <LoginPage openLogin={openLogin} setOpenLogin={setOpenLogin} />
       ) : ( */}
       <div>
@@ -152,12 +151,12 @@ function Navbars() {
                 <Typography>
                   <div className="avatar_Text">
                     <div className="avatar_Text1">Hello!</div>
-                     <Link to="/login" style={{ textDecorationLine: "none" }}>
-                    <div className="avatar_Text2">
-                      <a href="#">Login/</a>
-                      <a href="#">Register</a>
-                    </div>
-                  </Link>
+                    <Link to="/login" style={{ textDecorationLine: "none" }}>
+                      <div className="avatar_Text2">
+                        <a href="#">Login/</a>
+                        <a href="#">Register</a>
+                      </div>
+                    </Link>
                   </div>
                 </Typography>
               </div>
@@ -231,7 +230,6 @@ function Navbars() {
           </Navbar.Collapse>
         </Navbar>
       </div>
-
     </>
   );
 }
