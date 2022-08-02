@@ -2,6 +2,7 @@
 import React from 'react';
 import { Route, Switch } from 'react-router-dom';
 
+import Ad_details from '../containers/Ad_details.js';
 import Signup from '../containers/Signup.js';
 import ChangePassword from '../components/Login/ChangePassword';
 import Login from '../containers/Login';
@@ -13,8 +14,10 @@ import Search404 from '../containers/Search404';
 import ProfileAdress from '../containers/ProfileAddress';
 
 // Routes
+import TermsAndConditions from '../containers/TermsAndConditions';
+import PrivacyPolicy from '../containers/PrivacyPolicy';
+// Routes
 import Home from '../containers/Home.js';
-import Ad_details from '../containers/Ad_details.js';
 import summer_Sale from '../containers/summer_Sale.js';
 import favorite_Sales from '../containers/favorite_Sales.js';
 import favorite_Stores from '../containers/favorite_Stores.js';
@@ -22,7 +25,6 @@ import SearchAds from '../containers/SearchAds.js';
 import SearchStores from '../containers/SearchStores.js';
 import Notification from '../containers/Notification.js';
 
-import Terms_And_Contitions from '../containers/Terms_And_Contitions.js';
 import Privacy_Policy from '../containers/Privacy';
 import Profile from '../containers/Profile.js';
 import ProEdit from '../containers/ProfileEdit';
@@ -43,7 +45,7 @@ const index = () => {
       <Route exact path='/storedetail' component={StoreDetails} />
       <Route exact path='/sales' component={Sales} />
       <Route exact path='/stores' component={Stores} />
-      <Route exact path='/termsandconditions' component={Terms_And_Contitions} />
+      <Route exact path='/termsandconditions' component={TermsAndConditions} />
       <Route exact path='/privacy' component={Privacy_Policy} />
       <Route exact path='/profile' component={Profile} />
       <Route exact path='/profileedit' component={ProEdit} />
