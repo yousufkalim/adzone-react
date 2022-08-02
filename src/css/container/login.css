@@ -1,6 +1,6 @@
 .loginRightDiv {
   background: #ffffff;
-  /* position: relative; */
+  position: relative;
   background-image: url("../../assets/images/Waves.svg");
   background-repeat: no-repeat;
   background-position: bottom;
@@ -25,7 +25,16 @@
 .LoginLeftDiv {
   height: 101vh;
   z-index: 1000;
-  /* width: 100%; */
+  object-fit: cover !important;
+  width: 100%;
+}
+.loginMainDiv{
+  /* display: flex;
+  flex-direction: column;
+  justify-content: space-between; */
+  /* align-items: flex-end; */
+  /* height: 80% !important; */
+  /* background: green; */
 }
 
 .loginDiv {
@@ -46,36 +55,33 @@
   color: #828282;
 }
 
-.googleIcon {
-  width: 70%;
+
+
+.googleButton_ {
+  /* background: #e60965 !important; */
   display: flex;
-  justify-content: flex-start;
+   background: #e60965;
+    width: 60%;
+     align-items: center;
+      border-radius: 10px;
 }
 
-.googleButton {
-  background: #e60965 !important;
-  height: 45px !important;
-  width: 50%;
-  text-transform: initial !important;
-  display: flex !important;
-  justify-content: flex-start !important;
-  border-radius: 10px !important;
-}
-
-.googleButton p {
-  /* margin-left: 12% !important; */
-  margin-bottom: 0 !important;
-}
+/* .googleButton 
+span{
+  background-color: orange;
+} */
 
 .facebookButton {
   display: flex !important;
   justify-content: center !important;
   align-items: center !important;
   background: #e5e5e5 !important;
-  height: 45px !important;
+  /* height: 45px !important; */
   border-radius: 10px !important;
-  width: 10% !important;
+  width: 12% !important;
   margin-left: 2% !important;
+  /* height: 55px !important; */
+  box-shadow: none !important;
 }
 
 .facebookIcon {
@@ -99,6 +105,10 @@
   border-radius: 10px;
   padding-left: 15px;
   margin-bottom: 2%;
+  color: #f94892;
+}
+.inputField:focus{
+  outline: 2px solid #f94892 !important;
 }
 
 .loginFieldTitle {
@@ -107,6 +117,7 @@
   font-size: 18px;
   color: #828282;
   padding-left: 5px;
+  margin-bottom:11px ;
 }
 
 .forgetPassword {
@@ -247,7 +258,101 @@
   border: 2px solid #828282 !important;
   margin-right: 15px !important;
 }
+.linkDecoration{
+  text-decoration-line:none;
+}
+.footerBottomDiv{
+  position: absolute;
+  bottom: 4%;
+  right: 37%;
+  /* display: flex;
+  flex-direction: column;
+  justify-content: flex-end; */
+  /* align-items: flex-end; */
+  /* height: 40%; */
+  /* background: red; */
+}
+.closeIcon_{
+  display: none;
+}
+.googleButtonText{
+  color: #fff;
+   padding-top: 4%;
+    font-weight: 600; 
+}
 
-.linkDecoration {
-  text-decoration-line: none;
+
+@media screen and (max-width:1366px) {
+  .googleButton_{
+height: 50px;
+  }
+  .googleIcon {
+    width: 85%;
+   
+  }
+  
+}
+@media screen and (max-width:768px){
+
+  .closeIcon{
+    display: none;
+  }
+  .closeIcon_{
+    display: flex;
+    position: absolute;
+    right: 2%;
+    top: 2%;
+  }
+  .SignupDiv {
+    margin: 2% 12% 10% 19%;
+}
+.LoginLeftDiv{
+  height: 100%;
+  }
+}
+@media screen and (max-width:600px){
+  .googleButton{
+    width: 70% !important;
+    font-size: 12px !important;
+   
+  }
+  .loginTitle{
+font-size: 20px !important;
+  }
+  .closeIcon{
+    display: none;
+  }
+  .closeIcon_{
+    display: flex;
+    position: absolute;
+    right: 2%;
+    top: 5%;
+  }
+  .loginDiv {
+    margin: 3% 5% 20% 11%;
+}
+.SignupDiv {
+  margin: 2% 0% 10% 10%;
+
+}
+.SignupFooterText{
+  margin-bottom: 10px;
+}
+.footerText{
+  margin-bottom: 10px !important;
+}
+.footerBottomDiv{
+position: absolute;
+bottom: 0;
+right: 0;
+width: 100%;
+}
+.LoginLeftDiv{
+height: 100%;
+}
+.googleButtonText{
+font-size: 14px;
+margin-top: 5%;
+margin-left: 1.2rem;
+}
 }

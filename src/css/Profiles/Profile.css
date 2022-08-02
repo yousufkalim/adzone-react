@@ -1,8 +1,10 @@
 .Profile_Main_Box {
     width: 100%;
-    margin-bottom: 5% !important;
+    /* margin-bottom: 5% !important; */
 }
-
+.Linked_Account_Div_P_Text {
+    margin-bottom: 3%;
+}
 .Account {
 
     font-style: normal;
@@ -123,16 +125,28 @@ label {
 
 .Google_Facebook_text {
     color: white;
-    margin-left: 28% !important;
+    /* margin-left: 28% !important; */
     text-align: center;
     font-weight: 600 !important;
+    display: flex;
+    align-items: flex-start;
 }
 
 .googleButton {
-    width: 75%;
-    height: 5vh;
+    display: flex;
+   background: #e60965 !important;
+    width: 60%;
+     align-items: center;
+      border-radius: 10px;
 }
-
+/* .googleIcon_{
+    width: 85% !important;
+} */
+.googleButtonText_{
+    color: #fff;
+    padding-top: 2%;
+     font-weight: 600; 
+}
 .Delete {
     font-weight: 700;
     font-size: 18px;
@@ -381,13 +395,6 @@ label {
 
 
 
-@media screen and (max-width: 686px) {
-    .googleButton p {
-        margin-left: -2% !important;
-        margin-bottom: 0 !important;
-
-    }
-}
 
 
 
@@ -404,7 +411,7 @@ label {
 
 @media screen and (max-width: 600px) {
     .Input_width {
-        width: 85% !important;
+        width: 100% !important;
     }
 
     .Google_Facebook_text {
@@ -412,7 +419,7 @@ label {
     }
 
     .Form_Group {
-        margin-left: -20% !important;
+        /* margin-left: -20% !important; */
 
     }
 
@@ -461,6 +468,9 @@ label {
     .Connected_btn.MuiButton-root {
         margin-left: 0%;
         margin-top: 5%;
+    }
+    .googleButtonText_{
+      padding-top: 9% !important; 
     }
 
 }

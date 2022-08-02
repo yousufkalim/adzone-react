@@ -23,7 +23,7 @@
 }
 
 .Buttonbox button {
-    padding: 2% 7%;
+    /* padding: 2% 7%; */
     color: #E60965;
     font-weight: 700 !important;
     background-color: #fff;
@@ -31,6 +31,7 @@
     border: 2px solid #CCCCCC;
     outline: none;
     margin-right: 5%;
+    width: 100%;
 }
 
 .Notifications_Title {
