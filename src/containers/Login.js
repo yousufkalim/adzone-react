@@ -47,7 +47,7 @@ export default function Login() {
                 <div style={{ display: 'flex', marginTop: '3%' }}>
                   <div className='googleButton_' onClick={handleOpenConfirmationModal}>
                     <div style={{ padding: '1%', width: '15%' }}>
-                      <GoogleIcon />
+                      <GoogleIcon className='googleIcon' />
                     </div>
                     <div
                       style={{

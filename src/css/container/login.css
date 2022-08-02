@@ -309,6 +309,9 @@ height: 50px;
 .LoginLeftDiv{
   height: 100%;
   }
+  .codeConfirmModal{
+    width: 75% !important;
+  }
 }
 @media screen and (max-width:600px){
   .googleButton{
@@ -354,5 +357,20 @@ height: 100%;
 font-size: 14px;
 margin-top: 5%;
 margin-left: 1.2rem;
+}
+.codeDiv{
+  flex-direction: column;
+}
+.codeConfirmModal{
+  width: 95% !important;
+}
+.forgotModalDescription{
+  padding: 0;
+}
+.modalCodeInput{
+  margin: 3%;
+}
+.googleIcon{
+  width: 100%;
 }
 }
