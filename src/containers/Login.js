@@ -1,16 +1,16 @@
-import React from "react";
-import Grid from "@mui/material/Grid";
-import Loginleftimg from "../assets/images/Loginleftside.svg";
-import CloseRoundedIcon from "@mui/icons-material/CloseRounded";
-import Typography from "@mui/material/Typography";
-import Button from "@mui/material/Button";
-import { ReactComponent as GoogleIcon } from "../assets/images/googleIcon.svg";
-import { ReactComponent as FacebookIcon } from "../assets/images/facebookIcon.svg";
-import Logo from "../assets/images/Logo.svg";
-import ConfirmationCodeModal from "../components/Login/confirmationCodeModal";
-import ForgotPasswordModal from "../components/Login/ForgotPasswordModal";
-import { Link } from "react-router-dom";
-import { motion } from "framer-motion";
+import React from 'react';
+import Grid from '@mui/material/Grid';
+import Loginleftimg from '../assets/images/Loginleftside.svg';
+import CloseRoundedIcon from '@mui/icons-material/CloseRounded';
+import Typography from '@mui/material/Typography';
+import Button from '@mui/material/Button';
+import { ReactComponent as GoogleIcon } from '../assets/images/googleIcon.svg';
+import { ReactComponent as FacebookIcon } from '../assets/images/facebookIcon.svg';
+import Logo from '../assets/images/Logo.svg';
+import ConfirmationCodeModal from '../components/Login/confirmationCodeModal';
+import ForgotPasswordModal from '../components/Login/ForgotPasswordModal';
+import { Link } from 'react-router-dom';
+import { motion } from 'framer-motion';
 
 export default function Login() {
   const [open, setOpen] = React.useState(false);
@@ -20,65 +20,77 @@ export default function Login() {
     setOpen(true);
   };
   const handleOpenConfirmationModal = () => {
-    console.log("===>");
+    console.log('===>');
     setOpenConfirmationCode(true);
   };
   return (
     <>
-      <motion.div animate={{ y: [-1000, 0] }} transition={{ ease: "easeOut", duration: 1 }}>
-        <Grid container spacing={0} className="mainGrid">
-          <Grid md={3.8} sx={{ xs: "none" }}>
-            <img src={Loginleftimg} className="LoginLeftDiv" />
-          </Grid>
-          <Grid xs={12} sm={12} md={8.2} className="loginRightDiv">
-            <Link to="/" className="linkDecoration">
-              <div className="closeIcon">
+      <motion.div animate={{ y: [-1000, 0] }} transition={{ ease: 'easeOut', duration: 1 }}>
+        <Grid container spacing={0} className='mainGrid'>
+          <Grid xs={12} sm={12} md={3.8} style={{ objectFit: 'cover' }}>
+            <Link to='/' className='linkDecoration'>
+              <div className='closeIcon_'>
                 <CloseRoundedIcon />
               </div>
             </Link>
-            <div className="loginDiv">
-              <Typography className="loginTitle">Sign in to AdZone!</Typography>
-              <div style={{ display: "flex", marginTop: "3%" }}>
-                <Button
-                  variant="contained"
-                  startIcon={<GoogleIcon className="googleIcon" />}
-                  className="googleButton"
-                  onClick={handleOpenConfirmationModal}
-                >
-                  <p>Sign in with Google</p>
-                </Button>
-                <Button variant="contained" startIcon={<FacebookIcon className="facebookIcon" />} className="facebookButton" />
+            <img src={Loginleftimg} className='LoginLeftDiv' />
+          </Grid>
+          <Grid xs={12} sm={12} md={8.2} className='loginRightDiv'>
+            <Link to='/' className='linkDecoration'>
+              <div className='closeIcon'>
+                <CloseRoundedIcon />
               </div>
-              <div style={{ display: "flex" }}>
-                <div className="empty"></div>
-                <p className="orDiv">Or</p>
-                <div className="empty"></div>
-              </div>
-
-              <div style={{ marginTop: "5%", marginBottom: "10%" }}>
-                <p className="loginFieldTitle">Name</p>
-                <input type="text" className="inputField" placeholder="Enter your name" />
-
-                <p className="loginFieldTitle">Password</p>
-                <input type="password" className="inputField" placeholder="Enter your name" />
-                <div style={{ display: "flex", justifyContent: "flex-end", width: "90%" }}>
-                  <p className="forgetPassword" onClick={() => handleOpen()}>
-                    Forgot password?
-                  </p>
+            </Link>
+            <div className='loginMainDiv'>
+              <div className='loginDiv'>
+                <Typography className='loginTitle'>Sign in to AdZone!</Typography>
+                <div style={{ display: 'flex', marginTop: '3%' }}>
+                  <div className='googleButton_' onClick={handleOpenConfirmationModal}>
+                    <div style={{ padding: '1%', width: '15%' }}>
+                      <GoogleIcon />
+                    </div>
+                    <div
+                      style={{
+                        textAlign: 'center',
+                        width: '80%',
+                      }}
+                    >
+                      <p className='googleButtonText'>Sign in with Google</p>
+                    </div>
+                  </div>
+                  <Button variant='contained' startIcon={<FacebookIcon className='facebookIcon' />} className='facebookButton' />
                 </div>
-                <Button variant="contained" className="LoginButton">
-                  Sign in
-                </Button>
+                <div style={{ display: 'flex' }}>
+                  <div className='empty'></div>
+                  <p className='orDiv'>Or</p>
+                  <div className='empty'></div>
+                </div>
+
+                <div style={{ marginTop: '5%', marginBottom: '10%' }}>
+                  <p className='loginFieldTitle'>Name</p>
+                  <input type='text' className='inputField' placeholder='Enter your name' />
+
+                  <p className='loginFieldTitle'>Password</p>
+                  <input type='password' className='inputField' placeholder='Enter your name' />
+                  <div style={{ display: 'flex', justifyContent: 'flex-end', width: '90%' }}>
+                    <p className='forgetPassword' onClick={() => handleOpen()}>
+                      Forgot password?
+                    </p>
+                  </div>
+                  <Button variant='contained' className='LoginButton'>
+                    Sign in
+                  </Button>
+                </div>
               </div>
-            </div>
-            <div>
-              <p className="footerText">
-                Dont have an account?
-                <Link to="/signup" className="linkDecoration">
-                  <span className="footerSpanText">Sign Up</span>
-                </Link>
-              </p>
-              {/* <img src={Footersvg} className="footerSvg" /> */}
+              <div className='footerBottomDiv'>
+                <p className='footerText'>
+                  Dont have an account?
+                  <Link to='/signup' className='linkDecoration'>
+                    <span className='footerSpanText'> Sign Up</span>
+                  </Link>
+                </p>
+                {/* <img src={Footersvg} className="footerSvg" /> */}
+              </div>
             </div>
           </Grid>
         </Grid>
