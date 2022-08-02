@@ -10,7 +10,6 @@ import PopularSales from '../components/Home/PopularSales';
 import PopularStore from '../components/Home/PopularStore';
 import Footer from '../components/Common/Footer';
 import ChooseInterest from './choose_Interest';
-import AppAdd from '../components/Home/AppAdd';
 
 // Home Component
 export default function Home() {
