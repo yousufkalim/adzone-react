@@ -15,9 +15,7 @@ import Storeimg14 from "../../assets/cardstoreimg14.svg";
 import Storeimg15 from "../../assets/cardstoreimg15.svg";
 import Storeimg16 from "../../assets/cardstoreimg16.svg";
 import Storeimg17 from "../../assets/cardstoreimg17.svg";
-
 import trendingtag from "../../assets/trendingTAG.svg";
-
 import band1 from "../../assets/Profilejj.svg";
 import band2 from "../../assets/breakout.svg";
 import band3 from "../../assets/freeperry.svg";

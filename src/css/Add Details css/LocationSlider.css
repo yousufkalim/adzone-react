@@ -13,32 +13,24 @@
     color: #16161E;
 }
 
-.react-multiple-carousel__arrow {
+.py-3 .react-multiple-carousel__arrow {
     background: #FFFFFF;
     box-shadow: 0px 3px 12px rgba(140, 138, 138, 0.15);
 
 }
 
-.react-multiple-carousel__arrow--left {
+.py-3 .react-multiple-carousel__arrow--left {
     display: none;
 }
 
-.react-multiple-carousel__arrow::before {
+.py-3 .react-multiple-carousel__arrow::before {
     color: rgba(249, 72, 146, 1);
 
 }
 
-.react-multiple-carousel__arrow:hover {
+.py-3 .react-multiple-carousel__arrow:hover {
     background: none;
 }
-
-
-
-/* ---------------------------- */
-
-/* cards */
-
-/* -------------------------------*/
 
 .Pia_Text_with_JunaidJamshaid_Card_Text {
     margin-left: 3%;
@@ -229,29 +221,22 @@
     }
 }
 
-@media screen and (max-width: 1281px) {
-    .Location_sliderMoving_div {
-        /* position: relative;
-        width: 100%;
+@media screen and (max-width: 1281px) {}
 
-        left: 50%; */
+.j {
+    font-style: normal;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 30px;
+    color: #16161E;
 
-    }
-
-    .j {
-        font-style: normal;
-        font-weight: 500;
-        font-size: 12px;
-        line-height: 30px;
-        color: #16161E;
-
-    }
-
-    .JunaidJamshaid_Card_Text {
-        margin-top: -1%;
-        font-size: 16px;
-    }
 }
+
+.JunaidJamshaid_Card_Text {
+    margin-top: -1%;
+    font-size: 16px;
+}
+
 
 @media screen and (max-width: 1281px) {
     .j {

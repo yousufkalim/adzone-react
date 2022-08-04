@@ -1,0 +1,11 @@
+.termsMainDiv{
+    background-image: url("../../../assets/TermsLogo.svg");
+    background-repeat: no-repeat;
+    background-size: 100% 50%;
+    background-position: center;
+    
+}
+.termsDescription{
+    font-size: 14px;
+    color: #A0A0A0;
+}

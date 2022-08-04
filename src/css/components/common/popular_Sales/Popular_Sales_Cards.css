@@ -72,7 +72,7 @@
   width: 100%;
 }
 .discountTextDiv h1 {
-  font-size: 22px;
+  font-size: 20px;
   font-weight: 600;
 }
 .discountTextDiv h2 {
@@ -91,7 +91,7 @@
   width: 90%;
 }
 .cardText h1 {
-  font-size: 20px;
+  font-size: 16px;
   font-weight: 500;
   color: #16161e;
 }
@@ -100,7 +100,7 @@
   align-items: center;
 }
 .card_Text_Location_Text {
-  font-size: 16px;
+  font-size: 14px;
   font-weight: 500;
 }
 @media screen and (max-width: 900px) {

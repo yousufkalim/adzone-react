@@ -1,47 +1,44 @@
-.pre_bar {
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    font-weight: 400;
-    font-size: 14px;
-    line-height: 21px;
-    width: auto !important;
+.Perbar_Text_Size {
+    width: 80% !important;
+    margin-left: 10% !important;
+    font-size: 1rem;
+    margin-top: 3%;
+    font-weight: bold;
 }
 
-.pre_bar_Items {
-    width: 70%;
-    display: flex;
-    justify-content: flex-start;
-}
+@media screen and (max-width: 776px) {
 
 
-@media screen and (max-device-width: 768px) and (min-device-width: 425px) {
+    .css-1gqyz35-MuiTypography-root {
+        font-weight: 500 !important;
+        font-size: 0.8rem !important;
 
 
 
-    .pre_bar_Items {
-        width: 111%;
-        display: flex;
+        width: 100% !important;
     }
 
-}
 
-@media screen and (max-device-width: 575px) and (min-device-width:471px) {
+    .GreaterSign {
+        font-size: 1.5rem !important;
 
-
-    .pre_bar_Items {
-        width: 115%;
-        display: flex;
-        font-size: 11px;
     }
 }
 
-@media screen and (max-device-width: 471px) and (min-device-width:320px) {
+@media screen and (max-width: 660px) {
 
 
-    .pre_bar_Items {
-        width: 115%;
-        display: flex;
-        font-size: 9px;
+    .css-1gqyz35-MuiTypography-root {
+        font-weight: 500 !important;
+        font-size: 0.6rem !important;
+
+
+
+        width: 100% !important;
+    }
+
+    .GreaterSign {
+        font-size: 1rem !important;
+
     }
 }
