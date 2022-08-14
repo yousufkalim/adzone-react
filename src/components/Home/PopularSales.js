@@ -1,7 +1,7 @@
 import Popualar_Sales_Cards from '../Common/Popular_Sales/Popular_Sales_Cards';
 import { Popular_Sales_Home_Data } from '../Common/Popular_Sales/Popular_Sales_Cards_Data';
 
-function PopularSales() {
+function PopularSales(props) {
   return (
     <div className='popular_Sales_Main'>
       <h1 className='popular_Sales_Heading'>Popular Sales</h1>
@@ -11,7 +11,7 @@ function PopularSales() {
         <br />
         Lorem Ipsum has been the industry's standard dummy text.
       </p>
-      <Popualar_Sales_Cards data={Popular_Sales_Home_Data} />
+      <Popualar_Sales_Cards data={props.getTrendingAds} />
     </div>
   );
 }

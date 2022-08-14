@@ -92,7 +92,6 @@ const Profile_Slidebar = () => {
           <ul class='list-unstyled components Visible pt-5 border-danger'>
             <div className='Hover_Div d-flex justify-content-center  '>
               <li className='d-flex justify-content-center List_div'>
-                {console.log(isActive, 'active')}
                 <Link className={`${isActive === 1 && 'active'} Account`} to='/profile'>
                   <HouseIcon className='icons' />
                 </Link>

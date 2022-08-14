@@ -2,7 +2,7 @@ import React from 'react';
 import PopularStoreCards from '../Common/Popular_store/Popular_Store_Cards';
 import { Popular_Store_Home_Data } from '../Common/Popular_store/Popular_Store_Cards_Data';
 
-function PopularStore() {
+function PopularStore(props) {
   return (
     <>
       <div className='popular_Store_Main'>
@@ -14,7 +14,7 @@ function PopularStore() {
           Lorem Ipsum has been the industry's standard dummy text.
         </p>
         <div>
-          <PopularStoreCards data={Popular_Store_Home_Data} />
+          <PopularStoreCards data={[...props.allBrands]} />
         </div>
       </div>
     </>

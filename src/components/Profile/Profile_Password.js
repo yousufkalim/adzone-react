@@ -4,36 +4,57 @@ import Visibility from '@material-ui/icons/Visibility';
 import VisibilityOff from '@material-ui/icons/VisibilityOff';
 import Input from '@material-ui/core/Input';
 import Button from '@mui/material/Button';
-
+import API from '../../api';
+import { toast } from 'react-toastify';
 import Profile_Slidebar from '../Common/Profile_Slide_Bar';
 const Profile_Password = () => {
+  const user = JSON.parse(localStorage.getItem('user'));
+
+  const handleChangePassword = () => {
+    API('put', `/auth/password/${user._id}`, {
+      oldPassword: values.oldPassword,
+      newPassword: values.newPassword,
+      confirmPassword: values.confirmPassword,
+    }).then((res) => {
+      setValues({
+        oldPassword: '',
+        newPassword: '',
+        confirmPassword: '',
+        showConfirmPassword: false,
+        shownewpassword: false,
+        showoldpassword: false,
+      });
+      console.log('res', res);
+      toast.success('Password changed sucessfully');
+    });
+  };
   const [values, setValues] = React.useState({
-    oldpassword: '',
-    newpassword: '',
-    password: '',
-    showPassword: false,
+    oldPassword: '',
+    newPassword: '',
+    confirmPassword: '',
+    showConfirmPassword: false,
     shownewpassword: false,
     showoldpassword: false,
   });
 
   const handleClickShowPassword = (value) => {
-    if (value == 'password') {
+    if (value == 'confirmPassword') {
       setValues({
-        showPassword: !values?.showPassword,
+        showConfirmPassword: !values?.showConfirmPassword,
         shownewpassword: false,
         showoldpassword: false,
       });
     }
-    if (value == 'oldpassword') {
+    if (value == 'oldPassword') {
       setValues({
-        showPassword: false,
+        showConfirmPassword: false,
         shownewpassword: false,
         showoldpassword: !values?.showoldpassword,
       });
     }
-    if (value == 'newpassword') {
+    if (value == 'newPassword') {
       setValues({
-        showPassword: false,
+        showConfirmPassword: false,
         shownewpassword: !values?.shownewpassword,
         showoldpassword: false,
       });
@@ -69,10 +90,10 @@ const Profile_Password = () => {
                       className='form_Input  Form_Input_Password'
                       placeholder='Old Password'
                       type={values.showoldpassword ? 'text' : 'password'}
-                      onChange={handlePasswordChange('oldpassword')}
-                      value={values.oldpassword}
+                      onChange={handlePasswordChange('oldPassword')}
+                      value={values.oldPassword}
                       endAdornment={
-                        <IconButton onClick={() => handleClickShowPassword('oldpassword')}>
+                        <IconButton onClick={() => handleClickShowPassword('oldPassword')}>
                           {values.showoldpassword ? <Visibility /> : <VisibilityOff />}
                         </IconButton>
                       }
@@ -88,10 +109,10 @@ const Profile_Password = () => {
                       className='form_Input  Form_Input_Password'
                       type={values.shownewpassword ? 'text' : 'password'}
                       placeholder='New Password'
-                      onChange={handlePasswordChange('newpassword')}
-                      value={values.newpassword}
+                      onChange={handlePasswordChange('newPassword')}
+                      value={values.newPassword}
                       endAdornment={
-                        <IconButton onClick={() => handleClickShowPassword('newpassword')}>
+                        <IconButton onClick={() => handleClickShowPassword('newPassword')}>
                           {values.shownewpassword ? <Visibility /> : <VisibilityOff />}
                         </IconButton>
                       }
@@ -100,18 +121,18 @@ const Profile_Password = () => {
                 </div>
                 <div class='form-group col-md-6 mt-3'>
                   <label className='Input_Label' for='inputPassword4'>
-                    Password
+                    Confirm Password
                   </label>
                   <div className='Password_input_Div'>
                     <Input
                       className='form_Input  Form_Input_Password'
-                      type={values.showPassword ? 'text' : 'password'}
-                      onChange={handlePasswordChange('password')}
-                      placeholder='Password'
-                      value={values.password}
+                      type={values.showConfirmPassword ? 'text' : 'password'}
+                      onChange={handlePasswordChange('confirmPassword')}
+                      placeholder='Confirm Password'
+                      value={values.confirmPassword}
                       endAdornment={
-                        <IconButton onClick={() => handleClickShowPassword('password')}>
-                          {values.showPassword ? <Visibility /> : <VisibilityOff />}
+                        <IconButton onClick={() => handleClickShowPassword('confirmPassword')}>
+                          {values.showConfirmPassword ? <Visibility /> : <VisibilityOff />}
                         </IconButton>
                       }
                     />
@@ -123,6 +144,7 @@ const Profile_Password = () => {
                 className='Save_btn_in_Password'
                 variant=' '
                 style={{ color: ' white', background: 'rgba(230, 9, 101, 1)' }}
+                onClick={handleChangePassword}
               >
                 Change
               </Button>

@@ -5,9 +5,26 @@ import Button from '@mui/material/Button';
 import { ReactComponent as Facebook } from '../../assets/facebookIcon.svg';
 import { ReactComponent as GoogleIcon } from '../../assets/images/googleIcon.svg';
 import Edit from '../../assets/Edit.svg';
+import moment from 'moment';
+import API from '../../api';
 
 import Profile_Slidebar from '../Common/Profile_Slide_Bar';
 const USerProfile = () => {
+  const user = JSON.parse(localStorage.getItem('user'));
+  const [updateData, setUpdateData] = React.useState({
+    name: '',
+    phone_number: '',
+    image: '',
+  });
+  const [showButton, setShowButton] = React.useState(false);
+
+  const deleteUser = async () => {
+    API('delete', `/users/${user._id}`).then((res) => {
+      console.log('delete', res);
+      // setAllCategories(res.data);
+    });
+  };
+
   return (
     <>
       {/* -------------Profile Component--------------- */}
@@ -24,8 +41,8 @@ const USerProfile = () => {
                 <div className='col-12 col-ms-6 col-md-6 col-xl-6 col-lg-6   '>
                   {/*-----------User Section--------------  */}
                   <div className='User'>
-                    <p className='User_Name  '>Elisha Lazar </p>
-                    <p className='Member'>Member Since: 2021</p>
+                    <p className='User_Name  '>{user ? user.name : 'John Doe'}</p>
+                    <p className='Member'>Member Since: {`${moment(user ? user.createdAt : 'No date found').format('YYYY')}`}</p>
                   </div>
                 </div>
                 <div className='col-12 col-ms-6 col-md-6 col-xl-6 col-lg-6 '>
@@ -48,14 +65,23 @@ const USerProfile = () => {
                   <label className='Input_Label ' for='inputEmail4'>
                     First Name
                   </label>
-                  <input className='form_Input  ' placeholder='First Name' />
+                  <input
+                    className='form_Input  '
+                    // value={update.name}
+                    defaultValue={user ? user.name : 'No user found'}
+                    onChange={() => setShowButton(true)}
+                  />
                 </div>
 
                 <div class='form-group Form_Group col-md-6'>
                   <label className='Input_Label' for='inputPassword4'>
                     Last Name
                   </label>
-                  <input className='form_Input  ' placeholder='Last Name' />
+                  <input
+                    className='form_Input  '
+                    defaultValue={user ? user.name : 'No user found'}
+                    onChange={() => setShowButton(true)}
+                  />
                 </div>
               </div>
 
@@ -64,7 +90,11 @@ const USerProfile = () => {
                   <label className='Input_Label' for='inputEmail4'>
                     Email
                   </label>
-                  <input className='form_Input  ' placeholder='Email' />
+                  <input
+                    className='form_Input  '
+                    defaultValue={user ? user.email : 'No email found'}
+                    onChange={() => setShowButton(true)}
+                  />
                 </div>
                 <div class='form-group Form_Group col-md-5'>
                   <label className='Input_Label' for='inputPassword4'>
@@ -138,11 +168,20 @@ const USerProfile = () => {
             <hr style={{ width: '95%', marginTop: '5%' }} />
             <div className='Delete_div   '>
               <p className='container Linked_Account_Title_Delete mt-5  w-75'>Delete Account</p>
-              <p className='Delete'>Delete</p>
+              <p className='Delete' onClick={deleteUser}>
+                Delete
+              </p>
             </div>
             <p className='container Linked_Account_Text1  w-75'>
               Lorem Ipsum is simply dummy text of the printing and typesetting industry
             </p>
+            {showButton ? (
+              <Button className='Save_btn ' variant='outlined ' style={{ color: ' white', background: 'rgba(230, 9, 101, 1)' }}>
+                Save Changes
+              </Button>
+            ) : (
+              ''
+            )}
           </div>
         </div>
       </div>

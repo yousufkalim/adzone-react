@@ -11,17 +11,43 @@ import ConfirmationCodeModal from '../components/Login/confirmationCodeModal';
 import ForgotPasswordModal from '../components/Login/ForgotPasswordModal';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
+import API from '../api';
+import { toast } from 'react-toastify';
+import { useHistory } from 'react-router-dom';
 
 export default function Login() {
+  const history = useHistory();
+
   const [open, setOpen] = React.useState(false);
   const [openConfirmationCode, setOpenConfirmationCode] = React.useState(false);
+  const [login, setLogin] = React.useState({
+    email: '',
+    password: '',
+  });
 
   const handleOpen = () => {
     setOpen(true);
   };
   const handleOpenConfirmationModal = () => {
-    console.log('===>');
     setOpenConfirmationCode(true);
+  };
+
+  const handleChange = (name, value) => {
+    setLogin({ ...login, [name]: value });
+  };
+  const handleLogin = () => {
+    API('post', `/auth/login`, login).then((res) => {
+      setLogin({
+        email: '',
+        password: '',
+      });
+      console.log('res', res);
+      toast.success('Login sucessfull');
+      localStorage.setItem('user', JSON.stringify(res.data.user));
+      localStorage.setItem('token', res.data.token);
+
+      history.push('/');
+    });
   };
   return (
     <>
@@ -67,17 +93,31 @@ export default function Login() {
                 </div>
 
                 <div style={{ marginTop: '5%', marginBottom: '10%' }}>
-                  <p className='loginFieldTitle'>Name</p>
-                  <input type='text' className='inputField' placeholder='Enter your name' />
+                  <p className='loginFieldTitle'>Email</p>
+                  <input
+                    type='text'
+                    className='inputField'
+                    placeholder='Enter your email'
+                    value={login.email}
+                    name='email'
+                    onChange={(e) => handleChange(e.target.name, e.target.value)}
+                  />
 
                   <p className='loginFieldTitle'>Password</p>
-                  <input type='password' className='inputField' placeholder='Enter your name' />
+                  <input
+                    type='password'
+                    className='inputField'
+                    placeholder='Enter your password'
+                    name='password'
+                    value={login.password}
+                    onChange={(e) => handleChange(e.target.name, e.target.value)}
+                  />
                   <div style={{ display: 'flex', justifyContent: 'flex-end', width: '90%' }}>
                     <p className='forgetPassword' onClick={() => handleOpen()}>
                       Forgot password?
                     </p>
                   </div>
-                  <Button variant='contained' className='LoginButton'>
+                  <Button variant='contained' className='LoginButton' onClick={handleLogin}>
                     Sign in
                   </Button>
                 </div>
