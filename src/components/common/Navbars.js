@@ -8,7 +8,6 @@ import ListItemIcon from '@mui/material/ListItemIcon';
 import Divider from '@mui/material/Divider';
 import IconButton from '@mui/material/IconButton';
 import Typography from '@mui/material/Typography';
-import NestedMenuItem from 'material-ui-nested-menu-item';
 import { Navbar, NavDropdown, Nav, Form, FormControl } from 'react-bootstrap';
 import { Link } from 'react-router-dom';
 import { useHistory } from 'react-router-dom';
@@ -134,16 +133,16 @@ function Navbars() {
         <LoginPage openLogin={openLogin} setOpenLogin={setOpenLogin} />
       ) : ( */}
         <div>
-          <Modal open={open} onClose={handleClose} aria-labelledby='modal-modal-title' aria-describedby='modal-modal-description'>
+          <Modal open={open} onClose={handleClose} aria-labelledby="modal-modal-title" aria-describedby="modal-modal-description">
             <Box sx={style}>
-              <div className='navbarModal'>
+              <div className="navbarModal">
                 <div>
-                  <Typography id='modal-modal-title' variant='h6' component='h2'>
+                  <Typography id="modal-modal-title" variant="h6" component="h2">
                     <span> Location </span>
                   </Typography>
                 </div>
-                <div className='navbarModalTextField'>
-                  <TextField className='' id='standard-basic' label='Set your location' />
+                <div className="navbarModalTextField">
+                  <TextField className="" id="standard-basic" label="Set your location" />
                   <div>
                     <img src={currentLocation} />
                   </div>
@@ -152,24 +151,24 @@ function Navbars() {
             </Box>
           </Modal>
         </div>
-        <div className='navbarMainDiv'>
-          <Navbar expand='lg' className='navbar_'>
-            <div className='navbar_Main_Logo'>
-              <div className='navbar_Logo' onClick={handleClickLogo} style={{ cursor: 'pointer' }}>
+        <div className="navbarMainDiv">
+          <Navbar expand="lg" className="navbar_">
+            <div className="navbar_Main_Logo">
+              <div className="navbar_Logo" onClick={handleClickLogo} style={{ cursor: 'pointer' }}>
                 <img src={Logo} />
-                <div className='logo_Text'>AdZone</div>
+                <div className="logo_Text">AdZone</div>
               </div>
             </div>
-            <Navbar.Toggle aria-controls='basic-navbar-nav' style={{ color: '#E60965' }} />
-            <Navbar.Collapse id='basic-navbar-nav'>
-              <Nav.Link className='navigation_Link'>
-                <div className='navigation'>
-                  <LocationOffIcon className='locationIcon' />
-                  <Typography className='navigationClass'>
-                    <div className='navigationText'>
-                      <div className='navigationText1'>No Access</div>
-                      <div className='navigationText2'>
-                        <a href='#' onClick={handleOpen}>
+            <Navbar.Toggle aria-controls="basic-navbar-nav" style={{ color: '#E60965' }} />
+            <Navbar.Collapse id="basic-navbar-nav">
+              <Nav.Link className="navigation_Link">
+                <div className="navigation">
+                  <LocationOffIcon className="locationIcon" />
+                  <Typography className="navigationClass">
+                    <div className="navigationText">
+                      <div className="navigationText1">No Access</div>
+                      <div className="navigationText2">
+                        <a href="#" onClick={handleOpen}>
                           Set Location
                         </a>
                       </div>
@@ -177,14 +176,14 @@ function Navbars() {
                   </Typography>
                 </div>
               </Nav.Link>
-              <div className='navbar_Search_Bar'>
-                <Form className='d-flex navbarSearchBarForm'>
-                  <div className='navbarFormControlDiv'>
+              <div className="navbar_Search_Bar">
+                <Form className="d-flex navbarSearchBarForm">
+                  <div className="navbarFormControlDiv">
                     <NavDropdown
-                      className='dropdown'
+                      className="dropdown"
                       title={selected ? selected : 'All'}
-                      defaultTitle='All'
-                      id='navbarScrollingDropdown'
+                      defaultTitle="All"
+                      id="navbarScrollingDropdown"
                     >
                       <NavDropdown.Item onClick={(e) => setSelected('All')}>All</NavDropdown.Item>
                       <NavDropdown.Item onClick={(e) => setSelected('Brands')}>Brands</NavDropdown.Item>
@@ -192,57 +191,57 @@ function Navbars() {
                     </NavDropdown>
                     <img src={Line1} />
                     <FormControl
-                      className='navbar_Search_Bar_Field'
-                      type='search'
-                      placeholder='Search Sales and Stores'
-                      aria-label='Search'
+                      className="navbar_Search_Bar_Field"
+                      type="search"
+                      placeholder="Search Sales and Stores"
+                      aria-label="Search"
                       value={search}
                       onChange={(e) => {
                         setSearch(e.target.value);
                       }}
                     />
-                    <SearchIcon className='searchIcon nav1' onClick={Search} />
+                    <SearchIcon className="searchIcon nav1" onClick={Search} />
                   </div>
                 </Form>
               </div>
-              <div className='flag flag_Link navigation_Link'>
-                <div className='flagPakistan'>
+              <div className="flag flag_Link navigation_Link">
+                <div className="flagPakistan">
                   <img src={pakistanflag} />
                 </div>
-                <div className='pakistan_Flag_Arrow'>
+                <div className="pakistan_Flag_Arrow">
                   <KeyboardArrowDownIcon />
                 </div>
               </div>
-              <Nav.Link className='navigation_Link'>
-                <div className='avatar'>
+              <Nav.Link className="navigation_Link">
+                <div className="avatar">
                   <IconButton
-                    direction='row'
+                    direction="row"
                     spacing={2}
                     onClick={handleClick}
-                    size='small'
+                    size="small"
                     sx={{ ml: 2 }}
                     aria-controls={open ? 'account-menu' : undefined}
-                    aria-haspopup='true'
+                    aria-haspopup="true"
                     aria-expanded={open ? 'true' : undefined}
                   >
-                    <Avatar alt='Remy Sharp' />
+                    <Avatar alt="Remy Sharp" />
                   </IconButton>
                   &nbsp;
                   <Typography>
-                    <div className='avatar_Text'>
-                      <div className='avatar_Text1'>Hello!</div>
+                    <div className="avatar_Text">
+                      <div className="avatar_Text1">Hello!</div>
                       {user ? (
                         <>
-                          <div className='avatar_Text2'>
-                            <a href='#'>{user ? user.name : 'Register'}</a>
+                          <div className="avatar_Text2">
+                            <a href="#">{user ? user.name : 'Register'}</a>
                           </div>
                         </>
                       ) : (
                         <>
-                          <Link to='/login' style={{ textDecorationLine: 'none' }}>
-                            <div className='avatar_Text2'>
-                              <a href='#'>Login/</a>
-                              <a href='#'>Register</a>
+                          <Link to="/login" style={{ textDecorationLine: 'none' }}>
+                            <div className="avatar_Text2">
+                              <a href="#">Login/</a>
+                              <a href="#">Register</a>
                             </div>
                           </Link>
                         </>
@@ -251,64 +250,64 @@ function Navbars() {
                   </Typography>
                 </div>
               </Nav.Link>
-              <Nav className='navbar_Slider flex-column'>
+              <Nav className="navbar_Slider flex-column">
                 <ul>
-                  <div className='list_Items_Navbar'>
-                    <Link to='/'>
+                  <div className="list_Items_Navbar">
+                    <Link to="/">
                       <li>
                         {' '}
                         <img src={womenclothes} /> &nbsp; Women Clothes
                       </li>
                     </Link>
-                    <Link to='/'>
+                    <Link to="/">
                       <li>
                         {' '}
                         <img src={menclothes} /> &nbsp; Men Clothes
                       </li>
                     </Link>
-                    <Link to='/'>
+                    <Link to="/">
                       <li>
                         {' '}
                         <img src={football} /> &nbsp; Sports
                       </li>
                     </Link>
-                    <Link to='/'>
+                    <Link to="/">
                       <li>
                         {' '}
                         <img src={cafe} /> &nbsp; Cafe
                       </li>
                     </Link>
-                    <Link to='/'>
+                    <Link to="/">
                       <li>
                         {' '}
                         <img src={restaurants} /> &nbsp; Restaurants
                       </li>
                     </Link>
-                    <Link to='/'>
+                    <Link to="/">
                       <li>
                         {' '}
                         <img src={hotels} /> &nbsp; Hotel & Resorts
                       </li>
                     </Link>
-                    <Link to='/'>
+                    <Link to="/">
                       <li>
                         {' '}
                         <img src={phone} /> &nbsp; Mobiles & Laptops
                       </li>
                     </Link>
-                    <Link to='/'>
+                    <Link to="/">
                       <li>
                         {' '}
                         <img src={game} /> &nbsp; Women Clothes
                       </li>
                     </Link>
-                    <Link to='/'>
+                    <Link to="/">
                       <li>
                         {' '}
                         <img src={electronics} /> &nbsp; Electronics
                       </li>
                     </Link>
-                    <Link to='/'>
+                    <Link to="/">
                       <li>
                         {' '}
                         <img src={saloon} /> &nbsp; Saloon & Spa
@@ -341,7 +340,7 @@ function Navbars() {
      </Box> */}
           <Menu
             anchorEl={anchorEl}
-            id='account-menu'
+            id="account-menu"
             open={openMenu}
             onClose={handleCloseMenu}
             // onClick={handleCloseMenu}
@@ -387,9 +386,9 @@ function Navbars() {
                 <p style={{ margin: '0', fontSize: '14px', color: '#828282' }}>{user ? user.email : 'No email found'}</p>
               </div>
             </MenuItem>
-            <Divider sx={{ color: '#DBDBDB', height: '2px !important' }} variant='middle' />
+            <Divider sx={{ color: '#DBDBDB', height: '2px !important' }} variant="middle" />
 
-            <MenuItem className='NavMenuItems' onClick={() => setOpenFavorite(!openFavorite)}>
+            <MenuItem className="NavMenuItems" onClick={() => setOpenFavorite(!openFavorite)}>
               <ListItemIcon>
                 <Favorite />
               </ListItemIcon>
@@ -397,13 +396,13 @@ function Navbars() {
             </MenuItem>
             {openFavorite && (
               <div style={{ paddingLeft: '5%' }}>
-                <MenuItem className='NavMenuItems' onClick={handleFavoriteStores}>
+                <MenuItem className="NavMenuItems" onClick={handleFavoriteStores}>
                   <ListItemIcon>
                     <Stores />
                   </ListItemIcon>
                   Stores
                 </MenuItem>
-                <MenuItem className='NavMenuItems' onClick={handleFavoriteSales}>
+                <MenuItem className="NavMenuItems" onClick={handleFavoriteSales}>
                   <ListItemIcon>
                     <Sales />
                   </ListItemIcon>
@@ -411,29 +410,29 @@ function Navbars() {
                 </MenuItem>
               </div>
             )}
-            <MenuItem className='NavMenuItems' onClick={handleNotification}>
+            <MenuItem className="NavMenuItems" onClick={handleNotification}>
               <ListItemIcon>
                 <Notification />
               </ListItemIcon>
               Notification
             </MenuItem>
-            <Divider sx={{ color: '#DBDBDB', height: '2px !important' }} variant='middle' />
-            <MenuItem className='NavMenuItems' onClick={handleTermsandConditions}>
+            <Divider sx={{ color: '#DBDBDB', height: '2px !important' }} variant="middle" />
+            <MenuItem className="NavMenuItems" onClick={handleTermsandConditions}>
               <ListItemIcon>
-                <Terms fontSize='small' />
+                <Terms fontSize="small" />
               </ListItemIcon>
               Terms and Conditions
             </MenuItem>
-            <MenuItem className='NavMenuItems' onClick={handlePrivacyPolicy}>
+            <MenuItem className="NavMenuItems" onClick={handlePrivacyPolicy}>
               <ListItemIcon>
-                <Privacy fontSize='small' />
+                <Privacy fontSize="small" />
               </ListItemIcon>
               Privacy Policy
             </MenuItem>
-            <Divider sx={{ color: '#DBDBDB', height: '2px !important' }} variant='middle' />
-            <MenuItem className='NavMenuItems' onClick={handleLogout}>
+            <Divider sx={{ color: '#DBDBDB', height: '2px !important' }} variant="middle" />
+            <MenuItem className="NavMenuItems" onClick={handleLogout}>
               <ListItemIcon>
-                <SignOut fontSize='small' />
+                <SignOut fontSize="small" />
               </ListItemIcon>
               Sign out
             </MenuItem>
