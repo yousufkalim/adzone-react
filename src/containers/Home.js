@@ -10,13 +10,21 @@ import PopularSales from '../components/Home/PopularSales';
 import PopularStore from '../components/Home/PopularStore';
 import Footer from '../components/Common/Footer';
 import ChooseInterest from './choose_Interest';
+import AddetailsSideMenu from '../components/AddDetails/AddDetailsSideMenu';
+
 import API from '../api';
 
 // Home Component
-export default function Home() {
+export default function Home(props) {
   const [open, setOpen] = React.useState(false);
   const [allBrands, setAllBrands] = React.useState([]);
   const [getTrendingAds, setGetTrendingAds] = React.useState();
+  const [state, setState] = React.useState(false);
+  const [addDetail, setAddDetail] = React.useState();
+  const [categoryId, setCategoryId] = React.useState();
+  const [interestAdds, setInterestAdds] = React.useState();
+  const [interestBrands, setInterestBrands] = React.useState([]);
+
   const [allCategories, setAllCategories] = React.useState();
   const user = JSON.parse(localStorage.getItem('user'));
 
@@ -25,28 +33,55 @@ export default function Home() {
     getALlBrands();
     getAllTrendingAdds();
     getAllCategories();
+    getFavoritesInterestsAds();
+    getFavoritesInterestsBrands();
   }, []);
 
   const getALlBrands = async () => {
-    API('get', `/brands`).then((res) => {
+    await API('get', `/brands`).then((res) => {
+      console.log('getALlBrands', res);
       setAllBrands(res?.data.brands);
     });
   };
   const getAllTrendingAdds = async () => {
-    API('get', `/ads/getTrendingAds`).then((res) => {
+    await API('get', `/ads/getTrendingAds`).then((res) => {
+      console.log('getAllTrendingAdds', res);
       setGetTrendingAds(res.data);
     });
   };
+
+  const getFavoritesInterestsAds = async () => {
+    await API('post', `/users/FavouriteSale`, { user: user._id }).then((res) => {
+      setInterestAdds(res.data);
+      console.log('interst', res);
+    });
+  };
+  const getFavoritesInterestsBrands = async () => {
+    await API('get', `/users/brandsforyou/${user._id}`).then((res) => {
+      console.log('getFavoritesInterestsBrands', res);
+      setInterestBrands(res.data.brands);
+    });
+  };
   const getAllCategories = async () => {
-    API('get', `/categories`).then((res) => {
+    await API('get', `/categories`).then((res) => {
       setAllCategories(res.data);
     });
   };
+
   // const getAllStores = async () => {
   //   await API('get', `/stores`).then((res) => {
   //     setGetTrendingAds(res.data);
   //   });
   // };
+
+  const getAddDetailById = async (item) => {
+    await API('get', `/ads/${item._id}`).then((res) => {
+      setState(true);
+
+      setCategoryId(res?.data?.ad?.category?._id);
+      setAddDetail(res.data.ad);
+    });
+  };
 
   return (
     <>
@@ -54,9 +89,15 @@ export default function Home() {
         <Navbars />
         <Header allBrands={allBrands} allCategories={allCategories} />
         <Carts />
-        <PopularSales getTrendingAds={getTrendingAds} />
-        <PopularStore allBrands={allBrands} />
+        <PopularSales
+          getTrendingAds={getTrendingAds}
+          getAddDetailById={getAddDetailById}
+          setState={setState}
+          interestAdds={interestAdds}
+        />
+        <PopularStore allBrands={allBrands} interestBrands={interestBrands} />
         <Footer footerAdd />
+        <AddetailsSideMenu setState={setState} state={state} addDetail={addDetail} categoryId={categoryId} />
       </div>
       {user && (
         <div>

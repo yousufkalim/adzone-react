@@ -4,6 +4,7 @@ import SaleImg1 from '../../assets/images/salesimg1.svg';
 import hearticon from '../../assets/Hearticon.svg';
 import Vectorlocation from '../../assets/Vectorlocation.svg';
 import moment from 'moment';
+import { useHistory } from 'react-router-dom';
 
 const StoreDetailCarousel = (props) => {
   const responsive = {
@@ -24,6 +25,10 @@ const StoreDetailCarousel = (props) => {
       breakpoint: { max: 500, min: 0 },
       items: props.mobileitems ? props.mobileitems : 1,
     },
+  };
+  const history = useHistory();
+  const Navigtae = (_id) => {
+    history.push(`/adddetails/${_id}`);
   };
 
   return (
@@ -50,7 +55,7 @@ const StoreDetailCarousel = (props) => {
 
                     {obj?.data?.map((data) => {
                       return (
-                        <div className='container' style={{ width: '100%' }}>
+                        <div className='container' style={{ width: '100%' }} onClick={() => Navigtae(data._id)}>
                           <div className='storeCard' style={{ marginLeft: '5%' }}>
                             <div className='Loaction_slider_Image_Box'>
                               <div

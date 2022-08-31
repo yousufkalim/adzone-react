@@ -14,16 +14,6 @@ const Sliderlocation = (props) => {
   let [reviews, setReviews] = useState([]);
   const ref = React.useRef();
 
-  const [state, setState] = React.useState({});
-
-  const toggleDrawer = (anchor, open) => (event) => {
-    if (event.type === 'keydown' && (event.key === 'Tab' || event.key === 'Shift')) {
-      return;
-    }
-
-    setState({ ...state, [anchor]: open });
-  };
-
   const responsive = {
     superLargeDesktop: {
       // the naming can be any, depends on you.
@@ -56,7 +46,7 @@ const Sliderlocation = (props) => {
     <>
       <div className='container-fluid  mt-5'>
         <div className='row'>
-          <div className='col-1'></div>
+          {/* <div className='col-1'></div> */}
           <div className='col'>
             <p className='you_May'>You may also like</p>
           </div>
@@ -76,12 +66,7 @@ const Sliderlocation = (props) => {
             >
               {props?.data?.map((obj) => (
                 <div className='container Location_sliderMoving_div  '>
-                  <div
-                    className='card '
-                    onClick={() => {
-                      props.setState(true);
-                    }}
-                  >
+                  <div className='card '>
                     <div className='Loaction_slider_Image_Box'>
                       <div
                         style={{
@@ -123,9 +108,6 @@ const Sliderlocation = (props) => {
           <div className='opacity2'></div>
         </div>
       </div>
-
-      <div className='mt-5'></div>
-      <Drawer anchor={'K'} open={state['K']} onClose={toggleDrawer('K', false)}></Drawer>
     </>
   );
 };

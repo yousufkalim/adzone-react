@@ -41,7 +41,7 @@ const Slider = (props) => {
               {props?.allBrands?.map((obj, index) => (
                 <div className='main_Slider'>
                   <div className='slider_Data'>
-                    {console.log(obj?.picture, 'obj?.picture', process.env.REACT_APP_SERVER_URL_MEDIA)}
+                    {/* {console.log(obj?.picture, 'obj?.picture', process.env.REACT_APP_SERVER_URL_MEDIA)} */}
                     <img
                       className='slider_Data_Image'
                       // src={

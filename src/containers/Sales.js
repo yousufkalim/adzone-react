@@ -15,7 +15,6 @@ export default function Sales() {
 
   const getAddsBySaleTyoe = async () => {
     await API('post', `/ads/groupbySaleType`).then((res) => {
-      console.log('res+++', res);
       setAddBySaleType(res.data.ads);
       // setBrandsByCategoryId(res.data.brands);
     });

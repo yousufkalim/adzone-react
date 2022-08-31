@@ -47,13 +47,11 @@ const Sliderlocation = (props) => {
 
     return <button onClick={() => onClick()} />;
   };
-
   return (
     <>
-      {console.log('props.data--', props.data)}
       <div className='container-fluid  mt-5'>
         <div className='row'>
-          <div className='col-1'></div>
+          {/* <div className='col-1'></div> */}
           <div className='col'>
             <p className='you_May'>{props.heading}</p>
           </div>

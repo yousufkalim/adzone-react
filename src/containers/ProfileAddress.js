@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import Navbar from '../components/Common/Navbars';
 // import Profile_Slidebar from '../components/Common/Profile/Profile_Slidebar';
 import Addetails from '../components/AddDetails/add_Details_Data';
@@ -7,8 +7,58 @@ import Location from '../assets/images/location.svg';
 import Footer from '../components/Common/Footer';
 import BasicModal from '../components/Common/Popup';
 import Profile_Slidebar from '../components/Common/Profile_Slide_Bar';
+import Api from '../api';
+import { toast } from 'react-toastify';
 
 const Profile_Address = () => {
+  const [location, setlocation] = useState({ lat: 50.2276, lng: 2.2137 });
+
+  const [allAddresses, setAllAddresses] = useState([]);
+  const [address, setAddress] = useState({
+    label: '',
+    lat: '',
+    lng: '',
+  });
+  // Getting all Addresses
+  const handleGetAddress = async ({ target }) => {
+    const { data } = await Api('get', `/api/places?name=${target.value}`);
+    setAllAddresses(data.places);
+  };
+  // Handling Address Change
+  const handleAddressChange = async ({ target }) => {
+    if (target.textContent) {
+      const index = allAddresses.findIndex((a) => a.formatted_address === target.textContent);
+      setAddress({
+        label: allAddresses[index].formatted_address,
+        lat: allAddresses[index].geometry?.location?.lat,
+        lng: allAddresses[index].geometry?.location?.lng,
+      });
+    } else {
+      setAddress({
+        label: '',
+        lat: '',
+        lng: '',
+      });
+    }
+  };
+
+  // On Submit handler
+  const handleSubmit = () => {
+    if (address.label.length < 1) {
+      toast.error('Select Address or enable location');
+    } else {
+      setlocation({
+        lat: address.lat,
+        lng: address.lng,
+      });
+      // getFilteredVendors({
+      //   lat: address.lat,
+      //   lng: address.lng,
+      // });
+
+      localStorage.setItem('address', JSON.stringify([address.lat, address.lng]));
+    }
+  };
   return (
     <>
       <Navbar />
@@ -26,7 +76,12 @@ const Profile_Address = () => {
                   <p className='addressDesc'>Many desktop publishing packages and web page editors </p>
                 </div>
                 <div className='Buttonbox'>
-                  <BasicModal />
+                  <BasicModal
+                    allAddresses={allAddresses}
+                    handleSubmit={handleSubmit}
+                    handleGetAddress={handleGetAddress}
+                    handleAddressChange={handleAddressChange}
+                  />
                 </div>
               </div>
 

@@ -24,7 +24,11 @@ export default function Signup() {
   const handleSignup = () => {
     API('post', `/users`, signUp).then((res) => {
       toast.success('User Created Sucessfully');
-      setSignUp('');
+      setSignUp({
+        name: '',
+        email: '',
+        password: '',
+      });
     });
   };
   const handleChange = (name, value) => {

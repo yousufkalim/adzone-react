@@ -41,7 +41,6 @@ export default function Login() {
         email: '',
         password: '',
       });
-      console.log('res', res);
       toast.success('Login sucessfull');
       localStorage.setItem('user', JSON.stringify(res.data.user));
       localStorage.setItem('token', res.data.token);

@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { styled } from '@mui/material/styles';
 import Paper from '@mui/material/Paper';
 import Grid from '@mui/material/Grid';
@@ -7,7 +7,10 @@ import cardImageA from '../../../assets/Popular_Sales_Cards_Data/cardImageA.svg'
 import trendingTag from '../../../assets/Popular_Sales_Cards_Data/trendingTag.svg';
 import heartIcon from '../../../assets/Popular_Sales_Cards_Data/Heart.svg';
 import locationIconCard from '../../../assets/Popular_Sales_Cards_Data/locationIconCard.svg';
-import { useHistory } from 'react-router-dom';
+import FillHeart from '../../../assets/Popular_Store_Cards_Data/fillHeartIcon.svg';
+import Drawer from '@mui/material/Drawer';
+
+import API from '../../../api';
 
 import moment from 'moment';
 
@@ -20,17 +23,46 @@ const Item = styled(Paper)(({ theme }) => ({
 }));
 
 const Popualar_Sales_Cards = (props) => {
-  const history = useHistory();
+  const [state, setState] = React.useState({});
 
-  const Navigtae = (_id) => {
-    history.push(`/adddetails/${_id}`);
+  const [user, setUser] = useState(JSON.parse(localStorage.getItem('user')));
+
+  const toggleDrawer = (anchor, open) => (event) => {
+    if (event.type === 'keydown' && (event.key === 'Tab' || event.key === 'Shift')) {
+      return;
+    }
+
+    setState({ ...state, [anchor]: open });
   };
+
+  const addToFavorite = (_id) => {
+    API('put', `/users/Addtofavourite/${user._id}`, { favid: _id }).then((res) => {
+      localStorage.setItem('user', JSON.stringify(res.data.user));
+      setUser(res.data.user);
+    });
+  };
+  const removeFromFavorite = (_id) => {
+    API('put', `/users/RemoveFavourites/${user._id}`, { favid: _id }).then((res) => {
+      localStorage.setItem('user', JSON.stringify(res.data.user));
+      setUser(res.data.user);
+    });
+  };
+
   return (
     <div className='Popualar_Sales_Cards_Main_Div'>
       <Grid container spacing={2} className='Popualar_Sales_Cards_Div'>
         {props?.data?.ads?.map((obj, index) => {
           return (
-            <Grid item sx={12} md={3} lg={2.4} onClick={() => Navigtae(obj._id)}>
+            <Grid
+              item
+              sx={12}
+              md={3}
+              lg={2.4}
+              onClick={() => {
+                props.getAddDetailById(obj);
+              }}
+              className='gridddd'
+            >
               <div className='salesMain'>
                 <div className='cardImageMain'>
                   <div className='cardImageGradient'></div>
@@ -45,10 +77,16 @@ const Popualar_Sales_Cards = (props) => {
                         </div>
                       </>
                     ) : (
-                      ''
+                      <div></div>
                     )}
                     <div className='cardHeartIconDiv'>
-                      <img className='cardHeartIcon' src={heartIcon} />
+                      <img
+                        className='cardHeartIcon'
+                        src={user?.favourites?.ads?.includes(obj._id) ? FillHeart : heartIcon}
+                        onClick={() =>
+                          user?.favourites?.ads?.includes(obj._id) ? removeFromFavorite(obj._id) : addToFavorite(obj._id)
+                        }
+                      />
                     </div>
                   </div>
                   <div className='discountText'>
@@ -87,6 +125,8 @@ const Popualar_Sales_Cards = (props) => {
           );
         })}
       </Grid>
+      <div className='mt-5'></div>
+      <Drawer anchor={'K'} open={state['K']} onClose={toggleDrawer('K', false)}></Drawer>
       <LoadMore />
     </div>
   );

@@ -8,7 +8,7 @@ import ListItemIcon from '@mui/material/ListItemIcon';
 import Divider from '@mui/material/Divider';
 import IconButton from '@mui/material/IconButton';
 import Typography from '@mui/material/Typography';
-
+import NestedMenuItem from 'material-ui-nested-menu-item';
 import { Navbar, NavDropdown, Nav, Form, FormControl } from 'react-bootstrap';
 import { Link } from 'react-router-dom';
 import { useHistory } from 'react-router-dom';
@@ -46,6 +46,8 @@ import { ReactComponent as Notification } from '../../assets/navbar/notification
 import { ReactComponent as Terms } from '../../assets/navbar/terms.svg';
 import { ReactComponent as Privacy } from '../../assets/navbar/privacy.svg';
 import { ReactComponent as SignOut } from '../../assets/navbar/signout.svg';
+import { ReactComponent as Stores } from '../../assets/navbar/stores.svg';
+import { ReactComponent as Sales } from '../../assets/navbar/sales.svg';
 
 import { UpdateStore } from '../../StoreContext';
 
@@ -67,6 +69,8 @@ function Navbars() {
   const history = useHistory();
 
   const [open, setOpen] = React.useState(false);
+  const [openFavorite, setOpenFavorite] = React.useState(false);
+
   const [selected, setSelected] = React.useState('');
 
   const updateStore = UpdateStore();
@@ -87,7 +91,6 @@ function Navbars() {
 
   const Search = async () => {
     localStorage.setItem('search', search);
-    console.log('selected', selected);
     if (selected === 'All') {
       history.push('/search-all');
     } else if (selected === 'Sales') {
@@ -100,19 +103,29 @@ function Navbars() {
     history.push('/');
   };
 
-  console.log('selected', selected);
-  {
-    console.log('user', user);
-  }
-
   const handleLogout = () => {
-    console.log('dsfs');
     localStorage.removeItem('token');
     localStorage.removeItem('user');
     history.push('/');
+    window.location.reload();
   };
   const handleProfile = () => {
     history.push('/profile');
+  };
+  const handleNotification = () => {
+    history.push('/notification');
+  };
+  const handleFavoriteSales = () => {
+    history.push('/favoritesales');
+  };
+  const handleFavoriteStores = () => {
+    history.push('/favoritestores');
+  };
+  const handleTermsandConditions = () => {
+    history.push('/termsandconditions');
+  };
+  const handlePrivacyPolicy = () => {
+    history.push('/privacy');
   };
   return (
     <>
@@ -331,7 +344,7 @@ function Navbars() {
             id='account-menu'
             open={openMenu}
             onClose={handleCloseMenu}
-            onClick={handleCloseMenu}
+            // onClick={handleCloseMenu}
             PaperProps={{
               elevation: 0,
               sx: {
@@ -376,26 +389,42 @@ function Navbars() {
             </MenuItem>
             <Divider sx={{ color: '#DBDBDB', height: '2px !important' }} variant='middle' />
 
-            <MenuItem className='NavMenuItems'>
+            <MenuItem className='NavMenuItems' onClick={() => setOpenFavorite(!openFavorite)}>
               <ListItemIcon>
                 <Favorite />
               </ListItemIcon>
               Favorite
             </MenuItem>
-            <MenuItem className='NavMenuItems'>
+            {openFavorite && (
+              <div style={{ paddingLeft: '5%' }}>
+                <MenuItem className='NavMenuItems' onClick={handleFavoriteStores}>
+                  <ListItemIcon>
+                    <Stores />
+                  </ListItemIcon>
+                  Stores
+                </MenuItem>
+                <MenuItem className='NavMenuItems' onClick={handleFavoriteSales}>
+                  <ListItemIcon>
+                    <Sales />
+                  </ListItemIcon>
+                  Sales
+                </MenuItem>
+              </div>
+            )}
+            <MenuItem className='NavMenuItems' onClick={handleNotification}>
               <ListItemIcon>
                 <Notification />
               </ListItemIcon>
               Notification
             </MenuItem>
             <Divider sx={{ color: '#DBDBDB', height: '2px !important' }} variant='middle' />
-            <MenuItem className='NavMenuItems'>
+            <MenuItem className='NavMenuItems' onClick={handleTermsandConditions}>
               <ListItemIcon>
                 <Terms fontSize='small' />
               </ListItemIcon>
               Terms and Conditions
             </MenuItem>
-            <MenuItem className='NavMenuItems'>
+            <MenuItem className='NavMenuItems' onClick={handlePrivacyPolicy}>
               <ListItemIcon>
                 <Privacy fontSize='small' />
               </ListItemIcon>

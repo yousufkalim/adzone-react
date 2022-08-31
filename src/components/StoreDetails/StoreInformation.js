@@ -33,7 +33,6 @@ function StoreInformation(props) {
   const passData = (data) => {
     setfirst(data);
   };
-  console.log('porps.groupAdds', props.groupAdds);
   return (
     <>
       <Grid container spacing={0}>

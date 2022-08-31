@@ -17,7 +17,6 @@ const Search_All = () => {
     if (localStorage.getItem('search')) {
       const search = localStorage.getItem('search');
       API('post', `/users/search`, { keyword: search }).then((res) => {
-        console.log('resss', res.data.ads);
         setSales(res?.data.ads);
         setBrands(res?.data.brands);
       });

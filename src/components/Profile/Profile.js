@@ -7,20 +7,46 @@ import { ReactComponent as GoogleIcon } from '../../assets/images/googleIcon.svg
 import Edit from '../../assets/Edit.svg';
 import moment from 'moment';
 import API from '../../api';
+import { toast } from 'react-toastify';
+import { useHistory } from 'react-router-dom';
 
 import Profile_Slidebar from '../Common/Profile_Slide_Bar';
 const USerProfile = () => {
   const user = JSON.parse(localStorage.getItem('user'));
-  const [updateData, setUpdateData] = React.useState({
-    name: '',
-    phone_number: '',
-    image: '',
-  });
+  const history = useHistory();
+
   const [showButton, setShowButton] = React.useState(false);
+  const [updateData, setUpdateData] = React.useState({
+    name: user.name,
+    phone_number: user.phone_number,
+    image: user.image,
+  });
+
+  const handleChange = (name, value) => {
+    setUpdateData({ ...updateData, [name]: value });
+  };
+
+  // const handleImageSelect = (event) => {
+  //   const image = event.target.les[0];
+  //   setUpdateData(image);
+  // };
 
   const deleteUser = async () => {
     API('delete', `/users/${user._id}`).then((res) => {
-      console.log('delete', res);
+      toast.success('User deleted successfully');
+      localStorage.removeItem('user');
+      history.push('/');
+    });
+  };
+  const updateUserData = async () => {
+    var formdata = new FormData();
+    formdata.append('name', updateData.name);
+    formdata.append('phone_number', updateData.phone_number);
+    formdata.append('image', updateData.image);
+
+    API('put', `/users/${user._id}`, formdata).then((res) => {
+      localStorage.setItem('user', JSON.stringify(res.data.user));
+      window.location.reload();
       // setAllCategories(res.data);
     });
   };
@@ -48,8 +74,35 @@ const USerProfile = () => {
                 <div className='col-12 col-ms-6 col-md-6 col-xl-6 col-lg-6 '>
                   <div className='User_Image_div '>
                     <div className='Profile_img_box  '>
-                      <AccountCircleOutlinedIcon className='User_Pic ' />
-                      <img className='UserEdit_icon ' src={Edit} />
+                      <label>
+                        <input
+                          style={{
+                            display: 'none',
+                            cursor: 'none',
+                          }}
+                          type='file'
+                          placeholder='Ref.'
+                          accept='image/*'
+                          name='image'
+                          onChange={(e) => handleChange(e.target.name, e.target.files[0])}
+                          onClick={(event) => {
+                            event.target.value = null;
+                            setShowButton(true);
+                          }}
+                        />
+                        {user.photo ? (
+                          <>
+                            <img
+                              src={`${process.env.REACT_APP_SERVER_URL_MEDIA}${user.photo}`}
+                              style={{ width: '200px', borderRadius: '50%', height: '200px' }}
+                            ></img>
+                          </>
+                        ) : (
+                          <AccountCircleOutlinedIcon className='User_Pic ' type='file' />
+                        )}
+
+                        <img className='UserEdit_icon ' src={Edit} type='file' />
+                      </label>
                     </div>
                     <p className='Remove_Title mt-3'>Remove</p>
                   </div>
@@ -68,8 +121,10 @@ const USerProfile = () => {
                   <input
                     className='form_Input  '
                     // value={update.name}
-                    defaultValue={user ? user.name : 'No user found'}
-                    onChange={() => setShowButton(true)}
+                    value={updateData.name}
+                    name='name'
+                    onClick={() => setShowButton(true)}
+                    onChange={(e) => handleChange(e.target.name, e.target.value)}
                   />
                 </div>
 
@@ -80,7 +135,8 @@ const USerProfile = () => {
                   <input
                     className='form_Input  '
                     defaultValue={user ? user.name : 'No user found'}
-                    onChange={() => setShowButton(true)}
+                    onClick={() => setShowButton(true)}
+                    disabled
                   />
                 </div>
               </div>
@@ -90,17 +146,20 @@ const USerProfile = () => {
                   <label className='Input_Label' for='inputEmail4'>
                     Email
                   </label>
-                  <input
-                    className='form_Input  '
-                    defaultValue={user ? user.email : 'No email found'}
-                    onChange={() => setShowButton(true)}
-                  />
+                  <input className='form_Input  ' defaultValue={user ? user.email : 'No email found'} disabled />
                 </div>
                 <div class='form-group Form_Group col-md-5'>
                   <label className='Input_Label' for='inputPassword4'>
                     Phone number
                   </label>
-                  <input className='form_Input  ' placeholder='Phone' />
+                  <input
+                    className='form_Input  '
+                    placeholder='Phone'
+                    onClick={() => setShowButton(true)}
+                    name='phone_number'
+                    onChange={(e) => handleChange(e.target.name, e.target.value)}
+                    value={updateData.phone_number}
+                  />
                 </div>
               </div>
 
@@ -134,8 +193,7 @@ const USerProfile = () => {
                 <Stack spacing={2} direction='row'>
                   <div>
                     <Button variant='outlined' className='Connected_btn'>
-                      {' '}
-                      Connected
+                      {user.google_connected === false ? 'Not connected' : 'Connected'}
                     </Button>
                   </div>
                 </Stack>
@@ -159,7 +217,7 @@ const USerProfile = () => {
                 <Stack spacing={2} direction='row'>
                   <div className='Connected '>
                     <Button variant='outlined' className='Connected_btn '>
-                      Connected
+                      {user.facebook_connected === false ? 'Not connected' : 'Connected'}
                     </Button>
                   </div>
                 </Stack>
@@ -168,7 +226,7 @@ const USerProfile = () => {
             <hr style={{ width: '95%', marginTop: '5%' }} />
             <div className='Delete_div   '>
               <p className='container Linked_Account_Title_Delete mt-5  w-75'>Delete Account</p>
-              <p className='Delete' onClick={deleteUser}>
+              <p className='Delete' onClick={deleteUser} style={{ cursor: 'pointer' }}>
                 Delete
               </p>
             </div>
@@ -176,7 +234,12 @@ const USerProfile = () => {
               Lorem Ipsum is simply dummy text of the printing and typesetting industry
             </p>
             {showButton ? (
-              <Button className='Save_btn ' variant='outlined ' style={{ color: ' white', background: 'rgba(230, 9, 101, 1)' }}>
+              <Button
+                className='Save_btn '
+                variant='outlined '
+                style={{ color: ' white', background: 'rgba(230, 9, 101, 1)' }}
+                onClick={updateUserData}
+              >
                 Save Changes
               </Button>
             ) : (

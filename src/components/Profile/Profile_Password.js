@@ -24,7 +24,6 @@ const Profile_Password = () => {
         shownewpassword: false,
         showoldpassword: false,
       });
-      console.log('res', res);
       toast.success('Password changed sucessfully');
     });
   };
@@ -64,7 +63,6 @@ const Profile_Password = () => {
   const handlePasswordChange = (prop) => (event) => {
     setValues({ ...values, [prop]: event.target.value });
   };
-  console.log(values);
   return (
     <>
       <div className='container-fluid '>

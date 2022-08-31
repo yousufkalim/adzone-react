@@ -8,9 +8,9 @@ import RelatedStoreSlider from '../components/AddDetails/RelatedStoreSlider';
 import { Relatedstoredata } from '../components/AddDetails/RelatedStorData';
 import { useParams } from 'react-router-dom';
 // import PopularStoreCards from '../../Common/Popular_store/Popular_Store_Cards';
-import PopularStoreCards from '../components/Common/Popular_store/Popular_Store_Cards';
+import PopularStoreCards from '../components/Common/Popular_Store/Popular_Store_Cards';
 // import { Popular_Store_Home_Data } from '../../components/Common/Popular_store/Popular_Store_Cards_Data';
-import { Popular_Store_Home_Data } from '../components/Common/Popular_store/Popular_Store_Cards_Data';
+import { Popular_Store_Home_Data } from '../components/Common/Popular_Store/Popular_Store_Cards_Data';
 
 import API from '../api';
 
@@ -61,7 +61,6 @@ function StoreDetails(_id) {
   const getGroupAddsBySaleType = async () => {
     await API('post', `/brands/groupAdsbySaleType`, { brand: brandId }).then((res) => {
       setGroupAdds(res.data.ads);
-      console.log('es.data.ads', res.data.ads);
       // setCategoryName(res.data.category);
     });
   };

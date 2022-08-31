@@ -1,5 +1,4 @@
 import React, { useState, useEffect } from 'react';
-import AddetailsSideMenu from '../components/AddDetails/AddDetailsSideMenu';
 import LoactionSlider from '../components/AddDetails/LoactionSlider';
 import Perbar from '../components/AddDetails/Perbar';
 import RelatedStoreSlider from '../components/AddDetails/RelatedStoreSlider';
@@ -48,9 +47,10 @@ function Ad_details(_id) {
       <Appbar />
       <Perbar />
       <TrendingUpToOff addDetail={addDetail} />
-      <LoactionSlider data={relatedAds} setState={setState} />
+      <div style={{ paddingLeft: '7%' }}>
+        <LoactionSlider data={relatedAds} setState={setState} />
+      </div>
       {/* <RelatedStoreSlider passData={passData} setState={setState} data={Relatedstoredata} heading='Related Stores' /> */}
-      <AddetailsSideMenu setState={setState} state={state} />
       <Footer />
     </>
   );

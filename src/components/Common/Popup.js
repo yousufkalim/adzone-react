@@ -2,6 +2,9 @@ import * as React from 'react';
 import Box from '@mui/material/Box';
 import Typography from '@mui/material/Typography';
 import Modal from '@mui/material/Modal';
+import Autocomplete from '@mui/material/Autocomplete';
+import TextField from '@mui/material/TextField';
+
 import { Button } from '@mui/material';
 
 const style = {
@@ -16,7 +19,7 @@ const style = {
   p: 4,
 };
 
-export default function BasicModal() {
+export default function BasicModal({ allAddresses, handleSubmit, handleGetAddress, handleAddressChange }) {
   const [open, setOpen] = React.useState(false);
   const handleOpen = () => setOpen(true);
   const handleClose = () => setOpen(false);
@@ -51,9 +54,14 @@ export default function BasicModal() {
               </div>
             </form>
 
-            <select class='form-select' aria-label='Default select example'>
-              <option selected>Select Area</option>
-            </select>
+            <Autocomplete
+              id='combo-box-demo'
+              options={allAddresses}
+              onChange={(e) => handleAddressChange(e)}
+              renderInput={(params) => (
+                <TextField {...params} label='Address' variant='outlined' onChange={(e) => handleGetAddress(e)} />
+              )}
+            />
           </div>
 
           <div className='addDiscard'>
