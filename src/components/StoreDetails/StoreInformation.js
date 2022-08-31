@@ -9,7 +9,7 @@ import FlagIcon from '../../assets/images/FlagIcon.svg';
 import StoreDetailCarousel from '../../components/StoreDetails/StoreDetailCarousel';
 import { Locationcard } from '../AddDetails/LocationCardData';
 
-function StoreInformation() {
+function StoreInformation(props) {
   const data = [
     {
       icon: CalendarIcon,
@@ -42,46 +42,47 @@ function StoreInformation() {
             <div style={{ display: 'flex', justifyContent: 'center' }}>
               <img src={StoreLogo} className='storeDetailLogo' />
             </div>
-            <p className='storeTitle'>J. Junaid Jamshaid</p>
+            <p className='storeTitle'>{props.brandById?.brand?.name}</p>
             <div className='storeData' style={{ paddingLeft: '4%' }}>
               <img src={ClothingIcon} />
-              <p className='storeDomain'>Clothing</p>
+              <p className='storeDomain'>{props.categoryName?.name}</p>
             </div>
           </div>
           <div className='storeInformationDiv'>
             <div style={{ paddingTop: '' }}>
-              {data.map((item) => (
-                <>
-                  <div className='storeData' style={{ marginBottom: '2%' }}>
-                    <img src={item.icon} style={{ width: '7%' }} />
-                    <p className='saleData'>{item.amount}</p>
-                    <p className='saleType'>{item.saleType}</p>
-                  </div>
-                </>
-              ))}
+              {/* {data.map((item) => ( */}
+              <>
+                <div className='storeData' style={{ marginBottom: '2%' }}>
+                  <img src={CalendarIcon} style={{ width: '7%' }} />
+                  <p className='saleData'>{props.brandById?.brand?.annual_sale}</p>
+                  <p className='saleType'>Sale Annual</p>
+                </div>
+                <div className='storeData' style={{ marginBottom: '2%' }}>
+                  <img src={StoreIcon} style={{ width: '7%' }} />
+                  <p className='saleData'>{props.brandById?.brand?.stores.length}</p>
+                  <p className='saleType'>Stores</p>
+                </div>
+                <div className='storeData' style={{ marginBottom: '2%' }}>
+                  <img src={FlagIcon} style={{ width: '7%' }} />
+                  <p className='saleData'>{props.brandById?.brand?.founded_on}</p>
+                  <p className='saleType'>Founded</p>
+                </div>
+              </>
+              {/* ))} */}
             </div>
             <div className='aboutUsSection'>
               <Typography className='storeAboutUs'>About us</Typography>
-              <p className='AboutUsDetails'>
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
-                magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
-                consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
-                Excepteur sint occaecat cupidatat non proident,Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation
-                ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit
-                esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident,
-              </p>
+              <p className='AboutUsDetails'>{props.brandById?.brand?.about}</p>
             </div>
           </div>
         </Grid>
         <Grid xs={12} sm={12} md={8}>
-          {console.log('------>DATA', Locationcard)}
-          <p className='saleHeading'>Summer Sale</p>
-          <StoreDetailCarousel data={Locationcard} />
-          <p className='saleHeading'>Annual Summer Sale</p>
+          {/* <p className='saleHeading'>Summer Sale</p> */}
+          <StoreDetailCarousel data={props.groupAdds} heading />
+          {/* <p className='saleHeading'>Annual Summer Sale</p>
           <StoreDetailCarousel data={Locationcard} />
           <p className='saleHeading'>Winter sale</p>
-          <StoreDetailCarousel data={Locationcard} />
+          <StoreDetailCarousel data={Locationcard} /> */}
         </Grid>
       </Grid>
     </>

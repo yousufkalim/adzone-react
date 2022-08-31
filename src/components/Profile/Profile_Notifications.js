@@ -1,7 +1,41 @@
 import React from 'react';
 import Profile_Slidebar from '../Common/Profile_Slide_Bar';
 import Switch from './Switch';
+import API from '../../api';
+import { toast } from 'react-toastify';
+
 const Profile_Notifications = () => {
+  const user = JSON.parse(localStorage.getItem('user'));
+  const [notification, setNotifications] = React.useState({
+    brand: user.notification_setting.brand,
+    email: user.notification_setting.email,
+    phone: user.notification_setting.phone,
+    sale: user.notification_setting.sale,
+  });
+  const [allNotification, setAllNotifications] = React.useState({
+    brand: true,
+    email: true,
+    phone: true,
+    sale: true,
+  });
+
+  React.useEffect(() => {
+    API('put', `/users/updateNotificationSetting/${user._id}`, { notification }).then((res) => {
+      localStorage.setItem('user', JSON.stringify(res.data.user));
+    });
+  }, [notification]);
+
+  const handleChange = (name, value) => {
+    setNotifications({ ...notification, [name]: value });
+    setAllNotifications({ ...allNotification, [name]: value });
+  };
+
+  const handleNotification = () => {
+    API('put', `/users/updateNotificationSetting/${user._id}`, { allNotification }).then((res) => {
+      localStorage.setItem('user', JSON.stringify(res.data.user));
+    });
+  };
+
   return (
     <>
       <div className='container-fluid   '>
@@ -19,7 +53,7 @@ const Profile_Notifications = () => {
                     <p className='Notifications_Sub_Title'>Many desktop publishing packages and web page editors </p>
                   </div>
                   <div className='Buttonbox'>
-                    <button>TURN ON ALL</button>
+                    <button onClick={handleNotification}>TURN ON ALL</button>
                   </div>
                 </div>
                 <hr style={{ width: '90%', marginLeft: '2%' }} />
@@ -29,7 +63,7 @@ const Profile_Notifications = () => {
                     <p className='Notification_List_heading'>Phone Number</p>
                     <p className='Notification_List_Sub_heading'>Lorem Ipsum is simply dummy text of the printing</p>
                   </div>
-                  <Switch className='Switch' />
+                  <Switch className='Switch' defaultChecked={notification.phone} onClick={handleChange} name='phone' />
                 </div>
 
                 <div className='Profile_Notification_Phone_Number_div'>
@@ -38,7 +72,7 @@ const Profile_Notifications = () => {
                     <p className='Notification_List_Sub_heading'>Lorem Ipsum is simply dummy text of the printing</p>
                   </div>
 
-                  <Switch className='Switch ' />
+                  <Switch className='Switch ' defaultChecked={notification.email} onClick={handleChange} name='email' />
                 </div>
 
                 <div className='Profile_Notification_Phone_Number_div'>
@@ -47,7 +81,7 @@ const Profile_Notifications = () => {
                     <p className='Notification_List_Sub_heading'>Lorem Ipsum is simply dummy text of the printing</p>
                   </div>
 
-                  <Switch className='Switch' />
+                  <Switch className='Switch' defaultChecked={notification.sale} onClick={handleChange} name='sale' />
                 </div>
 
                 <div className='Profile_Notification_Phone_Number_div    '>
@@ -56,7 +90,7 @@ const Profile_Notifications = () => {
                     <p className='Notification_List_Sub_heading'>Lorem Ipsum is simply dummy text of the printing</p>
                   </div>
 
-                  <Switch className='Switch' />
+                  <Switch className='Switch' defaultChecked={notification.brand} onClick={handleChange} name='brand' />
                 </div>
               </div>
             </div>

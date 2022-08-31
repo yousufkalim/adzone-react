@@ -132,6 +132,12 @@
 .navbar_Slider {
   display: none;
 }
+.NavMenuItems{
+  font-weight: 500 !important;
+font-size: 16px !important;
+
+color: #828282 !important;
+}
 @media screen and (max-width: 1380px) {
   .navbar_ {
     padding: 1% 5% 1% 11%;

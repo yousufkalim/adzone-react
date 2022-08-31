@@ -1,8 +1,18 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { styled } from '@mui/material/styles';
 import Paper from '@mui/material/Paper';
 import Grid from '@mui/material/Grid';
 import LoadMore from '../LoadMore';
+import cardImageA from '../../../assets/Popular_Sales_Cards_Data/cardImageA.svg';
+import trendingTag from '../../../assets/Popular_Sales_Cards_Data/trendingTag.svg';
+import heartIcon from '../../../assets/Popular_Sales_Cards_Data/Heart.svg';
+import locationIconCard from '../../../assets/Popular_Sales_Cards_Data/locationIconCard.svg';
+import FillHeart from '../../../assets/Popular_Store_Cards_Data/fillHeartIcon.svg';
+import Drawer from '@mui/material/Drawer';
+
+import API from '../../../api';
+
+import moment from 'moment';
 
 const Item = styled(Paper)(({ theme }) => ({
   backgroundColor: theme.palette.mode === 'dark' ? '#1A2027' : '#fff',
@@ -13,33 +23,80 @@ const Item = styled(Paper)(({ theme }) => ({
 }));
 
 const Popualar_Sales_Cards = (props) => {
+  const [state, setState] = React.useState({});
+
+  const [user, setUser] = useState(JSON.parse(localStorage.getItem('user')));
+
+  const toggleDrawer = (anchor, open) => (event) => {
+    if (event.type === 'keydown' && (event.key === 'Tab' || event.key === 'Shift')) {
+      return;
+    }
+
+    setState({ ...state, [anchor]: open });
+  };
+
+  const addToFavorite = (_id) => {
+    API('put', `/users/Addtofavourite/${user._id}`, { favid: _id }).then((res) => {
+      localStorage.setItem('user', JSON.stringify(res.data.user));
+      setUser(res.data.user);
+    });
+  };
+  const removeFromFavorite = (_id) => {
+    API('put', `/users/RemoveFavourites/${user._id}`, { favid: _id }).then((res) => {
+      localStorage.setItem('user', JSON.stringify(res.data.user));
+      setUser(res.data.user);
+    });
+  };
+
   return (
     <div className='Popualar_Sales_Cards_Main_Div'>
       <Grid container spacing={2} className='Popualar_Sales_Cards_Div'>
-        {props.data?.map((obj, index) => {
-          console.log('objjjjj', obj);
+        {props?.data?.ads?.map((obj, index) => {
           return (
-            <Grid item sx={12} md={3} lg={2.4}>
+            <Grid
+              item
+              sx={12}
+              md={3}
+              lg={2.4}
+              onClick={() => {
+                props.getAddDetailById(obj);
+              }}
+              className='gridddd'
+            >
               <div className='salesMain'>
                 <div className='cardImageMain'>
                   <div className='cardImageGradient'></div>
                   <div className='cardImageDiv'>
-                    <img className='cardImage' src={obj?.cardImage} />
+                    <img className='cardImage' src={cardImageA} />
                   </div>
                   <div className='cardImageIcons'>
-                    <div className='cardTagDiv'>
-                      <img className='cardTag' src={obj?.trendingTag} />
-                    </div>
+                    {obj?.views > 3 ? (
+                      <>
+                        <div className='cardTagDiv'>
+                          <img className='cardTag' src={trendingTag} />
+                        </div>
+                      </>
+                    ) : (
+                      <div></div>
+                    )}
                     <div className='cardHeartIconDiv'>
-                      <img className='cardHeartIcon' src={obj?.heartIcon} />
+                      <img
+                        className='cardHeartIcon'
+                        src={user?.favourites?.ads?.includes(obj._id) ? FillHeart : heartIcon}
+                        onClick={() =>
+                          user?.favourites?.ads?.includes(obj._id) ? removeFromFavorite(obj._id) : addToFavorite(obj._id)
+                        }
+                      />
                     </div>
                   </div>
                   <div className='discountText'>
                     <div className='discountTextDiv'>
-                      <h1>{obj?.discount}</h1>
+                      <h1>{obj?.sale_description}</h1>
                       <div className='distanceDiv'>
                         <div className='date'>
-                          <h2>{obj?.cardDate}</h2>
+                          <h2>{`${moment(obj?.sale_date.start_date).format('DD-MMMM')} ${moment(obj?.sale_date.end_date).format(
+                            'DD-MMMM'
+                          )} `}</h2>
                         </div>
                         <div className='distance'>
                           <img src={obj?.distance} />
@@ -50,11 +107,16 @@ const Popualar_Sales_Cards = (props) => {
                 </div>
                 <div className='cardText'>
                   <div className='cardTextDiv'>
-                    <h1>{obj?.description}</h1>
+                    <h1>{obj?.brand?.name}</h1>
                     <div className='card_Text_Location_Icon'>
-                      <img src={obj?.locationIconCard} />
+                      <img src={locationIconCard} />
                       &nbsp;
-                      <div className='card_Text_Location_Text'>{obj?.locationCard}</div>
+                      <div className='card_Text_Location_Text'>{obj?.brand?.stores?.[0]?.location?.area ?? 'XYZ'}</div>
+                      {/* {obj?.brand?.stores?.map((item) => (
+                        <div className='card_Text_Location_Text'>
+                          <p>{item?.location?.area ?? 'XYZ'}</p>
+                        </div>
+                      ))} */}
                     </div>
                   </div>
                 </div>
@@ -63,6 +125,8 @@ const Popualar_Sales_Cards = (props) => {
           );
         })}
       </Grid>
+      <div className='mt-5'></div>
+      <Drawer anchor={'K'} open={state['K']} onClose={toggleDrawer('K', false)}></Drawer>
       <LoadMore />
     </div>
   );

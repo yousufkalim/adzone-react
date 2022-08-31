@@ -4,7 +4,7 @@ import Switchh, { SwitchProps } from '@mui/material/Switch';
 import { styled } from '@mui/material/styles';
 
 // import Switch from 'react-switch';
-export default function Switch() {
+export default function Switch(props) {
   const IOSSwitch = styled((props) => <Switchh focusVisibleClassName='.Mui-focusVisible' disableRipple {...props} />)(
     ({ theme }) => ({
       width: 42,
@@ -55,7 +55,10 @@ export default function Switch() {
 
   return (
     <>
-      <FormControlLabel control={<IOSSwitch sx={{ m: 1 }} defaultChecked color='warning' />} />
+      <FormControlLabel
+        control={<IOSSwitch sx={{ m: 1 }} defaultChecked={props.defaultChecked} color='warning' />}
+        onClick={(e) => props.onClick(props.name, e.target.checked)}
+      />
     </>
   );
 }

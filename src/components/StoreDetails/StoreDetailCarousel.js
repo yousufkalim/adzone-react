@@ -1,5 +1,10 @@
 import Carousel from 'react-multi-carousel';
 import 'react-multi-carousel/lib/styles.css';
+import SaleImg1 from '../../assets/images/salesimg1.svg';
+import hearticon from '../../assets/Hearticon.svg';
+import Vectorlocation from '../../assets/Vectorlocation.svg';
+import moment from 'moment';
+import { useHistory } from 'react-router-dom';
 
 const StoreDetailCarousel = (props) => {
   const responsive = {
@@ -21,50 +26,83 @@ const StoreDetailCarousel = (props) => {
       items: props.mobileitems ? props.mobileitems : 1,
     },
   };
+  const history = useHistory();
+  const Navigtae = (_id) => {
+    history.push(`/adddetails/${_id}`);
+  };
 
   return (
     <>
       <div className='Loaction_Slider_Main_Div'>
-        <Carousel responsive={responsive} infinite={true} arrows={true} renderArrowNext={true} autoPlay={true} className='py-3'>
-          {props.data?.map((obj, index) => {
-            return (
-              <div className='container' style={{ width: '100%' }}>
-                <div className='storeCard' style={{ marginLeft: '5%' }}>
-                  <div className='Loaction_slider_Image_Box'>
-                    <div
-                      style={{
-                        position: 'absolute',
-                        width: '100%',
-                        height: '100%',
-                        background: ' linear-gradient(180deg, rgba(196, 196, 196, 0) 0%, rgba(0, 0, 0, 0.8) 100%)',
-                      }}
-                    ></div>
+        {/* {props.data?.ads?.map((id) => {
+          return <p className='saleHeading'>{id._id}</p>;
+        })} */}
+        {props.data?.length > 0 && (
+          <>
+            {props.data?.map((obj, index) => {
+              return (
+                <>
+                  {props.heading && <p className='saleHeading'>{obj._id}</p>}
+                  <Carousel
+                    responsive={responsive}
+                    infinite={true}
+                    arrows={true}
+                    renderArrowNext={true}
+                    autoPlay={true}
+                    className='py-3'
+                  >
+                    {/* {obj?.data?.length > 0 && ( */}
 
-                    <img src={obj?.heart} class='card_Heart ' alt='...' />
-                    <img src={obj?.tag} class='trending_Card_Tags ' />
+                    {obj?.data?.map((data) => {
+                      return (
+                        <div className='container' style={{ width: '100%' }} onClick={() => Navigtae(data._id)}>
+                          <div className='storeCard' style={{ marginLeft: '5%' }}>
+                            <div className='Loaction_slider_Image_Box'>
+                              <div
+                                style={{
+                                  position: 'absolute',
+                                  width: '100%',
+                                  height: '100%',
+                                  background: ' linear-gradient(180deg, rgba(196, 196, 196, 0) 0%, rgba(0, 0, 0, 0.8) 100%)',
+                                }}
+                              ></div>
 
-                    <img src={obj?.Cardimg1} class='card-img-top card_Image ' alt='...' />
+                              <img src={hearticon} class='card_Heart ' alt='...' />
+                              <img src={obj?.tag} class='trending_Card_Tags ' />
 
-                    <div className='Loaction_slider_Image_Text'>
-                      <p className='card-text UptoText_White   '>{obj?.upto}</p>
-                      <p className='card-text Card_Date '>{obj?.date}</p>
-                    </div>
-                  </div>
+                              <img src={SaleImg1} class='card-img-top card_Image ' alt='...' />
 
-                  <div className='card-body j '>
-                    <p className='card-text JunaidJamshaid_Card_Text '>{obj?.JJunaidJamshaid}</p>
-                    <div className='d-flex PIA_Card '>
-                      <img src={obj?.vectorlocation} alt='...' />
+                              <div className='Loaction_slider_Image_Text'>
+                                <p className='card-text UptoText_White   '>{data?.sale_description}</p>
+                                <p className='card-text Card_Date '>
+                                  {moment(data?.sale_date?.start_date).format('DD MMMM')} {'- '}
+                                  {moment(data?.sale_date?.end_date).format('DD MMMM')}
+                                </p>
+                              </div>
+                            </div>
 
-                      <p className='card-text Pia_Text_with_JunaidJamshaid_Card_Text'>{obj?.pia}</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            );
-          })}
-        </Carousel>
+                            <div className='card-body j '>
+                              <p className='card-text JunaidJamshaid_Card_Text '>{data?.name}</p>
+                              <div className='d-flex PIA_Card '>
+                                <img src={Vectorlocation} alt='...' />
 
+                                <p className='card-text Pia_Text_with_JunaidJamshaid_Card_Text'>
+                                  {data?.brand?.stores[0]?.location?.area} {data?.brand?.stores[0]?.location?.city}
+                                </p>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      );
+                    })}
+
+                    {/* )} */}
+                  </Carousel>
+                </>
+              );
+            })}
+          </>
+        )}
         <div className='opacity2'></div>
       </div>
     </>

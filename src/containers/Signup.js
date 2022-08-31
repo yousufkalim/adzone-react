@@ -8,11 +8,32 @@ import { ReactComponent as GoogleIcon } from '../assets/images/googleIcon.svg';
 import { ReactComponent as FacebookIcon } from '../assets/images/facebookIcon.svg';
 import Footersvg from '../assets/images/Waves.svg';
 import { Link } from 'react-router-dom';
+import { toast } from 'react-toastify';
+import API from '../api';
 
 import ReCAPTCHA from 'react-google-recaptcha';
 import { motion } from 'framer-motion';
 
 export default function Signup() {
+  const [signUp, setSignUp] = React.useState({
+    name: '',
+    email: '',
+    password: '',
+  });
+
+  const handleSignup = () => {
+    API('post', `/users`, signUp).then((res) => {
+      toast.success('User Created Sucessfully');
+      setSignUp({
+        name: '',
+        email: '',
+        password: '',
+      });
+    });
+  };
+  const handleChange = (name, value) => {
+    setSignUp({ ...signUp, [name]: value });
+  };
   function onChange(value) {
     console.log('Captcha value:', value);
   }
@@ -58,11 +79,32 @@ export default function Signup() {
 
             <div style={{ marginTop: '2%' }}>
               <p className='loginFieldTitle'>Name</p>
-              <input type='text' className='inputField' placeholder='Enter your name' />
+              <input
+                type='text'
+                className='inputField'
+                placeholder='Enter your name'
+                name='name'
+                value={signUp.name}
+                onChange={(e) => handleChange(e.target.name, e.target.value)}
+              />
               <p className='loginFieldTitle'>Email</p>
-              <input type='text' className='inputField' placeholder='Enter your email ' />
+              <input
+                type='text'
+                className='inputField'
+                placeholder='Enter your email '
+                name='email'
+                value={signUp.email}
+                onChange={(e) => handleChange(e.target.name, e.target.value)}
+              />
               <p className='loginFieldTitle'>Password</p>
-              <input type='password' className='inputField' placeholder='Enter your name' />
+              <input
+                type='password'
+                className='inputField'
+                placeholder='Enter your name'
+                name='password'
+                value={signUp.password}
+                onChange={(e) => handleChange(e.target.name, e.target.value)}
+              />
               <div style={{ display: 'flex', justifyContent: 'flex-end', width: '90%' }}>
                 {/* <p className="forgetPassword" onClick={() => handleOpen()}>
                   Forgot password?
@@ -70,7 +112,7 @@ export default function Signup() {
               </div>
               <ReCAPTCHA sitekey='6LenfLYgAAAAAIH4kKJgYIRe94GLxKKCz4tFu1kq' onChange={onChange} />
 
-              <Button variant='contained' className='LoginButton'>
+              <Button variant='contained' className='LoginButton' onClick={() => handleSignup()}>
                 Create Account
               </Button>
             </div>

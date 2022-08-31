@@ -1,11 +1,12 @@
-import React from "react";
-import Carousel from "react-multi-carousel";
-import "react-multi-carousel/lib/styles.css";
+import React from 'react';
+import Carousel from 'react-multi-carousel';
+import 'react-multi-carousel/lib/styles.css';
+import junaidJamshed from '../../assets/headerImages/junaidJamshed.svg';
 
 //Importing LocationData file
-import LocationData from "./LocationCardData.js";
+import LocationData from './LocationCardData.js';
 
-const Slider = () => {
+const Slider = (props) => {
   const responsive = {
     desktop: {
       breakpoint: { max: 3000, min: 1250 },
@@ -23,35 +24,43 @@ const Slider = () => {
   };
   return (
     <>
-      <div className="carousel_Slider">
-        <div className="carousel_Slider_Sub_Div">
-          <div className="left_Gradiant"></div>
-          <div className="right_Gradiant"></div>
-          <Carousel
-            partialVisible={true}
-            responsive={responsive}
-            infinite={true}
-            arrows={true}
-            renderArrowNext={true}
-            autoPlay={true}
-            className="sliderCarousal"
-          >
-            {LocationData.map((obj, index) => (
-              <div className="main_Slider">
-                <div className="slider_Data">
-                  <img
-                    className="slider_Data_Image"
-                    src={obj.sliderImage}
-                    alt="/"
-                  />
-                  &nbsp;
-                  <div className="slider_Data_Brand_Name">
-                    <span>{obj.sliderText}</span>
+      <div className='carousel_Slider'>
+        <div className='carousel_Slider_Sub_Div'>
+          <div className='left_Gradiant'></div>
+          <div className='right_Gradiant'></div>
+          {props?.allBrands?.length > 0 && (
+            <Carousel
+              partialVisible={true}
+              responsive={responsive}
+              infinite={true}
+              arrows={true}
+              renderArrowNext={true}
+              autoPlay={true}
+              className='sliderCarousal'
+            >
+              {props?.allBrands?.map((obj, index) => (
+                <div className='main_Slider'>
+                  <div className='slider_Data'>
+                    {/* {console.log(obj?.picture, 'obj?.picture', process.env.REACT_APP_SERVER_URL_MEDIA)} */}
+                    <img
+                      className='slider_Data_Image'
+                      // src={
+                      //   `${process.env.REACT_APP_SERVER_URL_MEDIA}${obj?.picture}`
+                      //     ? `${process.env.REACT_APP_SERVER_URL_MEDIA}${obj?.picture}`
+                      //     : junaidJamshed
+                      // }
+                      src={junaidJamshed}
+                      alt='/'
+                    />
+                    &nbsp;
+                    <div className='slider_Data_Brand_Name'>
+                      <span>{obj?.name}</span>
+                    </div>
                   </div>
                 </div>
-              </div>
-            ))}
-          </Carousel>
+              ))}
+            </Carousel>
+          )}
         </div>
       </div>
     </>

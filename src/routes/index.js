@@ -1,6 +1,6 @@
 // Init
-import React from 'react';
-import { Route, Switch } from 'react-router-dom';
+import React, { useEffect } from 'react';
+import { Route, Switch, Redirect } from 'react-router-dom';
 
 import Ad_details from '../containers/Ad_details.js';
 import Signup from '../containers/Signup.js';
@@ -31,35 +31,46 @@ import ProEdit from '../containers/ProfileEdit';
 import ProfilePassword from '../containers/ProfilePassword.js';
 import ProfileNotifications from '../containers/ProfileNotifications.js';
 
-const index = () => {
+const Index = () => {
+  const [user, setUser] = React.useState();
+  useEffect(() => {
+    setUser(JSON.parse(localStorage.getItem('user')));
+  }, [localStorage.getItem('user')]);
+  // const user = JSON.parse(localStorage.getItem('user'));
+
   return (
     <Switch>
       <Route exact path='/' component={Home} />
-      <Route exact path='/adddetails' component={Ad_details} />
+      <Route exact path='/adddetails/:id' component={Ad_details} />
       <Route exact path='/summersales' component={summer_Sale} />
       <Route exact path='/favoritesales' component={favorite_Sales} />
       <Route exact path='/favoritestores' component={favorite_Stores} />
       <Route exact path='/searchads' component={SearchAds} />
       <Route exact path='/searchstores' component={SearchStores} />
       <Route exact path='/notification' component={Notification} />
-      <Route exact path='/storedetail' component={StoreDetails} />
+      <Route exact path='/storedetail/:id' component={StoreDetails} />
       <Route exact path='/sales' component={Sales} />
       <Route exact path='/stores' component={Stores} />
-      <Route exact path='/termsandconditions' component={TermsAndConditions} />
-      <Route exact path='/privacy' component={Privacy_Policy} />
-      <Route exact path='/profile' component={Profile} />
-      <Route exact path='/profileedit' component={ProEdit} />
-      <Route exact path='/profilepassword' component={ProfilePassword} />
-      <Route exact path='/profilenotification' component={ProfileNotifications} />
-
       <Route exact path='/login' component={Login} />
       <Route exact path='/signup' component={Signup} />
       <Route exact path='/Change-password' component={ChangePassword} />
       <Route exact path='/search-all' component={SearchAll} />
       <Route exact path='/search-404' component={Search404} />
       <Route exact path='/profile-address' component={ProfileAdress} />
+      {/* {user ? ( */}
+      <>
+        <Route exact path='/termsandconditions' component={TermsAndConditions} />
+        <Route exact path='/privacy' component={Privacy_Policy} />
+        <Route exact path='/profile' component={Profile} />
+        <Route exact path='/profileedit' component={ProEdit} />
+        <Route exact path='/profilepassword' component={ProfilePassword} />
+        <Route exact path='/profilenotification' component={ProfileNotifications} />
+      </>
+      {/* ) : (
+        <Redirect from='*' to='/' />
+      )} */}
     </Switch>
   );
 };
 
-export default index;
+export default Index;
