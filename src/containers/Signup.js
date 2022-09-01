@@ -1,33 +1,33 @@
-import React from 'react';
-import Grid from '@mui/material/Grid';
-import Loginleftimg from '../assets/images/Signupleft.svg';
-import CloseRoundedIcon from '@mui/icons-material/CloseRounded';
-import Typography from '@mui/material/Typography';
-import Button from '@mui/material/Button';
-import { ReactComponent as GoogleIcon } from '../assets/images/googleIcon.svg';
-import { ReactComponent as FacebookIcon } from '../assets/images/facebookIcon.svg';
-import Footersvg from '../assets/images/Waves.svg';
-import { Link } from 'react-router-dom';
-import { toast } from 'react-toastify';
-import API from '../api';
+import React from "react";
+import Grid from "@mui/material/Grid";
+import Loginleftimg from "../assets/images/Signupleft.svg";
+import signupFullImage from "../assets/images/signupFullImage.svg";
+import CloseRoundedIcon from "@mui/icons-material/CloseRounded";
+import Typography from "@mui/material/Typography";
+import Button from "@mui/material/Button";
+import { ReactComponent as GoogleIcon } from "../assets/images/googleIcon.svg";
+import { ReactComponent as FacebookIcon } from "../assets/images/facebookIcon.svg";
+import { Link } from "react-router-dom";
+import { toast } from "react-toastify";
+import API from "../api";
 
-import ReCAPTCHA from 'react-google-recaptcha';
-import { motion } from 'framer-motion';
+import ReCAPTCHA from "react-google-recaptcha";
+import { motion } from "framer-motion";
 
 export default function Signup() {
   const [signUp, setSignUp] = React.useState({
-    name: '',
-    email: '',
-    password: '',
+    name: "",
+    email: "",
+    password: "",
   });
 
   const handleSignup = () => {
-    API('post', `/users`, signUp).then((res) => {
-      toast.success('User Created Sucessfully');
+    API("post", `/users`, signUp).then((res) => {
+      toast.success("User Created Sucessfully");
       setSignUp({
-        name: '',
-        email: '',
-        password: '',
+        name: "",
+        email: "",
+        password: "",
       });
     });
   };
@@ -35,99 +35,123 @@ export default function Signup() {
     setSignUp({ ...signUp, [name]: value });
   };
   function onChange(value) {
-    console.log('Captcha value:', value);
+    console.log("Captcha value:", value);
   }
   return (
     <>
       {/* <motion.div animate={{ opacity: [0, 1] }} transition={{ ease: "easeOut", duration: 1 }}> */}
-      <Grid container spacing={1}>
-        <Grid xs={12} sm={12} md={4}>
-          <img src={Loginleftimg} className='LoginLeftDiv' />
-        </Grid>
-        <Grid xs={23} sm={12} md={8} className='loginRightDiv'>
-          <Link to='/'>
-            <div className='closeIcon'>
+      <Grid container spacing={1} className="mainGrid">
+        <Grid xs={12} sm={12} md={4.7}>
+          <Link to="/" className="linkDecoration">
+            <div className="closeIcon_">
               <CloseRoundedIcon />
             </div>
           </Link>
-          <div className='SignupDiv'>
-            <Typography className='loginTitle'>Sign in to AdZone!</Typography>
-            <div style={{ display: 'flex', marginTop: '2%' }}>
+          <img src={Loginleftimg} className="LoginLeftDiv" />
+        </Grid>
+        <Grid xs={23} sm={12} md={7.3} className="loginRightDiv">
+          <Link to="/">
+            <div className="closeIcon">
+              <CloseRoundedIcon />
+            </div>
+          </Link>
+          <div className="SignupDiv">
+            <Typography className="loginTitle">Sign in to AdZone!</Typography>
+            <div style={{ display: "flex", marginTop: "2%" }}>
               <div
                 // onClick={handleOpenConfirmationModal}
-                className='googleButton_'
+                className="googleButton_"
               >
-                <div style={{ padding: '2% 0 2% 1%', width: '15%' }}>
-                  <GoogleIcon className='googleIcon' />
+                <div style={{ padding: "2% 0 2% 1%", width: "15%" }}>
+                  <GoogleIcon className="googleIcon" />
                 </div>
                 <div
                   style={{
-                    textAlign: 'center',
-                    width: '80%',
+                    textAlign: "center",
+                    width: "80%",
                   }}
                 >
-                  <p className='googleButtonText'>Sign up with Google</p>
+                  <p className="googleButtonText">Sign up with Google</p>
                 </div>
               </div>
-              <Button variant='contained' startIcon={<FacebookIcon className='facebookIcon' />} className='facebookButton' />
+              <Button
+                variant="contained"
+                startIcon={<FacebookIcon className="facebookIcon" />}
+                className="facebookButton"
+              />
             </div>
-            <div style={{ display: 'flex' }}>
-              <div className='empty'></div>
-              <p className='orDiv'>Or</p>
-              <div className='empty'></div>
+            <div style={{ display: "flex" }}>
+              <div className="empty"></div>
+              <p className="orDiv">Or</p>
+              <div className="empty"></div>
             </div>
 
-            <div style={{ marginTop: '2%' }}>
-              <p className='loginFieldTitle'>Name</p>
+            <div style={{ marginTop: "2%" }}>
+              <p className="loginFieldTitle">Name</p>
               <input
-                type='text'
-                className='inputField'
-                placeholder='Enter your name'
-                name='name'
+                type="text"
+                className="inputField"
+                placeholder="Enter your name"
+                name="name"
                 value={signUp.name}
                 onChange={(e) => handleChange(e.target.name, e.target.value)}
               />
-              <p className='loginFieldTitle'>Email</p>
+              <p className="loginFieldTitle">Email</p>
               <input
-                type='text'
-                className='inputField'
-                placeholder='Enter your email '
-                name='email'
+                type="text"
+                className="inputField"
+                placeholder="Enter your email "
+                name="email"
                 value={signUp.email}
                 onChange={(e) => handleChange(e.target.name, e.target.value)}
               />
-              <p className='loginFieldTitle'>Password</p>
+              <p className="loginFieldTitle">Password</p>
               <input
-                type='password'
-                className='inputField'
-                placeholder='Enter your name'
-                name='password'
+                type="password"
+                className="inputField"
+                placeholder="Enter your name"
+                name="password"
                 value={signUp.password}
                 onChange={(e) => handleChange(e.target.name, e.target.value)}
               />
-              <div style={{ display: 'flex', justifyContent: 'flex-end', width: '90%' }}>
+              <div
+                style={{
+                  display: "flex",
+                  justifyContent: "flex-end",
+                  width: "90%",
+                }}
+              >
                 {/* <p className="forgetPassword" onClick={() => handleOpen()}>
                   Forgot password?
                 </p> */}
               </div>
-              <ReCAPTCHA sitekey='6LenfLYgAAAAAIH4kKJgYIRe94GLxKKCz4tFu1kq' onChange={onChange} />
+              <ReCAPTCHA
+                sitekey="6LenfLYgAAAAAIH4kKJgYIRe94GLxKKCz4tFu1kq"
+                onChange={onChange}
+                className="reCaptcha"
+              />
 
-              <Button variant='contained' className='LoginButton' onClick={() => handleSignup()}>
+              <Button
+                variant="contained"
+                className="LoginButtonSignUp"
+                onClick={() => handleSignup()}
+              >
                 Create Account
               </Button>
             </div>
           </div>
-          <div className='footerBottomDiv'>
-            <p className='SignupFooterText'>
+          <div className="footerBottomDiv">
+            <p className="SignupFooterText">
               You have an account?
-              <Link to='/login' className='linkDecoration'>
-                <span className='footerSpanText'> Sign In</span>
+              <Link to="/login" className="linkDecoration">
+                <span className="footerSpanText"> Sign In</span>
               </Link>
             </p>
-            {/* <img src={Footersvg} className="footerSvg" /> */}
           </div>
-          {/* <img src={Logo}></img> */}
         </Grid>
+        <div>
+          <img src={signupFullImage} className="fullImage" />
+        </div>
       </Grid>
       {/* </motion.div> */}
     </>

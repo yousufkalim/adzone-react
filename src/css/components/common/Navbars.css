@@ -132,11 +132,11 @@
 .navbar_Slider {
   display: none;
 }
-.NavMenuItems{
+.NavMenuItems {
   font-weight: 500 !important;
-font-size: 16px !important;
+  font-size: 16px !important;
 
-color: #828282 !important;
+  color: #828282 !important;
 }
 @media screen and (max-width: 1380px) {
   .navbar_ {
@@ -206,4 +206,3 @@ color: #828282 !important;
     border-radius: 10px;
   }
 }
-
