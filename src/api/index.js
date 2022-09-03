@@ -1,6 +1,7 @@
 // Init
 import axios from 'axios';
 import { toast } from 'react-toastify';
+import { baseUrl } from '../config';
 
 const api = async (method = 'get', uri, body) => {
   // API Call
@@ -11,7 +12,7 @@ const api = async (method = 'get', uri, body) => {
       Authorization: `Bearer ${token}`,
     };
   }
-  const url = process.env.REACT_APP_SERVER_URL + uri;
+  const url = baseUrl + uri;
   return new Promise((resolve, reject) => {
     axios[method](url, body)
       .then((res) => resolve(res))

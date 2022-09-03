@@ -29,9 +29,9 @@ function Choose_Interest(props) {
   const [allCategories, setAllCategories] = useState([]);
   const [allBrands, setAllBrands] = useState([]);
   const [allSaleTypes, setAllSaleTypes] = useState();
-  const [categoryIds, setCategoryId] = useState(user.interest.categories);
-  const [brandId, setBrandId] = useState(user.interest.brands);
-  const [saleId, setSaleId] = useState(user.interest.sale_type);
+  const [categoryIds, setCategoryId] = useState(user?.interest?.categories);
+  const [brandId, setBrandId] = useState(user?.interest?.brands);
+  const [saleId, setSaleId] = useState(user?.interest?.sale_type);
 
   const handleClose = () => props.setOpen(false);
   useEffect(() => {
