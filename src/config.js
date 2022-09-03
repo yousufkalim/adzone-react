@@ -3,13 +3,13 @@ let mediaUrl = 'http://localhost:5000';
 
 if (window.location.host === 'adzone-dev.falconweb.app') {
   baseUrl = 'https://adzone-api-dev.falconweb.app/api';
-  mediaUrl = 'https://adzone-dev.falconweb.app/';
+  mediaUrl = 'https://adzone-api-dev.falconweb.app/';
 } else if (window.location.host === 'adzone-qa.falconweb.app') {
   baseUrl = 'https://adzone-api-qa.falconweb.app/api';
-  mediaUrl = 'https://adzone-qa.falconweb.app/';
+  mediaUrl = 'https://adzone-api-qa.falconweb.app/';
 } else if (window.location.host === 'adzone-staging.falconweb.app') {
   baseUrl = 'https://adzone-api-staging.falconweb.app/api';
-  mediaUrl = 'https://adzone-staging.falconweb.app/';
+  mediaUrl = 'https://adzone-api-staging.falconweb.app/';
 }
 
 module.exports = { baseUrl, mediaUrl };
