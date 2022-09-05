@@ -89,6 +89,16 @@
   border: none;
   background-color: #f1f1f1;
 }
+.navbar_Search_Bar_Field:focus {
+  border: 2px solid #e60965;
+  border-radius: 4px;
+  color: #e60965;
+}
+.form-control:focus {
+  border-color: none;
+  background-color: none;
+  box-shadow: none;
+}
 .searchIcon {
   color: #828282;
   position: absolute;
@@ -137,6 +147,14 @@
   font-size: 16px !important;
 
   color: #828282 !important;
+}
+@media screen and (max-width: 1600px) {
+  .navbar_ {
+    padding: 1% 5% 1% 11%;
+  }
+  .navbar_Search_Bar {
+    width: 54%;
+  }
 }
 @media screen and (max-width: 1380px) {
   .navbar_ {

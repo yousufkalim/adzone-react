@@ -6,7 +6,46 @@ import { ReactComponent as Facebook } from "../../assets/facebookIcon.svg";
 import { ReactComponent as GoogleIcon } from "../../assets/images/googleIcon.svg";
 import Edit from "../../assets/Edit.svg";
 import Profile_Slidebar from "../Common/Profile_Slide_Bar";
+import API from "../../api";
+import moment from "moment";
+import { toast } from "react-toastify";
+import { useHistory } from "react-router-dom";
+
 const Profile_Edit = () => {
+  const user = JSON.parse(localStorage.getItem("user"));
+  const history = useHistory();
+  const [showButton, setShowButton] = React.useState(false);
+  const [updateData, setUpdateData] = React.useState({
+    name: user.name,
+    phone_number: user.phone_number,
+    image: user.image,
+  });
+
+  const handleChange = (name, value) => {
+    setUpdateData({ ...updateData, [name]: value });
+  };
+
+  const deleteUser = async () => {
+    API("delete", `/users/${user._id}`).then((res) => {
+      toast.success("User deleted successfully");
+      localStorage.removeItem("user");
+      history.push("/");
+    });
+  };
+
+  const updateUserData = async () => {
+    var formdata = new FormData();
+    formdata.append("name", updateData.name);
+    formdata.append("phone_number", updateData.phone_number);
+    formdata.append("image", updateData.image);
+
+    API("put", `/users/${user._id}`, formdata).then((res) => {
+      localStorage.setItem("user", JSON.stringify(res.data.user));
+      window.location.reload();
+      // setAllCategories(res.data);
+    });
+  };
+
   return (
     <>
       <div className="container-fluid ">
@@ -20,15 +59,57 @@ const Profile_Edit = () => {
               <div className="row">
                 <div className="col-12 col-ms-6 col-md-6 col-xl-6 col-lg-6   ">
                   <div className="User">
-                    <p className="User_Name  ">Elisha Lazar </p>
-                    <p className="Member">Member Since: 2021</p>
+                    <p className="User_Name  ">
+                      {user ? user.name : "John Doe"}
+                    </p>
+                    <p className="Member">
+                      Member Since:{" "}
+                      {`${moment(
+                        user ? user.createdAt : "No date found"
+                      ).format("YYYY")}`}
+                    </p>
                   </div>
                 </div>
                 <div className="col-12 col-ms-6 col-md-6 col-xl-6 col-lg-6 ">
-                  <div className="User_Image_div ">
-                    <div className="Profile_img_box  ">
-                      <AccountCircleOutlinedIcon className="User_Pic " />
-                      <img className="UserEdit_icon " src={Edit} />
+                  <div className="User_Image_div">
+                    <div className="Profile_img_box">
+                      <label>
+                        <input
+                          style={{
+                            display: "none",
+                            cursor: "none",
+                          }}
+                          type="file"
+                          placeholder="Ref."
+                          accept="image/*"
+                          name="image"
+                          onChange={(e) =>
+                            handleChange(e.target.name, e.target.files[0])
+                          }
+                          onClick={(event) => {
+                            event.target.value = null;
+                            setShowButton(true);
+                          }}
+                        />
+                        {user.photo ? (
+                          <>
+                            <img
+                              src={`${process.env.REACT_APP_SERVER_URL_MEDIA}${user.photo}`}
+                              style={{
+                                width: "200px",
+                                borderRadius: "50%",
+                                height: "200px",
+                              }}
+                            ></img>
+                          </>
+                        ) : (
+                          <AccountCircleOutlinedIcon
+                            className="User_Pic "
+                            type="file"
+                          />
+                        )}
+                        <img className="UserEdit_icon " src={Edit} />
+                      </label>
                     </div>
                     <p className="Remove_Title mt-3">Remove</p>
                   </div>
@@ -43,14 +124,28 @@ const Profile_Edit = () => {
                   <label className="Input_Label " for="inputEmail4">
                     First Name
                   </label>
-                  <input className="form_Input  " placeholder="First Name" />
+                  <input
+                    className="form_Input  "
+                    // value={update.name}
+                    value={updateData.name}
+                    name="name"
+                    onClick={() => setShowButton(true)}
+                    onChange={(e) =>
+                      handleChange(e.target.name, e.target.value)
+                    }
+                  />
                 </div>
 
                 <div class="form-group Form_Group col-md-6">
                   <label className="Input_Label" for="inputPassword4">
                     Last Name
                   </label>
-                  <input className="form_Input  " placeholder="Last Name" />
+                  <input
+                    className="form_Input  "
+                    defaultValue={user ? user.name : "No user found"}
+                    onClick={() => setShowButton(true)}
+                    disabled
+                  />
                 </div>
               </div>
               <div class="form-row d-flex justify-content-between">
@@ -58,13 +153,26 @@ const Profile_Edit = () => {
                   <label className="Input_Label" for="inputEmail4">
                     Email
                   </label>
-                  <input className="form_Input  " placeholder="Email" />
+                  <input
+                    className="form_Input  "
+                    defaultValue={user ? user.email : "No email found"}
+                    disabled
+                  />
                 </div>
                 <div class="form-group Form_Group col-md-5">
                   <label className="Input_Label" for="inputPassword4">
                     Phone number
                   </label>
-                  <input className="form_Input  " placeholder="Phone" />
+                  <input
+                    className="form_Input  "
+                    placeholder="Phone"
+                    onClick={() => setShowButton(true)}
+                    name="phone_number"
+                    onChange={(e) =>
+                      handleChange(e.target.name, e.target.value)
+                    }
+                    value={updateData.phone_number}
+                  />
                 </div>
               </div>
 
@@ -86,7 +194,7 @@ const Profile_Edit = () => {
                 style={{ textAlign: "center", marginLeft: "15%" }}
               >
                 <div className="googleButton">
-                  <div style={{ padding: "1%" }}>
+                  <div>
                     <GoogleIcon style={{ width: "90%" }} />
                   </div>
                   <div
@@ -111,7 +219,7 @@ const Profile_Edit = () => {
                 style={{ textAlign: "center", marginLeft: "15%" }}
               >
                 <div className="googleButton">
-                  <div style={{ padding: "1%" }}>
+                  <div>
                     <Facebook style={{ width: "90%" }} />
                   </div>
 
@@ -138,19 +246,28 @@ const Profile_Edit = () => {
               <p className="container Linked_Account_Title_Delete mt-5  w-75">
                 Delete Account
               </p>
-              <p className="Delete">Delete</p>
+              <p
+                className="Delete"
+                onClick={deleteUser}
+                style={{ cursor: "pointer" }}
+              ></p>
             </div>
             <p className="container Linked_Account_Text1  w-75">
               Lorem Ipsum is simply dummy text of the printing and typesetting
               industry
             </p>
-            <Button
-              className="Save_btn "
-              variant="outlined "
-              style={{ color: " white", background: "rgba(230, 9, 101, 1)" }}
-            >
-              Save Changes
-            </Button>
+            {showButton ? (
+              <Button
+                className="Save_btn "
+                variant="outlined "
+                style={{ color: " white", background: "rgba(230, 9, 101, 1)" }}
+                onClick={updateUserData}
+              >
+                Save Changes
+              </Button>
+            ) : (
+              ""
+            )}
           </div>
         </div>
       </div>
