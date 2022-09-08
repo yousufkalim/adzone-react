@@ -148,12 +148,36 @@
 
   color: #828282 !important;
 }
+.menuItemDiv {
+  display: flex;
+}
+.menuItemSubDiv {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.nextIconDropDown {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+}
+.activeItem {
+  color: #e60965 !important;
+  font-weight: 600 !important;
+  font-size: 16px !important;
+}
+.loginaa {
+  display: none;
+}
 @media screen and (max-width: 1600px) {
   .navbar_ {
     padding: 1% 5% 1% 11%;
   }
   .navbar_Search_Bar {
     width: 54%;
+  }
+  .menuLogin {
+    width: 100%;
   }
 }
 @media screen and (max-width: 1380px) {
@@ -189,6 +213,9 @@
   }
 }
 @media screen and (max-width: 991px) {
+  .loginaa {
+    display: block;
+  }
   .navigation_Link {
     display: none;
   }
