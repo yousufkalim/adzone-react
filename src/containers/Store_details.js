@@ -77,7 +77,9 @@ function StoreDetails(_id) {
       <StoreInformation brandById={brandById} categoryName={categoryName} groupAdds={groupAdds} />
       <Map />
 
-      <p className='you_May'>Related Stores</p>
+      <p className='you_May' style={{ paddingLeft: '8%', paddingTop: '2%' }}>
+        Related Stores
+      </p>
       <PopularStoreCards data={brandsByCategoryId} />
       {/* <RelatedStoreSlider data={Relatedstoredata} heading='Related Stores' /> */}
 

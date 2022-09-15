@@ -55,6 +55,7 @@ const Popualar_Store_Cards = (props) => {
         <Grid container spacing={2} className="Popualar_Stores_Cards_Div">
           {props?.data?.map((obj, index) => {
             return (
+<<<<<<< Updated upstream
               <Grid
                 item
                 sx={12}
@@ -67,6 +68,14 @@ const Popualar_Store_Cards = (props) => {
                     <div className="storeImageGradient"></div>
                     <div className="storeImageDiv">
                       <img className="storeImage" src={cardStoreImageA} />
+=======
+              <Grid item sx={12} md={3} lg={4}>
+                <div className='storeMain'>
+                  <div className='storeImageMain'>
+                    <div className='storeImageGradient'></div>
+                    <div className='storeImageDiv'>
+                      <img className='storeImage' src={cardStoreImageA} />
+>>>>>>> Stashed changes
                       {obj.views > 2 ? (
                         <>
                           <div className="storeTagDiv">
@@ -108,8 +117,13 @@ const Popualar_Store_Cards = (props) => {
                         </div>
                       </div>
                     </div>
+<<<<<<< Updated upstream
                     <div className="storeArrow">
                       <img className="storeArrowImg" src={cardStoreArrow} />
+=======
+                    <div className='storeArrow' onClick={() => Navigtae(obj._id)}>
+                      <img className='storeArrowImg' src={cardStoreArrow} />
+>>>>>>> Stashed changes
                     </div>
                   </div>
                 </div>

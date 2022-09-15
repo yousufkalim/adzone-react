@@ -18,6 +18,7 @@ const SearchAds = () => {
       });
     }
   }, [localStorage.getItem('search')]);
+
   return (
     <div>
       <Appbar />

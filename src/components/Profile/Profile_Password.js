@@ -72,13 +72,12 @@ const Profile_Password = () => {
           </div>
 
           <div className=' col-xl-9 col-lg-9 col-md-9 col-sm-9 col-9 Profile_Coloum'>
-            <div className='container  w-75 '>
+            <div className='container  w-75'>
               <p className='Change_Password'>Change Password</p>
               <p className='Chanage_Password_P'>Enter your new password and login</p>
 
-              {/* <form> */}
               <div class='form-row mt-4  w-100'>
-                <div class='form-group col-md-6  '>
+                <div class='form-group col-md-6'>
                   <label className='Input_Label ' for='inputEmail4'>
                     Old Password
                   </label>
@@ -90,11 +89,11 @@ const Profile_Password = () => {
                       type={values.showoldpassword ? 'text' : 'password'}
                       onChange={handlePasswordChange('oldPassword')}
                       value={values.oldPassword}
-                      endAdornment={
-                        <IconButton onClick={() => handleClickShowPassword('oldPassword')}>
-                          {values.showoldpassword ? <Visibility /> : <VisibilityOff />}
-                        </IconButton>
-                      }
+                      // endAdornment={
+                      //   <IconButton onClick={() => handleClickShowPassword('oldPassword')}>
+                      //     {values.showoldpassword ? <Visibility /> : <VisibilityOff />}
+                      //   </IconButton>
+                      // }
                     />
                   </div>
                 </div>
@@ -109,11 +108,11 @@ const Profile_Password = () => {
                       placeholder='New Password'
                       onChange={handlePasswordChange('newPassword')}
                       value={values.newPassword}
-                      endAdornment={
-                        <IconButton onClick={() => handleClickShowPassword('newPassword')}>
-                          {values.shownewpassword ? <Visibility /> : <VisibilityOff />}
-                        </IconButton>
-                      }
+                      // endAdornment={
+                      //   <IconButton onClick={() => handleClickShowPassword('newPassword')}>
+                      //     {values.shownewpassword ? <Visibility /> : <VisibilityOff />}
+                      //   </IconButton>
+                      // }
                     />
                   </div>
                 </div>
@@ -128,11 +127,11 @@ const Profile_Password = () => {
                       onChange={handlePasswordChange('confirmPassword')}
                       placeholder='Confirm Password'
                       value={values.confirmPassword}
-                      endAdornment={
-                        <IconButton onClick={() => handleClickShowPassword('confirmPassword')}>
-                          {values.showConfirmPassword ? <Visibility /> : <VisibilityOff />}
-                        </IconButton>
-                      }
+                      // endAdornment={
+                      //   <IconButton onClick={() => handleClickShowPassword('confirmPassword')}>
+                      //     {values.showConfirmPassword ? <Visibility /> : <VisibilityOff />}
+                      //   </IconButton>
+                      // }
                     />
                   </div>
                 </div>

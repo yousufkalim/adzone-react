@@ -5,14 +5,18 @@ import locationgrey from '../../assets/locationgrey.svg';
 import band1 from '../../assets/Profilejj.svg';
 import Storeimg1 from '../../assets/cardstoreimg1.svg';
 import trendingtag from '../../assets/trendingTAG.svg';
-
+import { useHistory } from 'react-router-dom';
+import FillHeart from '../../assets/Popular_Store_Cards_Data/fillHeartIcon.svg';
 import Carousel from 'react-multi-carousel';
 import 'react-multi-carousel/lib/styles.css';
 import Drawer from '@mui/material/Drawer';
+import API from '../../api';
 
 const Sliderlocation = (props) => {
   let [reviews, setReviews] = useState([]);
+  const [user, setUser] = useState(JSON.parse(localStorage.getItem('user')));
   const ref = React.useRef();
+  const history = useHistory();
 
   const [state, setState] = React.useState({});
 
@@ -47,6 +51,22 @@ const Sliderlocation = (props) => {
 
     return <button onClick={() => onClick()} />;
   };
+  const Navigtae = (_id) => {
+    history.push(`/storedetail/${_id}`);
+  };
+  const addToFavorite = (_id) => {
+    API('put', `/users/Addtofavourite/${user._id}`, { favid: _id }).then((res) => {
+      localStorage.setItem('user', JSON.stringify(res.data.user));
+      setUser(res.data.user);
+    });
+  };
+  const removeFromFavorite = (_id) => {
+    API('put', `/users/RemoveFavourites/${user._id}`, { favid: _id }).then((res) => {
+      localStorage.setItem('user', JSON.stringify(res.data.user));
+
+      setUser(res.data.user);
+    });
+  };
   return (
     <>
       <div className='container-fluid  mt-5 allStore'>
@@ -58,7 +78,7 @@ const Sliderlocation = (props) => {
                   {obj._id}
                 </p>
                 <div>
-                  <div className='Loaction_Slider_Main_Div  '>
+                  <div className='Loaction_Slider_Main_Div'>
                     <Carousel
                       partialVisible={false}
                       responsive={responsive}
@@ -70,7 +90,7 @@ const Sliderlocation = (props) => {
                     >
                       {obj?.data?.map((item) => {
                         return (
-                          <div className='container   Store_Slider_one  border-danger  '>
+                          <div className='container   Store_Slider_one  border-danger'>
                             <div
                               className=' StoreCard_Card '
                               onClick={() => {
@@ -87,7 +107,22 @@ const Sliderlocation = (props) => {
                                   }}
                                 ></div>
 
-                                <img src={hearticon} class='cardHeartStore' alt='...' />
+                                {/* <img src={hearticon} class='cardHeartStore' alt='...' /> */}
+                                {console.log(user?.favourites?.brands)}
+                                {console.log(item._id, 'kjhgf')}
+                                <div className='storeHeartIconDiv'>
+                                  <img
+                                    className='storeHeartIcon'
+                                    src={
+                                      user?.favourites?.brands.filter((_) => _ == item._id)?.length == 1 ? FillHeart : hearticon
+                                    }
+                                    onClick={() =>
+                                      user?.favourites?.brands.filter((_) => _ == item._id)?.length == 1
+                                        ? removeFromFavorite(item._id)
+                                        : addToFavorite(item._id)
+                                    }
+                                  />
+                                </div>
                                 {item.views > 2 && <img src={trendingtag} class='trending_Card_Tag' />}
 
                                 <img src={Storeimg1} class='card-img-top' alt='...' />
@@ -126,7 +161,11 @@ const Sliderlocation = (props) => {
                                         {item.stores.location.area}, {item.stores.location.city}
                                       </p>
                                     </div>
-                                    <div className='d-flex justify-content-between'>
+                                    <div
+                                      className='d-flex justify-content-between'
+                                      onClick={() => Navigtae(item._id)}
+                                      style={{ cursor: 'pointer' }}
+                                    >
                                       <img
                                         src={pinkarrow}
                                         style={{
