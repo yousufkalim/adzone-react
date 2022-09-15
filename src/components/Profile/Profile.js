@@ -102,7 +102,9 @@ const USerProfile = () => {
                         {user.photo ? (
                           <>
                             <img
-                              src={`${process.env.REACT_APP_SERVER_URL_MEDIA}${user.photo}`}
+                              src={`${"https://adzone-api-dev.falconweb.app/"}${
+                                user.photo
+                              }`}
                               style={{
                                 width: "200px",
                                 borderRadius: "50%",
