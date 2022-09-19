@@ -106,9 +106,9 @@ const USerProfile = () => {
                                 user.photo
                               }`}
                               style={{
-                                width: "200px",
+                                width: "170px",
                                 borderRadius: "50%",
-                                height: "200px",
+                                height: "170px",
                               }}
                             ></img>
                           </>
@@ -199,7 +199,7 @@ const USerProfile = () => {
             <hr style={{ width: "95%", marginTop: "5%" }} />
 
             {/*  */}
-            <div className="Linked_Account_Div  ">
+            <div className="Linked_Account_Div">
               <div className="Linked_Account_Div_P_Text ">
                 <p className=" container Linked_Account_Title mt-5  w-75">
                   Linked Account
@@ -209,9 +209,12 @@ const USerProfile = () => {
                   typesetting industry
                 </p>
               </div>
-              <div className="w-75 d-flex Sign_In_Facebook">
+              <div
+                className="w-75 d-flex Sign_In_Facebook  border-danger"
+                style={{ textAlign: "center", marginLeft: "15%" }}
+              >
                 <div className="googleButton">
-                  <div style={{ padding: "1%" }}>
+                  <div>
                     <GoogleIcon style={{ width: "90%" }} />
                   </div>
                   <div
@@ -223,20 +226,26 @@ const USerProfile = () => {
                     <p className="googleButtonText_">Sign in with Google</p>
                   </div>
                 </div>
-                <Stack spacing={2} direction="row">
-                  <div>
-                    <Button variant="outlined" className="Connected_btn">
-                      {user.google_connected === false
-                        ? "Not connected"
-                        : "Connected"}
-                    </Button>
-                  </div>
-                </Stack>
+                &nbsp;&nbsp;&nbsp;
+                <div className="connectedButtonDiv">
+                  <Stack spacing={2} direction="row">
+                    <div>
+                      <Button variant="outlined" className="Connected_btn">
+                        Not Connected
+                      </Button>
+                    </div>
+                  </Stack>
+                </div>
               </div>
-
-              <div className="w-75 d-flex  Sign_In_Facebook">
+              <div
+                className="w-75 d-flex  Sign_In_Facebook"
+                style={{
+                  textAlign: "center",
+                  marginLeft: "15%",
+                }}
+              >
                 <div className="googleButton">
-                  <div style={{ padding: "1%" }}>
+                  <div>
                     <Facebook style={{ width: "90%" }} />
                   </div>
 
@@ -249,15 +258,16 @@ const USerProfile = () => {
                     <p className="googleButtonText_">Sign in with Facebook</p>
                   </div>
                 </div>
-                <Stack spacing={2} direction="row">
-                  <div className="Connected ">
-                    <Button variant="outlined" className="Connected_btn ">
-                      {user.facebook_connected === false
-                        ? "Not connected"
-                        : "Connected"}
-                    </Button>
-                  </div>
-                </Stack>
+                &nbsp;&nbsp;&nbsp;
+                <div className="connectedButtonDiv">
+                  <Stack spacing={2} direction="row">
+                    <div className="Connected">
+                      <Button variant="outlined" className="Connected_btn">
+                        Not Connected
+                      </Button>
+                    </div>
+                  </Stack>
+                </div>
               </div>
             </div>
             <hr style={{ width: "95%", marginTop: "5%" }} />

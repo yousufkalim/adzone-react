@@ -168,7 +168,30 @@
 }
 .loginaa {
   display: none;
+  width: 70%;
+  text-align: right;
 }
+.avatarResponsive {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+.avatar_Text1_Responsive {
+  color: #16161e;
+  font-size: 12px;
+  text-align: left;
+}
+/* .navbarResponsiveDesign {
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+.navbarResponsiveDesignnn {
+  display: flex;
+  width: 100%;
+  justify-content: flex-end;
+  align-items: center;
+} */
 @media screen and (max-width: 1600px) {
   .navbar_ {
     padding: 1% 5% 1% 11%;
@@ -249,5 +272,10 @@
   .navbar_Slider::-webkit-scrollbar-thumb {
     background: #ffa1c9;
     border-radius: 10px;
+  }
+}
+@media screen and (max-width: 417px) {
+  .loginaa {
+    width: 60%;
   }
 }

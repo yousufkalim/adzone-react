@@ -11,6 +11,7 @@ import Typography from "@mui/material/Typography";
 import { Navbar, NavDropdown, Nav, Form, FormControl } from "react-bootstrap";
 import { Link } from "react-router-dom";
 import { useHistory } from "react-router-dom";
+import useGeoLocation from "../userGeoLocation.js";
 
 //Importing Pictures
 import Logo from "../../assets/navbar/Logo.svg";
@@ -71,6 +72,7 @@ const style = {
 };
 
 function Navbars() {
+  const location = useGeoLocation();
   const user = JSON.parse(localStorage.getItem("user"));
   const history = useHistory();
 
@@ -165,6 +167,11 @@ function Navbars() {
                     label="Set your location"
                   />
                   <div>
+                    {location.loaded
+                      ? JSON.stringify(location)
+                      : "location data not available"}
+                  </div>
+                  <div>
                     <img src={currentLocation} />
                   </div>
                 </div>
@@ -184,46 +191,55 @@ function Navbars() {
                 <div className="logo_Text">AdZone</div>
               </div>
             </div>
-            <div className="avatar loginaa">
-              <IconButton
-                direction="row"
-                spacing={2}
-                onClick={handleClick}
-                size="small"
-                sx={{ ml: 2 }}
-                aria-controls={open ? "account-menu" : undefined}
-                aria-haspopup="true"
-                aria-expanded={open ? "true" : undefined}
-              >
-                <Avatar alt="Remy Sharp" />
-              </IconButton>
-              &nbsp;
-              <Typography>
-                <div className="avatar_Text">
-                  <div className="avatar_Text1">Hello!</div>
-                  {user ? (
-                    <>
-                      <div className="avatar_Text2">
-                        <a href="#">{user ? user.name : "Register"}</a>
-                      </div>
-                    </>
-                  ) : (
-                    <>
-                      <Link to="/login" style={{ textDecorationLine: "none" }}>
+
+            <div className="loginaa">
+              <div className="avatarResponsive">
+                <IconButton
+                  direction="row"
+                  spacing={2}
+                  onClick={handleClick}
+                  size="small"
+                  sx={{ ml: 2 }}
+                  aria-controls={open ? "account-menu" : undefined}
+                  aria-haspopup="true"
+                  aria-expanded={open ? "true" : undefined}
+                >
+                  <Avatar alt="Remy Sharp" />
+                </IconButton>
+                &nbsp;
+                <Typography>
+                  <div className="avatar_Text">
+                    <div className="avatar_Text1_Responsive">Hello!</div>
+                    {user ? (
+                      <>
                         <div className="avatar_Text2">
-                          <a href="#">Login/</a>
-                          <a href="#">Register</a>
+                          <a href="#">{user ? user.name : "Register"}</a>
                         </div>
-                      </Link>
-                    </>
-                  )}
-                </div>
-              </Typography>
+                      </>
+                    ) : (
+                      <>
+                        <Link
+                          to="/login"
+                          style={{ textDecorationLine: "none" }}
+                        >
+                          <div className="avatar_Text2">
+                            <a href="#">Login/</a>
+                            <a href="#">Register</a>
+                          </div>
+                        </Link>
+                      </>
+                    )}
+                  </div>
+                </Typography>
+              </div>
             </div>
-            <Navbar.Toggle
-              aria-controls="basic-navbar-nav"
-              style={{ color: "#E60965" }}
-            />
+            <div>
+              <Navbar.Toggle
+                aria-controls="basic-navbar-nav"
+                style={{ color: "#E60965" }}
+              />
+            </div>
+
             <Navbar.Collapse id="basic-navbar-nav">
               <Nav.Link className="navigation_Link">
                 <div className="navigation">
