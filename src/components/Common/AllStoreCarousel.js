@@ -108,8 +108,6 @@ const Sliderlocation = (props) => {
                                 ></div>
 
                                 {/* <img src={hearticon} class='cardHeartStore' alt='...' /> */}
-                                {console.log(user?.favourites?.brands)}
-                                {console.log(item._id, 'kjhgf')}
                                 <div className='storeHeartIconDiv'>
                                   <img
                                     className='storeHeartIcon'

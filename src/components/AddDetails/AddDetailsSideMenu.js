@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import Box from '@mui/material/Box';
 import Drawer from '@mui/material/Drawer';
 import Addetails from '../../components/AddDetails/add_Details_Data';
@@ -6,26 +6,32 @@ import Cancel_Icon from '../../assets/CancelIcon.svg';
 import API from '../../api';
 import Tag from '../../assets/Tag.svg';
 import moment from 'moment';
+import FillHeart from '../../assets/Popular_Store_Cards_Data/fillHeartIcon.svg';
+
 import { useHistory } from 'react-router-dom';
 
 export default function TemporaryDrawer(props) {
+  const [user, setUser] = useState(JSON.parse(localStorage.getItem('user')));
+
   const { setState, state } = props;
   const history = useHistory();
   const Navigtae = (_id) => {
     history.push(`/adddetails/${_id}`);
   };
-  console.log('props.addt', props.addDetail);
-  // useEffect(() => {
-  //   getAddDetailById();
-  // }, []);
+  const addToFavorite = (_id) => {
+    API('put', `/users/Addtofavourite/${user._id}`, { favid: _id }).then((res) => {
+      localStorage.setItem('user', JSON.stringify(res.data.user));
+      setUser(res.data.user);
+    });
+  };
+  const removeFromFavorite = (_id) => {
+    API('put', `/users/RemoveFavourites/${user._id}`, { favid: _id }).then((res) => {
+      localStorage.setItem('user', JSON.stringify(res.data.user));
+      setUser(res.data.user);
+    });
+  };
 
-  // const getAddDetailById = async () => {
-  //   await API('get', `/ads/${props?.objId}`).then((res) => {
-  //     console.log('wertyuiertyui', res);
-  //     setCategoryId(res?.data?.ad?.category?._id);
-  //     setAddDetail(res.data.ad);
-  //   });
-  // };
+  console.log('ptor', props.addDetail);
   const list = (anchor) => (
     <Box sx={{ marginTop: '1px' }} role='presentation'>
       <div className='container-fluid  '>
@@ -43,7 +49,17 @@ export default function TemporaryDrawer(props) {
           <img src={Addetails[1].sidemenubannerr} alt='...' />
           <img src={Addetails[1].tag} className='trends_Menu' alt='...' />
           <img src={Addetails[1].DistanceImage} className='Side_Menu_Distance_Image' alt='...' />
-          <img src={Addetails[1].heart} className='Side_menu_heart_HeartIcons' alt='...' />
+          <img
+            style={{ width: '10%' }}
+            src={user?.favourites?.ads?.includes(props.addDetail?._id) ? FillHeart : Addetails[1].heart}
+            class='card_Heart '
+            alt='...'
+            onClick={() =>
+              user?.favourites?.ads?.includes(props.addDetail?._id)
+                ? removeFromFavorite(props.addDetail?._id)
+                : addToFavorite(props.addDetail?._id)
+            }
+          />
         </div>
       </div>
       <div className='Second_Section_Of_Side_Menu  -danger'>

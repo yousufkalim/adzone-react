@@ -20,7 +20,6 @@ function Favorite_Sales() {
   const getAllFavoriteAds = async () => {
     await API('get', `/users/getFavouriteAds/${user._id}`).then((res) => {
       setFavoriteSales(res.data);
-      console.log('getAllFavoriteAds', res.data);
     });
   };
   return (

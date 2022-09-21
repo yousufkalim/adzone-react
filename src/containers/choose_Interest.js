@@ -17,11 +17,12 @@ const style = {
   top: '50%',
   left: '50%',
   transform: 'translate(-50%, -50%)',
-  width: '60%',
+  width: '54% !important',
   bgcolor: 'background.paper',
   borderRadius: '20px',
   boxShadow: 24,
   outline: 'none',
+  overflow: 'hidden !important',
 };
 
 function Choose_Interest(props) {
@@ -44,7 +45,6 @@ function Choose_Interest(props) {
       getAllBrands();
     }
   }, [categoryIds]);
-  console.log('categoryId', categoryIds);
   const responsive = {
     desktop: {
       breakpoint: { max: 3000, min: 1440 },
@@ -83,7 +83,6 @@ function Choose_Interest(props) {
             <Fab
               className='rightIcon'
               onClick={() => {
-                console.log('🚀 ~ file: choose_Interest.js ~ line 79 ~ ButtonGroup ~ categoryId', categoryIds);
                 if (categoryIds.length > 0) {
                   goToSlide(currentSlide + 1);
                   putInterestCateogory();
@@ -114,13 +113,11 @@ function Choose_Interest(props) {
 
   const getAllCategories = async () => {
     await API('get', `/categories`).then((res) => {
-      console.log('cat', res.data);
       setAllCategories(res.data);
     });
   };
   const getAllBrands = async () => {
     await API('post', `/brands/getBrandsByCategory`, { categories: categoryIds }).then((res) => {
-      console.log('getAllBrandsgetAllBrands', res);
       setAllBrands(res.data);
     });
   };
@@ -141,7 +138,6 @@ function Choose_Interest(props) {
   };
   const putInterestSaleType = async () => {
     await API('put', `/users/InterestSale/${user._id}`, { sale: saleId }).then((res) => {
-      console.log('res--->sale', res);
       localStorage.setItem('user', JSON.stringify(res.data.user));
     });
   };

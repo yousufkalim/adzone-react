@@ -17,7 +17,6 @@ export default function Sales() {
   }, []);
   const getGroupByStores = async () => {
     await API('get', `/brands/groupbyCategory`).then((res) => {
-      console.log('getAllstores', res.data.brands);
       setStores(res.data.brands);
     });
   };

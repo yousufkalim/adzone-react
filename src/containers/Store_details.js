@@ -4,13 +4,8 @@ import Footer from '../components/Common/Footer';
 import StoreDetailHeader from '../components/StoreDetails/StoreDetailHeader';
 import StoreInformation from '../components/StoreDetails/StoreInformation';
 import Map from '../components/StoreDetails/GoogleMap';
-import RelatedStoreSlider from '../components/AddDetails/RelatedStoreSlider';
-import { Relatedstoredata } from '../components/AddDetails/RelatedStorData';
 import { useParams } from 'react-router-dom';
-// import PopularStoreCards from '../../Common/Popular_store/Popular_Store_Cards';
 import PopularStoreCards from '../components/Common/Popular_Store/Popular_Store_Cards';
-// import { Popular_Store_Home_Data } from '../../components/Common/Popular_store/Popular_Store_Cards_Data';
-import { Popular_Store_Home_Data } from '../components/Common/Popular_Store/Popular_Store_Cards_Data';
 
 import API from '../api';
 
@@ -38,14 +33,6 @@ function StoreDetails(_id) {
   useEffect(() => {
     if (brandId) getGroupAddsBySaleType();
   }, [brandId]);
-
-  // const getALlBrands = async () => {
-  //   await API('get', `/brands`).then((res) => {
-  //     console.log('res.data.brands', res.data.brands);
-  //     setAllBrands(res?.data);
-  //   });
-  // };
-
   const getBrandById = async () => {
     await API('put', `/brands/${id}`).then((res) => {
       setBrandById(res.data);
@@ -61,7 +48,6 @@ function StoreDetails(_id) {
   const getGroupAddsBySaleType = async () => {
     await API('post', `/brands/groupAdsbySaleType`, { brand: brandId }).then((res) => {
       setGroupAdds(res.data.ads);
-      // setCategoryName(res.data.category);
     });
   };
   const getBrandsByCategoryId = async () => {
@@ -81,7 +67,6 @@ function StoreDetails(_id) {
         Related Stores
       </p>
       <PopularStoreCards data={brandsByCategoryId} />
-      {/* <RelatedStoreSlider data={Relatedstoredata} heading='Related Stores' /> */}
 
       <Footer />
     </>

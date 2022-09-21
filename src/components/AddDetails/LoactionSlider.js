@@ -2,18 +2,12 @@ import React, { useEffect, useState } from 'react';
 
 import Carousel from 'react-multi-carousel';
 import 'react-multi-carousel/lib/styles.css';
-import Drawer from '@mui/material/Drawer';
-import { Locationcard } from './LocationCardData';
-import rightArrow from '../../assets/NextButton.png';
 import SaleImg1 from '../../assets/images/salesimg1.svg';
 import hearticon from '../../assets/Hearticon.svg';
 import Vectorlocation from '../../assets/Vectorlocation.svg';
 import moment from 'moment';
 
 const Sliderlocation = (props) => {
-  let [reviews, setReviews] = useState([]);
-  const ref = React.useRef();
-
   const responsive = {
     superLargeDesktop: {
       // the naming can be any, depends on you.
@@ -33,20 +27,11 @@ const Sliderlocation = (props) => {
       items: 1,
     },
   };
-  const CustomRightArrow = ({ onClick, ...rest }) => {
-    const {
-      onMove,
-      carouselState: { currentSlide, deviceType },
-    } = rest;
-
-    return <button onClick={() => onClick()} />;
-  };
 
   return (
     <>
       <div className='container-fluid  mt-5'>
         <div className='row'>
-          {/* <div className='col-1'></div> */}
           <div className='col'>
             <p className='you_May'>You may also like</p>
           </div>
@@ -96,7 +81,6 @@ const Sliderlocation = (props) => {
                         <img src={Vectorlocation} alt='...' />
 
                         <p className='card-text Pia_Text_with_JunaidJamshaid_Card_Text'>{obj.brand.stores[0].location.area}</p>
-                        {/* ?.stores[0]?.location.area */}
                       </div>
                     </div>
                   </div>

@@ -36,16 +36,17 @@ export default function Home(props) {
     getFavoritesInterestsAds();
     getFavoritesInterestsBrands();
   }, []);
+  useEffect(() => {
+    getAllTrendingAdds();
+  }, [user]);
 
   const getALlBrands = async () => {
     await API('get', `/brands`).then((res) => {
-      console.log('getALlBrands', res);
       setAllBrands(res?.data.brands);
     });
   };
   const getAllTrendingAdds = async () => {
     await API('get', `/ads/getTrendingAds`).then((res) => {
-      console.log('getAllTrendingAdds', res);
       setGetTrendingAds(res.data);
     });
   };
@@ -53,12 +54,10 @@ export default function Home(props) {
   const getFavoritesInterestsAds = async () => {
     await API('post', `/users/FavouriteSale`, { user: user._id }).then((res) => {
       setInterestAdds(res.data);
-      console.log('interst', res);
     });
   };
   const getFavoritesInterestsBrands = async () => {
     await API('get', `/users/brandsforyou/${user._id}`).then((res) => {
-      console.log('getFavoritesInterestsBrands', res);
       setInterestBrands(res.data.brands);
     });
   };
@@ -67,13 +66,6 @@ export default function Home(props) {
       setAllCategories(res.data);
     });
   };
-
-  // const getAllStores = async () => {
-  //   await API('get', `/stores`).then((res) => {
-  //     setGetTrendingAds(res.data);
-  //   });
-  // };
-
   const getAddDetailById = async (item) => {
     await API('get', `/ads/${item._id}`).then((res) => {
       setState(true);

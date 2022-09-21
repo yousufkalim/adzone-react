@@ -53,16 +53,7 @@ const Popualar_Sales_Cards = (props) => {
       <Grid container spacing={2} className='Popualar_Sales_Cards_Div'>
         {props?.data?.ads?.map((obj, index) => {
           return (
-            <Grid
-              item
-              sx={12}
-              md={3}
-              lg={2.4}
-              onClick={() => {
-                props.getAddDetailById(obj);
-              }}
-              className='gridddd'
-            >
+            <Grid item sx={12} md={3} lg={2.4} className='gridddd'>
               <div className='salesMain'>
                 <div className='cardImageMain'>
                   <div className='cardImageGradient'></div>
@@ -105,7 +96,12 @@ const Popualar_Sales_Cards = (props) => {
                     </div>
                   </div>
                 </div>
-                <div className='cardText'>
+                <div
+                  className='cardText'
+                  onClick={() => {
+                    props.getAddDetailById(obj);
+                  }}
+                >
                   <div className='cardTextDiv'>
                     <h1>{obj?.brand?.name}</h1>
                     {/* <h5>{obj._id}</h5> */}

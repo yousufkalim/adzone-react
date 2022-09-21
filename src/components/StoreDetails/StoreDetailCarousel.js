@@ -1,12 +1,18 @@
+import React, { useEffect, useState } from 'react';
 import Carousel from 'react-multi-carousel';
 import 'react-multi-carousel/lib/styles.css';
 import SaleImg1 from '../../assets/images/salesimg1.svg';
 import hearticon from '../../assets/Hearticon.svg';
 import Vectorlocation from '../../assets/Vectorlocation.svg';
+import FillHeart from '../../assets/Popular_Store_Cards_Data/fillHeartIcon.svg';
+import API from '../../api';
+
 import moment from 'moment';
 import { useHistory } from 'react-router-dom';
 
 const StoreDetailCarousel = (props) => {
+  const [user, setUser] = useState(JSON.parse(localStorage.getItem('user')));
+
   const responsive = {
     superLargeDesktop: {
       // the naming can be any, depends on you.
@@ -26,6 +32,18 @@ const StoreDetailCarousel = (props) => {
       items: props.mobileitems ? props.mobileitems : 1,
     },
   };
+  const addToFavorite = (_id) => {
+    API('put', `/users/Addtofavourite/${user._id}`, { favid: _id }).then((res) => {
+      localStorage.setItem('user', JSON.stringify(res.data.user));
+      setUser(res.data.user);
+    });
+  };
+  const removeFromFavorite = (_id) => {
+    API('put', `/users/RemoveFavourites/${user._id}`, { favid: _id }).then((res) => {
+      localStorage.setItem('user', JSON.stringify(res.data.user));
+      setUser(res.data.user);
+    });
+  };
   const history = useHistory();
   const Navigtae = (_id) => {
     history.push(`/adddetails/${_id}`);
@@ -34,9 +52,6 @@ const StoreDetailCarousel = (props) => {
   return (
     <>
       <div className='Loaction_Slider_Main_Div'>
-        {/* {props.data?.ads?.map((id) => {
-          return <p className='saleHeading'>{id._id}</p>;
-        })} */}
         {props.data?.length > 0 && (
           <>
             {props.data?.map((obj, index) => {
@@ -51,11 +66,9 @@ const StoreDetailCarousel = (props) => {
                     autoPlay={true}
                     className='py-3'
                   >
-                    {/* {obj?.data?.length > 0 && ( */}
-
                     {obj?.data?.map((data) => {
                       return (
-                        <div className='container' style={{ width: '100%' }} onClick={() => Navigtae(data._id)}>
+                        <div className='container' style={{ width: '100%' }}>
                           <div className='storeCard' style={{ marginLeft: '5%' }}>
                             <div className='Loaction_slider_Image_Box'>
                               <div
@@ -67,7 +80,16 @@ const StoreDetailCarousel = (props) => {
                                 }}
                               ></div>
 
-                              <img src={hearticon} class='card_Heart ' alt='...' />
+                              <img
+                                src={user?.favourites?.ads?.includes(data._id) ? FillHeart : hearticon}
+                                class='card_Heart '
+                                alt='...'
+                                onClick={() =>
+                                  user?.favourites?.ads?.includes(data._id)
+                                    ? removeFromFavorite(data._id)
+                                    : addToFavorite(data._id)
+                                }
+                              />
                               <img src={obj?.tag} class='trending_Card_Tags ' />
 
                               <img src={SaleImg1} class='card-img-top card_Image ' alt='...' />
@@ -81,7 +103,7 @@ const StoreDetailCarousel = (props) => {
                               </div>
                             </div>
 
-                            <div className='card-body j '>
+                            <div className='card-body j ' onClick={() => Navigtae(data._id)}>
                               <p className='card-text JunaidJamshaid_Card_Text '>{data?.name}</p>
                               <div className='d-flex PIA_Card '>
                                 <img src={Vectorlocation} alt='...' />
@@ -95,8 +117,6 @@ const StoreDetailCarousel = (props) => {
                         </div>
                       );
                     })}
-
-                    {/* )} */}
                   </Carousel>
                 </>
               );

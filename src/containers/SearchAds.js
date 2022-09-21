@@ -12,9 +12,6 @@ const SearchAds = () => {
       const search = localStorage.getItem('search');
       API('post', `/users/search`, { keyword: search }).then((res) => {
         setSearchData(res?.data);
-        // updateStore({ searchData: res });
-        // history.push('/searchads');
-        // setAllCategories(res.data);
       });
     }
   }, [localStorage.getItem('search')]);

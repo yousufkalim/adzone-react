@@ -55,7 +55,6 @@ const Profile_Address = () => {
       //   lat: address.lat,
       //   lng: address.lng,
       // });
-
       localStorage.setItem('address', JSON.stringify([address.lat, address.lng]));
     }
   };
