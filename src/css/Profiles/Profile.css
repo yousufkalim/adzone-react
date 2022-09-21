@@ -15,7 +15,7 @@
   width: 90%;
 }
 .UserProfile {
-  margin-top: 3.2%;
+  margin-top: 10%;
   width: 90%;
 }
 
@@ -56,7 +56,6 @@
   flex-direction: column;
   align-items: center;
   margin-left: -5%;
-  margin-top: 3.1%;
 }
 
 .User_Pic {
@@ -172,11 +171,11 @@ label {
 .Connected_btn.MuiButton-root {
   color: rgba(230, 9, 101, 1) !important;
   border-color: #828282;
-  margin-left: 20%;
+  width: 100%;
   border-radius: 10px;
   font-weight: 700;
-  padding: 10% 20% !important;
   text-transform: initial;
+  height: 6vh;
 }
 
 .Hidden {
@@ -296,9 +295,11 @@ label {
 }
 
 .googleButton {
-  width: 75%;
+  width: 80%;
 }
-
+.connectedButtonDiv {
+  width: 20%;
+}
 .Delete {
   font-weight: 700;
   font-size: 18px;
@@ -321,6 +322,9 @@ label {
 }
 
 @media screen and (max-width: 768px) {
+  .Connected_btn.MuiButton-root {
+    height: 5vh;
+  }
   .googleIcon {
     margin-left: 6%;
   }

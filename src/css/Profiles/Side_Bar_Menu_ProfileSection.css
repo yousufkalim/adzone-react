@@ -1,175 +1,170 @@
 .wrapper {
-    width: 100%;
+  width: 100%;
 }
 
 .Profile_SideBar_Coloum {
-    padding-left: 0 !important;
-    padding-right: 0 !important;
-    width: 25%;
-    object-fit: cover;
-    background-color: #fafafa;
-    margin-bottom: -10rem;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  width: 25%;
+  object-fit: cover;
+  background-color: #fafafa;
+  margin-bottom: -10rem;
 }
 
 .Profile_Coloum {
-    width: 75;
-    object-fit: cover;
-    height: 100%;
-padding-bottom: 15%;
+  width: 75;
+  object-fit: cover;
+  height: 100%;
+  padding-bottom: 15%;
 }
 
 #sidebar {
-    width: 100%;
-    position: relative;
-    top: 1px;
-    height: 100%;
-    z-index: 999;
-    text-align: center;
-    color: #fff;
-    padding-top: 5%;
-    transition: all 0.3s;
-    background-size: cover;
+  width: 100%;
+  position: relative;
+  top: 1px;
+  height: 100%;
+  z-index: 999;
+  text-align: center;
+  color: #fff;
+  padding-top: 5%;
+  transition: all 0.3s;
+  background-size: cover;
 }
 
 #sidebar .sidebar-header {
-    width: 100%;
+  width: 100%;
 }
 
 #sidebar .sidebar-header p {
-    display: flex;
-    padding: 5% 20% 10% 27%;
+  display: flex;
+  padding: 5% 20% 10% 27%;
 }
 
 #sidebar ul.components {
-    padding: 20px 0;
+  padding: 20px 0;
 }
 
 #sidebar ul p {
-    color: #fff;
-    padding: 10px;
-    text-align: center;
-    letter-spacing: 2px;
+  color: #fff;
+  padding: 10px;
+  text-align: center;
+  letter-spacing: 2px;
 }
 
 #sidebar ul li a {
-    padding: 10px;
-    display: block;
-    color: rgba(130, 130, 130, 1);
-    text-decoration: none;
+  padding: 10px;
+  display: block;
+  color: rgba(130, 130, 130, 1);
+  text-decoration: none;
 }
 
 #sidebar li a:hover {
-    color: rgba(230, 9, 101, 1);
-    background-color: rgba(255, 255, 255, 1);
+  color: rgba(230, 9, 101, 1);
+  background-color: rgba(255, 255, 255, 1);
 }
 
-
-
 a[data-toggle="collapse"] {
-    position: relative;
+  position: relative;
 }
 
 a[aria-expanded="false"]::before,
 a[aria-expanded="true"]::before {
-    content: '\e259';
-    display: block;
-    position: absolute;
-    right: 20px;
-    font-family: 'Glyphicons Halflings';
-    font-size: 0.6em;
+  content: "\e259";
+  display: block;
+  position: absolute;
+  right: 20px;
+  font-family: "Glyphicons Halflings";
+  font-size: 0.6em;
 }
 
 a[aria-expanded="true"]::before {
-    content: '\e260';
+  content: "\e260";
 }
 
-
 ul.CTAs {
-    padding: 20px;
+  padding: 20px;
 }
 
 ul.CTAs a {
-    text-align: center;
-    font-size: 0.9em !important;
-    display: block;
-    border-radius: 5px;
-    margin-bottom: 5px;
+  text-align: center;
+  font-size: 0.9em !important;
+  display: block;
+  border-radius: 5px;
+  margin-bottom: 5px;
 }
 
 .Profile_Text {
-    color: #16161E;
-    font-style: normal;
-    font-weight: 600;
-    font-size: 28px;
-    line-height: 42px;
+  color: #16161e;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 28px;
+  line-height: 42px;
 }
 
 .Profile_Text1 {
-    color: #16161E;
-    background-color: 2px solid blue;
-    font-style: normal;
-    font-weight: 600;
-    font-size: 28px;
-    line-height: 42px;
-    width: 100%;
-    display: flex;
-    justify-content: center;
+  color: #16161e;
+  background-color: 2px solid blue;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 28px;
+  line-height: 42px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
 }
 
 .List_div {
-    width: 100%;
+  width: 100%;
 }
 
 .Icondesc {
-    display: flex;
-    padding-left: 25%;
-    gap: 10px;
-    align-items: center;
-    width: 100%;
+  display: flex;
+  padding-left: 25%;
+  gap: 10px;
+  align-items: center;
+  width: 100%;
 }
 
 .alignSide {
-    line-height: 40px;
+  line-height: 40px;
 }
 
 .Account {
-    font-style: normal;
-    font-weight: 600;
-    font-size: 20px;
-    width: 100%;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 20px;
+  width: 100%;
 }
 
 .active {
-    color: rgba(230, 9, 101, 1) !important;
-    background-color: rgba(255, 255, 255, 1);
+  color: rgba(230, 9, 101, 1) !important;
+  background-color: rgba(255, 255, 255, 1);
 }
-
 
 .Hidden {
-    margin-top: -10% !important;
+  margin-top: -10% !important;
 }
 
+@media screen and (max-device-width: 2582px) and (min-device-width: 770px) {
+  .Visible {
+    visibility: hidden;
+  }
 
-@media screen and (max-device-width:2582px) and (min-device-width: 770px) {
-    .Visible {
-        visibility: hidden;
-    }
-
-    .Profile_Text1 {
-        visibility: hidden;
-    }
+  .Profile_Text1 {
+    visibility: hidden;
+  }
 }
 
 @media screen and (max-width: 770px) {
-    .Hidden {
-        display: none;
-    }
+  .Hidden {
+    display: none;
+  }
 
-    .Profile_Text {
-        display: none !important;
-    }
+  .Profile_Text {
+    display: none !important;
+  }
 
-    #sidebar {
-        padding-top: 40%;
-    }
+  #sidebar {
+    padding-top: 40%;
+  }
 }
