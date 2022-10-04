@@ -17,7 +17,7 @@ const style = {
   border: 'none',
   outline: 'none',
   borderRadius: '5px',
-  background: '#FFFFFF',
+  background: '#FFFFFF'
 };
 
 export default function ConfirmationCode(props) {
@@ -28,45 +28,54 @@ export default function ConfirmationCode(props) {
       <Modal
         open={props.open}
         onClose={handleClose}
-        aria-labelledby='keep-mounted-modal-title'
-        aria-describedby='keep-mounted-modal-description'
-      >
-        <Box sx={style} className='codeConfirmModal'>
+        aria-labelledby="keep-mounted-modal-title"
+        aria-describedby="keep-mounted-modal-description">
+        <Box sx={style} className="codeConfirmModal">
           {/* <div style={{ display: "flex", justifyContent: "flex-end", alignItems: "flex-end", zIndex: "1", marginRight: "-12%" }}>
             <CloseRoundedIcon onCLick={handleClose} />
           </div> */}
           <Typography
-            id='keep-mounted-modal-title'
-            variant='h6'
-            component='h2'
+            id="keep-mounted-modal-title"
+            variant="h6"
+            component="h2"
             sx={{ textAlign: 'center' }}
-            className='forgotModalTitle'
-          >
-            Confirmation <span style={{ color: '#E60965', fontWeight: '600 !important' }}>Code</span>
+            className="forgotModalTitle">
+            Confirmation{' '}
+            <span style={{ color: '#E60965', fontWeight: '600 !important' }}>Code</span>
           </Typography>
-          <Typography id='keep-mounted-modal-description' sx={{ mt: 1, textAlign: 'center' }} className='forgotModalDescription'>
+          <Typography
+            id="keep-mounted-modal-description"
+            sx={{ mt: 1, textAlign: 'center' }}
+            className="forgotModalDescription">
             Enter the Confirmation code, we sent you at email@xyz.com
           </Typography>
           <div
-            style={{ display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', margin: '25px 0' }}
-          >
-            <div className='codeDiv'>
-              <div style={{ display: 'flex', justifyContent: 'space-around', width: '50%' }} className='codeSubDiv'>
-                <input type='text' className='modalCodeInput' placeholder='0' maxLength={1} />
-                <input type='text' className='modalCodeInput' placeholder='0' maxLength={1} />
-                <input type='text' className='modalCodeInput' placeholder='0' maxLength={1} />
+            style={{
+              display: 'flex',
+              flexDirection: 'column',
+              justifyContent: 'center',
+              alignItems: 'center',
+              margin: '25px 0'
+            }}>
+            <div className="codeDiv">
+              <div
+                style={{ display: 'flex', justifyContent: 'space-around', width: '50%' }}
+                className="codeSubDiv">
+                <input type="text" className="modalCodeInput" placeholder="0" maxLength={1} />
+                <input type="text" className="modalCodeInput" placeholder="0" maxLength={1} />
+                <input type="text" className="modalCodeInput" placeholder="0" maxLength={1} />
               </div>
               <div style={{ display: 'flex', justifyContent: 'space-around', width: '50%' }}>
-                <input type='text' className='modalCodeInput' placeholder='0' maxLength={1} />
-                <input type='text' className='modalCodeInput' placeholder='0' maxLength={1} />
-                <input type='text' className='modalCodeInput' placeholder='0' maxLength={1} />
+                <input type="text" className="modalCodeInput" placeholder="0" maxLength={1} />
+                <input type="text" className="modalCodeInput" placeholder="0" maxLength={1} />
+                <input type="text" className="modalCodeInput" placeholder="0" maxLength={1} />
               </div>
             </div>
             <div style={{ display: 'flex', justifyContent: 'space-around', width: '100%' }}>
-              <Button variant='outlined' className='DoitLaterButton'>
+              <Button variant="outlined" className="DoitLaterButton" onClick={handleClose}>
                 Do it later
               </Button>
-              <Button variant='contained' className='verifyButton'>
+              <Button variant="contained" className="verifyButton">
                 Verifiy
               </Button>
             </div>

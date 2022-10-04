@@ -1,48 +1,48 @@
 /* @import url('../assets/backgroundlogo.svg'); */
 
-
-
 .Main_div_Privacy {
-    padding: 2% 10%;
-    background-image: url('../assets/backgroundlogo.svg');
-    background-size: cover;
-    height: auto;
-    width: 100%;
-    background-size: 35%;
-    background-repeat: no-repeat;
-    background-position: center;
+  padding: 2% 10%;
+  background-image: url('../assets/backgroundlogo.svg');
+  background-size: cover;
+  height: auto;
+  width: 100%;
+  background-size: 35%;
+  background-repeat: no-repeat;
+  background-position: center;
 }
-
+/* .react-multi-carousel-item {
+  width: 891px !important;
+} */
 .TermsAndConditions {
-    font-weight: bolder;
-    font-size: 2.5rem;
-    display: flex;
-    justify-content: center;
-    width: 100%;
-    padding-top: 5%;
+  font-weight: bolder;
+  font-size: 2.5rem;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding-top: 5%;
 }
 
 .Privacy_headind {
-    font-size: 1.3rem;
-    font-weight: bolder;
+  font-size: 1.3rem;
+  font-weight: bolder;
 }
 
 .Privacy_Sub_headind {
-    color: #828282;
-    font-size: 1.2rem;
+  color: #828282;
+  font-size: 1.2rem;
 }
 
 .Privacy_Text {
-    text-align: center;
-    display: flex;
-    width: 50%;
-    font-size: 1.2rem
+  text-align: center;
+  display: flex;
+  width: 50%;
+  font-size: 1.2rem;
 }
 
 .privacy_Div {
-    display: flex;
-    justify-content: center;
-    padding-bottom: 5%;
-    color: #828282;
-    font-size: 1.5rem;
+  display: flex;
+  justify-content: center;
+  padding-bottom: 5%;
+  color: #828282;
+  font-size: 1.5rem;
 }

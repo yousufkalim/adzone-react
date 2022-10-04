@@ -19,15 +19,15 @@ const Item = styled(Paper)(({ theme }) => ({
   ...theme.typography.body2,
   padding: theme.spacing(1),
   textAlign: 'center',
-  color: theme.palette.text.secondary,
+  color: theme.palette.text.secondary
 }));
 
-const Popualar_Sales_Cards = (props) => {
+const Popualar_Sales_Cards = props => {
   const [state, setState] = React.useState({});
 
   const [user, setUser] = useState(JSON.parse(localStorage.getItem('user')));
 
-  const toggleDrawer = (anchor, open) => (event) => {
+  const toggleDrawer = (anchor, open) => event => {
     if (event.type === 'keydown' && (event.key === 'Tab' || event.key === 'Shift')) {
       return;
     }
@@ -35,22 +35,23 @@ const Popualar_Sales_Cards = (props) => {
     setState({ ...state, [anchor]: open });
   };
 
-  const addToFavorite = (_id) => {
-    API('put', `/users/Addtofavourite/${user._id}`, { favid: _id }).then((res) => {
+  const addToFavorite = _id => {
+    API('put', `/users/Addtofavourite/${user._id}`, { favid: _id }).then(res => {
       localStorage.setItem('user', JSON.stringify(res.data.user));
       setUser(res.data.user);
     });
   };
-  const removeFromFavorite = (_id) => {
-    API('put', `/users/RemoveFavourites/${user._id}`, { favid: _id }).then((res) => {
+  const removeFromFavorite = _id => {
+    API('put', `/users/RemoveFavourites/${user._id}`, { favid: _id }).then(res => {
       localStorage.setItem('user', JSON.stringify(res.data.user));
       setUser(res.data.user);
     });
   };
 
   return (
-    <div className='Popualar_Sales_Cards_Main_Div'>
-      <Grid container spacing={2} className='Popualar_Sales_Cards_Div'>
+    <div className="Popualar_Sales_Cards_Main_Div">
+      <Grid container spacing={2} className="Popualar_Sales_Cards_Div">
+        {console.log('fgjh', props?.data)}
         {props?.data?.ads?.map((obj, index) => {
           return (
             <Grid
@@ -61,57 +62,60 @@ const Popualar_Sales_Cards = (props) => {
               onClick={() => {
                 props.getAddDetailById(obj);
               }}
-              className='gridddd'
-            >
-              <div className='salesMain'>
-                <div className='cardImageMain'>
-                  <div className='cardImageGradient'></div>
-                  <div className='cardImageDiv'>
-                    <img className='cardImage' src={cardImageA} />
+              className="gridddd">
+              <div className="salesMain">
+                <div className="cardImageMain">
+                  <div className="cardImageGradient"></div>
+                  <div className="cardImageDiv">
+                    <img className="cardImage" src={cardImageA} />
                   </div>
-                  <div className='cardImageIcons'>
+                  <div className="cardImageIcons">
                     {obj?.views > 3 ? (
                       <>
-                        <div className='cardTagDiv'>
-                          <img className='cardTag' src={trendingTag} />
+                        <div className="cardTagDiv">
+                          <img className="cardTag" src={trendingTag} />
                         </div>
                       </>
                     ) : (
                       <div></div>
                     )}
-                    <div className='cardHeartIconDiv'>
+                    <div className="cardHeartIconDiv">
                       <img
-                        className='cardHeartIcon'
+                        className="cardHeartIcon"
                         src={user?.favourites?.ads?.includes(obj._id) ? FillHeart : heartIcon}
                         onClick={() =>
-                          user?.favourites?.ads?.includes(obj._id) ? removeFromFavorite(obj._id) : addToFavorite(obj._id)
+                          user?.favourites?.ads?.includes(obj._id)
+                            ? removeFromFavorite(obj._id)
+                            : addToFavorite(obj._id)
                         }
                       />
                     </div>
                   </div>
-                  <div className='discountText'>
-                    <div className='discountTextDiv'>
+                  <div className="discountText">
+                    <div className="discountTextDiv">
                       <h1>{obj?.sale_description}</h1>
-                      <div className='distanceDiv'>
-                        <div className='date'>
-                          <h2>{`${moment(obj?.sale_date.start_date).format('DD-MMMM')} ${moment(obj?.sale_date.end_date).format(
-                            'DD-MMMM'
-                          )} `}</h2>
+                      <div className="distanceDiv">
+                        <div className="date">
+                          <h2>{`${moment(obj?.sale_date.start_date).format('DD-MMMM')} ${moment(
+                            obj?.sale_date.end_date
+                          ).format('DD-MMMM')} `}</h2>
                         </div>
-                        <div className='distance'>
+                        <div className="distance">
                           <img src={obj?.distance} />
                         </div>
                       </div>
                     </div>
                   </div>
                 </div>
-                <div className='cardText'>
-                  <div className='cardTextDiv'>
+                <div className="cardText">
+                  <div className="cardTextDiv">
                     <h1>{obj?.brand?.name}</h1>
-                    <div className='card_Text_Location_Icon'>
+                    <div className="card_Text_Location_Icon">
                       <img src={locationIconCard} />
                       &nbsp;
-                      <div className='card_Text_Location_Text'>{obj?.brand?.stores?.[0]?.location?.area ?? 'XYZ'}</div>
+                      <div className="card_Text_Location_Text">
+                        {obj?.brand?.stores?.[0]?.location?.area ?? 'XYZ'}
+                      </div>
                       {/* {obj?.brand?.stores?.map((item) => (
                         <div className='card_Text_Location_Text'>
                           <p>{item?.location?.area ?? 'XYZ'}</p>
@@ -125,7 +129,7 @@ const Popualar_Sales_Cards = (props) => {
           );
         })}
       </Grid>
-      <div className='mt-5'></div>
+      <div className="mt-5"></div>
       <Drawer anchor={'K'} open={state['K']} onClose={toggleDrawer('K', false)}></Drawer>
       <LoadMore />
     </div>

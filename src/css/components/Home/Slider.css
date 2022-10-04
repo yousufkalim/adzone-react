@@ -1,18 +1,14 @@
 .carousel_Slider {
   position: relative;
   width: 100%;
-  margin-bottom: 5%;
+  margin: auto;
 }
 .carousel_Slider_Sub_Div {
   margin-top: 1%;
 }
 .left_Gradiant {
   position: absolute;
-  background: linear-gradient(
-    268.91deg,
-    #ffffff 40.24%,
-    rgba(255, 255, 255, 0) 94.35%
-  );
+  background: linear-gradient(268.91deg, #ffffff 40.24%, rgba(255, 255, 255, 0) 94.35%);
   transform: matrix(-1, 0, 0, 1, 0, 0);
   left: 0;
   z-index: 100;
@@ -21,11 +17,7 @@
 }
 .right_Gradiant {
   position: absolute;
-  background: linear-gradient(
-    268.91deg,
-    #ffffff 60.24%,
-    rgba(255, 255, 255, 0) 94.35%
-  );
+  background: linear-gradient(268.91deg, #ffffff 60.24%, rgba(255, 255, 255, 0) 94.35%);
   right: 0;
   z-index: 100;
   width: 11%;

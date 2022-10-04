@@ -2,7 +2,6 @@
   position: relative;
   overflow: hidden;
   z-index: 9;
-
 }
 .footer_Image {
   position: relative;
@@ -40,6 +39,7 @@
   font-weight: 400;
   font-size: 16px;
   margin-left: -2rem;
+  cursor: pointer;
 }
 .footer_Text_Contact_Information h2 {
   font-weight: 500;
@@ -63,6 +63,7 @@
   color: #fafafa;
   font-weight: 400;
   font-size: 16px;
+  cursor: pointer;
 }
 .CopyrightIcon {
   font-size: 20px !important;

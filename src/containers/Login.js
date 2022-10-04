@@ -14,15 +14,22 @@ import { motion } from 'framer-motion';
 import API from '../api';
 import { toast } from 'react-toastify';
 import { useHistory } from 'react-router-dom';
+import IconButton from '@mui/material/IconButton';
+import Visibility from '@mui/icons-material/Visibility';
+import VisibilityOff from '@mui/icons-material/VisibilityOff';
 
 export default function Login() {
   const history = useHistory();
 
   const [open, setOpen] = React.useState(false);
   const [openConfirmationCode, setOpenConfirmationCode] = React.useState(false);
+  const [values, setValues] = React.useState({
+    password: '',
+    showPassword: false
+  });
   const [login, setLogin] = React.useState({
     email: '',
-    password: '',
+    password: ''
   });
 
   const handleOpen = () => {
@@ -36,10 +43,10 @@ export default function Login() {
     setLogin({ ...login, [name]: value });
   };
   const handleLogin = () => {
-    API('post', `/auth/login`, login).then((res) => {
+    API('post', `/auth/login`, login).then(res => {
       setLogin({
         email: '',
-        password: '',
+        password: ''
       });
       toast.success('Login sucessfull');
       localStorage.setItem('user', JSON.stringify(res.data.user));
@@ -48,84 +55,108 @@ export default function Login() {
       history.push('/');
     });
   };
+
+  const handleClickShowPassword = () => {
+    setValues({
+      ...values,
+      showPassword: !values.showPassword
+    });
+  };
+
+  const handleMouseDownPassword = event => {
+    event.preventDefault();
+  };
   return (
     <>
       <motion.div animate={{ y: [-1000, 0] }} transition={{ ease: 'easeOut', duration: 1 }}>
-        <Grid container spacing={0} className='mainGrid'>
+        <Grid container spacing={0} className="mainGrid">
           <Grid xs={12} sm={12} md={3.8} style={{ objectFit: 'cover' }}>
-            <Link to='/' className='linkDecoration'>
-              <div className='closeIcon_'>
+            <Link to="/" className="linkDecoration">
+              <div className="closeIcon_">
                 <CloseRoundedIcon />
               </div>
             </Link>
-            <img src={Loginleftimg} className='LoginLeftDiv' />
+            <img src={Loginleftimg} className="LoginLeftDiv" />
           </Grid>
-          <Grid xs={12} sm={12} md={8.2} className='loginRightDiv'>
-            <Link to='/' className='linkDecoration'>
-              <div className='closeIcon'>
+          <Grid xs={12} sm={12} md={8.2} className="loginRightDiv">
+            <Link to="/" className="linkDecoration">
+              <div className="closeIcon">
                 <CloseRoundedIcon />
               </div>
             </Link>
-            <div className='loginMainDiv'>
-              <div className='loginDiv'>
-                <Typography className='loginTitle'>Sign in to AdZone!</Typography>
+            <div className="loginMainDiv">
+              <div className="loginDiv">
+                <Typography className="loginTitle">Sign in to AdZone!</Typography>
                 <div style={{ display: 'flex', marginTop: '3%' }}>
-                  <div className='googleButton_' onClick={handleOpenConfirmationModal}>
+                  <div className="googleButton_" onClick={handleOpenConfirmationModal}>
                     <div style={{ padding: '1%', width: '15%' }}>
-                      <GoogleIcon className='googleIcon' />
+                      <GoogleIcon className="googleIcon" />
                     </div>
                     <div
                       style={{
                         textAlign: 'center',
-                        width: '80%',
-                      }}
-                    >
-                      <p className='googleButtonText'>Sign in with Google</p>
+                        width: '80%'
+                      }}>
+                      <p className="googleButtonText">Sign in with Google</p>
                     </div>
                   </div>
-                  <Button variant='contained' startIcon={<FacebookIcon className='facebookIcon' />} className='facebookButton' />
+                  <Button
+                    variant="contained"
+                    startIcon={<FacebookIcon className="facebookIcon" />}
+                    className="facebookButton"
+                  />
                 </div>
                 <div style={{ display: 'flex' }}>
-                  <div className='empty'></div>
-                  <p className='orDiv'>Or</p>
-                  <div className='empty'></div>
+                  <div className="empty"></div>
+                  <p className="orDiv">Or</p>
+                  <div className="empty"></div>
                 </div>
 
                 <div style={{ marginTop: '5%', marginBottom: '10%' }}>
-                  <p className='loginFieldTitle'>Email</p>
+                  <p className="loginFieldTitle">Email</p>
                   <input
-                    type='text'
-                    className='inputField'
-                    placeholder='Enter your email'
+                    type="text"
+                    className="inputField"
+                    placeholder="Enter your email"
                     value={login.email}
-                    name='email'
-                    onChange={(e) => handleChange(e.target.name, e.target.value)}
+                    name="email"
+                    onChange={e => handleChange(e.target.name, e.target.value)}
                   />
 
-                  <p className='loginFieldTitle'>Password</p>
-                  <input
-                    type='password'
-                    className='inputField'
-                    placeholder='Enter your password'
-                    name='password'
-                    value={login.password}
-                    onChange={(e) => handleChange(e.target.name, e.target.value)}
-                  />
+                  <p className="loginFieldTitle">Password</p>
+                  <div style={{ position: 'relative' }}>
+                    <input
+                      type="password"
+                      className="inputField"
+                      placeholder="Enter your password"
+                      name="password"
+                      value={login.password}
+                      onChange={e => handleChange(e.target.name, e.target.value)}
+                    />
+                    <IconButton
+                      style={{ position: 'absolute', right: '12%' }}
+                      aria-label="toggle password visibility"
+                      onClick={handleClickShowPassword}
+                      onMouseDown={handleMouseDownPassword}
+                      edge="end">
+                      {values.showPassword ? <VisibilityOff /> : <Visibility />}
+                    </IconButton>
+                  </div>
                   <div style={{ display: 'flex', justifyContent: 'flex-end', width: '90%' }}>
-                    <p className='forgetPassword' onClick={() => handleOpen()}>
+                    <p className="forgetPassword" onClick={() => handleOpen()}>
                       Forgot password?
                     </p>
                   </div>
-                  <Button variant='contained' className='LoginButton' onClick={handleLogin}>
+                  <Button variant="contained" className="LoginButton" onClick={handleLogin}>
                     Sign in
                   </Button>
                 </div>
               </div>
-              <div className='footerBottomDiv'>
-                <p className='footerText'>
+              <div className="footerBottomDiv">
+                <p className="footerText">
                   Dont have an account?
-                  <Link to='/signup' className='linkDecoration'>
-                    <span className='footerSpanText'> Sign Up</span>
+                  <Link to="/signup" className="linkDecoration">
+                    <span className="footerSpanText"> Sign Up</span>
                   </Link>
                 </p>
                 {/* <img src={Footersvg} className="footerSvg" /> */}
@@ -135,7 +166,10 @@ export default function Login() {
         </Grid>
       </motion.div>
       <ForgotPasswordModal open={open} setOpen={setOpen} />
-      <ConfirmationCodeModal open={openConfirmationCode} setOpenConfirmationCode={setOpenConfirmationCode} />
+      <ConfirmationCodeModal
+        open={openConfirmationCode}
+        setOpenConfirmationCode={setOpenConfirmationCode}
+      />
     </>
   );
 }

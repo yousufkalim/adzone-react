@@ -1,7 +1,7 @@
 .loginRightDiv {
   background: #ffffff;
   position: relative;
-  background-image: url("../../assets/images/Waves.svg");
+  background-image: url('../../assets/images/Waves.svg');
   background-repeat: no-repeat;
   background-position: bottom;
   background-size: contain;
@@ -23,12 +23,11 @@
 }
 
 .LoginLeftDiv {
-  height: 101vh;
   z-index: 1000;
   object-fit: cover !important;
   width: 100%;
 }
-.loginMainDiv{
+.loginMainDiv {
   /* display: flex;
   flex-direction: column;
   justify-content: space-between; */
@@ -55,15 +54,13 @@
   color: #828282;
 }
 
-
-
 .googleButton_ {
   /* background: #e60965 !important; */
   display: flex;
-   background: #e60965;
-    width: 60%;
-     align-items: center;
-      border-radius: 10px;
+  background: #e60965;
+  width: 60%;
+  align-items: center;
+  border-radius: 10px;
 }
 
 /* .googleButton 
@@ -107,7 +104,7 @@ span{
   margin-bottom: 2%;
   color: #f94892;
 }
-.inputField:focus{
+.inputField:focus {
   outline: 2px solid #f94892 !important;
 }
 
@@ -117,7 +114,7 @@ span{
   font-size: 18px;
   color: #828282;
   padding-left: 5px;
-  margin-bottom:11px ;
+  margin-bottom: 11px;
 }
 
 .forgetPassword {
@@ -129,11 +126,11 @@ span{
 
 .LoginButton {
   background: #e60965 !important;
-  width: 170px;
   border-radius: 10px !important;
   text-transform: initial !important;
   margin-top: 5% !important;
   /* margin-bottom: 7% !important; */
+  padding: 15px 30px !important;
 }
 
 .empty {
@@ -258,10 +255,10 @@ span{
   border: 2px solid #828282 !important;
   margin-right: 15px !important;
 }
-.linkDecoration{
-  text-decoration-line:none;
+.linkDecoration {
+  text-decoration-line: none;
 }
-.footerBottomDiv{
+.footerBottomDiv {
   position: absolute;
   bottom: 4%;
   right: 37%;
@@ -272,32 +269,31 @@ span{
   /* height: 40%; */
   /* background: red; */
 }
-.closeIcon_{
+.closeIcon_ {
   display: none;
 }
-.googleButtonText{
+.googleButtonText {
   color: #fff;
-   padding-top: 4%;
-    font-weight: 600; 
+  /* padding-top: 4%; */
+  padding: 15px 30px !important;
+  margin-bottom: 0 !important;
+  font-weight: 600;
+  cursor: pointer;
 }
 
-
-@media screen and (max-width:1366px) {
-  .googleButton_{
-height: 50px;
+@media screen and (max-width: 1366px) {
+  .googleButton_ {
+    height: 50px;
   }
   .googleIcon {
     width: 85%;
-   
   }
-  
 }
-@media screen and (max-width:768px){
-
-  .closeIcon{
+@media screen and (max-width: 768px) {
+  .closeIcon {
     display: none;
   }
-  .closeIcon_{
+  .closeIcon_ {
     display: flex;
     position: absolute;
     right: 2%;
@@ -305,27 +301,26 @@ height: 50px;
   }
   .SignupDiv {
     margin: 2% 12% 10% 19%;
-}
-.LoginLeftDiv{
-  height: 100%;
   }
-  .codeConfirmModal{
+  .LoginLeftDiv {
+    height: 100%;
+  }
+  .codeConfirmModal {
     width: 75% !important;
   }
 }
-@media screen and (max-width:600px){
-  .googleButton{
+@media screen and (max-width: 600px) {
+  .googleButton {
     width: 70% !important;
     font-size: 12px !important;
-   
   }
-  .loginTitle{
-font-size: 20px !important;
+  .loginTitle {
+    font-size: 20px !important;
   }
-  .closeIcon{
+  .closeIcon {
     display: none;
   }
-  .closeIcon_{
+  .closeIcon_ {
     display: flex;
     position: absolute;
     right: 2%;
@@ -333,44 +328,43 @@ font-size: 20px !important;
   }
   .loginDiv {
     margin: 3% 5% 20% 11%;
-}
-.SignupDiv {
-  margin: 2% 0% 10% 10%;
-
-}
-.SignupFooterText{
-  margin-bottom: 10px;
-}
-.footerText{
-  margin-bottom: 10px !important;
-}
-.footerBottomDiv{
-position: absolute;
-bottom: 0;
-right: 0;
-width: 100%;
-}
-.LoginLeftDiv{
-height: 100%;
-}
-.googleButtonText{
-font-size: 14px;
-margin-top: 5%;
-margin-left: 1.2rem;
-}
-.codeDiv{
-  flex-direction: column;
-}
-.codeConfirmModal{
-  width: 95% !important;
-}
-.forgotModalDescription{
-  padding: 0;
-}
-.modalCodeInput{
-  margin: 3%;
-}
-.googleIcon{
-  width: 100%;
-}
+  }
+  .SignupDiv {
+    margin: 2% 0% 10% 10%;
+  }
+  .SignupFooterText {
+    margin-bottom: 10px;
+  }
+  .footerText {
+    margin-bottom: 10px !important;
+  }
+  .footerBottomDiv {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+  }
+  .LoginLeftDiv {
+    height: 100%;
+  }
+  .googleButtonText {
+    font-size: 14px;
+    margin-top: 5%;
+    margin-left: 1.2rem;
+  }
+  .codeDiv {
+    flex-direction: column;
+  }
+  .codeConfirmModal {
+    width: 95% !important;
+  }
+  .forgotModalDescription {
+    padding: 0;
+  }
+  .modalCodeInput {
+    margin: 3%;
+  }
+  .googleIcon {
+    width: 100%;
+  }
 }
