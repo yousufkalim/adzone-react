@@ -2,186 +2,140 @@
 /* store card. */
 /* ------------------------------------- */
 .band_Name {
-    font-style: normal;
-    font-weight: 670;
-    font-size: 20px;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20px;
 }
-
 
 .location_Icons {
-    width: 11px;
+  width: 11px;
 }
-.allStore{
-    padding-left: 10%;
+.allStore {
+  padding-left: 0;
+  margin: 0 !important;
 }
 
 .trending_Card_Tag {
-    width: 30%;
-    position: absolute;
-    top: 6%;
+  width: 30%;
+  position: absolute;
+  top: 6%;
 }
 
 .g1Market {
-
-    font-style: normal;
-    font-weight: 500;
-    font-size: 16px;
-    color: #828282;
-    margin-left: 2%;
-    margin-top: -2%;
-
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  color: #828282;
+  margin-left: 2%;
+  margin-top: -2%;
 }
 
 .StoreCard_Card {
-    width: 100%;
-    height: 25%;
-    border-radius: 10px;
-    border-radius: 20px;
-    box-shadow: 0px 3px 12px rgba(140, 138, 138, 0.15);
-    border: none;
-
+  width: 100%;
+  height: 25%;
+  border-radius: 10px;
+  border-radius: 20px;
+  box-shadow: 0px 3px 12px rgba(140, 138, 138, 0.15);
+  border: none;
 }
-
 
 /* ------------------------------------------ */
 
-
-
-
-
 .Store_Carousel {
-
-    width: 92% !important;
-    margin-left: 8% !important;
-
+  width: 92% !important;
+  margin-left: 8% !important;
 }
 
-
-
-
-
-@media screen and (max-device-width: 832px) and (min-device-width:300px) {
-
-    .box2 {
-        margin-left: 1% !important
-    }
-
+@media screen and (max-device-width: 832px) and (min-device-width: 300px) {
+  .box2 {
+    margin-left: 1% !important;
+  }
 }
-
 
 @media screen and (max-device-width: 768px) and (min-device-width: 500px) {
+  .opacity2 {
+    width: 82px;
+  }
 
-
-
-    .opacity2 {
-        width: 82px;
-
-
-    }
-
-    .opacity {
-        position: absolute;
-        width: 82px;
-
-    }
-
+  .opacity {
+    position: absolute;
+    width: 82px;
+  }
 }
 
-@media screen and (max-device-width: 375px) and (min-device-width:320px) {
-    .opacity {
-        position: absolute;
-        width: 66px;
-    }
-
-
-
+@media screen and (max-device-width: 375px) and (min-device-width: 320px) {
+  .opacity {
+    position: absolute;
+    width: 66px;
+  }
 }
 
+@media screen and (max-device-width: 425px) and (min-device-width: 320px) {
+  .opacity {
+    position: absolute;
+    width: 66px;
+  }
 
+  .opacity2 {
+    position: absolute;
 
-@media screen and (max-device-width: 425px) and (min-device-width:320px) {
-    .opacity {
-        position: absolute;
-        width: 66px;
-    }
-
-    .opacity2 {
-        position: absolute;
-
-        width: 66px;
-    }
+    width: 66px;
+  }
 }
-
-
 
 @media screen and (max-device-width: 1440px) and (min-device-width: 1024px) {
-
-
-    .opacity2 {
-        position: absolute;
-
-    }
+  .opacity2 {
+    position: absolute;
+  }
 }
 
 @media screen and (max-width: 900px) {
+  .opacity2 {
+    position: absolute;
 
+    width: 92px;
+    height: 384px;
+  }
 
-    .opacity2 {
-        position: absolute;
+  .opacity {
+    position: absolute;
+    width: 92px;
 
-        width: 92px;
-        height: 384px;
-    }
+    height: 379px;
+  }
 
-
-
-    .opacity {
-        position: absolute;
-        width: 92px;
-
-        height: 379px;
-    }
-
-    .StoreCard_Card {
-        margin-left: -1%;
-        width: 85% !important;
-
-    }
+  .StoreCard_Card {
+    margin-left: -1%;
+    width: 85% !important;
+  }
 }
 
-
-
 @media screen and (max-width: 700px) {
-    .Store_Carousel {
+  .Store_Carousel {
+    width: 100% !important;
+    margin-left: -3% !important;
+  }
 
-        width: 100% !important;
-        margin-left: -3% !important;
-
-    }
-
-    .StoreCard_Card {
-        width: 100% !important;
-        height: 25%;
-    }
-
+  .StoreCard_Card {
+    width: 100% !important;
+    height: 25%;
+  }
 }
 
 @media screen and (max-width: 630px) {
-    .Store_Carousel {
-
-        width: 100% !important;
-        margin-left: 1% !important;
-
-    }
+  .Store_Carousel {
+    width: 100% !important;
+    margin-left: 1% !important;
+  }
 }
 
-@media screen and (max-width: 1071px) {}
+@media screen and (max-width: 1071px) {
+}
 
 @media screen and (max-width: 1081px) {
-
-    .g1Market {
-        font-style: normal;
-        font-weight: 500;
-        font-size: 11px;
-    }
+  .g1Market {
+    font-style: normal;
+    font-weight: 500;
+    font-size: 11px;
+  }
 }
