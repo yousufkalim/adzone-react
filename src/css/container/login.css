@@ -61,6 +61,8 @@
   width: 60%;
   align-items: center;
   border-radius: 10px;
+  height: 50px;
+  margin-right: 20px;
 }
 
 /* .googleButton 
@@ -95,7 +97,7 @@ span{
 
 .inputField {
   width: 90%;
-  height: 40px;
+  height: 50px;
   border: none;
   background: #ffffff;
   box-shadow: 0px 2px 10px 8px rgba(249, 72, 146, 0.05);
@@ -122,15 +124,16 @@ span{
   font-size: 14px;
   color: #f94892;
   z-index: 1;
+  cursor: pointer;
 }
 
 .LoginButton {
   background: #e60965 !important;
   border-radius: 10px !important;
   text-transform: initial !important;
-  margin-top: 5% !important;
-  /* margin-bottom: 7% !important; */
-  padding: 15px 30px !important;
+  margin-top: 2% !important;
+  padding: 0 10% !important;
+  height: 50px !important;
 }
 
 .empty {
@@ -194,6 +197,7 @@ span{
   margin-top: 20px !important;
   border-radius: 5px !important;
   width: 90%;
+  padding: 2% 2% !important;
 
   text-transform: initial !important;
 }
@@ -201,9 +205,9 @@ span{
 .forgotModalDescription {
   font-weight: 300 !important;
   font-size: 14px !important;
-
   color: #0d0c0c !important;
   padding: 0 60px;
+  margin: 0 !important;
 }
 
 .forgotModalTitle {
@@ -221,7 +225,7 @@ span{
   display: flex;
   justify-content: space-between;
   align-items: center;
-  width: 100%;
+  width: 70%;
 }
 
 .modalCodeInput {
@@ -238,17 +242,16 @@ span{
   background: #e60965 !important;
   margin-top: 20px !important;
   border-radius: 5px !important;
-  width: 90%;
-  padding: 3% !important;
-
+  width: 240px;
+  height: 50px;
   text-transform: initial !important;
 }
 
 .DoitLaterButton {
   margin-top: 20px !important;
   border-radius: 5px !important;
-  width: 90%;
-  padding: 3% !important;
+  width: 240px;
+  height: 50px;
   font-weight: 600 !important;
   color: #828282 !important;
   text-transform: initial !important;
@@ -280,7 +283,9 @@ span{
   font-weight: 600;
   cursor: pointer;
 }
-
+.googleIcon {
+  width: 70% !important;
+}
 @media screen and (max-width: 1366px) {
   .googleButton_ {
     height: 50px;
