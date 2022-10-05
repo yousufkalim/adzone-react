@@ -20,8 +20,8 @@
 .navbar_ {
   display: flex;
   align-items: center;
-  padding: 1% 0% 1% 11%;
-  box-shadow: 0 4px 2px -2px rgba(0, 0, 0, 0.2);
+  padding: 1% 5px 5px 11%;
+  box-shadow: 0 4px 2px -2px rgb(0 0 0 / 20%);
 }
 .navbarMainDiv {
   border-bottom: 1px solid #cccccc;
