@@ -11,6 +11,7 @@ import Typography from '@mui/material/Typography';
 import { Navbar, NavDropdown, Nav, Form, FormControl } from 'react-bootstrap';
 import { Link } from 'react-router-dom';
 import { useHistory } from 'react-router-dom';
+import RightArrow from '../../assets/RightArrow.svg';
 
 //Importing Pictures
 import Logo from '../../assets/navbar/Logo.svg';
@@ -388,6 +389,9 @@ function Navbars() {
                 <Favorite />
               </ListItemIcon>
               Favorite
+              <span className="rightArrow" style={{ marginLeft: 'auto' }}>
+                <img src={RightArrow} alt="" />
+              </span>
             </MenuItem>
             {openFavorite && (
               <div style={{ paddingLeft: '5%' }}>
