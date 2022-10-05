@@ -127,7 +127,7 @@ export default function Signup() {
                   onChange={e => handleChange(e.target.name, e.target.value)}
                 />
                 <IconButton
-                  style={{ position: 'absolute', right: '12%' }}
+                  style={{ position: 'absolute', right: '12%', top: '15' }}
                   aria-label="toggle password visibility"
                   onClick={handleClickShowPassword}
                   onMouseDown={handleMouseDownPassword}
@@ -141,7 +141,9 @@ export default function Signup() {
                   Forgot password?
                 </p> */}
               </div>
-              <ReCAPTCHA sitekey="6LenfLYgAAAAAIH4kKJgYIRe94GLxKKCz4tFu1kq" onChange={onChange} />
+              <div style={{ margin: '20px 0' }}>
+                <ReCAPTCHA sitekey="6LenfLYgAAAAAIH4kKJgYIRe94GLxKKCz4tFu1kq" onChange={onChange} />
+              </div>
 
               <Button variant="contained" className="LoginButton" onClick={() => handleSignup()}>
                 Create Account
