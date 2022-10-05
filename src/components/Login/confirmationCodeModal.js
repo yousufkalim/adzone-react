@@ -47,7 +47,7 @@ export default function ConfirmationCode(props) {
             id="keep-mounted-modal-description"
             sx={{ mt: 1, textAlign: 'center' }}
             className="forgotModalDescription">
-            Enter the Confirmation code, we sent you at email@xyz.com
+            Enter the Confirmation code, we sent <br /> you at email@xyz.com
           </Typography>
           <div
             style={{
@@ -71,7 +71,7 @@ export default function ConfirmationCode(props) {
                 <input type="text" className="modalCodeInput" placeholder="0" maxLength={1} />
               </div>
             </div>
-            <div style={{ display: 'flex', justifyContent: 'space-around', width: '100%' }}>
+            <div style={{ display: 'flex', justifyContent: 'space-around', width: '80%' }}>
               <Button variant="outlined" className="DoitLaterButton" onClick={handleClose}>
                 Do it later
               </Button>
