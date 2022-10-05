@@ -4,6 +4,7 @@ import Modal from '@mui/material/Modal';
 import CloseRoundedIcon from '@mui/icons-material/CloseRounded';
 import Typography from '@mui/material/Typography';
 import Button from '@mui/material/Button';
+import CloseIcon from '../../assets/CloseIcon.svg';
 
 const style = {
   position: 'absolute',
@@ -17,41 +18,59 @@ const style = {
   border: 'none',
   outline: 'none',
   borderRadius: '5px',
-  background: '#FFFFFF',
+  background: '#FFFFFF'
 };
 
 export default function ForgotEmail(props) {
   const handleClose = () => props.setOpen(false);
+
+  const closeHandle = () => {
+    console.log('clik');
+  };
 
   return (
     <div>
       <Modal
         open={props.open}
         onClose={handleClose}
-        aria-labelledby='keep-mounted-modal-title'
-        aria-describedby='keep-mounted-modal-description'
-      >
+        aria-labelledby="keep-mounted-modal-title"
+        aria-describedby="keep-mounted-modal-description">
         <Box sx={style}>
-          <div style={{ display: 'flex', justifyContent: 'flex-end', alignItems: 'flex-end', zIndex: '1' }}>
-            <CloseRoundedIcon onCLick={handleClose} />
+          <div
+            style={{
+              display: 'flex',
+              justifyContent: 'flex-end',
+              alignItems: 'flex-end',
+              zIndex: '5',
+              cursor: 'pointer'
+            }}
+            onClick={handleClose}>
+            <CloseRoundedIcon />
           </div>
           <Typography
-            id='keep-mounted-modal-title'
-            variant='h6'
-            component='h2'
+            id="keep-mounted-modal-title"
+            variant="h6"
+            component="h2"
             sx={{ textAlign: 'center' }}
-            className='forgotModalTitle'
-          >
+            className="forgotModalTitle">
             Forgot <span style={{ color: '#E60965', fontWeight: '600 !important' }}>Password</span>
           </Typography>
-          <Typography id='keep-mounted-modal-description' sx={{ mt: 1, textAlign: 'center' }} className='forgotModalDescription'>
+          <Typography
+            id="keep-mounted-modal-description"
+            sx={{ mt: 1, textAlign: 'center' }}
+            className="forgotModalDescription">
             Enter your email, So we can send you a verification code
           </Typography>
           <div
-            style={{ display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', margin: '25px 0' }}
-          >
-            <input type='text' className='modalInput' placeholder='Enter your Email' />
-            <Button variant='contained' className='sendInstructionButton'>
+            style={{
+              display: 'flex',
+              flexDirection: 'column',
+              justifyContent: 'center',
+              alignItems: 'center',
+              margin: '25px 0'
+            }}>
+            <input type="text" className="modalInput" placeholder="Enter your Email" />
+            <Button variant="contained" className="sendInstructionButton">
               Send Reset Instructions
             </Button>
           </div>
