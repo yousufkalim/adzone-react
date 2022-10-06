@@ -7,6 +7,8 @@ import Button from '@mui/material/Button';
 import { ReactComponent as GoogleIcon } from '../assets/images/googleIcon.svg';
 import { ReactComponent as FacebookIcon } from '../assets/images/facebookIcon.svg';
 import Footersvg from '../assets/images/Waves.svg';
+import Logo from '../assets/images/Logo.svg';
+
 import { Link } from 'react-router-dom';
 import { toast } from 'react-toastify';
 import API from '../api';
@@ -149,6 +151,7 @@ export default function Signup() {
                 Create Account
               </Button>
             </div>
+            <img src={Logo} className="footerSvg" />
           </div>
           <div className="footerBottomDiv">
             <p className="SignupFooterText">
