@@ -109,14 +109,14 @@ const USerProfile = () => {
 
                         <img className="UserEdit_icon " src={Edit} type="file" />
                       </label>
+                      <p className="Remove_Title mt-3">Remove</p>
                     </div>
-                    <p className="Remove_Title mt-3">Remove</p>
                   </div>
                 </div>
               </div>
             </div>
             <hr style={{ width: '95%' }} />
-            <div className="container Input_width  w-75">
+            <div className="container Input_width ">
               {/* ----------<form>-------------- */}
 
               <div class="form-row d-flex justify-content-between mt-4">
@@ -181,12 +181,12 @@ const USerProfile = () => {
             {/*  */}
             <div className="Linked_Account_Div  ">
               <div className="Linked_Account_Div_P_Text ">
-                <p className=" container Linked_Account_Title mt-5  w-75">Linked Account</p>
-                <p className=" container Linked_Account_Sub_Title  w-75">
+                <p className=" container Linked_Account_Title">Linked Account</p>
+                <p className=" container Linked_Account_Sub_Title">
                   Lorem Ipsum is simply dummy text of the printing and typesetting industry
                 </p>
               </div>
-              <div className="w-75 d-flex Sign_In_Facebook">
+              <div className=" d-flex Sign_In_Facebook">
                 <div className="googleButton">
                   <div style={{ padding: '1%' }}>
                     <GoogleIcon style={{ width: '90%' }} />
@@ -208,7 +208,7 @@ const USerProfile = () => {
                 </Stack>
               </div>
 
-              <div className="w-75 d-flex  Sign_In_Facebook">
+              <div className=" d-flex  Sign_In_Facebook">
                 <div className="googleButton">
                   <div style={{ padding: '1%' }}>
                     <Facebook style={{ width: '90%' }} />
@@ -233,12 +233,12 @@ const USerProfile = () => {
             </div>
             <hr style={{ width: '95%', marginTop: '5%' }} />
             <div className="Delete_div   ">
-              <p className="container Linked_Account_Title_Delete mt-5  w-75">Delete Account</p>
+              <p className="container Linked_Account_Title_Delete">Delete Account</p>
               <p className="Delete" onClick={deleteUser} style={{ cursor: 'pointer' }}>
                 Delete
               </p>
             </div>
-            <p className="container Linked_Account_Text1  w-75">
+            <p className="container Linked_Account_Text1">
               Lorem Ipsum is simply dummy text of the printing and typesetting industry
             </p>
             {showButton ? (
