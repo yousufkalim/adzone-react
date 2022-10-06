@@ -85,7 +85,7 @@ export default function Login() {
               </div>
             </Link>
             <div className="loginMainDiv">
-              <div className="loginDiv">
+              <div className="loginDiv" style={{ positon: 'relative' }}>
                 <Typography className="loginTitle">Sign in to AdZone!</Typography>
                 <div style={{ display: 'flex', marginTop: '3%' }}>
                   <div className="googleButton_" onClick={handleOpenConfirmationModal}>
@@ -151,6 +151,7 @@ export default function Login() {
                     Sign in
                   </Button>
                 </div>
+                <img src={Logo} className="footerSvg" />
               </div>
               <div className="footerBottomDiv">
                 <p className="footerText">
@@ -159,7 +160,6 @@ export default function Login() {
                     <span className="footerSpanText"> Sign Up</span>
                   </Link>
                 </p>
-                {/* <img src={Footersvg} className="footerSvg" /> */}
               </div>
             </div>
           </Grid>
