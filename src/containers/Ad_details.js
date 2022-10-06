@@ -1,12 +1,12 @@
 import React, { useState, useEffect } from 'react';
 import LoactionSlider from '../components/AddDetails/LoactionSlider';
 import Perbar from '../components/AddDetails/Perbar';
-import RelatedStoreSlider from '../components/AddDetails/RelatedStoreSlider';
+// import RelatedStoreSlider from '../components/AddDetails/RelatedStoreSlider';
 import TrendingUpToOff from '../components/AddDetails/TrendingUpToOff';
 
 import Appbar from '../components/Common/Navbars';
 import Footer from '../components/Common/Footer';
-import { Relatedstoredata } from '../components/AddDetails/RelatedStorData';
+// import { Relatedstoredata } from '../components/AddDetails/RelatedStorData';
 import { useParams } from 'react-router-dom';
 import API from '../api';
 
@@ -19,7 +19,7 @@ function Ad_details(_id) {
   const [categoryId, setCategoryId] = React.useState();
   const [relatedAds, setRelatedAds] = React.useState();
 
-  const passData = (data) => {
+  const passData = data => {
     setfirst(data);
   };
 
@@ -32,13 +32,13 @@ function Ad_details(_id) {
   }, [categoryId]);
 
   const getAddDetailById = async () => {
-    await API('get', `/ads/${id}`).then((res) => {
+    await API('get', `/ads/${id}`).then(res => {
       setCategoryId(res?.data?.ad?.category?._id);
       setAddDetail(res.data.ad);
     });
   };
   const getRelatedAdds = async () => {
-    await API('get', `/ads/relatedAds/${categoryId}`).then((res) => {
+    await API('get', `/ads/relatedAds/${categoryId}`).then(res => {
       setRelatedAds(res.data.brands);
     });
   };
@@ -47,10 +47,15 @@ function Ad_details(_id) {
       <Appbar />
       <Perbar />
       <TrendingUpToOff addDetail={addDetail} />
-      <div style={{ paddingLeft: '7%' }}>
+      <div>
         <LoactionSlider data={relatedAds} setState={setState} />
       </div>
-      {/* <RelatedStoreSlider passData={passData} setState={setState} data={Relatedstoredata} heading='Related Stores' /> */}
+      {/* <RelatedStoreSlider
+        passData={passData}
+        setState={setState}
+        data={Relatedstoredata}
+        heading="Related Stores"
+      /> */}
       <Footer />
     </>
   );
