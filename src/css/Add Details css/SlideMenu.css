@@ -1,259 +1,255 @@
 .Side_Menu_PIA_text {
-    width: 291px;
-    height: 66px;
-    margin-left: 4%;
-    font-style: normal;
-    font-weight: 400;
-    font-size: 18px;
-    line-height: 33px;
-    color: #828282;
+  width: 291px;
+  height: 66px;
+  margin-left: 4%;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 28px;
+  color: #828282;
+  margin-bottom: 0 !important;
 }
-
+.Second_Section_Of_Side_Menu {
+  width: 96%;
+  margin: auto;
+}
 .upTo_off_logo_box {
-    margin-left: 1%;
+  align-items: center !important;
 }
 
 .css-1160xiw-MuiPaper-root-MuiDrawer-paper {
-    width: 60%;
+  width: 60%;
 }
 
 .Side_menu_heart_HeartIcons {
-    position: absolute;
-    z-index: 10000 !important;
+  position: absolute;
+  z-index: 10000 !important;
 
-    right: 2%;
-    top: 6%;
-    color: #E60965;
-    font-size: 10px !important;
-    width: 63px !important;
+  right: 2%;
+  top: 6%;
+  color: #e60965;
+  font-size: 10px !important;
+  width: 63px !important;
 
-    height: 40px !important;
+  height: 40px !important;
 }
 
 .side_Menuimg {
-    position: relative;
-    width: 98%;
-    top: 7%;
-    left: 2%;
+  position: relative;
+  width: 98%;
+  top: 7%;
+  left: 2%;
 }
 
 .summer_Box {
-    margin-top: 5%;
+  margin-top: 5%;
 }
 
 .trends_Menu {
+  width: 20%;
+  position: absolute !important;
 
-    width: 20%;
-    position: absolute !important;
-
-    top: 5%;
-
+  top: 5%;
 }
 
 .celender {
-    width: 20%;
-    margin-left: -5%;
-    margin-top: -8% !important;
+  width: 50px;
+  /* width: 20%;
+  margin-left: -5%;
+  margin-top: -8% !important; */
 }
 
 .Summer_Date {
-    margin-top: 17%;
-    margin-left: 4%;
-
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 30px;
+  color: #828282;
+  margin-bottom: 0 !important;
+  margin-left: 10px !important;
 }
 
 .summer_Menu {
-    width: 20%;
+  width: 20%;
 
-    margin-left: 2%;
+  margin-left: 2%;
+}
+.Celender_width {
+  display: flex !important;
+  align-items: center !important;
 }
 
 .upto_Text {
-    font-weight: 700;
-    font-size: 25px;
-    line-height: 60px;
-    color: #E60965;
-    font-style: normal;
-    margin-left: 2%;
-
-    margin-top: 1%;
-
+  font-weight: 700;
+  font-size: 25px;
+  line-height: 60px;
+  color: #e60965;
+  font-style: normal;
+}
+.Logo_bandName {
+  margin-left: 10px !important;
 }
 
+.JunaidJamshaid {
+  font-style: normal;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 30px;
+  color: #828282;
+  padding: 0 !important ;
+  margin: 0 !important;
 
-
-.JunaidJamshaidd {
-    font-style: normal;
-    font-weight: 700;
-    font-size: 22px;
-    line-height: 30px;
-    color: #828282;
-
-    margin-left: 2%;
-    margin-top: 1%;
-
+  /* margin-left: 2%;
+  margin-top: 1%; */
 }
 
 .clothing {
-    font-weight: 500;
-    font-size: 18px;
-    line-height: 27px;
-    color: #828282;
-    margin-left: 1%;
-    margin-top: -4%;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 27px;
+  color: #828282;
+  margin-left: 1%;
+  margin-top: -4%;
 }
 
 .clothing_Div {
-    margin-left: 10%;
-    margin-top: -4%;
-    width: 75%;
-
+  margin-left: 10%;
+  margin-top: -4%;
+  width: 75%;
 }
 
 .Side_Menu_lorem_text {
-    width: 92%;
-    height: auto;
-    margin-left: 4%;
-    margin-top: 3%;
-    font-style: normal;
-    font-weight: 400;
-    font-size: 16px;
-    line-height: 30px;
-    color: #828282;
-
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 30px;
+  color: #828282;
+  padding: 0 10px;
+  padding-top: 20px;
 }
 
 .PIA_Box {
-    width: 90%;
-    margin-top: 6%;
+  width: 98%;
+  margin-top: 5%;
 }
 
-.lahore {
-    font-weight: 600;
+.Lahore {
+  font-weight: 600;
+  margin: 0 !important;
+  padding: 0 !important;
 }
 
 .Cancel_Div {
-    display: flex;
-    justify-content: flex-end;
-    width: 97%;
-    margin-top: 2%;
-
-    padding-bottom: 3%;
+  display: flex;
+  justify-content: flex-end;
+  width: 97%;
+  padding: 25px 0;
 }
 
 .cardHeartStore {
-    position: absolute;
-    right: 7%;
-    top: 8%;
-    bottom: 0%;
-    width: 8%;
+  position: absolute;
+  right: 7%;
+  top: 8%;
+  bottom: 0%;
+  width: 8%;
 }
 
 .location_Box {
-    margin-left: 10%;
+  margin-left: 10px;
 }
 
 .Side_Menu_Clothing_Icon {
-    margin-left: 12%;
-    margin-top: -6%;
+  margin-left: 12%;
+  margin-top: -6%;
 }
-
 
 .Side_Menu_Distance_Image {
-    width: 16%;
-    margin-top: -9%;
-    margin-left: 4%;
-
+  width: 16%;
+  margin-top: -9%;
+  margin-left: 4%;
 }
 
-
 @media screen and (max-width: 940px) {
-    .Side_Menu_lorem_text {
-        width: auto !important;
-        font-size: 14px;
-        line-height: 25px;
-    }
+  .Side_Menu_lorem_text {
+    width: auto !important;
+    font-size: 14px;
+    line-height: 25px;
+  }
 
-    .side_Menuimg {
-        position: relative;
-        width: 100% !important;
-        top: 7%;
-        left: 2%;
-    }
-
+  .side_Menuimg {
+    position: relative;
+    width: 100% !important;
+    top: 7%;
+    left: 2%;
+  }
 }
 
 @media screen and (max-width: 800px) {
-    .Upto_and_Date {
-        flex-direction: column;
-    }
+  .Upto_and_Date {
+    flex-direction: column;
+  }
 
-    .Summer_Date {
-        margin-top: 3%;
-        margin-left: 1%;
-    }
+  .Summer_Date {
+    margin-top: 3%;
+    margin-left: 1%;
+  }
 
-    .Celender_width {
-        width: 100% !important;
-        margin-top: -2%;
-    }
+  .Celender_width {
+    width: 100% !important;
+  }
 
-    .celender {
-        width: 4%;
-        margin-left: 3%;
-    }
+  .celender {
+    width: 4%;
+    margin-left: 3%;
+  }
 
-    .trends_Menu {
-        width: 30%;
+  .trends_Menu {
+    width: 30%;
+  }
 
-    }
+  .Side_menu_heart_HeartIcons {
+    right: 2%;
+    top: 1%;
+    top: 5%;
 
-    .Side_menu_heart_HeartIcons {
-        right: 2%;
-        top: 1%;
-        top: 5%;
+    width: 56px !important;
+  }
 
-        width: 56px !important;
+  .Side_Menu_lorem_text {
+    padding-right: 3%;
+    font-size: 14px;
+    line-height: 25px;
+  }
 
-    }
+  .Side_Menu_Distance_Image {
+    width: 23%;
+    margin-top: -9%;
+    margin-left: 4%;
+  }
 
-    .Side_Menu_lorem_text {
-        padding-right: 3%;
-        font-size: 14px;
-        line-height: 25px;
-    }
-
-    .Side_Menu_Distance_Image {
-        width: 23%;
-        margin-top: -9%;
-        margin-left: 4%;
-    }
-
-    .summer_Menu {
-        width: 28%;
-        margin-left: 2%;
-    }
+  .summer_Menu {
+    width: 28%;
+    margin-left: 2%;
+  }
 }
 
 @media screen and (max-width: 450px) {
-    .celender {
-        margin-top: -1%;
-    }
+  .celender {
+    margin-top: -1%;
+  }
 }
 
 @media screen and (max-width: 600px) {
-
-    .css-1160xiw-MuiPaper-root-MuiDrawer-paper {
-        width: 90%;
-    }
+  .css-1160xiw-MuiPaper-root-MuiDrawer-paper {
+    width: 90%;
+  }
 }
 
 @media screen and (max-width: 1336px) {
-    .Celender_width {
-        width: 30% !important;
-    }
+  .Celender_width {
+    width: 30% !important;
+  }
 
-    .celender {
-        width: 10% !important;
-    }
+  .celender {
+    width: 10% !important;
+  }
 }
