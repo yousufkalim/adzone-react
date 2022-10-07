@@ -176,10 +176,10 @@ const USerProfile = () => {
               {/* </form> */}
             </div>
             {/* -----------------HZ Line--------------- */}
-            <hr style={{ width: '95%', marginTop: '5%' }} />
+            <hr style={{ width: '95%' }} />
 
             {/*  */}
-            <div className="Linked_Account_Div  ">
+            <div className="Linked_Account_Div">
               <div className="Linked_Account_Div_P_Text ">
                 <p className=" container Linked_Account_Title">Linked Account</p>
                 <p className=" container Linked_Account_Sub_Title">
@@ -231,8 +231,8 @@ const USerProfile = () => {
                 </Stack>
               </div>
             </div>
-            <hr style={{ width: '95%', marginTop: '5%' }} />
-            <div className="Delete_div   ">
+            <hr style={{ width: '95%' }} />
+            <div className="Delete_div">
               <p className="container Linked_Account_Title_Delete">Delete Account</p>
               <p className="Delete" onClick={deleteUser} style={{ cursor: 'pointer' }}>
                 Delete
@@ -242,13 +242,15 @@ const USerProfile = () => {
               Lorem Ipsum is simply dummy text of the printing and typesetting industry
             </p>
             {showButton ? (
-              <Button
-                className="Save_btn "
-                variant="outlined "
-                style={{ color: ' white', background: 'rgba(230, 9, 101, 1)' }}
-                onClick={updateUserData}>
-                Save Changes
-              </Button>
+              <div className="profile_changes_div">
+                <Button
+                  className="Save_btn "
+                  variant="outlined "
+                  style={{ color: ' white', background: 'rgba(230, 9, 101, 1)' }}
+                  onClick={updateUserData}>
+                  Save Changes
+                </Button>
+              </div>
             ) : (
               ''
             )}
