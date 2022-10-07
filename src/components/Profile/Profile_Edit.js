@@ -124,7 +124,7 @@ const Profile_Edit = () => {
                 </Stack>
               </div>
             </div>
-            <hr style={{ width: '95%', marginTop: '5%' }} />
+            <hr style={{ width: '95%' }} />
             <div className="Delete_div">
               <p className="container Linked_Account_Title_Delete">Delete Account</p>
               <p className="Delete">Delete</p>
@@ -132,12 +132,14 @@ const Profile_Edit = () => {
             <p className="container Linked_Account_Text1">
               Lorem Ipsum is simply dummy text of the printing and typesetting industry
             </p>
-            <Button
-              className="Save_btn "
-              variant="outlined "
-              style={{ color: ' white', background: 'rgba(230, 9, 101, 1)' }}>
-              Save Changes
-            </Button>
+            <div className="profile_changes_div">
+              <Button
+                className="Save_btn "
+                variant="outlined "
+                style={{ color: ' white', background: 'rgba(230, 9, 101, 1)' }}>
+                Save Changes
+              </Button>
+            </div>
           </div>
         </div>
       </div>
