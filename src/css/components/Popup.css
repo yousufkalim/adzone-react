@@ -54,6 +54,7 @@
 .addDiscard {
   display: flex;
   justify-content: space-between;
+  cursor: pointer;
 }
 .popupButtons.MuiButton-root {
   width: 48%;
