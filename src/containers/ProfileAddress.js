@@ -17,7 +17,7 @@ const Profile_Address = () => {
   const [address, setAddress] = useState({
     label: '',
     lat: '',
-    lng: '',
+    lng: ''
   });
   // Getting all Addresses
   const handleGetAddress = async ({ target }) => {
@@ -27,17 +27,17 @@ const Profile_Address = () => {
   // Handling Address Change
   const handleAddressChange = async ({ target }) => {
     if (target.textContent) {
-      const index = allAddresses.findIndex((a) => a.formatted_address === target.textContent);
+      const index = allAddresses.findIndex(a => a.formatted_address === target.textContent);
       setAddress({
         label: allAddresses[index].formatted_address,
         lat: allAddresses[index].geometry?.location?.lat,
-        lng: allAddresses[index].geometry?.location?.lng,
+        lng: allAddresses[index].geometry?.location?.lng
       });
     } else {
       setAddress({
         label: '',
         lat: '',
-        lng: '',
+        lng: ''
       });
     }
   };
@@ -49,7 +49,7 @@ const Profile_Address = () => {
     } else {
       setlocation({
         lat: address.lat,
-        lng: address.lng,
+        lng: address.lng
       });
       // getFilteredVendors({
       //   lat: address.lat,
@@ -62,20 +62,22 @@ const Profile_Address = () => {
   return (
     <>
       <Navbar />
-      <div className='row Profile_Main_Box'>
-        <div className='col-xl-3 col-lg-3 col-md-3 col-sm-3 col-3  Profile_SideBar_Coloum'>
+      <div className="row Profile_Main_Box">
+        <div className="col-xl-3 col-lg-3 col-md-3 col-sm-3 col-3  Profile_SideBar_Coloum">
           {/* -------Profile Side Bar------- */}
           <Profile_Slidebar />
         </div>
-        <div className=' col-xl-9  col-lg-9 col-md-9 col-sm-9 col-9 Profile_Coloum'>
-          <div className='left'>
-            <div className='right'>
-              <div className='heading'>
-                <div className='content'>
-                  <p className='address'>Addresses</p>
-                  <p className='addressDesc'>Many desktop publishing packages and web page editors </p>
+        <div className=" col-xl-9  col-lg-9 col-md-9 col-sm-9 col-9 Profile_Coloum">
+          <div className="left">
+            <div className="right">
+              <div className="heading">
+                <div className="content">
+                  <p className="address">Addresses</p>
+                  <p className="addressDesc">
+                    Many desktop publishing packages and web page editors{' '}
+                  </p>
                 </div>
-                <div className='Buttonbox'>
+                <div className="Buttonbox">
                   <BasicModal
                     allAddresses={allAddresses}
                     handleSubmit={handleSubmit}
@@ -87,48 +89,48 @@ const Profile_Address = () => {
 
               <hr style={{ width: '90%', marginLeft: '2%' }} />
 
-              <div className='mapAlign'>
-                <div className='align'>
-                  <p className='currentLocation'>Current Location</p>
+              <div className="mapAlign">
+                <div className="align">
+                  <p className="currentLocation">Current Location</p>
 
-                  <div className='map'>
-                    <img src={ColorLocation} />
-                    <p className='Side_Menu_PIA_text'>
+                  <div className="map">
+                    <img src={ColorLocation} className="map_img" />
+                    <p className="Side_Menu_PIA_text">
                       {Addetails[1].PIARoadJoharTownLahore}
-                      <p className='Lahore'>Lahore</p>
+                      <p className="Lahore">Lahore</p>
                     </p>
                   </div>
 
-                  <div className='otherMaps'>
-                    <p className='otherAddresses'>Other Addresses</p>
+                  <div className="otherMaps">
+                    <p className="otherAddresses">Other Addresses</p>
 
                     <ol>
-                      <li className='greyMap'>
-                        <div className='number'>
+                      <li className="greyMap">
+                        <div className="number">
                           <span>1</span>
                         </div>
                         <img src={Location} />
-                        <p className='Side_Menu_PIA_text'>
+                        <p className="Side_Menu_PIA_text">
                           {Addetails[1].PIARoadJoharTownLahore}
-                          <p className='Lahore'>Lahore</p>
+                          <p className="Lahore">Lahore</p>
                         </p>
                       </li>
 
-                      <li className='greyMap'>
-                        <div className='number'>
+                      <li className="greyMap">
+                        <div className="number">
                           <span>2</span>
                         </div>
                         <img src={Location} />
-                        <p className='Side_Menu_PIA_text'>
+                        <p className="Side_Menu_PIA_text">
                           {Addetails[1].PIARoadJoharTownLahore}
-                          <p className='Lahore'>Lahore</p>
+                          <p className="Lahore">Lahore</p>
                         </p>
                       </li>
                     </ol>
                   </div>
                 </div>
-                <div className='mapBox'>
-                  <iframe src='https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d6807.880480041278!2d74.2714969!3d31.443312099999993!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2s!4v1658227823231!5m2!1sen!2s'></iframe>
+                <div className="mapBox">
+                  <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d6807.880480041278!2d74.2714969!3d31.443312099999993!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2s!4v1658227823231!5m2!1sen!2s"></iframe>
                 </div>
               </div>
             </div>
