@@ -5,9 +5,11 @@
 .Linked_Account_Div {
   width: 80%;
   margin: auto;
+  padding-top: 10px;
+  padding-bottom: 5px;
 }
 .Linked_Account_Div_P_Text {
-  margin-bottom: 3%;
+  margin-bottom: 2%;
 }
 .Account {
   font-style: normal;
@@ -87,18 +89,20 @@ label {
 .Linked_Account_Title_Delete {
   font-family: 'Poppins';
   font-style: normal;
-  font-weight: 900;
-  font-size: 21px;
+  font-weight: 600;
+  font-size: 22px;
   line-height: 33px;
   color: #16161e;
   padding-left: 20px;
+  padding-bottom: 0 !important;
+  padding-top: 10px;
 }
 
 .Linked_Account_Text1 {
   font-family: 'Poppins';
   font-style: normal;
   font-weight: 400;
-  font-size: 15px;
+  font-size: 18px;
   margin-top: -1%;
   color: #828282;
   width: 80%;
@@ -133,16 +137,20 @@ label {
 .Delete {
   font-weight: 700;
   font-size: 18px;
-  margin-top: 5.5%;
   color: #e60965;
 }
-
+.profile_changes_div {
+  width: 80%;
+  margin: auto;
+  text-align: right;
+  margin-top: 7%;
+}
 .Save_btn {
   color: white;
   background: rgb(230, 9, 101);
-  margin-left: 75% !important;
-  padding: 1% 2% !important;
   border-radius: 10px !important;
+  height: 50px !important;
+  padding: 0 20px !important;
 }
 
 .ProfileBox {
@@ -154,10 +162,11 @@ label {
   color: rgba(230, 9, 101, 1) !important;
   border-color: #828282;
   border-radius: 10px !important;
-  font-weight: 700;
+  font-weight: 600 !important;
   text-transform: initial;
   height: 50px;
   margin: 10px !important;
+  font-size: 18px !important;
 }
 
 .Hidden {
@@ -244,23 +253,6 @@ label {
   line-height: 33px;
   color: #16161e;
 }
-
-.Linked_Account_Text1 {
-  font-family: 'Poppins';
-  font-style: normal;
-  font-weight: 400;
-  font-size: 15px;
-  margin-top: -1%;
-  color: #828282;
-}
-
-.Delete {
-  font-weight: 700;
-  font-size: 18px;
-  margin-top: 5.5%;
-  color: #e60965;
-}
-
 .ProfileBox {
   text-align: center;
 }
