@@ -7,23 +7,22 @@
 .heading {
   display: flex;
   width: auto;
-  padding: 8% 8% 2% 8%;
   justify-content: space-between;
+  width: 80%;
+  margin: 3% auto;
 }
 .content {
-  width: 80%;
   display: flex;
   flex-direction: column;
 }
 .Buttonbox {
-  width: 20%;
   display: flex;
   justify-content: center;
   align-self: flex-end;
   line-height: 2;
 }
 .Buttonbox button {
-  padding: 10px 10px;
+  padding: 0px 20px;
   color: #e60965;
   font-weight: 600;
   background-color: #fff;
@@ -32,6 +31,7 @@
   outline: none;
   margin-bottom: 5px;
   font-size: 15px;
+  height: 50px;
 }
 .Buttonbox button:hover {
   color: #ffff;
@@ -42,17 +42,18 @@
   color: #000000;
   font-weight: 600;
   font-size: 30px;
+  margin: 0 !important;
 }
 .addressDesc {
   font-weight: 500;
   color: #828282;
 }
 .align {
-  margin: 5% 0 0 8%;
+  /* margin: 5% 0 0 8%; */
 }
 .currentLocation {
   color: #16161e;
-  font-size: 25px;
+  font-size: 26px;
   font-weight: 600;
 }
 .map {
@@ -85,13 +86,15 @@
   color: #828282;
   font-size: 22px;
   font-weight: 600;
+  margin: 5px 0 10px 0;
 }
 .mapAlign {
   display: flex;
+  width: 80%;
+  margin: 3% auto;
 }
 .mapBox {
-  margin: 3% 0 5% 0;
-  width: 40%;
+  width: 57%;
   height: 90vh;
 }
 iframe {
