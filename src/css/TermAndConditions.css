@@ -19,12 +19,13 @@
   display: flex;
   justify-content: center;
   width: 100%;
-  padding-top: 5%;
+  padding-top: 2%;
 }
 
 .Privacy_headind {
   font-size: 1.3rem;
   font-weight: bolder;
+  margin-bottom: 0 !important;
 }
 
 .Privacy_Sub_headind {
@@ -42,7 +43,6 @@
 .privacy_Div {
   display: flex;
   justify-content: center;
-  padding-bottom: 5%;
   color: #828282;
   font-size: 1.5rem;
 }
