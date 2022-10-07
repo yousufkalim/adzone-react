@@ -1,11 +1,13 @@
-.termsMainDiv{
-    background-image: url("../../../assets/TermsLogo.svg");
-    background-repeat: no-repeat;
-    background-size: 100% 50%;
-    background-position: center;
-    
+.termsMainDiv {
+  background-image: url('../../../assets/TermsLogo.svg');
+  background-repeat: no-repeat;
+  background-size: 100% 50%;
+  background-position: center;
+  padding: 0 0 20px 0 !important;
+  width: 90%;
+  margin: auto;
 }
-.termsDescription{
-    font-size: 14px;
-    color: #A0A0A0;
+.termsDescription {
+  font-size: 14px;
+  color: #a0a0a0;
 }
