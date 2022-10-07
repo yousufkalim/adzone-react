@@ -25,19 +25,19 @@ const Profile_Slidebar = () => {
 
   return (
     <>
-      <div className='wrapper'>
-        <nav id='sidebar'>
-          <div class='sidebar-header'>
-            <p className='Profile_Text P_text '>PROFILE</p>
+      <div className="wrapper">
+        <nav id="sidebar">
+          <div class="sidebar-header">
+            <p className="Profile_Text P_text ">PROFILE</p>
           </div>
-          <ul class='list-unstyled components Hidden '>
-            <div className='alignSide'>
+          <ul class="list-unstyled components Hidden ">
+            <div className="alignSide">
               {/* <div className="Hover_Div "> */}
-              <li className='List_div'>
-                <Link className={`${isActive === 1 && 'active'} Account`} to='/profile'>
-                  <div className='IcondescContainer'>
-                    <div className='Icondesc'>
-                      <HouseIcon className='icons' />
+              <li className="List_div">
+                <Link className={`${isActive === 1 && 'active'} Account`} to="/profile">
+                  <div className="IcondescContainer">
+                    <div className="Icondesc">
+                      <HouseIcon className="icons" />
                       Account
                     </div>
                   </div>
@@ -45,40 +45,40 @@ const Profile_Slidebar = () => {
               </li>
               {/* </div> */}
               {/* <div className="Hover_Div   "> */}
-              <li className='  List_div'>
-                <Link className={`${isActive === 2 && 'active'} Account`} to='/profileedit'>
-                  <div className='Icondesc'>
-                    <FmdGoodIcon className='icons2' />
+              <li className="  List_div">
+                <Link className={`${isActive === 2 && 'active'} Account`} to="/profile-address">
+                  <div className="Icondesc">
+                    <FmdGoodIcon className="icons2" />
                     Address
                   </div>
                 </Link>
               </li>
               {/* </div> */}
               {/* <div className="Hover_Div   "> */}
-              <li className='  List_div'>
-                <Link className={`${isActive === 3 && 'active'} Account`} to='/profilenotification'>
-                  <div className='Icondesc'>
-                    <NotificationsIcon className='icons3' />
+              <li className="  List_div">
+                <Link className={`${isActive === 3 && 'active'} Account`} to="/profilenotification">
+                  <div className="Icondesc">
+                    <NotificationsIcon className="icons3" />
                     Notification
                   </div>
                 </Link>
               </li>
               {/* </div> */}
               {/* <div className="Hover_Div   "> */}
-              <li className='  List_div '>
-                <Link className={`${isActive === 4 && 'active'} Account`} to='/profilepassword'>
-                  <div className='Icondesc'>
-                    <LockOutlinedIcon className='icons4' />
+              <li className="  List_div ">
+                <Link className={`${isActive === 4 && 'active'} Account`} to="/profilepassword">
+                  <div className="Icondesc">
+                    <LockOutlinedIcon className="icons4" />
                     Password
                   </div>
                 </Link>
               </li>
               {/* </div> */}
               {/* <div className="Hover_Div   "> */}
-              <li className=' List_div'>
-                <Link className={`${isActive === 5 && 'active'} Account`} to='/profile-address'>
-                  <div className='Icondesc'>
-                    <InfoOutlinedIcon className='icons5' />
+              <li className=" List_div">
+                <Link className={`${isActive === 5 && 'active'} Account`} to="/termsandconditions">
+                  <div className="Icondesc">
+                    <InfoOutlinedIcon className="icons5" />
                     About
                   </div>
                 </Link>
@@ -86,42 +86,42 @@ const Profile_Slidebar = () => {
               {/* </div> */}
             </div>
           </ul>
-          <div class='sidebar-header '>
-            <p className='Profile_Text1 RP'>PR</p>
+          <div class="sidebar-header ">
+            <p className="Profile_Text1 RP">PR</p>
           </div>
-          <ul class='list-unstyled components Visible pt-5 border-danger'>
-            <div className='Hover_Div d-flex justify-content-center  '>
-              <li className='d-flex justify-content-center List_div'>
-                <Link className={`${isActive === 1 && 'active'} Account`} to='/profile'>
-                  <HouseIcon className='icons' />
+          <ul class="list-unstyled components Visible pt-5 border-danger">
+            <div className="Hover_Div d-flex justify-content-center  ">
+              <li className="d-flex justify-content-center List_div">
+                <Link className={`${isActive === 1 && 'active'} Account`} to="/profile">
+                  <HouseIcon className="icons" />
                 </Link>
               </li>
             </div>
-            <div className='Hover_Div d-flex justify-content-center  '>
-              <li className='d-flex justify-content-center List_div'>
-                <Link className={`${isActive === 2 && 'active'} Account`} to='/profileedit'>
-                  <FmdGoodIcon className='icons2' />
+            <div className="Hover_Div d-flex justify-content-center  ">
+              <li className="d-flex justify-content-center List_div">
+                <Link className={`${isActive === 2 && 'active'} Account`} to="/profileedit">
+                  <FmdGoodIcon className="icons2" />
                 </Link>
               </li>
             </div>
-            <div className='Hover_Div d-flex justify-content-center  '>
-              <li className='d-flex justify-content-center List_div'>
-                <Link className={`${isActive === 3 && 'active'} Account`} to='/profilenotification'>
-                  <NotificationsIcon className='icons3' />
+            <div className="Hover_Div d-flex justify-content-center  ">
+              <li className="d-flex justify-content-center List_div">
+                <Link className={`${isActive === 3 && 'active'} Account`} to="/profilenotification">
+                  <NotificationsIcon className="icons3" />
                 </Link>
               </li>
             </div>
-            <div className='Hover_Div d-flex justify-content-center  '>
-              <li className='d-flex justify-content-center List_div '>
-                <Link className={`${isActive === 4 && 'active'} Account`} to='/profilepassword'>
-                  <LockOutlinedIcon className='icons4' />
+            <div className="Hover_Div d-flex justify-content-center  ">
+              <li className="d-flex justify-content-center List_div ">
+                <Link className={`${isActive === 4 && 'active'} Account`} to="/profilepassword">
+                  <LockOutlinedIcon className="icons4" />
                 </Link>
               </li>
             </div>
-            <div className='Hover_Div d-flex justify-content-center  '>
-              <li className='d-flex justify-content-center List_div'>
-                <Link className={`${isActive === 5 && 'active'} Account`} to='/profile-address'>
-                  <InfoOutlinedIcon className='icons5' />
+            <div className="Hover_Div d-flex justify-content-center  ">
+              <li className="d-flex justify-content-center List_div">
+                <Link className={`${isActive === 5 && 'active'} Account`} to="/profile-address">
+                  <InfoOutlinedIcon className="icons5" />
                 </Link>
               </li>
             </div>
