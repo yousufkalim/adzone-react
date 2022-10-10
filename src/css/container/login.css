@@ -309,7 +309,7 @@ span{
 }
 @media screen and (max-width: 600px) {
   .googleButton {
-    width: 70% !important;
+    width: 100% !important;
     font-size: 12px !important;
   }
   .loginTitle {
