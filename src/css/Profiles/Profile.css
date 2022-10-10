@@ -253,10 +253,6 @@ label {
   line-height: 33px;
   color: #16161e;
 }
-.ProfileBox {
-  text-align: center;
-}
-
 .Sign_In_Facebook {
   align-items: center !important;
   padding-left: 20px !important;
@@ -269,6 +265,57 @@ label {
   width: 80%;
   margin: auto;
 }
+.Profile_Notification_Phone_Number_div {
+  display: flex;
+  justify-content: space-between;
+  width: 80% !important;
+  margin: auto;
+}
+@media screen and (min-width: 768px) and (max-width: 2582px) {
+  .Visible {
+    visibility: hidden;
+  }
+
+  .Profile_Text1 {
+    visibility: hidden;
+  }
+}
+@media screen and (min-width: 769px) and (max-width: 1200px) {
+  .Connected_btn {
+    font-size: 15px !important;
+  }
+  .Delete_div,
+  .Linked_Account_Text1,
+  .Linked_Account_Div,
+  .form-row,
+  .ProfileBox {
+    width: 100%;
+  }
+  .Profile_Text {
+    font-size: 24px;
+    line-height: 8px;
+  }
+  .Icondesc {
+    font-size: 16px;
+  }
+  .address {
+    font-size: 25px;
+    margin: 0 !important;
+  }
+  .mapBox {
+    margin-left: 0% !important;
+    width: 80% !important;
+    height: 65vh !important;
+  }
+  .Profile_Notification_Phone_Number_div {
+    flex-direction: column;
+    margin-top: 1rem !important;
+    width: 100% !important;
+  }
+  .heading {
+    width: 100%;
+  }
+}
 @media screen and (max-width: 768px) {
   .googleIcon {
     margin-left: 6%;
@@ -276,12 +323,16 @@ label {
 
   .form-row {
     flex-direction: column;
+    width: 100%;
   }
 
   .form-group {
     width: auto;
+    margin: 0;
   }
-
+  label {
+    font-size: 14px !important;
+  }
   .Hidden {
     display: none;
   }
@@ -305,73 +356,113 @@ label {
     margin: 0% !important;
     margin-top: 3% !important;
   }
-}
-
-@media screen and (max-width: 594px) {
-  .Save_btn {
-    font-size: 0.7rem !important;
+  .User_Name {
+    font-size: 20px;
+    line-height: 39px;
+    margin: 0 0 5px 0;
   }
-}
-
-@media screen and (max-width: 600px) {
-  .Input_width {
+  .ProfileBox {
+    text-align: left;
+    width: 100%;
+    padding: 0 !important;
+  }
+  .User_Image_div {
+    align-items: center !important;
+  }
+  .Linked_Account_Div {
+    width: 100%;
+  }
+  .Connected_btn {
+    width: 100% !important;
+    font-size: 12px !important;
+  }
+  .Delete_div {
+    width: 100%;
+  }
+  .Linked_Account_Title_Delete {
+    font-size: 16px;
+    line-height: 23px;
+    padding-left: 0 !important;
+    padding-bottom: 0 !important;
+    padding-top: 3px !important;
+  }
+  .Delete {
+    font-size: 16px;
+  }
+  .address,
+  .currentLocation,
+  .otherAddresses,
+  .Notifications_Title {
+    font-size: 20px !important;
+    padding-top: 10px;
+  }
+  .Buttonbox button {
+    height: 44px;
+  }
+  .map_img {
+    width: 4rem !important;
+  }
+  .mapBox {
+    margin-left: 0 !important;
+    width: 100% !important;
+  }
+  .Profile_Notification_Phone_Number_div {
+    flex-direction: column;
+    margin-top: 1rem !important;
     width: 100% !important;
   }
 
+  .heading {
+    width: 100% !important;
+  }
+}
+@media screen and (max-width: 600px) {
+  .Input_width {
+    width: 100% !important;
+    padding: 0 !important;
+  }
   .Google_Facebook_text {
     font-size: 10px !important;
   }
-
-  .Form_Group {
-    /* margin-left: -20% !important; */
-  }
-
   .Input_Label {
     margin-top: 5% !important;
   }
-
   .Linked_Account_Sub_Title {
     width: 100% !important;
     font-size: 14px;
     margin: 0;
+    padding: 0;
   }
-
   .Linked_Account_Delete {
     font-size: 18px;
     margin: 0;
     width: 100% !important;
   }
-
   .Linked_Account_Title {
     margin: 0;
     font-size: 20px;
+    padding: 0 !important;
   }
-
   .form-row {
     margin-top: 0 !important;
   }
-
   .Linked_Account_Text1 {
     margin: 0;
     font-size: 14px;
     width: 100% !important;
+    padding: 0 !important;
   }
 
   .Sign_In_Facebook {
-    margin-left: -6% !important;
+    margin-left: 0% !important;
+    padding: 0 !important;
   }
 
   .googleButtonText_ {
     padding-top: 9% !important;
+    padding: 0 !important;
   }
-}
-
-@media screen and (max-device-width: 2582px) and (min-device-width: 768px) {
-  .Visible {
-    visibility: hidden;
-  }
-
-  .Profile_Text1 {
-    visibility: hidden;
+  .Save_btn {
+    font-size: 0.7rem !important;
   }
 }
