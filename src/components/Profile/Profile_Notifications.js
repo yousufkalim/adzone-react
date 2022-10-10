@@ -60,7 +60,7 @@ const Profile_Notifications = () => {
                 </div>
                 <hr style={{ width: '90%', marginLeft: '2%' }} />
 
-                <div className="Profile_Notification_Phone_Number_div mt-5   ">
+                <div className="Profile_Notification_Phone_Number_div">
                   <div>
                     <p className="Notification_List_heading">Phone Number</p>
                     <p className="Notification_List_Sub_heading">
@@ -107,7 +107,7 @@ const Profile_Notifications = () => {
                   />
                 </div>
 
-                <div className="Profile_Notification_Phone_Number_div    ">
+                <div className="Profile_Notification_Phone_Number_div">
                   <div>
                     <p className="Notification_List_heading mt-4">Stores/Companies</p>
                     <p className="Notification_List_Sub_heading">
