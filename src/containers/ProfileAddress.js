@@ -109,7 +109,7 @@ const Profile_Address = () => {
                         <div className="number">
                           <span>1</span>
                         </div>
-                        <img src={Location} />
+                        <img src={Location} className="map_img" />
                         <p className="Side_Menu_PIA_text">
                           {Addetails[1].PIARoadJoharTownLahore}
                           <p className="Lahore">Lahore</p>
@@ -120,7 +120,7 @@ const Profile_Address = () => {
                         <div className="number">
                           <span>2</span>
                         </div>
-                        <img src={Location} />
+                        <img src={Location} className="map_img" />
                         <p className="Side_Menu_PIA_text">
                           {Addetails[1].PIARoadJoharTownLahore}
                           <p className="Lahore">Lahore</p>
