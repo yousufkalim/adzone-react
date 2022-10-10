@@ -1,14 +1,14 @@
 /* @import url('../assets/backgroundlogo.svg'); */
 
 .Main_div_Privacy {
-  padding: 2% 10%;
-  background-image: url('../assets/backgroundlogo.svg');
+  padding: 1% 10%;
+  background-image: url(http://localhost:3000/static/media/backgroundlogo.9dcbe0e….svg);
   background-size: cover;
   height: auto;
   width: 100%;
-  background-size: 35%;
+  background-size: 41%;
   background-repeat: no-repeat;
-  background-position: center;
+  background-position: top;
 }
 /* .react-multi-carousel-item {
   width: 891px !important;
@@ -45,4 +45,36 @@
   justify-content: center;
   color: #828282;
   font-size: 1.5rem;
+}
+@media screen and (max-width: 660px) {
+  .Privacy_Text {
+    width: 95%;
+    font-size: 16px;
+  }
+  .TermsAndConditions {
+    font-size: 20px;
+    padding-top: 18px;
+    margin: 0 !important;
+  }
+  .Privacy_headind {
+    font-size: 18px;
+  }
+  .Privacy_Sub_headind {
+    font-size: 16px;
+  }
+  .navbar_ {
+    padding: 1% 3% 1% 4%;
+  }
+}
+@media screen and (min-width: 661px) and (max-width: 1040px) {
+  .Privacy_Text {
+    width: 90%;
+    font-size: 16px;
+  }
+  .TermsAndConditions {
+    font-size: 25px;
+  }
+  .Privacy_headind {
+    font-size: 18px;
+  }
 }
