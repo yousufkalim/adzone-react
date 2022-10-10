@@ -71,14 +71,14 @@ const Profile_Password = () => {
             <Profile_Slidebar />
           </div>
           <div className=" col-xl-9 col-lg-9 col-md-9 col-sm-9 col-9 Profile_Coloum">
-            <div className="container  w-75 ">
+            <div className="container">
               <p className="Change_Password">Change Password</p>
               <p className="Chanage_Password_P">Enter your new password and login</p>
 
               {/* <form> */}
               <div class="form-row mt-4 mb-4  w-100">
-                <div class="form-group col-md-6  ">
-                  <label className="Input_Label " for="inputEmail4">
+                <div class="form-group col-md-6">
+                  <label className="Input_Label" for="inputEmail4">
                     Old Password
                   </label>
 
@@ -101,7 +101,7 @@ const Profile_Password = () => {
                   <label className="Input_Label" for="inputPassword4">
                     New Password
                   </label>
-                  <div className="Password_input_Div ">
+                  <div className="Password_input_Div">
                     <Input
                       className="form_Input  Form_Input_Password"
                       type={values.shownewpassword ? 'text' : 'password'}
