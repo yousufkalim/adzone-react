@@ -1,6 +1,9 @@
 .dull_div {
   position: relative;
 }
+.react-multi-carousel-track {
+  margin: auto !important;
+}
 
 .you_May {
   font-style: normal;
