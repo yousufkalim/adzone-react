@@ -86,4 +86,19 @@
   .storeDetailLogo {
     width: 30%;
   }
+  .saleHeading {
+    font-size: 20px;
+    margin: 1% 0 0% 9%;
+  }
+  .Loaction_Slider_Main_Div {
+    width: 100%;
+  }
+  .salesHeading {
+    font-size: 25px;
+    padding-top: 20px;
+  }
+  .you_May {
+    font-size: 21px;
+    line-height: 18px;
+  }
 }
