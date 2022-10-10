@@ -10,12 +10,6 @@
   color: #828282;
 }
 
-.Profile_Notification_Phone_Number_div {
-  display: flex;
-  justify-content: space-between;
-  width: 80% !important;
-  margin: auto;
-}
 .address_heading {
   margin: 0 !important;
 }
@@ -52,11 +46,6 @@ label {
     display: flex;
     justify-content: flex-start;
   }
-
-  .Profile_Notification_Phone_Number_div {
-    flex-direction: column;
-  }
-
   label {
     width: fit-content;
     margin: 0 !important;
