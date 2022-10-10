@@ -48,19 +48,9 @@ export default function TemporaryDrawer(props) {
       </div>
       <div className="Second_Section_Of_Side_Menu  -danger">
         <div className="container-fluid bdanger  summer_Box">
-          <div
-            style={{
-              display: 'flex',
-              alignItems: 'center',
-              background: 'rgba(230, 9, 101, 0.1)',
-              borderRadius: '10px',
-              width: '25%',
-              color: '#E60965',
-              padding: '1% 1% 1% 2%',
-              fontSize: '18px'
-            }}>
+          <div className="summer_center">
             <img src={Tag}></img>
-            <p style={{ margin: '0', marginLeft: '7%', fontWeight: '600' }}>
+            <p style={{ margin: '0', marginLeft: '7%', fontWeight: '600', marginBottom: '0' }}>
               {props?.addDetail?.sale_type?.name}
             </p>
           </div>
@@ -73,7 +63,7 @@ export default function TemporaryDrawer(props) {
 
               <div className=" d-flex Celender_width">
                 <img className="img-fluid celender  " src={Addetails[1].summerIcon} alt="" />
-                <p className="Summer_Date  ">
+                <p className="Summer_Date">
                   {`${moment(props?.addDetail?.sale_date?.end_date).format('DD-MMMM')} ${moment(
                     props?.addDetail?.sale_date?.start_date
                   ).format('DD-MMMM')} `}
