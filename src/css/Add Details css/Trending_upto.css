@@ -26,16 +26,6 @@
   padding: 7px 0px;
 }
 
-.summer_Date {
-  color: #828282;
-  font-style: normal;
-  font-weight: 600;
-  font-size: 14px;
-  line-height: 27px;
-  margin-left: 13px;
-  margin-top: 15px;
-}
-
 .calender {
   display: flex;
   margin-top: -5px;
