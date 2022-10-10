@@ -40,8 +40,8 @@
   width: 100%;
   border: 1.5px solid #c0c0c0;
   border-radius: 10px;
-  padding: 1%;
-  margin-top: 2%;
+  padding: 5px;
+  margin-top: 1%;
 }
 .Notifications_Cards_Sub_Div {
   display: flex;
@@ -55,11 +55,13 @@
   font-weight: 500;
   font-size: 24px;
   color: #828282;
+  margin-bottom: 0 !important;
 }
 .Notifications_Text h4 {
   font-weight: 600;
   font-size: 22px;
   color: #16161e;
+  margin-bottom: 0 !important;
 }
 .Notifications_Text span {
   font-weight: 400;
@@ -67,7 +69,7 @@
   color: #828282;
 }
 .Notifications_Review {
-  width: 15%;
+  margin-right: 4%;
 }
 .Notifications_Review span {
   font-weight: 700;
