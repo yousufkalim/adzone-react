@@ -106,6 +106,13 @@
     margin: 5%;
     font-size: 13px;
   }
+  .form-control {
+    height: 40px;
+    font-size: 13px !important;
+  }
+  .css-zqojyr {
+    width: 100% !important;
+  }
   /* .form-control::placeholder{
     font-size: .6em;
 } */
