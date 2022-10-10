@@ -13,12 +13,16 @@ const Notifications = () => {
     <div className="Notifications_Div">
       <div className="Notifications_Sub_Div">
         <div className="Notifications_Heading">
-          <p style={{ margin: '0' }}>Notifications</p>
+          <p style={{ margin: '0' }} className="Noti_p">
+            Notifications
+          </p>
         </div>
         <div className="Notifications_Sub_Heading">
           <div>
             <Typography>
-              <span>Many desktop publishing packages and web page editors</span>
+              <span className="Noti_span">
+                Many desktop publishing packages and web page editors
+              </span>
             </Typography>
           </div>
           <div className="Notifications_Button_Div">

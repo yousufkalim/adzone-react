@@ -382,9 +382,15 @@ label {
   .Linked_Account_Title_Delete {
     font-size: 16px;
     line-height: 23px;
-    padding-left: 0 !important;
+    padding-left: 0px !important;
     padding-bottom: 0 !important;
     padding-top: 3px !important;
+  }
+  #sidebar .sidebar-header p {
+    padding: 0 !important;
+  }
+  .Linked_Account_Text1 {
+    width: 100%;
   }
   .Delete {
     font-size: 16px;
@@ -464,5 +470,15 @@ label {
   }
   .Save_btn {
     font-size: 0.7rem !important;
+  }
+  .Profile_Coloum {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+  .Noti_p {
+    font-size: 22px !important;
+  }
+  .Noti_span {
+    font-size: 16px !important;
   }
 }
