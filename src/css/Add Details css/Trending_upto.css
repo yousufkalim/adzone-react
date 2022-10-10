@@ -29,6 +29,15 @@
 .calender {
   display: flex;
   margin-top: -5px;
+  align-items: center;
+}
+.summer_Date {
+  margin-bottom: 0 !important;
+  margin-left: 10px !important;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 27px;
+  color: #828282;
 }
 
 .upto_off_logo {
