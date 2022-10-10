@@ -44,7 +44,9 @@
 }
 @media screen and (max-width: 600px) {
   .popular_Store_Heading {
-    font-size: 28px;
+    font-size: 20px;
+    margin: 0 !important;
+    line-height: 0 !important;
   }
   .popular_Store_Desc {
     font-size: 14px;
