@@ -77,7 +77,7 @@ const Popualar_Sales_Cards = props => {
                         </div>
                       </>
                     ) : (
-                      <div></div>
+                      <></>
                     )}
                     <div className="cardHeartIconDiv">
                       <img
@@ -129,7 +129,6 @@ const Popualar_Sales_Cards = props => {
           );
         })}
       </Grid>
-      <div className="mt-5"></div>
       <Drawer anchor={'K'} open={state['K']} onClose={toggleDrawer('K', false)}></Drawer>
       <LoadMore />
     </div>
