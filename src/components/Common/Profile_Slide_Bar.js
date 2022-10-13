@@ -99,7 +99,8 @@ const Profile_Slidebar = () => {
             </div>
             <div className="Hover_Div d-flex justify-content-center  ">
               <li className="d-flex justify-content-center List_div">
-                <Link className={`${isActive === 2 && 'active'} Account`} to="/profileedit">
+                {/* <Link className={`${isActive === 2 && 'active'} Account`} to="/profileedit"> */}
+                <Link className={`${isActive === 2 && 'active'} Account`} to="/profile-address">
                   <FmdGoodIcon className="icons2" />
                 </Link>
               </li>
@@ -120,7 +121,7 @@ const Profile_Slidebar = () => {
             </div>
             <div className="Hover_Div d-flex justify-content-center  ">
               <li className="d-flex justify-content-center List_div">
-                <Link className={`${isActive === 5 && 'active'} Account`} to="/profile-address">
+                <Link className={`${isActive === 5 && 'active'} Account`} to="/termsandconditions">
                   <InfoOutlinedIcon className="icons5" />
                 </Link>
               </li>
