@@ -1,7 +1,7 @@
 .termsMainDiv {
   background-image: url('../../../assets/TermsLogo.svg');
   background-repeat: no-repeat;
-  background-size: 100% 70%;
+  background-size: 100% 56%;
   background-position: center;
   padding: 0 0 20px 0 !important;
   width: 90%;
@@ -10,4 +10,5 @@
 .termsDescription {
   font-size: 14px;
   color: #a0a0a0;
+  margin-bottom: 2rem !important;
 }
