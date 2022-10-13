@@ -59,68 +59,69 @@ const Profile_Notifications = () => {
                   </div>
                 </div>
                 <hr style={{ width: '90%', marginLeft: '2%' }} />
-
-                <div className="Profile_Notification_Phone_Number_div">
-                  <div>
-                    <p className="Notification_List_heading">Phone Number</p>
-                    <p className="Notification_List_Sub_heading">
-                      Lorem Ipsum is simply dummy text of the printing
-                    </p>
-                  </div>
-                  <Switch
-                    className="Switch"
-                    defaultChecked={notification.phone}
-                    onClick={handleChange}
-                    name="phone"
-                  />
-                </div>
-
-                <div className="Profile_Notification_Phone_Number_div">
-                  <div>
-                    <p className="Notification_List_heading mt-4">Email</p>
-                    <p className="Notification_List_Sub_heading">
-                      Lorem Ipsum is simply dummy text of the printing
-                    </p>
+                <div className="phoneDiv">
+                  <div className="Profile_Notification_Phone_Number_div">
+                    <div>
+                      <p className="Notification_List_heading">Phone Number</p>
+                      <p className="Notification_List_Sub_heading">
+                        Lorem Ipsum is simply dummy text of the printing
+                      </p>
+                    </div>
+                    <Switch
+                      className="Switch"
+                      defaultChecked={notification.phone}
+                      onClick={handleChange}
+                      name="phone"
+                    />
                   </div>
 
-                  <Switch
-                    className="Switch "
-                    defaultChecked={notification.email}
-                    onClick={handleChange}
-                    name="email"
-                  />
-                </div>
+                  <div className="Profile_Notification_Phone_Number_div">
+                    <div>
+                      <p className="Notification_List_heading mt-4">Email</p>
+                      <p className="Notification_List_Sub_heading">
+                        Lorem Ipsum is simply dummy text of the printing
+                      </p>
+                    </div>
 
-                <div className="Profile_Notification_Phone_Number_div">
-                  <div>
-                    <p className="Notification_List_heading mt-4">Sales</p>
-                    <p className="Notification_List_Sub_heading">
-                      Lorem Ipsum is simply dummy text of the printing
-                    </p>
+                    <Switch
+                      className="Switch "
+                      defaultChecked={notification.email}
+                      onClick={handleChange}
+                      name="email"
+                    />
                   </div>
 
-                  <Switch
-                    className="Switch"
-                    defaultChecked={notification.sale}
-                    onClick={handleChange}
-                    name="sale"
-                  />
-                </div>
+                  <div className="Profile_Notification_Phone_Number_div">
+                    <div>
+                      <p className="Notification_List_heading mt-4">Sales</p>
+                      <p className="Notification_List_Sub_heading">
+                        Lorem Ipsum is simply dummy text of the printing
+                      </p>
+                    </div>
 
-                <div className="Profile_Notification_Phone_Number_div">
-                  <div>
-                    <p className="Notification_List_heading mt-4">Stores/Companies</p>
-                    <p className="Notification_List_Sub_heading">
-                      Lorem Ipsum is simply dummy text of the printing
-                    </p>
+                    <Switch
+                      className="Switch"
+                      defaultChecked={notification.sale}
+                      onClick={handleChange}
+                      name="sale"
+                    />
                   </div>
 
-                  <Switch
-                    className="Switch"
-                    defaultChecked={notification.brand}
-                    onClick={handleChange}
-                    name="brand"
-                  />
+                  <div className="Profile_Notification_Phone_Number_div">
+                    <div>
+                      <p className="Notification_List_heading mt-4">Stores/Companies</p>
+                      <p className="Notification_List_Sub_heading">
+                        Lorem Ipsum is simply dummy text of the printing
+                      </p>
+                    </div>
+
+                    <Switch
+                      className="Switch"
+                      defaultChecked={notification.brand}
+                      onClick={handleChange}
+                      name="brand"
+                    />
+                  </div>
                 </div>
               </div>
             </div>
