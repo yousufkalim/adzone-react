@@ -50,7 +50,7 @@
   display: flex;
   align-items: center;
   width: 100%;
-  padding: 5% 3% 10% 5%;
+  padding: 5% 3% 5% 5%;
   background-color: #ffffff;
   box-shadow: 0px 3px 12px rgba(140, 138, 138, 0.15);
   border-radius: 0px 0px 20px 20px;
@@ -63,9 +63,9 @@
   width: 90%;
   margin-left: 2%;
 }
-.storeCardText h1 {
-  font-size: 20px;
-  font-weight: 500;
+.storeCardTextDiv > h1 {
+  font-size: 24px;
+  font-weight: 600;
   color: #16161e;
 }
 .storeCard_Text_Location_Icon {
@@ -80,6 +80,7 @@
 .storeArrowImg {
   width: 100%;
   margin-left: -20%;
+  margin-top: 38px;
 }
 @media screen and (max-width: 900px) {
   .Popualar_Stores_Cards_Div {
