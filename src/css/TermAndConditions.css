@@ -2,7 +2,7 @@
 
 .Main_div_Privacy {
   padding: 1% 10%;
-  background-image: url(http://localhost:3000/static/media/backgroundlogo.9dcbe0e….svg);
+  background-image: url('../assets/TermsLogo.svg');
   background-size: cover;
   height: auto;
   width: 100%;
@@ -29,7 +29,7 @@
 }
 
 .Privacy_Sub_headind {
-  color: #828282;
+  color: #a0a0a0;
   font-size: 1.2rem;
 }
 
@@ -38,6 +38,7 @@
   display: flex;
   width: 50%;
   font-size: 1.2rem;
+  color: #a0a0a0;
 }
 
 .privacy_Div {
