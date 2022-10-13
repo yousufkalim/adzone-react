@@ -8,6 +8,6 @@
   color: #e60965;
   cursor: pointer;
 }
-.load_More_Header a {
+.load_More_Header > a {
   color: #e60965;
 }
