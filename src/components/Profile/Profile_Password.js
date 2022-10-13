@@ -71,79 +71,81 @@ const Profile_Password = () => {
             <Profile_Slidebar />
           </div>
           <div className=" col-xl-9 col-lg-9 col-md-9 col-sm-9 col-9 Profile_Coloum">
-            <div className="container">
-              <p className="Change_Password">Change Password</p>
-              <p className="Chanage_Password_P">Enter your new password and login</p>
+            <div className="container profile_st">
+              <div className="profile_ch_pas">
+                <p className="Change_Password">Change Password</p>
+                <p className="Chanage_Password_P">Enter your new password and login</p>
 
-              {/* <form> */}
-              <div class="form-row mt-4 mb-4  w-100">
-                <div class="form-group col-md-6">
-                  <label className="Input_Label" for="inputEmail4">
-                    Old Password
-                  </label>
+                {/* <form> */}
+                <div class="form-row mt-4 mb-4  w-100">
+                  <div class="form-group col-md-6">
+                    <label className="Input_Label" for="inputEmail4">
+                      Old Password
+                    </label>
 
-                  <div className="Password_input_Div">
-                    <Input
-                      className="form_Input  Form_Input_Password"
-                      placeholder="Old Password"
-                      type={values.showoldpassword ? 'text' : 'password'}
-                      onChange={handlePasswordChange('oldPassword')}
-                      value={values.oldPassword}
-                      endAdornment={
-                        <IconButton onClick={() => handleClickShowPassword('oldPassword')}>
-                          {values.showoldpassword ? <Visibility /> : <VisibilityOff />}
-                        </IconButton>
-                      }
-                    />
+                    <div className="Password_input_Div">
+                      <Input
+                        className="form_Input  Form_Input_Password"
+                        placeholder="Old Password"
+                        type={values.showoldpassword ? 'text' : 'password'}
+                        onChange={handlePasswordChange('oldPassword')}
+                        value={values.oldPassword}
+                        endAdornment={
+                          <IconButton onClick={() => handleClickShowPassword('oldPassword')}>
+                            {values.showoldpassword ? <Visibility /> : <VisibilityOff />}
+                          </IconButton>
+                        }
+                      />
+                    </div>
+                  </div>
+                  <div class="form-group col-md-6 mt-3">
+                    <label className="Input_Label" for="inputPassword4">
+                      New Password
+                    </label>
+                    <div className="Password_input_Div">
+                      <Input
+                        className="form_Input  Form_Input_Password"
+                        type={values.shownewpassword ? 'text' : 'password'}
+                        placeholder="New Password"
+                        onChange={handlePasswordChange('newPassword')}
+                        value={values.newPassword}
+                        endAdornment={
+                          <IconButton onClick={() => handleClickShowPassword('newPassword')}>
+                            {values.shownewpassword ? <Visibility /> : <VisibilityOff />}
+                          </IconButton>
+                        }
+                      />
+                    </div>
+                  </div>
+                  <div class="form-group col-md-6 mt-3">
+                    <label className="Input_Label" for="inputPassword4">
+                      Confirm Password
+                    </label>
+                    <div className="Password_input_Div">
+                      <Input
+                        className="form_Input  Form_Input_Password"
+                        type={values.showConfirmPassword ? 'text' : 'password'}
+                        onChange={handlePasswordChange('confirmPassword')}
+                        placeholder="Confirm Password"
+                        value={values.confirmPassword}
+                        endAdornment={
+                          <IconButton onClick={() => handleClickShowPassword('confirmPassword')}>
+                            {values.showConfirmPassword ? <Visibility /> : <VisibilityOff />}
+                          </IconButton>
+                        }
+                      />
+                    </div>
                   </div>
                 </div>
-                <div class="form-group col-md-6 mt-3">
-                  <label className="Input_Label" for="inputPassword4">
-                    New Password
-                  </label>
-                  <div className="Password_input_Div">
-                    <Input
-                      className="form_Input  Form_Input_Password"
-                      type={values.shownewpassword ? 'text' : 'password'}
-                      placeholder="New Password"
-                      onChange={handlePasswordChange('newPassword')}
-                      value={values.newPassword}
-                      endAdornment={
-                        <IconButton onClick={() => handleClickShowPassword('newPassword')}>
-                          {values.shownewpassword ? <Visibility /> : <VisibilityOff />}
-                        </IconButton>
-                      }
-                    />
-                  </div>
-                </div>
-                <div class="form-group col-md-6 mt-3">
-                  <label className="Input_Label" for="inputPassword4">
-                    Confirm Password
-                  </label>
-                  <div className="Password_input_Div">
-                    <Input
-                      className="form_Input  Form_Input_Password"
-                      type={values.showConfirmPassword ? 'text' : 'password'}
-                      onChange={handlePasswordChange('confirmPassword')}
-                      placeholder="Confirm Password"
-                      value={values.confirmPassword}
-                      endAdornment={
-                        <IconButton onClick={() => handleClickShowPassword('confirmPassword')}>
-                          {values.showConfirmPassword ? <Visibility /> : <VisibilityOff />}
-                        </IconButton>
-                      }
-                    />
-                  </div>
-                </div>
+
+                <Button
+                  className="Save_btn_in_Password"
+                  variant=" "
+                  style={{ color: ' white', background: 'rgba(230, 9, 101, 1)' }}
+                  onClick={handleChangePassword}>
+                  Change
+                </Button>
               </div>
-
-              <Button
-                className="Save_btn_in_Password"
-                variant=" "
-                style={{ color: ' white', background: 'rgba(230, 9, 101, 1)' }}
-                onClick={handleChangePassword}>
-                Change
-              </Button>
             </div>
           </div>
         </div>
