@@ -17,7 +17,7 @@ const Item = styled(Paper)(({ theme }) => ({
   ...theme.typography.body2,
   padding: theme.spacing(1),
   textAlign: 'center',
-  color: theme.palette.text.secondary,
+  color: theme.palette.text.secondary
 }));
 
 function Carts() {
@@ -29,51 +29,51 @@ function Carts() {
     history.push('/stores');
   };
   return (
-    <div className='carts_Main_Div'>
+    <div className="carts_Main_Div">
       <Box sx={{ flexGrow: 1 }}>
         <Grid container spacing={4}>
           <Grid item xs={12} md={4} sm={12} onClick={handleSale} sx={{ cursor: 'pointer' }}>
             <Item style={{ boxShadow: 'none' }}>
-              <div className='cartSale'>
-                <div className='saleTextMain'>
-                  <p className='saleText'>Sales</p>
-                  <p1 className='sale_Text_Desc'>Enjoy up to 70% off and more</p1>
+              <div className="cartSale">
+                <div className="saleTextMain">
+                  <p className="saleText">Sales</p>
+                  <p1 className="sale_Text_Desc">Enjoy up to 70% off and more</p1>
                 </div>
-                <div className='cartsImage'>
-                  <img style={{ objectFit: 'cover' }} src={sales} />
+                <div className="cartsImage">
+                  <img style={{ objectFit: 'cover', height: '100%' }} src={sales} />
                 </div>
               </div>
             </Item>
           </Grid>
           <Grid item xs={12} md={4} sm={12}>
             <Item style={{ boxShadow: 'none' }}>
-              <div className='cartTrending'>
-                <div className='trendingTextMain'>
-                  <p className='trendingText'>Trending</p>
-                  <p1 className='trending_Text_Desc'>
+              <div className="cartTrending">
+                <div className="trendingTextMain">
+                  <p className="trendingText">Trending</p>
+                  <p1 className="trending_Text_Desc">
                     Explore the Ads and Stores <br />
                     of users choice
                   </p1>
                 </div>
-                <div className='cartsImage'>
-                  <img src={trending} />
+                <div className="cartsImage">
+                  <img src={trending} style={{ height: '100%' }} />
                 </div>
               </div>
             </Item>
           </Grid>
           <Grid item xs={12} md={4} sm={12} onClick={handleStores} sx={{ cursor: 'pointer' }}>
             <Item style={{ boxShadow: 'none' }}>
-              <div className='cartMain'>
-                <div className='cartStore'>
-                  <div className='storeTextMain'>
-                    <p className='storeText'>Stores</p>
-                    <p1 className='store_Text_Desc'>
+              <div className="cartMain">
+                <div className="cartStore">
+                  <div className="storeTextMain">
+                    <p className="storeText">Stores</p>
+                    <p1 className="store_Text_Desc">
                       Explore discount sales <br />
                       before next visit!
                     </p1>
                   </div>
-                  <div className='cartsImage'>
-                    <img src={Stores} />
+                  <div className="cartsImage">
+                    <img src={Stores} style={{ height: '100%' }} />
                   </div>
                 </div>
               </div>
