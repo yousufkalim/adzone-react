@@ -29,7 +29,7 @@ const Profile_Edit = () => {
                     <div className="Profile_img_box  ">
                       <AccountCircleOutlinedIcon className="User_Pic " />
                       <img className="UserEdit_icon " src={Edit} />
-                      <p className="Remove_Title mt-3">Remove</p>
+                      <p className="Remove_Title mt-1">Remove</p>
                     </div>
                   </div>
                 </div>
@@ -83,7 +83,7 @@ const Profile_Edit = () => {
                 style={{ textAlign: 'center' }}>
                 <div className="googleButton">
                   <div style={{ padding: '1%' }}>
-                    <GoogleIcon style={{ width: '90%' }} />
+                    <GoogleIcon style={{ width: '80%' }} />
                   </div>
                   <div
                     style={{
@@ -104,7 +104,7 @@ const Profile_Edit = () => {
               <div className=" d-flex  Sign_In_Facebook   " style={{ textAlign: 'center' }}>
                 <div className="googleButton">
                   <div style={{ padding: '1%' }}>
-                    <Facebook style={{ width: '90%' }} />
+                    <Facebook style={{ width: '80%' }} />
                   </div>
 
                   <div
