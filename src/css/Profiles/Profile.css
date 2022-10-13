@@ -35,10 +35,9 @@
   font-family: 'Poppins';
   font-style: normal;
   font-weight: 400;
-  font-size: 1rem;
+  font-size: 20px;
   color: #5e5c5f;
-  margin-top: -4% !important;
-  /* margin-left: -5%; */
+  margin-top: -7% !important;
 }
 
 .col-6 {
@@ -71,6 +70,7 @@
   justify-content: space-between;
   width: 80%;
   margin: auto;
+  align-items: center;
 }
 
 .form-group {
@@ -120,7 +120,7 @@ label {
 .googleButton {
   display: flex;
   background: #e60965 !important;
-  width: 60%;
+  width: 75%;
   align-items: center;
   border-radius: 10px;
   height: 50px;
@@ -138,6 +138,8 @@ label {
   font-weight: 700;
   font-size: 18px;
   color: #e60965;
+  margin-right: 8%;
+  margin-bottom: -25px !important;
 }
 .profile_changes_div {
   width: 80%;
@@ -188,6 +190,7 @@ label {
   position: absolute;
   bottom: 32%;
   right: 8%;
+  cursor: pointer;
 }
 
 .Remove_Title {
@@ -196,6 +199,7 @@ label {
   font-size: 15px;
   text-align: center;
   color: #e60965;
+  cursor: pointer;
 }
 
 .form-group {
@@ -265,11 +269,20 @@ label {
   width: 80%;
   margin: auto;
 }
+.phoneDiv {
+  margin-top: 4%;
+}
 .Profile_Notification_Phone_Number_div {
   display: flex;
   justify-content: space-between;
   width: 80% !important;
   margin: auto;
+}
+.location_div > div > div {
+  border-radius: 20px !important;
+}
+.Input_Label {
+  font-weight: 500 !important;
 }
 @media screen and (min-width: 768px) and (max-width: 2582px) {
   .Visible {
@@ -360,6 +373,10 @@ label {
     font-size: 20px;
     line-height: 39px;
     margin: 0 0 5px 0;
+    text-align: center;
+  }
+  .Member {
+    text-align: center;
   }
   .ProfileBox {
     text-align: left;
@@ -370,14 +387,14 @@ label {
     align-items: center !important;
   }
   .Linked_Account_Div {
-    width: 100%;
+    width: 90%;
   }
   .Connected_btn {
     width: 100% !important;
     font-size: 12px !important;
   }
   .Delete_div {
-    width: 100%;
+    width: 90%;
   }
   .Linked_Account_Title_Delete {
     font-size: 16px;
@@ -390,7 +407,8 @@ label {
     padding: 0 !important;
   }
   .Linked_Account_Text1 {
-    width: 100%;
+    width: 90%;
+    margin: auto !important;
   }
   .Delete {
     font-size: 16px;
@@ -402,6 +420,10 @@ label {
     font-size: 20px !important;
     padding-top: 10px;
   }
+  .currentLocation,
+  .otherAddresses {
+    font-size: 18px !important;
+  }
   .Buttonbox button {
     height: 44px;
   }
@@ -411,6 +433,7 @@ label {
   .mapBox {
     margin-left: 0 !important;
     width: 100% !important;
+    width: 80%;
   }
   .Profile_Notification_Phone_Number_div {
     flex-direction: column;
@@ -419,7 +442,7 @@ label {
   }
 
   .heading {
-    width: 100% !important;
+    width: 90% !important;
   }
   .location_div {
     margin-bottom: 20px !important;
@@ -437,7 +460,7 @@ label {
 }
 @media screen and (max-width: 600px) {
   .Input_width {
-    width: 100% !important;
+    width: 90% !important;
     padding: 0 !important;
   }
   .Google_Facebook_text {
@@ -466,9 +489,9 @@ label {
     margin-top: 0 !important;
   }
   .Linked_Account_Text1 {
-    margin: 0;
+    margin: auto;
     font-size: 14px;
-    width: 100% !important;
+    width: 90% !important;
     padding: 0 !important;
   }
 
