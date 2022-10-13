@@ -13,11 +13,14 @@
   top: 10%;
   width: 100%;
   padding: 6%;
+  padding-left: 9%;
 }
 .footer_Text_Adzone h1 {
   color: #ffffff;
   font-weight: 700;
   padding: 4%;
+  padding-bottom: 0 !important;
+  padding-left: 10px !important;
 }
 .footer_Text_Adzone p {
   color: #fafafa;
@@ -32,6 +35,9 @@
   font-weight: 500;
   font-size: 19px;
   color: #ffffff;
+}
+.right_footer_content {
+  display: flex;
 }
 .footer_Text_Focus li {
   list-style: none;
