@@ -1,11 +1,14 @@
 .popular_Sales_Main {
   text-align: center;
-  margin: 5%;
+  width: 90%;
+  margin: auto;
+  padding-top: 70px;
 }
 .popular_Sales_Heading {
   color: #16161e;
   font-weight: 700;
   font-size: 40px;
+  line-height: 25px !important;
 }
 .popular_Sales_Line {
   display: inline-block;
