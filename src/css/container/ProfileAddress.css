@@ -6,10 +6,9 @@
 }
 .heading {
   display: flex;
-  width: auto;
   justify-content: space-between;
-  width: 80%;
-  margin: 3% auto;
+  width: 85%;
+  margin: 4% auto 2% auto;
 }
 .content {
   display: flex;
@@ -53,7 +52,7 @@
 }
 .currentLocation {
   color: #16161e;
-  font-size: 26px;
+  font-size: 24px;
   font-weight: 600;
 }
 .map {
@@ -90,25 +89,18 @@
 }
 .mapAlign {
   display: flex;
-  width: 80%;
+  width: 85%;
   margin: 3% auto;
 }
 .mapBox {
-  width: 57%;
+  width: 55%;
   height: 90vh;
+  margin-left: auto;
 }
 iframe {
   height: 100%;
   width: 100%;
   border-radius: 10px;
-}
-
-@media screen and (max-width: 800px) {
-  .mapBox {
-    margin-left: 10%;
-    width: 80% !important;
-    height: 30vh;
-  }
 }
 @media screen and (max-width: 1024px) {
   .mapAlign {
@@ -135,10 +127,6 @@ iframe {
     align-self: flex-start;
     justify-content: flex-start;
     width: 60%;
-  }
-  .mapBox {
-    margin-left: 10%;
-    width: 80%;
   }
 }
 @media screen and (max-width: 480px) {
