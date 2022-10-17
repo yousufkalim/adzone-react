@@ -14,24 +14,37 @@
 }
 .app_Add_Heading {
   color: #e60965;
-  font-weight: 700;
-  font-size: 36px;
+  font-weight: 900;
+  font-size: 42px;
 }
 .app_Add_Desc {
   color: #828282;
   font-weight: 400;
   width: 95%;
-  font-size: 16px;
+  font-size: 20px;
 }
 .logo_Image {
   margin-top: 7%;
   display: flex;
   align-items: center;
 }
+.logo_Image2 {
+  margin-top: 20px;
+  display: flex;
+}
+.applePic2 {
+  width: 130px;
+  height: 40px;
+}
+.googlePic2 {
+  width: 130px;
+  height: 40px;
+}
 .app_Add_Row_Div {
   display: flex;
   justify-content: space-between;
   width: 100%;
+  padding-top: 40px;
 }
 @media screen and (max-width: 1200px) {
   .app_Text {
@@ -76,11 +89,12 @@
 }
 @media screen and (max-width: 600px) {
   .app_Add_Heading {
-    font-size: 28px;
+    font-size: 18px;
     text-align: center;
   }
   .app_Add_Desc {
     font-size: 14px;
     text-align: center;
+    width: 100% !important;
   }
 }

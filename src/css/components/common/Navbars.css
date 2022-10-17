@@ -20,8 +20,8 @@
 .navbar_ {
   display: flex;
   align-items: center;
-  padding: 1% 0% 1% 11%;
-  box-shadow: 0 4px 2px -2px rgba(0, 0, 0, 0.2);
+  padding: 1% 5px 5px 11%;
+  box-shadow: 0 4px 2px -2px rgb(0 0 0 / 20%);
 }
 .navbarMainDiv {
   border-bottom: 1px solid #cccccc;
@@ -59,6 +59,9 @@
   font-weight: 600;
   color: #e60965;
 }
+.navbar-collapse {
+  margin-left: 20px;
+}
 .navbar_Search_Bar {
   display: flex;
   align-items: center;
@@ -86,15 +89,23 @@
   color: #e60965;
 }
 .navbar_Search_Bar_Field {
-  border: none;
-  background-color: #f1f1f1;
+  outline: none !important;
+  border: none !important;
+  background: none !important;
+}
+.navbar_Search_Bar_Field:focus {
+  outline: none !important;
+  box-shadow: none !important;
+}
+a[aria-expanded='false']::before,
+a[aria-expanded='true']::before {
+  content: '' !important;
 }
 .searchIcon {
   color: #828282;
   position: absolute;
-  right: 3%;
-  top: 20%;
-  width: 100%;
+  right: 2%;
+  top: 33%;
   cursor: pointer;
 }
 .flag_Link {
@@ -132,11 +143,11 @@
 .navbar_Slider {
   display: none;
 }
-.NavMenuItems{
+.NavMenuItems {
   font-weight: 500 !important;
-font-size: 16px !important;
+  font-size: 16px !important;
 
-color: #828282 !important;
+  color: #828282 !important;
 }
 @media screen and (max-width: 1380px) {
   .navbar_ {
@@ -206,4 +217,3 @@ color: #828282 !important;
     border-radius: 10px;
   }
 }
-

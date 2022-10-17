@@ -33,49 +33,58 @@ export default function Home(props) {
     getALlBrands();
     getAllTrendingAdds();
     getAllCategories();
+    getAllStores();
     getFavoritesInterestsAds();
     getFavoritesInterestsBrands();
   }, []);
 
   const getALlBrands = async () => {
-    await API('get', `/brands`).then((res) => {
+    await API('get', `/brands`).then(res => {
       console.log('getALlBrands', res);
       setAllBrands(res?.data.brands);
     });
   };
   const getAllTrendingAdds = async () => {
-    await API('get', `/ads/getTrendingAds`).then((res) => {
+    await API('get', `/ads/getTrendingAds`).then(res => {
       console.log('getAllTrendingAdds', res);
       setGetTrendingAds(res.data);
     });
   };
 
   const getFavoritesInterestsAds = async () => {
-    await API('post', `/users/FavouriteSale`, { user: user._id }).then((res) => {
+    await API('post', `/users/FavouriteSale`, { user: user._id }).then(res => {
       setInterestAdds(res.data);
       console.log('interst', res);
     });
   };
   const getFavoritesInterestsBrands = async () => {
-    await API('get', `/users/brandsforyou/${user._id}`).then((res) => {
+    await API('get', `/users/brandsforyou/${user._id}`).then(res => {
       console.log('getFavoritesInterestsBrands', res);
       setInterestBrands(res.data.brands);
     });
   };
   const getAllCategories = async () => {
-    await API('get', `/categories`).then((res) => {
+    await API('get', `/categories`).then(res => {
+      console.log('categoriesdsd', res);
+
       setAllCategories(res.data);
     });
   };
 
-  // const getAllStores = async () => {
-  //   await API('get', `/stores`).then((res) => {
-  //     setGetTrendingAds(res.data);
-  //   });
-  // };
+  const getAllStores = async () => {
+    await API('get', `/stores`)
+      .then(res => {
+        // console.log('qwertyuisdfghj', res);
 
-  const getAddDetailById = async (item) => {
-    await API('get', `/ads/${item._id}`).then((res) => {
+        setGetTrendingAds(res?.data);
+      })
+      .catch(err => {
+        // console.log('qweruio', err);
+      });
+  };
+
+  const getAddDetailById = async item => {
+    await API('get', `/ads/${item._id}`).then(res => {
       setState(true);
 
       setCategoryId(res?.data?.ad?.category?._id);
@@ -97,7 +106,12 @@ export default function Home(props) {
         />
         <PopularStore allBrands={allBrands} interestBrands={interestBrands} />
         <Footer footerAdd />
-        <AddetailsSideMenu setState={setState} state={state} addDetail={addDetail} categoryId={categoryId} />
+        <AddetailsSideMenu
+          setState={setState}
+          state={state}
+          addDetail={addDetail}
+          categoryId={categoryId}
+        />
       </div>
       {user && (
         <div>

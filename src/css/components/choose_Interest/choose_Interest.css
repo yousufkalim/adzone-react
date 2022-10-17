@@ -10,7 +10,10 @@
 .description p {
   font-weight: 700;
   font-size: 40px;
-  line-height: 60px;
+  line-height: 0px;
+}
+.css-zqojyr {
+  width: 58% !important;
 }
 .pageNumber {
   font-weight: 600;
@@ -25,8 +28,8 @@
   opacity: 0.5;
 }
 .description p span {
-  font-family: "Edu TAS Beginner", cursve;
-  font-family: "Pacifico", cursive;
+  font-family: 'Edu TAS Beginner', cursve;
+  font-family: 'Pacifico', cursive;
   color: #e60965;
 }
 .subDetail {
@@ -37,8 +40,8 @@
 .subDetail p {
   font-weight: 400;
   font-size: 32px;
-  font-family: "Edu TAS Beginner", cursve;
-  font-family: "Pacifico", cursive;
+  font-family: 'Edu TAS Beginner', cursve;
+  font-family: 'Pacifico', cursive;
   color: #e60965;
 }
 .cartsDiv {
@@ -75,11 +78,7 @@
 }
 .image-shadow {
   position: absolute;
-  background: linear-gradient(
-    180deg,
-    rgba(255, 255, 255, 0) 0%,
-    rgba(0, 0, 0, 0.5) 90.08%
-  );
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(0, 0, 0, 0.5) 90.08%);
   border-radius: 10px;
 }
 .column img {
@@ -97,6 +96,9 @@
   margin-top: -17%;
   margin-left: 14%;
 }
+/* .progress {
+  margin: 0 0 0 -16px !important;
+} */
 @media screen and (max-width: 1366px) {
   .carousel-button-group {
     margin-top: 3%;

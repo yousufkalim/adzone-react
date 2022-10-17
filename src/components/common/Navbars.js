@@ -11,6 +11,7 @@ import Typography from '@mui/material/Typography';
 import { Navbar, NavDropdown, Nav, Form, FormControl } from 'react-bootstrap';
 import { Link } from 'react-router-dom';
 import { useHistory } from 'react-router-dom';
+import RightArrow from '../../assets/RightArrow.svg';
 
 //Importing Pictures
 import Logo from '../../assets/navbar/Logo.svg';
@@ -60,7 +61,7 @@ const style = {
   border: 'none',
   borderRadius: '10px',
   boxShadow: 24,
-  p: 4,
+  p: 4
 };
 
 function Navbars() {
@@ -81,7 +82,7 @@ function Navbars() {
 
   const [anchorEl, setAnchorEl] = React.useState(null);
   const openMenu = Boolean(anchorEl);
-  const handleClick = (event) => {
+  const handleClick = event => {
     setAnchorEl(event.currentTarget);
   };
   const handleCloseMenu = () => {
@@ -133,7 +134,11 @@ function Navbars() {
         <LoginPage openLogin={openLogin} setOpenLogin={setOpenLogin} />
       ) : ( */}
         <div>
-          <Modal open={open} onClose={handleClose} aria-labelledby="modal-modal-title" aria-describedby="modal-modal-description">
+          <Modal
+            open={open}
+            onClose={handleClose}
+            aria-labelledby="modal-modal-title"
+            aria-describedby="modal-modal-description">
             <Box sx={style}>
               <div className="navbarModal">
                 <div>
@@ -183,11 +188,12 @@ function Navbars() {
                       className="dropdown"
                       title={selected ? selected : 'All'}
                       defaultTitle="All"
-                      id="navbarScrollingDropdown"
-                    >
-                      <NavDropdown.Item onClick={(e) => setSelected('All')}>All</NavDropdown.Item>
-                      <NavDropdown.Item onClick={(e) => setSelected('Brands')}>Brands</NavDropdown.Item>
-                      <NavDropdown.Item onClick={(e) => setSelected('Sales')}>Sales</NavDropdown.Item>
+                      id="navbarScrollingDropdown">
+                      <NavDropdown.Item onClick={e => setSelected('All')}>All</NavDropdown.Item>
+                      <NavDropdown.Item onClick={e => setSelected('Brands')}>
+                        Brands
+                      </NavDropdown.Item>
+                      <NavDropdown.Item onClick={e => setSelected('Sales')}>Sales</NavDropdown.Item>
                     </NavDropdown>
                     <img src={Line1} />
                     <FormControl
@@ -196,7 +202,7 @@ function Navbars() {
                       placeholder="Search Sales and Stores"
                       aria-label="Search"
                       value={search}
-                      onChange={(e) => {
+                      onChange={e => {
                         setSearch(e.target.value);
                       }}
                     />
@@ -222,8 +228,7 @@ function Navbars() {
                     sx={{ ml: 2 }}
                     aria-controls={open ? 'account-menu' : undefined}
                     aria-haspopup="true"
-                    aria-expanded={open ? 'true' : undefined}
-                  >
+                    aria-expanded={open ? 'true' : undefined}>
                     <Avatar alt="Remy Sharp" />
                   </IconButton>
                   &nbsp;
@@ -255,61 +260,51 @@ function Navbars() {
                   <div className="list_Items_Navbar">
                     <Link to="/">
                       <li>
-                        {' '}
                         <img src={womenclothes} /> &nbsp; Women Clothes
                       </li>
                     </Link>
                     <Link to="/">
                       <li>
-                        {' '}
                         <img src={menclothes} /> &nbsp; Men Clothes
                       </li>
                     </Link>
                     <Link to="/">
                       <li>
-                        {' '}
                         <img src={football} /> &nbsp; Sports
                       </li>
                     </Link>
                     <Link to="/">
                       <li>
-                        {' '}
                         <img src={cafe} /> &nbsp; Cafe
                       </li>
                     </Link>
                     <Link to="/">
                       <li>
-                        {' '}
                         <img src={restaurants} /> &nbsp; Restaurants
                       </li>
                     </Link>
                     <Link to="/">
                       <li>
-                        {' '}
                         <img src={hotels} /> &nbsp; Hotel & Resorts
                       </li>
                     </Link>
                     <Link to="/">
                       <li>
-                        {' '}
                         <img src={phone} /> &nbsp; Mobiles & Laptops
                       </li>
                     </Link>
                     <Link to="/">
                       <li>
-                        {' '}
                         <img src={game} /> &nbsp; Women Clothes
                       </li>
                     </Link>
                     <Link to="/">
                       <li>
-                        {' '}
                         <img src={electronics} /> &nbsp; Electronics
                       </li>
                     </Link>
                     <Link to="/">
                       <li>
-                        {' '}
                         <img src={saloon} /> &nbsp; Saloon & Spa
                       </li>
                     </Link>
@@ -358,7 +353,7 @@ function Navbars() {
                   width: 32,
                   height: 32,
                   ml: -0.5,
-                  mr: 1,
+                  mr: 1
                 },
                 '&:before': {
                   content: '""',
@@ -370,20 +365,21 @@ function Navbars() {
                   height: 10,
                   bgcolor: 'background.paper',
                   transform: 'translateY(-50%) rotate(45deg)',
-                  zIndex: 0,
-                },
-              },
+                  zIndex: 0
+                }
+              }
             }}
             transformOrigin={{ horizontal: 'right', vertical: 'top' }}
-            anchorOrigin={{ horizontal: 'right', vertical: 'bottom' }}
-          >
+            anchorOrigin={{ horizontal: 'right', vertical: 'bottom' }}>
             <MenuItem onClick={handleProfile}>
               <Avatar />
               <div>
                 <p style={{ margin: '0', fontSize: '16px', color: '#E60965', fontWeight: '600' }}>
                   {user ? user.name : 'No user'}
                 </p>
-                <p style={{ margin: '0', fontSize: '14px', color: '#828282' }}>{user ? user.email : 'No email found'}</p>
+                <p style={{ margin: '0', fontSize: '14px', color: '#828282' }}>
+                  {user ? user.email : 'No email found'}
+                </p>
               </div>
             </MenuItem>
             <Divider sx={{ color: '#DBDBDB', height: '2px !important' }} variant="middle" />
@@ -393,6 +389,9 @@ function Navbars() {
                 <Favorite />
               </ListItemIcon>
               Favorite
+              <span className="rightArrow" style={{ marginLeft: 'auto' }}>
+                <img src={RightArrow} alt="" />
+              </span>
             </MenuItem>
             {openFavorite && (
               <div style={{ paddingLeft: '5%' }}>

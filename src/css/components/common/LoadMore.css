@@ -1,12 +1,13 @@
 .load_More_Header {
   font-weight: 500;
   font-size: 20px;
-  margin-bottom: 10%;
+  margin-bottom: 4%;
+  padding-top: 2% !important;
 }
 .load_More_Header_Icon {
   color: #e60965;
   cursor: pointer;
 }
-.load_More_Header a {
+.load_More_Header > a {
   color: #e60965;
 }

@@ -3,7 +3,7 @@ import SalesPageHeader from '../components/Common/PageHeader';
 import Appbar from '../components/Common/Navbars';
 import Footer from '../components/Common/Footer';
 import StoreDetailCarousel from '../components/StoreDetails/StoreDetailCarousel';
-import { SalesCardData } from '../components/AddDetails/LocationCardData';
+// import { SalesCardData } from '../components/AddDetails/LocationCardData';
 import API from '../api';
 
 export default function Sales() {
@@ -14,7 +14,7 @@ export default function Sales() {
   const [addBySaleType, setAddBySaleType] = useState();
 
   const getAddsBySaleTyoe = async () => {
-    await API('post', `/ads/groupbySaleType`).then((res) => {
+    await API('post', `/ads/groupbySaleType`).then(res => {
       setAddBySaleType(res.data.ads);
       // setBrandsByCategoryId(res.data.brands);
     });
@@ -23,11 +23,16 @@ export default function Sales() {
     <>
       <Appbar />
       <SalesPageHeader
-        heading='Sales'
+        heading="Sales"
         description="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text."
       />
-      <div style={{ paddingBottom: '10%', paddingLeft: '10%' }} className='salesMainDiv'>
-        <StoreDetailCarousel data={addBySaleType} desktopitems={3} superLargeDesktopitems={5} heading />
+      <div style={{ paddingBottom: '10%' }} className="salesMainDiv">
+        <StoreDetailCarousel
+          data={addBySaleType}
+          desktopitems={3}
+          superLargeDesktopitems={5}
+          heading
+        />
       </div>
       <Footer />
     </>

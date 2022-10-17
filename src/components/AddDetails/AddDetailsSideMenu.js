@@ -11,7 +11,7 @@ import { useHistory } from 'react-router-dom';
 export default function TemporaryDrawer(props) {
   const { setState, state } = props;
   const history = useHistory();
-  const Navigtae = (_id) => {
+  const Navigtae = _id => {
     history.push(`/adddetails/${_id}`);
   };
   console.log('props.addt', props.addDetail);
@@ -26,53 +26,44 @@ export default function TemporaryDrawer(props) {
   //     setAddDetail(res.data.ad);
   //   });
   // };
-  const list = (anchor) => (
-    <Box sx={{ marginTop: '1px' }} role='presentation'>
-      <div className='container-fluid  '>
-        <div className='Cancel_Div'>
+  const list = anchor => (
+    <Box sx={{ marginTop: '1px' }} role="presentation">
+      <div className="container-fluid  ">
+        <div className="Cancel_Div">
           <img
             onClick={() => {
               setState(false);
             }}
-            className='CancelIcon'
+            className="CancelIcon"
             src={Cancel_Icon}
-            alt='...'
+            alt="..."
           />
         </div>
-        <div className='row side_Menuimg'>
-          <img src={Addetails[1].sidemenubannerr} alt='...' />
-          <img src={Addetails[1].tag} className='trends_Menu' alt='...' />
-          <img src={Addetails[1].DistanceImage} className='Side_Menu_Distance_Image' alt='...' />
-          <img src={Addetails[1].heart} className='Side_menu_heart_HeartIcons' alt='...' />
+        <div className="row side_Menuimg">
+          <img src={Addetails[1].sidemenubannerr} alt="..." />
+          <img src={Addetails[1].tag} className="trends_Menu" alt="..." />
+          <img src={Addetails[1].DistanceImage} className="Side_Menu_Distance_Image" alt="..." />
+          <img src={Addetails[1].heart} className="Side_menu_heart_HeartIcons" alt="..." />
         </div>
       </div>
-      <div className='Second_Section_Of_Side_Menu  -danger'>
-        <div className='container-fluid bdanger  summer_Box'>
-          <div
-            style={{
-              display: 'flex',
-              alignItems: 'center',
-              background: 'rgba(230, 9, 101, 0.1)',
-              borderRadius: '10px',
-              width: '25%',
-              color: '#E60965',
-              padding: '1% 1% 1% 2%',
-              fontSize: '18px',
-            }}
-          >
+      <div className="Second_Section_Of_Side_Menu  -danger">
+        <div className="container-fluid bdanger  summer_Box">
+          <div className="summer_center">
             <img src={Tag}></img>
-            <p style={{ margin: '0', marginLeft: '7%', fontWeight: '600' }}>{props?.addDetail?.sale_type?.name}</p>
+            <p style={{ margin: '0', marginLeft: '7%', fontWeight: '600', marginBottom: '0' }}>
+              {props?.addDetail?.sale_type?.name}
+            </p>
           </div>
         </div>
 
-        <div className='container-fluid   '>
-          <div className='row  '>
-            <div className='d-flex justify-content-between  Upto_and_Date '>
-              <p className='upto_Text '>{props.addDetail?.sale_description}</p>
+        <div className="container-fluid   ">
+          <div className="row  ">
+            <div className="d-flex justify-content-between  Upto_and_Date ">
+              <p className="upto_Text ">{props.addDetail?.sale_description}</p>
 
-              <div className=' d-flex Celender_width' style={{ width: '18%' }}>
-                <img className='img-fluid celender  ' src={Addetails[1].summerIcon} alt='' />
-                <p className='Summer_Date  '>
+              <div className=" d-flex Celender_width">
+                <img className="img-fluid celender  " src={Addetails[1].summerIcon} alt="" />
+                <p className="Summer_Date">
                   {`${moment(props?.addDetail?.sale_date?.end_date).format('DD-MMMM')} ${moment(
                     props?.addDetail?.sale_date?.start_date
                   ).format('DD-MMMM')} `}
@@ -82,44 +73,42 @@ export default function TemporaryDrawer(props) {
           </div>
         </div>
 
-        <div className='container-fluid   '>
-          <div className='row  '>
-            <div className='upTo_off_logo_box  box2 d-flex band'>
-              <div className='logo1 '>
-                <img src={Addetails[1].Jj} className='img-fluid  ' alt='...' />
+        <div className="container-fluid   ">
+          <div className="row  ">
+            <div className="upTo_off_logo_box  box2 d-flex band">
+              <div className="logo1 ">
+                <img src={Addetails[1].Jj} className="img-fluid  " alt="..." />
               </div>
-              <div className='Logo_bandName  border-danger w-100'>
-                <p className='JunaidJamshaid '>{props.addDetail?.name}</p>
+              <div className="Logo_bandName  border-danger w-100">
+                <p className="JunaidJamshaid ">{props.addDetail?.name}</p>
 
-                <div className='d-flex ' style={{ marginLeft: '2%', marginTop: '-4%' }}>
-                  <img src={Addetails[1].iconstri} alt='...' />
+                <div className="d-flex">
+                  <img src={Addetails[1].iconstri} alt="..." />
 
                   <div
                     style={{
-                      textAlign: 'left',
-                      marginTop: '2%',
-                    }}
-                  >
-                    <h5 className='clothingText'>{props.addDetail?.category?.name}</h5>
+                      textAlign: 'left'
+                    }}>
+                    <h5 className="clothingText">{props.addDetail?.category?.name}</h5>
                   </div>
                 </div>
               </div>
             </div>
           </div>
         </div>
-        <p className='Side_Menu_lorem_text'>{props.addDetail?.brand?.about}</p>
-        <div className='d-flex justify-content-between PIA_Box '>
-          <div className='d-flex'>
-            <img src={Addetails[1].Locationicons} className='img-fluid location_Box ' alt='...' />
-            <p className='Side_Menu_PIA_text'>
+        <p className="Side_Menu_lorem_text">{props.addDetail?.brand?.about}</p>
+        <div className="d-flex justify-content-between PIA_Box ">
+          <div className="d-flex align-items-center">
+            <img src={Addetails[1].Locationicons} className="img-fluid location_Box " alt="..." />
+            <p className="Side_Menu_PIA_text">
               {props.addDetail?.brand?.stores[0]?.location?.area}
-              <p className='Lahore'>{props.addDetail?.brand?.stores[0]?.location?.city}</p>
+              <p className="Lahore">{props.addDetail?.brand?.stores[0]?.location?.city}</p>
             </p>
           </div>
           <img
             src={Addetails[1].VEctorarrow}
-            className='img-fluid vectorAR'
-            alt='...'
+            className="img-fluid vectorAR"
+            alt="..."
             onClick={() => Navigtae(props.addDetail._id)}
           />
         </div>
@@ -131,9 +120,13 @@ export default function TemporaryDrawer(props) {
 
   return (
     <div>
-      {['right'].map((anchor) => (
+      {['right'].map(anchor => (
         <React.Fragment key={anchor}>
-          <Drawer className='elisha border border-danger' style={{ width: '50%' }} anchor={anchor} open={state}>
+          <Drawer
+            className="elisha border border-danger"
+            style={{ width: '50%' }}
+            anchor={anchor}
+            open={state}>
             {list(anchor)}
           </Drawer>
         </React.Fragment>

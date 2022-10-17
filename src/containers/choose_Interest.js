@@ -21,7 +21,7 @@ const style = {
   bgcolor: 'background.paper',
   borderRadius: '20px',
   boxShadow: 24,
-  outline: 'none',
+  outline: 'none'
 };
 
 function Choose_Interest(props) {
@@ -49,61 +49,63 @@ function Choose_Interest(props) {
     desktop: {
       breakpoint: { max: 3000, min: 1440 },
       items: 1,
-      partialVisibilityGutter: 8,
+      partialVisibilityGutter: 8
     },
     tablet: {
       breakpoint: { max: 1440, min: 641 },
-      items: 1,
+      items: 1
     },
     mobile: {
       breakpoint: { max: 641, min: 0 },
-      items: 1,
-    },
+      items: 1
+    }
   };
   const ButtonGroup = ({ next, previous, goToSlide, ...rest }) => {
     const {
-      carouselState: { currentSlide },
+      carouselState: { currentSlide }
     } = rest;
     return (
-      <div className='carousel-button-group' style={{ position: 'absolute', right: '5%', top: '29%' }}>
+      <div
+        className="carousel-button-group"
+        style={{ position: 'absolute', right: '5%', top: '29%' }}>
         {currentSlide === 4 ? (
           <>
             <Fab
-              className='rightIcon'
+              className="rightIcon"
               onClick={() => {
                 putInterestSaleType();
                 props.setOpen(false);
-              }}
-            >
+              }}>
               <TickIcon />
             </Fab>
           </>
         ) : currentSlide === 2 ? (
           <>
             <Fab
-              className='rightIcon'
+              className="rightIcon"
               onClick={() => {
-                console.log('🚀 ~ file: choose_Interest.js ~ line 79 ~ ButtonGroup ~ categoryId', categoryIds);
+                console.log(
+                  '🚀 ~ file: choose_Interest.js ~ line 79 ~ ButtonGroup ~ categoryId',
+                  categoryIds
+                );
                 if (categoryIds.length > 0) {
                   goToSlide(currentSlide + 1);
                   putInterestCateogory();
                 } else {
                   toast.error('Please select cateogry');
                 }
-              }}
-            >
+              }}>
               <Next />
             </Fab>
           </>
         ) : (
           <>
             <Fab
-              className='rightIcon'
+              className="rightIcon"
               onClick={() => {
                 goToSlide(currentSlide + 1);
                 putInterestBrand();
-              }}
-            >
+              }}>
               <Next />
             </Fab>
           </>
@@ -113,34 +115,36 @@ function Choose_Interest(props) {
   };
 
   const getAllCategories = async () => {
-    await API('get', `/categories`).then((res) => {
+    await API('get', `/categories`).then(res => {
       console.log('cat', res.data);
       setAllCategories(res.data);
     });
   };
   const getAllBrands = async () => {
-    await API('post', `/brands/getBrandsByCategory`, { categories: categoryIds }).then((res) => {
+    await API('post', `/brands/getBrandsByCategory`, { categories: categoryIds }).then(res => {
       console.log('getAllBrandsgetAllBrands', res);
       setAllBrands(res.data);
     });
   };
   const getAllSaleTypes = async () => {
-    await API('get', `/saletypes`).then((res) => {
+    await API('get', `/saletypes`).then(res => {
       setAllSaleTypes(res.data);
     });
   };
   const putInterestCateogory = async () => {
-    await API('put', `/users/InterestCategory/${user._id}`, { categories: categoryIds }).then((res) => {
-      localStorage.setItem('user', JSON.stringify(res.data.user));
-    });
+    await API('put', `/users/InterestCategory/${user._id}`, { categories: categoryIds }).then(
+      res => {
+        localStorage.setItem('user', JSON.stringify(res.data.user));
+      }
+    );
   };
   const putInterestBrand = async () => {
-    await API('put', `/users/InterestBrand/${user._id}`, { brands: brandId }).then((res) => {
+    await API('put', `/users/InterestBrand/${user._id}`, { brands: brandId }).then(res => {
       localStorage.setItem('user', JSON.stringify(res.data.user));
     });
   };
   const putInterestSaleType = async () => {
-    await API('put', `/users/InterestSale/${user._id}`, { sale: saleId }).then((res) => {
+    await API('put', `/users/InterestSale/${user._id}`, { sale: saleId }).then(res => {
       console.log('res--->sale', res);
       localStorage.setItem('user', JSON.stringify(res.data.user));
     });
@@ -150,9 +154,8 @@ function Choose_Interest(props) {
       <Modal
         open={props.open}
         onClose={handleClose}
-        aria-labelledby='modal-modal-title'
-        aria-describedby='modal-modal-description'
-      >
+        aria-labelledby="modal-modal-title"
+        aria-describedby="modal-modal-description">
         <Box sx={style}>
           <Carousel
             partialVisible={true}
@@ -161,8 +164,7 @@ function Choose_Interest(props) {
             arrows={false}
             renderArrowNext={true}
             autoPlay={false}
-            customButtonGroup={<ButtonGroup />}
-          >
+            customButtonGroup={<ButtonGroup />}>
             <Categories
               allCategories={allCategories}
               putInterestCateogory={putInterestCateogory}

@@ -1,176 +1,161 @@
-
-.left{
-    display: flex;
+.left {
+  display: flex;
 }
-.right{
-    width: 100%;
+.right {
+  width: 100%;
 }
-.heading{
-    display: flex;
-    width: auto;
-    padding: 8% 8% 2% 8% ;
-    justify-content: space-between;
+.heading {
+  display: flex;
+  justify-content: space-between;
+  width: 85%;
+  margin: 4% auto 2% auto;
 }
-.content{
-    width: 80%;
-    display: flex;
-    flex-direction: column;
+.content {
+  display: flex;
+  flex-direction: column;
 }
-.Buttonbox{
-    width: 50% ;
-    display: flex;
-    justify-content: center;
-    align-self:flex-end;
-    line-height: 2;
+.Buttonbox {
+  display: flex;
+  justify-content: center;
+  align-self: flex-end;
+  line-height: 2;
 }
-.Buttonbox button{
-    padding: 10px 10px;
-    color: #E60965;
-    font-weight: 600;
-    background-color: #fff;
-    border-radius: 10px;
-    border: 2px solid #CCCCCC;
-    outline: none;
-    margin-bottom: 5px;
-    font-size: 15px;
+.Buttonbox button {
+  padding: 0px 20px;
+  color: #e60965;
+  font-weight: 600;
+  background-color: #fff;
+  border-radius: 10px;
+  border: 2px solid #cccccc;
+  outline: none;
+  margin-bottom: 5px;
+  font-size: 15px;
+  height: 50px;
 }
-.Buttonbox button:hover{
-    color:#FFFF ;
-    background-color: #E60965;
-    border-color: #E60965;
+.Buttonbox button:hover {
+  color: #ffff;
+  background-color: #e60965;
+  border-color: #e60965;
 }
-.address{
-    color: #000000;
-    font-weight: 600;
-    font-size: 30px;
+.address {
+  color: #000000;
+  font-weight: 600;
+  font-size: 30px;
+  margin: 0 !important;
 }
-.addressDesc{
-    font-weight: 500;
-    color: #828282;
+.addressDesc {
+  font-weight: 500;
+  color: #828282;
 }
-.align{
-    margin: 5% 0 0 8%;
+.align {
+  /* margin: 5% 0 0 8%; */
 }
-.currentLocation{
-    color: #16161E;
-    font-size: 25px;
-    font-weight: 600;
+.currentLocation {
+  color: #16161e;
+  font-size: 24px;
+  font-weight: 600;
 }
-.map{
-    display: flex;
-    align-items: center;
+.map {
+  display: flex;
+  align-items: center;
 }
-.map p{
-    color: #E60965;
+.map p {
+  color: #e60965;
 }
-.Lahore{
-    font-weight: 600;
-}
-.greyMap{
-    display: flex;
-    align-items: center;
+.greyMap {
+  display: flex;
+  align-items: center;
 }
 .number {
-    width: 10%;
-    color: #828282;
+  width: 10%;
+  color: #828282;
 }
-.otherMaps{
-    display: flex;
+.otherMaps {
+  display: flex;
+  flex-direction: column;
+  margin-top: 5%;
+}
+.otherMaps li {
+  margin-bottom: 3%;
+}
+.otherMaps ol {
+  padding: 0;
+}
+.otherAddresses {
+  color: #828282;
+  font-size: 22px;
+  font-weight: 600;
+  margin: 5px 0 10px 0;
+}
+.mapAlign {
+  display: flex;
+  width: 85%;
+  margin: 3% auto;
+}
+.mapBox {
+  width: 55%;
+  height: 90vh;
+  margin-left: auto;
+}
+iframe {
+  height: 100%;
+  width: 100%;
+  border-radius: 10px;
+}
+@media screen and (max-width: 1024px) {
+  .mapAlign {
     flex-direction: column;
-    margin-top: 5%;
-}
-.otherMaps li{
-    margin-bottom: 3%;
-}
-.otherMaps ol{
-    padding: 0;
-}
-.otherAddresses{
-    color: #828282;
-    font-size: 22px;
-    font-weight: 600;
-}
-.mapAlign{
-    display: flex;
-}
-.mapBox{
-    margin: 3% 0 5% 0;
-    width: 40%;
-    height: 90vh;
-}
-iframe{
-    height: 100%;
-    width: 100%;
-    border-radius: 10px;
-}
-
-@media screen and (max-width:800px) {
-    .mapBox{
-        margin-left: 10%;
-        width: 80% !important;
-        height: 30vh;
-    }
-}
-@media screen and (max-width:1024px) {
-    .mapAlign{
-        flex-direction: column;
-    }
-    .mapBox{
-        margin-left: 10%;
-        width: 80%;
-        height: 30vh;
-    }
-    .heading{
-        flex-direction: column;
-    }
-    .Buttonbox{
-        align-self:flex-start;
+  }
+  .mapBox {
+    margin-left: 10%;
+    width: 80%;
+    height: 30vh;
+  }
+  .heading {
+    flex-direction: column;
+  }
+  .Buttonbox {
+    align-self: flex-start;
     justify-content: flex-start;
-    }
-    
+  }
 }
-@media screen and (max-width:600px) {
-    .heading{
-        flex-direction: column;
-    }
-    .Buttonbox{
-    align-self:flex-start;
+@media screen and (max-width: 600px) {
+  .heading {
+    flex-direction: column;
+  }
+  .Buttonbox {
+    align-self: flex-start;
     justify-content: flex-start;
     width: 60%;
-
-    }
-    .mapBox{
-        margin-left: 10%;
-        width: 80%;
-    }
+  }
 }
-@media screen and (max-width:480px) {
-    .Buttonbox{
-        width: 80%;
-}
-.Buttonbox button{
+@media screen and (max-width: 480px) {
+  .Buttonbox {
+    width: 80%;
+  }
+  .Buttonbox button {
     font-size: 12px;
-}
-.address{
+  }
+  .address {
     margin: 3% 0;
     font-size: 25px;
-}
-.addressDesc{
+  }
+  .addressDesc {
     font-size: 15px;
-}
-.content{
+  }
+  .content {
     width: 80%;
     display: flex;
     flex-direction: column;
-}
-.Side_Menu_PIA_text{
-    margin:0 0 0 5% ;
+  }
+  .Side_Menu_PIA_text {
+    margin: 0 0 0 5%;
     line-height: 1.2;
     display: flex;
     flex-direction: column;
     justify-content: center;
-}
-.align{
+  }
+  .align {
     width: 100%;
-}
+  }
 }

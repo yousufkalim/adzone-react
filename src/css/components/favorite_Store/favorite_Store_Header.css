@@ -29,10 +29,20 @@
   .favorite_Store_Header_Line {
     width: 20%;
   }
+  .favorite_Store_Header_Main {
+    width: 79%;
+    margin: auto;
+  }
+  .favorite_Store_Header_Heading,
+  .favorite_Header_Main {
+    font-size: 30px;
+  }
 }
 @media screen and (max-width: 600px) {
   .favorite_Store_Header_Heading {
-    font-size: 28px;
+    font-size: 20px;
+    line-height: 0;
+    padding-top: 5%;
   }
   .favorite_Store_Description {
     font-size: 14px;

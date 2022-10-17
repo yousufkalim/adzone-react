@@ -1,123 +1,130 @@
-#modal-modal-title{
-    color: #16161E;
-    font-weight: 700;
-    font-size: 30px;
+#modal-modal-title {
+  color: #16161e;
+  font-weight: 700;
+  font-size: 30px;
 }
-#modal-modal-title span{
-    color: #E60965;
-}
-
-.addressDescrBox{
-    display: flex;
-    justify-content: center;
-    text-align: center;
-    width: 100%;
-  
-}
-.addressDescr{
-    width: 80%;
-}
-.descr{
-    font-size: 18px;
-    color: #0D0C0C;
-    font-weight: 400;
+#modal-modal-title span {
+  color: #e60965;
 }
 
-.form-group{
-    margin: 15px 0;
+.addressDescrBox {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  width: 100%;
 }
-.form-control{
-    width: 100%;
-    height: 50px;
-    /* padding: 10px 15px; */
-    box-shadow: 0px 2px 10px 8px rgba(249, 72, 146, 0.05);
-    border: 1px solid #16161E;
-    border-radius: 10px;
+.addressDescr {
+  width: 80%;
 }
-.form-control::placeholder{
-    color: #E60965;
-    font-weight: 500;
+.descr {
+  font-size: 18px;
+  color: #0d0c0c;
+  font-weight: 400;
 }
-.form-select{
-    width: 100%;
-    height: 50px;
-    /* padding: 10px 15px; */
-    box-shadow: 0px 2px 10px 8px rgba(249, 72, 146, 0.05);
-    border: 1px solid #16161E;
-    border-radius: 10px;
-    color: #828282;
+
+.form-group {
+  margin: 15px 0;
 }
-.allForms{
-    margin-bottom: 31px;
+.form-control {
+  width: 100%;
+  height: 50px;
+  font-size: 18px !important;
+  font-weight: 500 !important;
+  /* padding: 10px 15px; */
+  /* box-shadow: 0px 2px 10px 8px rgba(249, 72, 146, 0.05); */
+  border: 1px solid #16161e;
+  border-radius: 10px;
 }
-.addDiscard{
-    display: flex;
-    justify-content: space-between;
+.form-control::placeholder {
+  color: #e60965;
+  font-weight: 500;
 }
-.popupButtons.MuiButton-root{
-    width: 48%;
-    padding: 2% 0;
-    border-radius: 10px;
-    margin-bottom: 4%;
-    font-weight: 600 ;
+.form-select {
+  width: 100%;
+  height: 50px;
+  /* padding: 10px 15px; */
+  box-shadow: 0px 2px 10px 8px rgba(249, 72, 146, 0.05);
+  border: 1px solid #16161e;
+  border-radius: 10px;
+  color: #828282;
+}
+.allForms {
+  margin-bottom: 31px;
+}
+.addDiscard {
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+}
+.popupButtons.MuiButton-root {
+  width: 48%;
+  padding: 2% 0;
+  border-radius: 10px;
+  margin-bottom: 4%;
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.noHover {
+  pointer-events: none;
+}
+.discard.MuiButton-root {
+  border: 2px solid #e60965;
+  color: #16161e;
+}
+
+.add.MuiButton-root {
+  background-color: #e60965;
+}
+
+@media screen and (max-width: 820px) {
+  .popupBox {
+    width: 50% !important;
+    /* height: 50vh; */
+  }
+  #modal-modal-title {
+    font-size: 25px;
+  }
+  .descr {
     font-size: 15px;
-    letter-spacing: 0 ;
-    text-transform: none;
+  }
 }
-.noHover{
-    pointer-events: none;
-}
-.discard.MuiButton-root{
-    border: 2px solid #E60965 ;
-    color:#16161E ;
-}
-
-.add.MuiButton-root{
-    background-color:#E60965;
-}
-
-@media screen and (max-width:820px) {
-    .popupBox{
-        width: 50% !important;
-        /* height: 50vh; */
-    }
-    #modal-modal-title{
-        font-size: 25px;
-    }
-    .descr{
-        font-size: 15px;
-    }
-    
-}
-@media screen and (max-width:550px){
-    .popupBox{
-        width: 70% !important;
-        /* height: 55vh; */
-    }
-    .addDiscard{
-        display: flex;
-        flex-direction: column;
-        align-items: center;  
-}
-.popupButtons.MuiButton-root{
+@media screen and (max-width: 550px) {
+  .popupBox {
+    width: 70% !important;
+    /* height: 55vh; */
+  }
+  .addDiscard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .popupButtons.MuiButton-root {
     width: 80%;
     padding: 4% 0;
     margin: 5%;
-    font-size: 13px ;
-
-}
-/* .form-control::placeholder{
+    font-size: 13px;
+  }
+  .form-control {
+    height: 40px;
+    font-size: 13px !important;
+  }
+  .css-zqojyr {
+    width: 100% !important;
+  }
+  /* .form-control::placeholder{
     font-size: .6em;
 } */
-/* .form-select{
+  /* .form-select{
     font-size: .6em ;
     word-spacing: 70px;
 
 } */
-/* .form-control{
+  /* .form-control{
     padding: 5px 15px;
 } */
-/* #modal-modal-title{
+  /* #modal-modal-title{
     font-size: 15px;
 }
 .descr{

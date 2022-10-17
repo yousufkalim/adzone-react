@@ -1,93 +1,104 @@
-.storeInformationLeftGrid{
- 
-    background: #FAFAFA;
-border-radius: 0px 0px 15px 15px;
+.storeInformationLeftGrid {
+  background: #fafafa;
+  border-radius: 0px 0px 15px 15px;
 }
-.storeCard{
-    border-radius: 20px;
-    box-shadow: 0px 3px 12px rgba(140, 138, 138, 0.15);
-    border: none;
+.storeCard {
+  border-radius: 20px;
+  box-shadow: 0px 3px 12px rgba(140, 138, 138, 0.15);
+  border: none;
 }
-.storeLogo{
-display: flex;
-justify-content: center;
-flex-direction: column;
-position: relative;
-bottom: 3%;
+.storeLogo {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  position: relative;
+  bottom: 3%;
 }
-.storeInformationDiv{
-    padding: 2% 5%;
+.storeInformationDiv {
+  padding: 2% 5%;
+  min-height: 500px;
 }
-.storeTitle{
-    font-weight: 600;
-font-size: 24px;
-color: #E60965;
-margin: 0;
-padding: 2% 0 0 4%;
+.storeTitle {
+  font-weight: 600;
+  font-size: 30px;
+  color: #e60965;
+  margin: 0;
+  padding: 2% 0 0 4%;
 }
-.storeDomain{
-    margin: 0;
-    font-weight: 500;
-font-size: 16px;
-color: #828282;
-margin-left: 10px;
+.storeDomain {
+  margin: 0;
+  font-weight: 500;
+  font-size: 16px;
+  color: #828282;
+  margin-left: 10px;
 }
-.storeData{
-    display: flex;
-    align-items: center;
-    /* padding-left: 4%; */
-   
+.storeData {
+  display: flex;
+  align-items: center;
+  /* padding-left: 4%; */
 }
-.saleData{
-margin: 0 0 0 15px;
-font-weight: 500;
-font-size: 18px;
-color: #16161E;
+.saleData {
+  margin: 0 0 0 15px;
+  font-weight: 500;
+  font-size: 18px;
+  color: #16161e;
 }
-.saleType{
-    font-weight: 400;
-    font-size: 14px;
-color: #828282;
-margin: 0 0 0 5px;
+.saleType {
+  font-weight: 400;
+  font-size: 14px;
+  color: #828282;
+  margin: 0 0 0 5px;
 }
-.aboutUsSection{
-    margin-top: 12%;
+.aboutUsSection {
+  margin-top: 12%;
 }
-.AboutUsDetails{
-    font-weight: 400;
-    font-size: 12px;
-    line-height: 20px;    
-    color: #828282; 
+.AboutUsDetails {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 20px;
+  color: #828282;
 }
-.storeAboutUs{
-    font-weight: 600 !important;
-font-size: 28px !important;
-line-height: 42px !important;
-/* identical to box height */
+.storeAboutUs {
+  font-weight: 600 !important;
+  font-size: 28px !important;
+  line-height: 42px !important;
+  padding-bottom: 10px;
+  color: #16161e;
+}
+.saleHeading {
+  margin: 0;
+  font-weight: 600;
+  font-size: 24px;
+  margin: 1% 0 0% 3%;
+  color: #16161e;
+}
+.react-multi-carousel-item {
+  /* width: 100% !important; */
+  /* width: 891px !important; */
 
-
-/* Black */
-
-color: #16161E;
+  margin: 0 1px !important;
 }
-.saleHeading{
-    margin: 0;
-    font-weight: 600;
-font-size: 24px;
-margin: 3% 0 0% 3%;
-color: #16161E;
-}
-.react-multi-carousel-item{
-    /* width: 100% !important; */
-}
-.storeDetailLogo{
-    width: 45%;
+.storeDetailLogo {
+  width: 45%;
 }
 
-
-@media screen and (max-width:768px){
-    .storeDetailLogo{
-        width: 30%;
-    }
-    
+@media screen and (max-width: 768px) {
+  .storeDetailLogo {
+    width: 30%;
   }
+  .saleHeading {
+    font-size: 20px;
+    margin: 1% 0 0% 9%;
+  }
+  .Loaction_Slider_Main_Div {
+    width: 100%;
+  }
+  .salesHeading {
+    font-size: 25px;
+    padding-top: 20px;
+  }
+  .you_May {
+    font-size: 21px;
+    line-height: 18px;
+  }
+}

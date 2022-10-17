@@ -19,7 +19,7 @@ const USerProfile = () => {
   const [updateData, setUpdateData] = React.useState({
     name: user.name,
     phone_number: user.phone_number,
-    image: user.image,
+    image: user.image
   });
 
   const handleChange = (name, value) => {
@@ -32,7 +32,7 @@ const USerProfile = () => {
   // };
 
   const deleteUser = async () => {
-    API('delete', `/users/${user._id}`).then((res) => {
+    API('delete', `/users/${user._id}`).then(res => {
       toast.success('User deleted successfully');
       localStorage.removeItem('user');
       history.push('/');
@@ -44,7 +44,7 @@ const USerProfile = () => {
     formdata.append('phone_number', updateData.phone_number);
     formdata.append('image', updateData.image);
 
-    API('put', `/users/${user._id}`, formdata).then((res) => {
+    API('put', `/users/${user._id}`, formdata).then(res => {
       localStorage.setItem('user', JSON.stringify(res.data.user));
       window.location.reload();
       // setAllCategories(res.data);
@@ -54,38 +54,41 @@ const USerProfile = () => {
   return (
     <>
       {/* -------------Profile Component--------------- */}
-      <div className='container-fluid'>
-        <div className='row Profile_Main_Box'>
-          <div className='col-xl-3 col-lg-3 col-md-3 col-sm-3 col-3  Profile_SideBar_Coloum'>
+      <div className="container-fluid">
+        <div className="row Profile_Main_Box">
+          <div className="col-xl-3 col-lg-3 col-md-3 col-sm-3 col-3  Profile_SideBar_Coloum">
             {/* -------Profile Side Bar------- */}
             <Profile_Slidebar />
           </div>
 
-          <div className=' col-xl-9  col-lg-9 col-md-9 col-sm-9 col-9 Profile_Coloum'>
-            <div className='ProfileBox container  mt-5 '>
-              <div className='row'>
-                <div className='col-12 col-ms-6 col-md-6 col-xl-6 col-lg-6   '>
+          <div className=" col-xl-9  col-lg-9 col-md-9 col-sm-9 col-9 Profile_Coloum">
+            <div className="ProfileBox container  mt-5 ">
+              <div className="row">
+                <div className="col-12 col-ms-6 col-md-6 col-xl-6 col-lg-6   ">
                   {/*-----------User Section--------------  */}
-                  <div className='User'>
-                    <p className='User_Name  '>{user ? user.name : 'John Doe'}</p>
-                    <p className='Member'>Member Since: {`${moment(user ? user.createdAt : 'No date found').format('YYYY')}`}</p>
+                  <div className="User">
+                    <p className="User_Name  ">{user ? user.name : 'John Doe'}</p>
+                    <p className="Member">
+                      Member Since:{' '}
+                      {`${moment(user ? user.createdAt : 'No date found').format('YYYY')}`}
+                    </p>
                   </div>
                 </div>
-                <div className='col-12 col-ms-6 col-md-6 col-xl-6 col-lg-6 '>
-                  <div className='User_Image_div '>
-                    <div className='Profile_img_box  '>
+                <div className="col-12 col-ms-6 col-md-6 col-xl-6 col-lg-6 ">
+                  <div className="User_Image_div ">
+                    <div className="Profile_img_box  ">
                       <label>
                         <input
                           style={{
                             display: 'none',
-                            cursor: 'none',
+                            cursor: 'none'
                           }}
-                          type='file'
-                          placeholder='Ref.'
-                          accept='image/*'
-                          name='image'
-                          onChange={(e) => handleChange(e.target.name, e.target.files[0])}
-                          onClick={(event) => {
+                          type="file"
+                          placeholder="Ref."
+                          accept="image/*"
+                          name="image"
+                          onChange={e => handleChange(e.target.name, e.target.files[0])}
+                          onClick={event => {
                             event.target.value = null;
                             setShowButton(true);
                           }}
@@ -94,46 +97,49 @@ const USerProfile = () => {
                           <>
                             <img
                               src={`${process.env.REACT_APP_SERVER_URL_MEDIA}${user.photo}`}
-                              style={{ width: '200px', borderRadius: '50%', height: '200px' }}
-                            ></img>
+                              style={{
+                                width: '200px',
+                                borderRadius: '50%',
+                                height: '200px'
+                              }}></img>
                           </>
                         ) : (
-                          <AccountCircleOutlinedIcon className='User_Pic ' type='file' />
+                          <AccountCircleOutlinedIcon className="User_Pic " type="file" />
                         )}
 
-                        <img className='UserEdit_icon ' src={Edit} type='file' />
+                        <img className="UserEdit_icon " src={Edit} type="file" />
                       </label>
+                      <p className="Remove_Title mt-1">Remove</p>
                     </div>
-                    <p className='Remove_Title mt-3'>Remove</p>
                   </div>
                 </div>
               </div>
             </div>
             <hr style={{ width: '95%' }} />
-            <div className='container Input_width  w-75'>
+            <div className="container Input_width ">
               {/* ----------<form>-------------- */}
 
-              <div class='form-row d-flex justify-content-between mt-4'>
-                <div class='form-group Form_Group  col-md-6'>
-                  <label className='Input_Label ' for='inputEmail4'>
+              <div class="form-row d-flex justify-content-between mt-4">
+                <div class="form-group Form_Group  col-md-6">
+                  <label className="Input_Label " for="inputEmail4">
                     First Name
                   </label>
                   <input
-                    className='form_Input  '
+                    className="form_Input  "
                     // value={update.name}
                     value={updateData.name}
-                    name='name'
+                    name="name"
                     onClick={() => setShowButton(true)}
-                    onChange={(e) => handleChange(e.target.name, e.target.value)}
+                    onChange={e => handleChange(e.target.name, e.target.value)}
                   />
                 </div>
 
-                <div class='form-group Form_Group col-md-6'>
-                  <label className='Input_Label' for='inputPassword4'>
+                <div class="form-group Form_Group col-md-6">
+                  <label className="Input_Label" for="inputPassword4">
                     Last Name
                   </label>
                   <input
-                    className='form_Input  '
+                    className="form_Input  "
                     defaultValue={user ? user.name : 'No user found'}
                     onClick={() => setShowButton(true)}
                     disabled
@@ -141,23 +147,27 @@ const USerProfile = () => {
                 </div>
               </div>
 
-              <div class='form-row d-flex justify-content-between'>
-                <div class='form-group Form_Group col-md-5 '>
-                  <label className='Input_Label' for='inputEmail4'>
+              <div class="form-row d-flex justify-content-between">
+                <div class="form-group Form_Group col-md-5 ">
+                  <label className="Input_Label" for="inputEmail4">
                     Email
                   </label>
-                  <input className='form_Input  ' defaultValue={user ? user.email : 'No email found'} disabled />
+                  <input
+                    className="form_Input  "
+                    defaultValue={user ? user.email : 'No email found'}
+                    disabled
+                  />
                 </div>
-                <div class='form-group Form_Group col-md-5'>
-                  <label className='Input_Label' for='inputPassword4'>
+                <div class="form-group Form_Group col-md-5">
+                  <label className="Input_Label" for="inputPassword4">
                     Phone number
                   </label>
                   <input
-                    className='form_Input  '
-                    placeholder='Phone'
+                    className="form_Input  "
+                    placeholder="Phone"
                     onClick={() => setShowButton(true)}
-                    name='phone_number'
-                    onChange={(e) => handleChange(e.target.name, e.target.value)}
+                    name="phone_number"
+                    onChange={e => handleChange(e.target.name, e.target.value)}
                     value={updateData.phone_number}
                   />
                 </div>
@@ -166,82 +176,81 @@ const USerProfile = () => {
               {/* </form> */}
             </div>
             {/* -----------------HZ Line--------------- */}
-            <hr style={{ width: '95%', marginTop: '5%' }} />
+            <hr style={{ width: '95%' }} />
 
             {/*  */}
-            <div className='Linked_Account_Div  '>
-              <div className='Linked_Account_Div_P_Text '>
-                <p className=' container Linked_Account_Title mt-5  w-75'>Linked Account</p>
-                <p className=' container Linked_Account_Sub_Title  w-75'>
+            <div className="Linked_Account_Div">
+              <div className="Linked_Account_Div_P_Text ">
+                <p className=" container Linked_Account_Title">Linked Account</p>
+                <p className=" container Linked_Account_Sub_Title">
                   Lorem Ipsum is simply dummy text of the printing and typesetting industry
                 </p>
               </div>
-              <div className='w-75 d-flex Sign_In_Facebook'>
-                <div className='googleButton'>
+              <div className=" d-flex Sign_In_Facebook">
+                <div className="googleButton">
                   <div style={{ padding: '1%' }}>
-                    <GoogleIcon style={{ width: '90%' }} />
+                    <GoogleIcon style={{ width: '80%' }} />
                   </div>
                   <div
                     style={{
                       textAlign: 'center',
-                      width: '80%',
-                    }}
-                  >
-                    <p className='googleButtonText_'>Sign in with Google</p>
+                      width: '80%'
+                    }}>
+                    <p className="googleButtonText_">Sign in with Google</p>
                   </div>
                 </div>
-                <Stack spacing={2} direction='row'>
+                <Stack spacing={2} direction="row">
                   <div>
-                    <Button variant='outlined' className='Connected_btn'>
+                    <Button variant="outlined" className="Connected_btn">
                       {user.google_connected === false ? 'Not connected' : 'Connected'}
                     </Button>
                   </div>
                 </Stack>
               </div>
 
-              <div className='w-75 d-flex  Sign_In_Facebook'>
-                <div className='googleButton'>
+              <div className=" d-flex  Sign_In_Facebook">
+                <div className="googleButton">
                   <div style={{ padding: '1%' }}>
-                    <Facebook style={{ width: '90%' }} />
+                    <Facebook style={{ width: '80%' }} />
                   </div>
 
                   <div
                     style={{
                       textAlign: 'center',
-                      width: '80%',
-                    }}
-                  >
-                    <p className='googleButtonText_'>Sign in with Facebook</p>
+                      width: '80%'
+                    }}>
+                    <p className="googleButtonText_">Sign in with Facebook</p>
                   </div>
                 </div>
-                <Stack spacing={2} direction='row'>
-                  <div className='Connected '>
-                    <Button variant='outlined' className='Connected_btn '>
+                <Stack spacing={2} direction="row">
+                  <div className="Connected ">
+                    <Button variant="outlined" className="Connected_btn ">
                       {user.facebook_connected === false ? 'Not connected' : 'Connected'}
                     </Button>
                   </div>
                 </Stack>
               </div>
             </div>
-            <hr style={{ width: '95%', marginTop: '5%' }} />
-            <div className='Delete_div   '>
-              <p className='container Linked_Account_Title_Delete mt-5  w-75'>Delete Account</p>
-              <p className='Delete' onClick={deleteUser} style={{ cursor: 'pointer' }}>
+            <hr style={{ width: '95%' }} />
+            <div className="Delete_div">
+              <p className="container Linked_Account_Title_Delete">Delete Account</p>
+              <p className="Delete" onClick={deleteUser} style={{ cursor: 'pointer' }}>
                 Delete
               </p>
             </div>
-            <p className='container Linked_Account_Text1  w-75'>
+            <p className="container Linked_Account_Text1">
               Lorem Ipsum is simply dummy text of the printing and typesetting industry
             </p>
             {showButton ? (
-              <Button
-                className='Save_btn '
-                variant='outlined '
-                style={{ color: ' white', background: 'rgba(230, 9, 101, 1)' }}
-                onClick={updateUserData}
-              >
-                Save Changes
-              </Button>
+              <div className="profile_changes_div">
+                <Button
+                  className="Save_btn "
+                  variant="outlined "
+                  style={{ color: ' white', background: 'rgba(230, 9, 101, 1)' }}
+                  onClick={updateUserData}>
+                  Save Changes
+                </Button>
+              </div>
             ) : (
               ''
             )}

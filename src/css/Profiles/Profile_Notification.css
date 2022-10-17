@@ -1,138 +1,90 @@
-.heading {
-    display: flex;
-    width: 100%;
-    padding: 8% 8% 2% 8%;
-    justify-content: space-between;
-}
-
-.content {
-    width: 80%;
-    display: flex;
-    flex-direction: column;
-}
-
-.Buttonbox {
-    width: 50%;
-    /* padding: 5% ; */
-    display: flex;
-    justify-content: center;
-    align-self: flex-end;
-    /* font-weight: 700 !important; */
-    line-height: 2;
-
-}
-
-.Buttonbox button {
-    /* padding: 2% 7%; */
-    color: #E60965;
-    font-weight: 700 !important;
-    background-color: #fff;
-    border-radius: 10px;
-    border: 2px solid #CCCCCC;
-    outline: none;
-    margin-right: 5%;
-    width: 100%;
-}
-
 .Notifications_Title {
-    color: #000000;
-    font-weight: 600;
-    font-size: 30px;
+  color: #000000;
+  font-weight: 600;
+  font-size: 30px;
+  margin: 0 !important;
 }
 
 .Notifications_Sub_Title {
-    font-weight: 500;
-    color: #828282;
+  font-weight: 500;
+  color: #828282;
 }
 
-
-.Profile_Notification_Phone_Number_div {
-
-    margin-left: 7%;
-    display: flex;
-    justify-content: space-between;
-    /* margin-top: 4%; */
-    width: 73% !important;
+.address_heading {
+  margin: 0 !important;
 }
-
+.MuiAutocomplete-inputRoot {
+  border-radius: 10px !important;
+}
 label {
-    display: flex;
-    align-items: center;
+  display: flex;
+  align-items: center;
 }
 
 .Notification_List_heading {
-    font-style: normal;
-    font-weight: 600;
-    font-size: 22px;
-    line-height: 33px;
-    color: #16161E;
-    margin: 0;
-    padding-bottom: 1%;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 25px;
+  color: #16161e;
+  margin: 0;
+  padding-bottom: 1%;
 }
 
 .Notification_List_Sub_heading {
-    font-style: normal;
-    font-weight: 400;
-    font-size: 18px;
-    /* line-height: 18px; */
-    color: #828282;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 18px;
+  /* line-height: 18px; */
+  color: #828282;
+  margin: 0 !important;
 }
 
-@media screen and (max-width:600px) {
-    .heading {
-        flex-direction: column;
-    }
+@media screen and (max-width: 600px) {
+  .Buttonbox {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+  }
+  label {
+    width: fit-content;
+    margin: 0 !important;
+  }
 
-    .Buttonbox {
-        width: 100%;
-        display: flex;
-        justify-content: flex-start;
-    }
+  .First_Name1 {
+    margin-left: -20% !important;
+  }
 
-    .Profile_Notification_Phone_Number_div {
-        flex-direction: column;
-    }
+  .Switch {
+    margin-left: 5% !important;
+  }
 
-    label {
-        width: fit-content;
-        margin: 0 !important;
-    }
+  .Notification_List_heading {
+    font-style: normal;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 33px;
+    color: #16161e;
+    margin: 0;
+    padding-bottom: 1%;
+  }
 
-    .First_Name1 {
-        margin-left: -20% !important;
-    }
+  .Notification_List_Sub_heading {
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    color: #828282;
+  }
 
-    .Switch {
-        margin-left: 5% !important;
-    }
+  .Notifications_Title {
+    color: #000000;
+    font-weight: 700;
+    font-size: 25px;
+  }
 
-    .Notification_List_heading {
-        font-style: normal;
-        font-weight: 600;
-        font-size: 18px;
-        line-height: 33px;
-        color: #16161E;
-        margin: 0;
-        padding-bottom: 1%;
-    }
-
-    .Notification_List_Sub_heading {
-        font-style: normal;
-        font-weight: 400;
-        font-size: 14px;
-        color: #828282;
-    }
-
-    .Notifications_Title {
-        color: #000000;
-        font-weight: 700;
-        font-size: 25px;
-    }
-
-    .Notifications_Sub_Title {
-        font-weight: 500;
-        font-size: 16px;
-        color: #828282;
-    }
-
+  .Notifications_Sub_Title {
+    font-weight: 500;
+    font-size: 16px;
+    color: #828282;
+  }
 }

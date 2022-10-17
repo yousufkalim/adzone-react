@@ -1,70 +1,67 @@
 /* Importing all CSS files */
-@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
-@import url("./container/index.css");
-@import url("./components/Home/Header.css");
-@import url("./components/common/Navbars.css");
-@import url("./components/Home/Slider.css");
-@import url("../css/Add Details css/SlideMenu.css");
+/* @import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap'); */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap');
+/* @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&display=swap'); */
+/* @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap'); */
+@import url('./container/index.css');
+@import url('./components/Home/Header.css');
+@import url('./components/common/Navbars.css');
+@import url('./components/Home/Slider.css');
+@import url('../css/Add Details css/SlideMenu.css');
 
-@import url("./components/Home/Carts.css");
-@import url("./components/Home/PopularSales.css");
-@import url("./components/Home/PopularStore.css");
-@import url("./components/Home/AppAdd.css");
-@import url("./components/common/Footer.css");
-@import url("../css/Add Details css/Perbar.css");
-@import url("../css/Add Details css/RelatesStores.css");
-@import url("../css/Add Details css/Trending_upto.css");
-@import url("../css/Add Details css/LocationSlider.css");
-@import url("../css/Add Details css/AddDetailsMedia_Quearies.css");
-@import url("./components/common/popular_Sales/Popular_Sales_Cards.css");
-@import url("./components/common/popular_Store/popular_Store_Cards.css");
-@import url("./components/summer_Sale/sale_Header.css");
-@import url("./components/favorite_Sale/favorite_Sale_Header.css");
-@import url("./components/favorite_Store/favorite_Store_Header.css");
-@import url("./components/choose_Interest/choose_Interest.css");
-@import url("./components/common/LoadMore.css");
-@import url("./components//Search/SearchAds.css");
-@import url("./components//Search/SearchStores.css");
-@import url("./components/Notifications/Notifications.css");
-@import url("./components/StoreDetails/storeInformation.css");
-@import url("./components/salepage/salesPageHeader.css");
-@import url("./container/SearchAll.css");
-@import url("./container/Search404.css");
+@import url('./components/Home/Carts.css');
+@import url('./components/Home/PopularSales.css');
+@import url('./components/Home/PopularStore.css');
+@import url('./components/Home/AppAdd.css');
+@import url('./components/common/Footer.css');
+@import url('../css/Add Details css/Perbar.css');
+@import url('../css/Add Details css/RelatesStores.css');
+@import url('../css/Add Details css/Trending_upto.css');
+@import url('../css/Add Details css/LocationSlider.css');
+@import url('../css/Add Details css/AddDetailsMedia_Quearies.css');
+@import url('./components/common/popular_Sales/Popular_Sales_Cards.css');
+@import url('./components/common/popular_Store/popular_Store_Cards.css');
+@import url('./components/summer_Sale/sale_Header.css');
+@import url('./components/favorite_Sale/favorite_Sale_Header.css');
+@import url('./components/favorite_Store/favorite_Store_Header.css');
+@import url('./components/choose_Interest/choose_Interest.css');
+@import url('./components/common/LoadMore.css');
+@import url('./components//Search/SearchAds.css');
+@import url('./components//Search/SearchStores.css');
+@import url('./components/Notifications/Notifications.css');
+@import url('./components/StoreDetails/storeInformation.css');
+@import url('./components/salepage/salesPageHeader.css');
+@import url('./container/SearchAll.css');
+@import url('./container/Search404.css');
 /* @import url("./components/common/Profile/Profile_Slidebar.css"); */
-@import url("./container/ProfileAddress.css");
-@import url("./components/Popup.css");
+@import url('./container/ProfileAddress.css');
+@import url('./components/Popup.css');
 
-@import url("./components/TermsAndConditions/Terms.css");
+@import url('./components/TermsAndConditions/Terms.css');
 /* @import url("./components/notifications/Notifications.css"); */
 
-
-@import url("../css/Cards/Sale_Card.css");
+@import url('../css/Cards/Sale_Card.css');
 @import url('../css/TermAndConditions.css');
 @import url('../css/Profiles//Profile.css');
 @import url('../css/Profiles//Profile_Password.css');
 @import url('../css/Profiles//Profile_Notification.css');
 @import url('../css/Profiles//Side_Bar_Menu_ProfileSection.css');
 
-
-
-
-
-
 /* Defaults */
 * {
-    padding: 0;
-    margin: 0;
-    box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
 }
 
 body {
-    overflow-x: hidden !important;
+  overflow-x: hidden !important;
+  font-family: 'Poppins' !important;
 }
 
 /* Primary Variables */
 :root {
-
-    --primary: "green";
+  --primary: 'green';
 }
 
 /* input:-webkit-autofill,

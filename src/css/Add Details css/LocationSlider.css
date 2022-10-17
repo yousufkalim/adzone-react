@@ -1,280 +1,303 @@
 .dull_div {
-
-    position: relative;
+  position: relative;
+}
+.react-multi-carousel-track {
+  margin: auto !important;
 }
 
 .you_May {
-    font-style: normal;
-    font-weight: 600;
-    font-size: 28px;
-    line-height: 48px;
-    display: flex;
-    align-items: center;
-    color: #16161E;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 28px;
+  line-height: 48px;
+  display: flex;
+  align-items: center;
+  color: #16161e;
+  width: 82%;
+  margin: auto;
+  padding-top: 2%;
+  padding-left: 0 !important;
 }
 
 .py-3 .react-multiple-carousel__arrow {
-    background: #FFFFFF;
-    box-shadow: 0px 3px 12px rgba(140, 138, 138, 0.15);
-
+  background: #ffffff;
+  box-shadow: 0px 3px 12px rgba(140, 138, 138, 0.15);
 }
 
 .py-3 .react-multiple-carousel__arrow--left {
-    display: none;
+  display: none;
 }
 
 .py-3 .react-multiple-carousel__arrow::before {
-    color: rgba(249, 72, 146, 1);
-
+  color: rgba(249, 72, 146, 1);
 }
 
 .py-3 .react-multiple-carousel__arrow:hover {
-    background: none;
+  background: none;
 }
 
 .Pia_Text_with_JunaidJamshaid_Card_Text {
-    margin-left: 3%;
+  margin-left: 3%;
 }
 
 .locationyou {
-    width: 285px;
-    height: 48px;
-    font-style: normal;
-    font-weight: 600;
-    font-size: 32px;
-    line-height: 48px;
-    display: flex;
-    align-items: center;
-    color: #16161E;
-
+  width: 285px;
+  height: 48px;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 48px;
+  display: flex;
+  align-items: center;
+  color: #16161e;
 }
 
 .loctioncardsediting {
-    display: flex;
-    justify-content: space-around;
-    flex-wrap: wrap;
-    margin-top: 10px;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin-top: 10px;
 }
 
 .j {
-    font-style: normal;
-    font-weight: 500;
-    font-size: 14px;
-    line-height: 30px;
-    color: #16161E;
-
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 30px;
+  color: #16161e;
 }
 
 .JunaidJamshaid_Card_Text {
-    margin-top: -1%;
-    font-size: 19px;
+  margin-top: -1%;
+  font-size: 19px;
 }
 
 .trending_Card_Tags {
-    width: 47%;
-    position: absolute;
-    top: 6%;
+  width: 47%;
+  position: absolute;
+  top: 6%;
 }
 
 .PIA_Card {
-    margin-top: -9%;
+  margin-top: -9%;
 }
 
 .card {
-    border-radius: 20px;
-    box-shadow: 0px 3px 12px rgba(140, 138, 138, 0.15);
-    border: none;
-    width: 100%;
-    height: 32%;
+  border-radius: 20px;
+  box-shadow: 0px 3px 12px rgba(140, 138, 138, 0.15);
+  border: none;
+  width: 100%;
+  height: 32%;
 }
 
 .Loaction_slider_Image_Box {
-    position: relative;
-
+  position: relative;
 }
 
 .Loaction_slider_Image_Text {
-    position: absolute;
-    bottom: 13%;
-    left: 5%;
+  position: absolute;
+  bottom: 13%;
+  left: 5%;
 }
 
 .card_Heart {
-    position: absolute;
-    right: 6%;
-    top: 9%;
-    bottom: 0%;
-    width: 35px;
+  position: absolute;
+  right: 6%;
+  top: 9%;
+  bottom: 0%;
+  width: 35px;
 }
 
 .UptoText_White {
-    font-weight: 700;
-    font-size: 18px;
-    line-height: 5px;
-    color: #FFFFFF;
-
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 5px;
+  color: #ffffff;
 }
 
 .Card_Date {
-    font-style: normal;
-    font-weight: 500;
-    font-size: 16px;
-    line-height: 5px;
-    color: #FFFFFF;
-
-
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 5px;
+  color: #ffffff;
 }
 
 .Loaction_Slider_Main_Div {
-
-    position: relative;
-
+  position: relative;
+  width: 93%;
+  margin-left: auto;
+}
+.Loaction_Slider_Main_Div2 {
+  position: relative;
+  width: 100%;
+  margin-left: auto;
 }
 
 .Location_sliderMoving_div {
-
-    position: relative;
-
-
+  position: relative;
 }
 
 .opacity {
-    position: absolute;
-    width: 9%;
-    height: 100%;
-    z-index: 100;
-    background: linear-gradient(259.5deg, #FFFFFF 23.68%, rgba(255, 255, 255, 0.97) 57.91%, rgba(255, 255, 255, 0.95) 63.31%, rgba(255, 255, 255, 0.94) 69.63%, rgba(255, 255, 255, 0.93) 76.43%, rgba(255, 255, 255, 0.91) 83.33%, rgba(255, 255, 255, 0.87) 87.05%, rgba(255, 255, 255, 0.87) 91.36%, rgba(255, 255, 255, 0.87) 95.64%, rgba(255, 255, 255, 0.87) 104.03%, rgba(255, 255, 255, 0.87) 109.29%);
-    transform: rotate(-180deg);
+  position: absolute;
+  width: 9%;
+  height: 100%;
+  z-index: 100;
+  background: linear-gradient(
+    259.5deg,
+    #ffffff 23.68%,
+    rgba(255, 255, 255, 0.97) 57.91%,
+    rgba(255, 255, 255, 0.95) 63.31%,
+    rgba(255, 255, 255, 0.94) 69.63%,
+    rgba(255, 255, 255, 0.93) 76.43%,
+    rgba(255, 255, 255, 0.91) 83.33%,
+    rgba(255, 255, 255, 0.87) 87.05%,
+    rgba(255, 255, 255, 0.87) 91.36%,
+    rgba(255, 255, 255, 0.87) 95.64%,
+    rgba(255, 255, 255, 0.87) 104.03%,
+    rgba(255, 255, 255, 0.87) 109.29%
+  );
+  transform: rotate(-180deg);
 }
 
 .opacity2 {
-    position: absolute !important;
-    top: 0 !important;
-    right: 0;
-    width: 9%;
-    height: 100%;
-    z-index: 100;
-    background: linear-gradient(259.5deg, #FFFFFF 23.68%, rgba(255, 255, 255, 0.97) 57.91%, rgba(255, 255, 255, 0.95) 63.31%, rgba(255, 255, 255, 0.94) 69.63%, rgba(255, 255, 255, 0.93) 76.43%, rgba(255, 255, 255, 0.91) 83.33%, rgba(255, 255, 255, 0.87) 87.05%, rgba(255, 255, 255, 0.87) 91.36%, rgba(255, 255, 255, 0.87) 95.64%, rgba(255, 255, 255, 0.87) 104.03%, rgba(255, 255, 255, 0.87) 109.29%);
-    transform: rotate(-180deg);
-
+  position: absolute !important;
+  top: 0 !important;
+  right: 0;
+  width: 9%;
+  height: 100%;
+  z-index: 100;
+  background: linear-gradient(
+    259.5deg,
+    #ffffff 23.68%,
+    rgba(255, 255, 255, 0.97) 57.91%,
+    rgba(255, 255, 255, 0.95) 63.31%,
+    rgba(255, 255, 255, 0.94) 69.63%,
+    rgba(255, 255, 255, 0.93) 76.43%,
+    rgba(255, 255, 255, 0.91) 83.33%,
+    rgba(255, 255, 255, 0.87) 87.05%,
+    rgba(255, 255, 255, 0.87) 91.36%,
+    rgba(255, 255, 255, 0.87) 95.64%,
+    rgba(255, 255, 255, 0.87) 104.03%,
+    rgba(255, 255, 255, 0.87) 109.29%
+  );
+  transform: rotate(-180deg);
 }
 
 .opacity3 {
-    position: absolute !important;
-    top: 0 !important;
-    right: 0;
-    width: 9%;
-    height: 100%;
-    z-index: 100;
-    background: linear-gradient(259.5deg, #FFFFFF 23.68%, rgba(255, 255, 255, 0.97) 57.91%, rgba(255, 255, 255, 0.95) 63.31%, rgba(255, 255, 255, 0.94) 69.63%, rgba(255, 255, 255, 0.93) 76.43%, rgba(255, 255, 255, 0.91) 83.33%, rgba(255, 255, 255, 0.87) 87.05%, rgba(255, 255, 255, 0.87) 91.36%, rgba(255, 255, 255, 0.87) 95.64%, rgba(255, 255, 255, 0.87) 104.03%, rgba(255, 255, 255, 0.87) 109.29%);
-    transform: rotate(-180deg);
-
+  position: absolute !important;
+  top: 0 !important;
+  right: 0;
+  width: 9%;
+  height: 100%;
+  z-index: 100;
+  background: linear-gradient(
+    259.5deg,
+    #ffffff 23.68%,
+    rgba(255, 255, 255, 0.97) 57.91%,
+    rgba(255, 255, 255, 0.95) 63.31%,
+    rgba(255, 255, 255, 0.94) 69.63%,
+    rgba(255, 255, 255, 0.93) 76.43%,
+    rgba(255, 255, 255, 0.91) 83.33%,
+    rgba(255, 255, 255, 0.87) 87.05%,
+    rgba(255, 255, 255, 0.87) 91.36%,
+    rgba(255, 255, 255, 0.87) 95.64%,
+    rgba(255, 255, 255, 0.87) 104.03%,
+    rgba(255, 255, 255, 0.87) 109.29%
+  );
+  transform: rotate(-180deg);
 }
 
 @media screen and (max-width: 500px) {
+  .opacity2 {
+    display: none;
+  }
 
-    .opacity2 {
-        display: none;
-    }
+  .opacity {
+    display: none;
+  }
 
-    .opacity {
-        display: none;
-    }
+  .PIA_Card {
+    margin-top: -4% !important;
+  }
 
-
-    .PIA_Card {
-        margin-top: -4% !important;
-    }
-
-    .Location_sliderMoving_div {
-        position: relative;
-        width: 75% !important;
-        left: 0% !important;
-
-    }
-
-
+  .Location_sliderMoving_div {
+    position: relative;
+    width: 75% !important;
+    left: 0% !important;
+  }
 }
-
 
 @media screen and (max-width: 1024px) {
-    .Location_sliderMoving_div {
-        position: relative;
-        width: 100%;
+  .Location_sliderMoving_div {
+    position: relative;
+    width: 100%;
 
-        left: 50%;
+    left: 50%;
+  }
 
-    }
-
-    .j {
-        font-style: normal;
-        font-weight: 500;
-        font-size: 14px !important;
-        line-height: 30px;
-        color: #16161E;
-
-    }
-
-    .JunaidJamshaid_Card_Text {
-        margin-top: -1% !important;
-        font-size: 19px !important;
-    }
-}
-
-@media screen and (max-width: 1281px) {}
-
-.j {
+  .j {
     font-style: normal;
     font-weight: 500;
-    font-size: 12px;
+    font-size: 14px !important;
     line-height: 30px;
-    color: #16161E;
+    color: #16161e;
+  }
 
+  .JunaidJamshaid_Card_Text {
+    margin-top: -1% !important;
+    font-size: 19px !important;
+  }
+}
+
+@media screen and (max-width: 1281px) {
+}
+
+.j {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 30px;
+  color: #16161e;
 }
 
 .JunaidJamshaid_Card_Text {
-    margin-top: -1%;
-    font-size: 16px;
+  margin-top: -1%;
+  font-size: 16px;
 }
 
-
 @media screen and (max-width: 1281px) {
-    .j {
-        font-style: normal;
-        font-weight: 500;
-        font-size: 11px;
-        line-height: 30px;
-        color: #16161E;
+  .j {
+    font-style: normal;
+    font-weight: 500;
+    font-size: 11px;
+    line-height: 30px;
+    color: #16161e;
+  }
 
-    }
-
-    .JunaidJamshaid_Card_Text {
-        margin-top: -1%;
-        font-size: 14px;
-    }
+  .JunaidJamshaid_Card_Text {
+    margin-top: -1%;
+    font-size: 14px;
+  }
 }
 
 @media screen and (max-width: 1028px) {
-    .j {
-        font-style: normal;
-        font-weight: 500;
-        font-size: 11px;
-        line-height: 30px;
-        color: #16161E;
+  .j {
+    font-style: normal;
+    font-weight: 500;
+    font-size: 11px;
+    line-height: 30px;
+    color: #16161e;
+  }
 
-    }
-
-    .JunaidJamshaid_Card_Text {
-        margin-top: -1%;
-        font-size: 12px;
-    }
+  .JunaidJamshaid_Card_Text {
+    margin-top: -1%;
+    font-size: 12px;
+  }
 }
 
 @media screen and (max-width: 900px) {
-
-
-
-    .opacity3 {
-        display: none;
-    }
+  .opacity3 {
+    display: none;
+  }
 }

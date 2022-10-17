@@ -1,44 +1,33 @@
 .Perbar_Text_Size {
-    width: 80% !important;
-    margin-left: 10% !important;
-    font-size: 1rem;
-    margin-top: 3%;
-    font-weight: bold;
+  width: 80% !important;
+  margin-left: 10% !important;
+  font-size: 1rem;
+  padding: 25px 0 15px 0;
+  font-weight: bold;
 }
 
 @media screen and (max-width: 776px) {
+  .css-1gqyz35-MuiTypography-root {
+    font-weight: 500 !important;
+    font-size: 0.8rem !important;
 
+    width: 100% !important;
+  }
 
-    .css-1gqyz35-MuiTypography-root {
-        font-weight: 500 !important;
-        font-size: 0.8rem !important;
-
-
-
-        width: 100% !important;
-    }
-
-
-    .GreaterSign {
-        font-size: 1.5rem !important;
-
-    }
+  .GreaterSign {
+    font-size: 1.5rem !important;
+  }
 }
 
 @media screen and (max-width: 660px) {
+  .css-1gqyz35-MuiTypography-root {
+    font-weight: 500 !important;
+    font-size: 0.6rem !important;
 
+    width: 100% !important;
+  }
 
-    .css-1gqyz35-MuiTypography-root {
-        font-weight: 500 !important;
-        font-size: 0.6rem !important;
-
-
-
-        width: 100% !important;
-    }
-
-    .GreaterSign {
-        font-size: 1rem !important;
-
-    }
+  .GreaterSign {
+    font-size: 1rem !important;
+  }
 }
