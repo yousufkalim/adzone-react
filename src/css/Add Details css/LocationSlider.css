@@ -1,14 +1,14 @@
 .dull_div {
   position: relative;
 }
-.react-multi-carousel-track {
+/* .react-multi-carousel-track {
   margin: auto !important;
-}
+} */
 
 .you_May {
   font-style: normal;
   font-weight: 600;
-  font-size: 28px;
+  font-size: 32px;
   line-height: 48px;
   display: flex;
   align-items: center;
@@ -132,6 +132,9 @@
   position: relative;
   width: 100%;
   margin-left: auto;
+}
+.add_adrs_div {
+  margin-bottom: 15%;
 }
 
 .Location_sliderMoving_div {
