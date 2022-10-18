@@ -42,10 +42,11 @@
 
 @import url('../css/Cards/Sale_Card.css');
 @import url('../css/TermAndConditions.css');
-@import url('../css/Profiles//Profile.css');
-@import url('../css/Profiles//Profile_Password.css');
-@import url('../css/Profiles//Profile_Notification.css');
-@import url('../css/Profiles//Side_Bar_Menu_ProfileSection.css');
+@import url('../css/Profiles/Profile.css');
+@import url('../css/Profiles/Profile_Password.css');
+@import url('../css/Profiles/Profile_Notification.css');
+@import url('../css/Profiles/Side_Bar_Menu_ProfileSection.css');
+@import url('../css/ResponsiveFooter.css');
 
 /* Defaults */
 * {

@@ -50,6 +50,10 @@
   display: flex;
   align-items: center;
 }
+.navigationText {
+  padding-left: 9px;
+  padding-right: 20px;
+}
 .navigationText1 {
   font-size: 11px;
   color: #828282;
@@ -109,7 +113,7 @@ a[aria-expanded='true']::before {
   cursor: pointer;
 }
 .flag_Link {
-  margin-left: 1%;
+  margin-left: 35px;
 }
 .flag {
   display: flex;
@@ -148,6 +152,14 @@ a[aria-expanded='true']::before {
   font-size: 16px !important;
 
   color: #828282 !important;
+}
+@media screen and (min-width: 1000px) and (max-width: 1200px) {
+  .navbar_ {
+    padding: 1% 3% 1% 6% !important;
+  }
+  .form-control {
+    font-size: 13px !important;
+  }
 }
 @media screen and (max-width: 1380px) {
   .navbar_ {

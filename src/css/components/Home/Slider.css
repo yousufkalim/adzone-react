@@ -3,6 +3,9 @@
   width: 100%;
   margin: auto;
 }
+/* .css-mhc70k-MuiGrid-root {
+  justify-content: space-evenly !important;
+} */
 .carousel_Slider_Sub_Div {
   margin-top: 1%;
 }
@@ -30,9 +33,9 @@
   background-color: #fafafa;
   border-radius: 20px;
   color: #16161e;
-  font-weight: 700;
-  font-size: 14px;
-  padding: 3%;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 5px 0;
 }
 .sliderCarousal .react-multiple-carousel__arrow {
   background: none;
@@ -47,7 +50,9 @@
 .sliderCarousal .react-multiple-carousel__arrow::before {
   color: #e60965;
 }
-
+.main_Slider {
+  margin-left: 15px !important;
+}
 @media screen and (max-width: 1150px) {
   .slider_Data_Image {
     width: 15%;
@@ -73,7 +78,10 @@
 }
 @media screen and (max-width: 650px) {
   .slider_Data_Brand_Name {
-    font-size: 12px;
+    font-size: 8px;
+  }
+  .main_Slider {
+    margin-left: 0px !important;
   }
 }
 @media screen and (max-width: 420px) {

@@ -6,7 +6,7 @@
 }
 .popular_Sales_Heading {
   color: #16161e;
-  font-weight: 700;
+  font-weight: 600;
   font-size: 40px;
   line-height: 25px !important;
 }
@@ -44,6 +44,14 @@
   .popular_Sales_Line {
     width: 20%;
   }
+  .popular_Sales_Main {
+    padding-top: 40px;
+  }
+  .popular_Sales_Heading,
+  .popular_Store_Heading {
+    font-size: 30px !important;
+    line-height: 14px !important;
+  }
 }
 @media screen and (max-width: 600px) {
   .popular_Sales_Heading {
@@ -51,5 +59,11 @@
   }
   .popular_Sales_Desc {
     font-size: 14px;
+  }
+  .popular_Sales_Main {
+    padding-top: 35px;
+  }
+  .popular_Sales_Description {
+    font-size: 16px;
   }
 }
