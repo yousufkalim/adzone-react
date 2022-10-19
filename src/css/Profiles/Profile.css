@@ -125,12 +125,8 @@ label {
   border-radius: 10px;
   height: 50px;
 }
-/* .googleIcon_{
-    width: 85% !important;
-} */
 .googleButtonText_ {
   color: #fff;
-  /* padding-top: 2%; */
   font-weight: 600;
   margin: 0 !important;
 }
@@ -335,6 +331,7 @@ label {
 @media screen and (max-width: 768px) {
   .googleIcon {
     margin-left: 6%;
+    height: 100% !important;
   }
 
   .form-row {
