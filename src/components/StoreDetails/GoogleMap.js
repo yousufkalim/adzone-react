@@ -15,7 +15,9 @@ function Map(props) {
   return (
     // Important! Always set the container height explicitly
     <div>
-      <p style={{ padding: '3% 0 1% 9%', fontWeight: '700', fontSize: '24px', color: '#16161E' }}>
+      <p
+        className="locationTitle"
+        style={{ padding: '3% 0 1% 9%', fontWeight: '600', fontSize: '32px', color: '#16161E' }}>
         Locations
       </p>
       <div style={{ height: '80vh', width: '100%', padding: '0 9%' }} className="location_div">

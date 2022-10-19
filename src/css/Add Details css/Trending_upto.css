@@ -105,9 +105,8 @@
 .vector_Arrow_pink {
   margin-left: -4%;
 }
-
-.PIA_box {
-  width: 90%;
+.MuiTypography-body1 {
+  font-size: 14px !important;
 }
 @media screen and (max-width: 1200px) {
   .upto_50 {

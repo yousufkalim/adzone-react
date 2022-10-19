@@ -1,6 +1,5 @@
 .Side_Menu_PIA_text {
   width: 291px;
-  height: 66px;
   margin-left: 4%;
   font-style: normal;
   font-weight: 400;
@@ -124,7 +123,7 @@
 
 .PIA_Box {
   width: 98%;
-  margin-top: 5%;
+  margin-top: 20px;
 }
 
 .Lahore {
@@ -227,7 +226,6 @@
     font-size: 15px;
   }
   .Side_Menu_PIA_text {
-    height: inherit !important;
     font-size: 16px;
     line-height: 23px;
   }
@@ -281,7 +279,6 @@
   }
   .Side_Menu_PIA_text {
     font-size: 16px;
-    height: inherit;
   }
   .Summer_Date {
     margin-bottom: 0 !important;
@@ -342,7 +339,6 @@
     font-size: 16px;
     width: 100% !important;
     margin-left: 10px;
-    height: inherit;
   }
   .Cancel_Div {
     padding: 12px 0;

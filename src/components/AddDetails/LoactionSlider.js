@@ -82,7 +82,7 @@ const Sliderlocation = props => {
                       <img src={SaleImg1} class="card-img-top card_Image " alt="..." />
 
                       <div className="Loaction_slider_Image_Text">
-                        <p className="card-text UptoText_White   ">{obj.sale_description}</p>
+                        <p className="card-text UptoText_White">{obj.sale_description}</p>
                         <p className="card-text Card_Date ">{`${moment(
                           obj?.sale_date.start_date
                         ).format('DD-MMMM')} ${moment(obj?.sale_date.end_date).format(

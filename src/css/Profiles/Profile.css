@@ -284,6 +284,9 @@ label {
 .Input_Label {
   font-weight: 500 !important;
 }
+.location_div {
+  height: 578px !important;
+}
 @media screen and (min-width: 768px) and (max-width: 2582px) {
   .Visible {
     visibility: hidden;
@@ -516,5 +519,8 @@ label {
   }
   .Noti_span {
     font-size: 16px !important;
+  }
+  .locationTitle {
+    font-size: 25px !important;
   }
 }

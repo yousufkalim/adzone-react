@@ -144,10 +144,10 @@
     width: 90%;
   }
   .storeCardTextDiv > h1 {
-    font-size: 18px;
+    font-size: 18px !important;
   }
   .storeCard_Text_Location_Text {
-    font-size: 13px;
+    font-size: 13px !important;
   }
   .footer_Image {
     height: 50vh;

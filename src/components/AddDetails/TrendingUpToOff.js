@@ -72,12 +72,12 @@ function TrendingUpToOff(props) {
 
             <p className="lorem_Text_in_Summer_sale">{props?.addDetail?.brand?.about}</p>
             <div className="d-flex justify-content-between PIA_box ">
-              <div className="d-flex ">
+              <div className="d-flex align-items-center">
                 <img src={Perbar[1].Locationicons} className="img-fluid " alt="..." />
                 {}
                 <p className="Side_Menu_PIA_text">
                   {props?.addDetail?.brand?.stores[0].location.area}{' '}
-                  <p style={{ fontWeight: '600' }}>
+                  <p className="Lahore" style={{ fontWeight: '600' }}>
                     {' '}
                     {props?.addDetail?.brand?.stores[0].location.city}
                   </p>

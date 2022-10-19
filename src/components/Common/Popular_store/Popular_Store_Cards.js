@@ -45,7 +45,10 @@ const Popualar_Store_Cards = props => {
   };
 
   return (
-    <div className="Popualar_Store_Cards_Main_Div">
+    <div
+      className={`Popualar_Store_Cards_Main_Div ${
+        history.location.pathname.includes('/storedetail') && 'storMargin'
+      }`}>
       {props.data?.length > 0 && (
         <Grid container spacing={2} className="Popualar_Stores_Cards_Div">
           {props?.data?.map((obj, index) => {

@@ -83,6 +83,9 @@
   margin-left: -20%;
   margin-top: 38px;
 }
+.storMargin {
+  margin-bottom: 12% !important;
+}
 
 @media screen and (max-width: 900px) {
   .Popualar_Stores_Cards_Div {
