@@ -28,7 +28,7 @@ function Favorite_Stores() {
     <div>
       <Appbar />
       <Favorite_Store_Header />
-      <div className="cardsPaddingCss" style={{ border: '1px solid red' }}>
+      <div className="cardsPaddingCss storMargin">
         <Popualar_Store_Cards data={favoriteStores} />
       </div>
       <Footer />

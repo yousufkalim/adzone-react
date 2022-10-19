@@ -9,6 +9,7 @@ import heartIcon from '../../../assets/Popular_Sales_Cards_Data/Heart.svg';
 import locationIconCard from '../../../assets/Popular_Sales_Cards_Data/locationIconCard.svg';
 import FillHeart from '../../../assets/Popular_Store_Cards_Data/fillHeartIcon.svg';
 import Drawer from '@mui/material/Drawer';
+import { useHistory } from 'react-router-dom';
 
 import API from '../../../api';
 
@@ -26,6 +27,8 @@ const Popualar_Sales_Cards = props => {
   const [state, setState] = React.useState({});
 
   const [user, setUser] = useState(JSON.parse(localStorage.getItem('user')));
+
+  const history = useHistory();
 
   const toggleDrawer = (anchor, open) => event => {
     if (event.type === 'keydown' && (event.key === 'Tab' || event.key === 'Shift')) {
@@ -49,7 +52,10 @@ const Popualar_Sales_Cards = props => {
   };
 
   return (
-    <div className="Popualar_Sales_Cards_Main_Div">
+    <div
+      className={`Popualar_Sales_Cards_Main_Div ${
+        history.location.pathname.includes('/favoritesales') && 'storMargin'
+      }`}>
       <Grid container spacing={2} className="Popualar_Sales_Cards_Div">
         {console.log('fgjh', props?.data)}
         {props?.data?.ads?.map((obj, index) => {

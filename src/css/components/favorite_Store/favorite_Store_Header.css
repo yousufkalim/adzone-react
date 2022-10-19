@@ -13,6 +13,7 @@
   width: 8%;
   border-radius: 50px;
   padding: 0.2%;
+  opacity: 1 !important;
 }
 .favorite_Store_Description {
   font-size: 18px;

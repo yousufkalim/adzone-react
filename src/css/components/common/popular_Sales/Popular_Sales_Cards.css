@@ -101,7 +101,7 @@
   font-size: 16px;
   font-weight: 500;
 }
-@media screen and (min-width: 901px) and (max-width: 1201px) {
+@media screen and (min-width: 901px) and (max-width: 1551px) {
   .discountTextDiv h1 {
     font-size: 16px !important;
     line-height: 11px;
@@ -162,6 +162,7 @@
     font-size: 18px;
     font-weight: 500;
     margin: 0;
+    line-height: 30px !important;
   }
   .discountTextDiv h2 {
     font-weight: 400;
