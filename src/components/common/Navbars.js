@@ -373,11 +373,12 @@ function Navbars() {
             anchorOrigin={{ horizontal: 'right', vertical: 'bottom' }}>
             <MenuItem onClick={handleProfile}>
               <Avatar />
-              <div>
+              <div className="PR_user">
                 <p style={{ margin: '0', fontSize: '16px', color: '#E60965', fontWeight: '600' }}>
                   {user ? user.name : 'No user'}
                 </p>
-                <p style={{ margin: '0', fontSize: '14px', color: '#828282' }}>
+                <p
+                  style={{ margin: '0', fontSize: '14px', color: '#828282', paddingBottom: '5px' }}>
                   {user ? user.email : 'No email found'}
                 </p>
               </div>
@@ -389,7 +390,7 @@ function Navbars() {
                 <Favorite />
               </ListItemIcon>
               Favorite
-              <span className="rightArrow" style={{ marginLeft: 'auto' }}>
+              <span className="rightArrow" style={{ marginLeft: 'auto', marginRight: '10px' }}>
                 <img src={RightArrow} alt="" />
               </span>
             </MenuItem>

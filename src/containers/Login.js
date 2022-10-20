@@ -139,7 +139,7 @@ export default function Login() {
                       onClick={handleClickShowPassword}
                       onMouseDown={handleMouseDownPassword}
                       edge="end">
-                      {values.showPassword ? <VisibilityOff /> : <Visibility />}
+                      {values.showPassword ? <Visibility /> : <VisibilityOff />}
                     </IconButton>
                   </div>
                   <div style={{ display: 'flex', justifyContent: 'flex-end', width: '90%' }}>

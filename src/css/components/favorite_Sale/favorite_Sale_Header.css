@@ -1,3 +1,12 @@
+.css-6l1npj-MuiTypography-root,
+.css-yo4kh7-MuiTypography-root {
+  font-family: 'Poppins' !important;
+}
+.css-7zfzsu-MuiPaper-root-MuiMenu-paper-MuiPaper-root-MuiPopover-paper .MuiAvatar-root {
+  width: 50px !important;
+  height: 50px !important;
+  margin-right: 15px !important;
+}
 .favorite_Header_Main {
   text-align: center;
   padding-top: 4%;
