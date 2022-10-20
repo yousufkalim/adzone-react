@@ -272,7 +272,7 @@ label {
 .Profile_Notification_Phone_Number_div {
   display: flex;
   justify-content: space-between;
-  width: 80% !important;
+  width: 90% !important;
   margin: auto;
 }
 .location_div > div > div {
@@ -313,7 +313,7 @@ label {
     font-size: 16px;
   }
   .address {
-    font-size: 25px;
+    font-size: 20px;
     margin: 0 !important;
   }
   .mapBox {
@@ -325,9 +325,6 @@ label {
     flex-direction: column;
     margin-top: 1rem !important;
     width: 100% !important;
-  }
-  .heading {
-    width: 100%;
   }
 }
 @media screen and (max-width: 768px) {
@@ -420,15 +417,20 @@ label {
   .currentLocation,
   .otherAddresses,
   .Notifications_Title {
-    font-size: 20px !important;
+    font-size: 18px !important;
     padding-top: 10px;
+  }
+  .phoneDiv {
+    margin-top: 0;
   }
   .currentLocation,
   .otherAddresses {
     font-size: 18px !important;
   }
   .Buttonbox button {
-    height: 44px;
+    height: 38px;
+    font-size: 12px;
+    padding: 0px 7px;
   }
   .map_img {
     width: 4rem !important;
@@ -446,6 +448,7 @@ label {
 
   .heading {
     width: 90% !important;
+    margin: 0 auto !important;
   }
   .location_div {
     margin-bottom: 20px !important;

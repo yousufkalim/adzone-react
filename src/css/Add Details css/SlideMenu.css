@@ -3,7 +3,7 @@
   margin-left: 4%;
   font-style: normal;
   font-weight: 400;
-  font-size: 22px;
+  font-size: 23px;
   line-height: 28px;
   color: #828282;
   margin-bottom: 0 !important;
@@ -197,7 +197,7 @@
     line-height: 60px !important;
   }
 }
-@media screen and (min-width: 801px) and (max-width: 1240px) {
+@media screen and (min-width: 801px) and (max-width: 1440px) {
   .Side_Menu_lorem_text {
     width: auto !important;
     font-size: 14px;
@@ -336,7 +336,7 @@
     font-size: 18px;
   }
   .Side_Menu_PIA_text {
-    font-size: 16px;
+    font-size: 14px;
     width: 100% !important;
     margin-left: 10px;
   }

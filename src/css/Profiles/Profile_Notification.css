@@ -1,13 +1,14 @@
 .Notifications_Title {
   color: #000000;
   font-weight: 600;
-  font-size: 30px;
+  font-size: 32px;
   margin: 0 !important;
 }
 
 .Notifications_Sub_Title {
   font-weight: 500;
   color: #828282;
+  font-size: 18px;
 }
 
 .address_heading {
@@ -62,7 +63,7 @@ label {
   .Notification_List_heading {
     font-style: normal;
     font-weight: 600;
-    font-size: 18px;
+    font-size: 16px;
     line-height: 33px;
     color: #16161e;
     margin: 0;
