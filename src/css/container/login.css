@@ -127,7 +127,7 @@
   border-radius: 10px !important;
   text-transform: initial !important;
   margin-top: 2% !important;
-  padding: 0 10% !important;
+  padding: 0 6% !important;
   height: 50px !important;
   font-size: 20px !important;
   font-weight: 600 !important;
@@ -273,13 +273,49 @@
   margin-bottom: 0 !important;
   font-weight: 600;
   cursor: pointer;
+  font-size: 16px;
 }
 .googleIcon {
   width: 70% !important;
 }
 @media screen and (max-width: 1366px) {
   .googleIcon {
-    width: 85%;
+    width: 85% !important;
+  }
+}
+@media screen and (min-width: 901px) and (max-width: 1201px) {
+  .GL_icon {
+    width: 20% !important;
+  }
+  .googleButtonText {
+    font-size: 15px;
+  }
+  .googleButton_ {
+    height: 42px;
+  }
+  .LoginButton {
+    height: 42px !important;
+    font-size: 16px !important;
+  }
+  .loginTitle {
+    font-size: 23px !important;
+  }
+  .loginFieldTitle {
+    font-size: 16px;
+  }
+}
+@media screen and (max-width: 968px) {
+  .loginTitle {
+    font-size: 22px !important;
+  }
+  .GL_icon {
+    width: 20% !important;
+  }
+  .footerBottomDiv {
+    position: inherit !important;
+    right: inherit !important;
+    bottom: inherit !important;
+    margin-top: 20px !important;
   }
 }
 @media screen and (max-width: 768px) {
@@ -313,7 +349,7 @@
     padding: 0 !important;
   }
   .GL_icon {
-    width: 19%;
+    width: 19% !important;
   }
   .loginFieldTitle {
     font-size: 16px;
@@ -323,8 +359,8 @@
     font-size: 15px !important;
   }
   .footerBottomDiv {
-    bottom: 0%;
-    right: 39%;
+    position: inherit !important;
+    right: inherit;
   }
 }
 @media screen and (max-width: 600px) {
@@ -338,6 +374,7 @@
   }
   .loginTitle {
     font-size: 18px !important;
+    padding: 10px 0 !important;
   }
   .closeIcon {
     display: none;
@@ -352,7 +389,7 @@
     margin: 3% 5% 20% 11%;
   }
   .SignupDiv {
-    margin: 2% 0% 10% 10%;
+    margin: 2% 0% 15% 10%;
   }
   .SignupFooterText {
     margin-bottom: 10px;
@@ -361,9 +398,8 @@
     margin-bottom: 10px !important;
   }
   .footerBottomDiv {
-    position: absolute;
-    bottom: 0;
-    right: 0;
+    position: inherit !important;
+    right: inherit;
     width: 100%;
   }
   .LoginLeftDiv {
