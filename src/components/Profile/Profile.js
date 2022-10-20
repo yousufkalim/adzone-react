@@ -67,7 +67,7 @@ const USerProfile = () => {
                 <div className="col-12 col-ms-6 col-md-6 col-xl-6 col-lg-6   ">
                   {/*-----------User Section--------------  */}
                   <div className="User">
-                    <p className="User_Name  ">{user ? user.name : 'John Doe'}</p>
+                    <p className="User_Name">{user ? user.name : 'John Doe'}</p>
                     <p className="Member">
                       Member Since:{' '}
                       {`${moment(user ? user.createdAt : 'No date found').format('YYYY')}`}

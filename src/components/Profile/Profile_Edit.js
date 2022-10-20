@@ -20,7 +20,7 @@ const Profile_Edit = () => {
               <div className="row">
                 <div className="col-12 col-ms-6 col-md-6 col-xl-6 col-lg-6   ">
                   <div className="User">
-                    <p className="User_Name  ">Elisha Lazar </p>
+                    <p className="User_Name">Elisha Lazar </p>
                     <p className="Member">Member Since: 2021</p>
                   </div>
                 </div>
