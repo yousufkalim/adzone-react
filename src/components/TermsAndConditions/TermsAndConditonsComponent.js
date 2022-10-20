@@ -5,7 +5,7 @@ export default function TermsAndConditions() {
     <>
       <div className="termsMainDiv">
         <div>
-          <h4>What is Lorem Ipsum?</h4>
+          <h4 className="trms_h4">What is Lorem Ipsum?</h4>
           <p className="termsDescription">
             {' '}
             Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum
@@ -23,7 +23,7 @@ export default function TermsAndConditions() {
           </p>
         </div>
         <div>
-          <h4>Why do we use it</h4>
+          <h4 className="trms_h4">Why do we use it</h4>
           <p className="termsDescription">
             {' '}
             Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum
@@ -41,7 +41,7 @@ export default function TermsAndConditions() {
           </p>
         </div>{' '}
         <div>
-          <h4>Where can i get?</h4>
+          <h4 className="trms_h4">Where can i get?</h4>
           <p className="termsDescription">
             {' '}
             Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum
@@ -59,7 +59,7 @@ export default function TermsAndConditions() {
           </p>
         </div>{' '}
         <div>
-          <h4>The standard Lorem Ipsum?</h4>
+          <h4 className="trms_h4">The standard Lorem Ipsum?</h4>
           <p className="termsDescription">
             {' '}
             Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum
@@ -68,7 +68,7 @@ export default function TermsAndConditions() {
           </p>
         </div>{' '}
         <div>
-          <h4> Lorem Ipsum?</h4>
+          <h4 className="trms_h4"> Lorem Ipsum?</h4>
           <p className="termsDescription">
             {' '}
             Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum
@@ -77,7 +77,7 @@ export default function TermsAndConditions() {
           </p>
         </div>{' '}
         <div>
-          <h4>Where does it come?</h4>
+          <h4 className="trms_h4">Where does it come?</h4>
           <p className="termsDescription">
             {' '}
             Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum
@@ -95,7 +95,7 @@ export default function TermsAndConditions() {
           </p>
         </div>
         <div>
-          <h4>The standard chunk of Lorem Ipsum?</h4>
+          <h4 className="trms_h4">The standard chunk of Lorem Ipsum?</h4>
           <p className="termsDescription">
             {' '}
             Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum
@@ -113,7 +113,7 @@ export default function TermsAndConditions() {
           </p>
         </div>
         <div>
-          <h4>It has survived not only five?</h4>
+          <h4 className="trms_h4">It has survived not only five?</h4>
           <p className="termsDescription">
             {' '}
             Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum

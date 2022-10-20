@@ -9,35 +9,39 @@
   background-size: 41%;
   background-repeat: no-repeat;
   background-position: top;
+  margin-bottom: 14%;
 }
 /* .react-multi-carousel-item {
   width: 891px !important;
 } */
 .TermsAndConditions {
   font-weight: bolder;
-  font-size: 2.5rem;
+  font-size: 48px;
   display: flex;
   justify-content: center;
   width: 100%;
   padding-top: 2%;
+  font-weight: 600 !important;
 }
 
 .Privacy_headind {
-  font-size: 1.3rem;
-  font-weight: bolder;
-  margin-bottom: 0 !important;
+  font-size: 28px;
+  font-weight: 500;
+  margin-bottom: 5px !important;
 }
 
 .Privacy_Sub_headind {
   color: #a0a0a0;
-  font-size: 1.2rem;
+  font-size: 20px;
+  font-weight: 500;
 }
 
 .Privacy_Text {
   text-align: center;
   display: flex;
   width: 50%;
-  font-size: 1.2rem;
+  font-size: 24px;
+  font-weight: 500 !important;
   color: #a0a0a0;
 }
 
