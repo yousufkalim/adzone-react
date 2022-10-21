@@ -116,7 +116,7 @@ const USerProfile = () => {
               </div>
             </div>
             <hr style={{ width: '95%' }} />
-            <div className="container Input_width ">
+            <div className=" Input_width ">
               {/* ----------<form>-------------- */}
 
               <div class="form-row d-flex justify-content-between mt-4">

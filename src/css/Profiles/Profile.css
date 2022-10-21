@@ -293,6 +293,10 @@ label {
 .location_div {
   height: 578px !important;
 }
+.Input_width {
+  width: 95% !important;
+  margin: auto;
+}
 @media screen and (min-width: 768px) and (max-width: 2582px) {
   .Visible {
     visibility: hidden;
