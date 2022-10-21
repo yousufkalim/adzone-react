@@ -154,6 +154,9 @@ a[aria-expanded='true']::before {
   color: #828282 !important;
   overflow: scroll !important;
 }
+.NavMenuItems::-webkit-scrollbar {
+  width: 0;
+}
 .PR_user {
   overflow-x: scroll;
 }

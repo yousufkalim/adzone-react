@@ -17,7 +17,7 @@ function Map(props) {
     <div>
       <p
         className="locationTitle"
-        style={{ padding: '3% 0 1% 9%', fontWeight: '600', fontSize: '32px', color: '#16161E' }}>
+        style={{ padding: '2% 0 1% 9%', fontWeight: '600', fontSize: '32px', color: '#16161E' }}>
         Locations
       </p>
       <div style={{ height: '80vh', width: '100%', padding: '0 9%' }} className="location_div">

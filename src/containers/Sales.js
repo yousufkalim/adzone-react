@@ -26,7 +26,7 @@ export default function Sales() {
         heading="Sales"
         description="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text."
       />
-      <div style={{ paddingBottom: '10%' }} className="salesMainDiv">
+      <div style={{ paddingBottom: '15%' }} className="salesMainDiv">
         <StoreDetailCarousel
           data={addBySaleType}
           desktopitems={3}

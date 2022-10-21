@@ -3,7 +3,7 @@
   margin-left: 4%;
   font-style: normal;
   font-weight: 400;
-  font-size: 23px;
+  font-size: 22px;
   line-height: 28px;
   color: #828282;
   margin-bottom: 0 !important;
@@ -121,8 +121,8 @@
   padding-top: 20px;
 }
 
-.PIA_Box {
-  width: 98%;
+.PIA_box {
+  width: 86% !important;
   margin-top: 20px;
 }
 
@@ -178,7 +178,7 @@
   line-height: 27px;
 }
 .Upto_and_Date {
-  padding-top: 15px;
+  padding-top: 17px;
 }
 @media screen and (min-width: 1440px) and (max-width: 1600px) {
   .summer_center {

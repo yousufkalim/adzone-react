@@ -13,7 +13,7 @@
 }
 .saleDescription {
   font-weight: 400;
-  font-size: 14px;
+  font-size: 18px;
   text-align: center;
   color: #828282;
   width: 50%;
@@ -22,5 +22,8 @@
 @media screen and (max-width: 600px) {
   .salesMainDiv {
     padding-left: 0 !important;
+  }
+  .saleDescription {
+    font-size: 14px;
   }
 }
