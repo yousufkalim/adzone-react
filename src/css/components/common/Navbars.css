@@ -157,9 +157,9 @@ a[aria-expanded='true']::before {
 .NavMenuItems::-webkit-scrollbar {
   width: 0;
 }
-.PR_user {
+/* .PR_user {
   overflow-x: scroll;
-}
+} */
 .PR_user::-webkit-scrollbar {
   width: 0px;
 }
