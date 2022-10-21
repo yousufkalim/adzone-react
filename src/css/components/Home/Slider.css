@@ -53,6 +53,11 @@
 .main_Slider {
   margin-left: 15px !important;
 }
+@media screen and (min-width: 1201px) and (max-width: 1600px) {
+  .slider_Data {
+    font-size: 14px;
+  }
+}
 @media screen and (max-width: 1150px) {
   .slider_Data_Image {
     width: 15%;

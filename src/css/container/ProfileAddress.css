@@ -101,7 +101,7 @@ iframe {
   width: 100%;
   border-radius: 10px;
 }
-@media screen and (max-width: 1024px) {
+@media screen and (max-width: 1200px) {
   .mapAlign {
     flex-direction: column;
   }
@@ -112,6 +112,7 @@ iframe {
   }
   .heading {
     flex-direction: column;
+    width: 100% !important;
   }
   .Buttonbox {
     align-self: flex-start;

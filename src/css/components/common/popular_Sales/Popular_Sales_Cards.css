@@ -130,7 +130,7 @@
   .trending_Text_Desc,
   .sale_Text_Desc,
   .store_Text_Desc {
-    font-size: 10px;
+    font-size: 12px !important;
   }
   .popular_Sales_Main {
     padding-top: 44px;
@@ -148,9 +148,6 @@
   }
   .storeCard_Text_Location_Text {
     font-size: 13px !important;
-  }
-  .footer_Image {
-    height: 50vh;
   }
 }
 @media screen and (max-width: 900px) {

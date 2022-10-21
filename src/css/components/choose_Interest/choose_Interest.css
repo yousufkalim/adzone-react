@@ -9,8 +9,7 @@
 }
 .description p {
   font-weight: 700;
-  font-size: 40px;
-  line-height: 0px;
+  font-size: 24px;
 }
 .css-zqojyr {
   width: 58% !important;
@@ -160,14 +159,14 @@
   .carousel-button-group {
     margin-top: -15%;
   }
-}
-@media screen and (max-width: 600px) {
   .imageTextDescription p {
     font-size: 10px;
     margin-top: 15%;
   }
   .imageTextIcon {
     width: 14%;
+  }
+  .react-multi-carousel-track {
   }
 }
 @media screen and (max-width: 480px) {

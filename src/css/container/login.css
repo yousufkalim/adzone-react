@@ -137,8 +137,11 @@
 .empty {
   height: 1px;
   background: #c0c0c0;
-  width: 40%;
+  width: 43%;
   margin-top: 6%;
+}
+.sign_up_form {
+  margin-top: 4%;
 }
 
 .orDiv {

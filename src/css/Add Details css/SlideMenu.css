@@ -49,7 +49,7 @@
   align-items: center;
   background: rgba(230, 9, 101, 0.1);
   border-radius: 10px;
-  width: 25%;
+  width: 18%;
   color: #e60965;
   padding: 1% 1% 1% 2%;
   font-size: 16px;
@@ -180,23 +180,20 @@
 .Upto_and_Date {
   padding-top: 15px;
 }
-
-@media screen and (min-width: 9401px) and (max-width: 1336px) {
-  .Celender_width {
-    width: 30% !important;
+@media screen and (min-width: 1440px) and (max-width: 1600px) {
+  .summer_center {
+    width: 21%;
   }
-
-  .celender {
-    width: 10% !important;
+  .Side_Menu_PIA_text {
+    font-size: 18px;
   }
-  .blk_friday {
-    width: 34% !important;
-  }
-  .upto_50 {
-    font-size: 30px !important;
-    line-height: 60px !important;
+  .footerBottomDiv {
+    position: absolute;
+    bottom: 0%;
+    right: 37%;
   }
 }
+
 @media screen and (min-width: 801px) and (max-width: 1440px) {
   .Side_Menu_lorem_text {
     width: auto !important;

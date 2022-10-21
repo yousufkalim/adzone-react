@@ -2,6 +2,12 @@
   width: 100%;
   /* margin-bottom: 5% !important; */
 }
+.css-1rwt2y5-MuiButtonBase-root-MuiButton-root,
+.MuiInputBase-input,
+.MuiSvgIcon-root,
+.css-1w1rijm-MuiButtonBase-root-MuiButton-root:hover {
+  font-family: 'Poppins' !important;
+}
 .Linked_Account_Div {
   width: 80%;
   margin: auto;
@@ -274,6 +280,7 @@ label {
   justify-content: space-between;
   width: 90% !important;
   margin: auto;
+  padding-right: 3.6%;
 }
 .location_div > div > div {
   border-radius: 20px !important;
@@ -447,7 +454,7 @@ label {
   }
 
   .heading {
-    width: 90% !important;
+    width: 100% !important;
     margin: 0 auto !important;
   }
   .location_div {

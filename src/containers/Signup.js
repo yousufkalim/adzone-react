@@ -99,7 +99,7 @@ export default function Signup() {
               <div className="empty"></div>
             </div>
 
-            <div style={{ marginTop: '2%' }}>
+            <div className="sign_up_form">
               <p className="loginFieldTitle">Name</p>
               <input
                 type="text"
