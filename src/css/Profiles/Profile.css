@@ -2,6 +2,13 @@
   width: 100%;
   /* margin-bottom: 5% !important; */
 }
+
+.css-1rwt2y5-MuiButtonBase-root-MuiButton-root,
+.MuiInputBase-input,
+.MuiSvgIcon-root,
+.css-1w1rijm-MuiButtonBase-root-MuiButton-root:hover {
+  font-family: 'Poppins' !important;
+}
 .Linked_Account_Div {
   width: 80%;
   margin: auto;
@@ -14,7 +21,7 @@
 .Account {
   font-style: normal;
   font-weight: 600;
-  font-size: 20px;
+  font-size: 23px !important;
 }
 
 .User {
@@ -25,9 +32,9 @@
 
 .User_Name {
   font-style: normal;
-  font-weight: 700 !important;
-  font-size: 2rem;
-  line-height: 60px;
+  font-weight: 600 !important;
+  font-size: 40px;
+  line-height: 60px !important;
   color: #202020;
 }
 
@@ -38,6 +45,7 @@
   font-size: 20px;
   color: #5e5c5f;
   margin-top: -7% !important;
+  line-height: 50px !important;
 }
 
 .col-6 {
@@ -125,17 +133,13 @@ label {
   border-radius: 10px;
   height: 50px;
 }
-/* .googleIcon_{
-    width: 85% !important;
-} */
 .googleButtonText_ {
   color: #fff;
-  /* padding-top: 2%; */
   font-weight: 600;
   margin: 0 !important;
 }
 .Delete {
-  font-weight: 700;
+  font-weight: 600;
   font-size: 18px;
   color: #e60965;
   margin-right: 8%;
@@ -196,7 +200,7 @@ label {
 .Remove_Title {
   font-style: normal;
   font-weight: 600;
-  font-size: 15px;
+  font-size: 18px !important;
   text-align: center;
   color: #e60965;
   cursor: pointer;
@@ -234,8 +238,8 @@ label {
 .Linked_Account_Title {
   font-family: 'Poppins';
   font-style: normal;
-  font-weight: 900;
-  font-size: 21px;
+  font-weight: 600;
+  font-size: 22px;
   line-height: 33px;
   color: #16161e;
 }
@@ -244,7 +248,7 @@ label {
   font-family: 'Poppins';
   font-style: normal;
   font-weight: 400;
-  font-size: 15px;
+  font-size: 18px;
   margin-top: -1%;
   color: #828282;
 }
@@ -275,14 +279,23 @@ label {
 .Profile_Notification_Phone_Number_div {
   display: flex;
   justify-content: space-between;
-  width: 80% !important;
+  width: 90% !important;
   margin: auto;
+  padding-right: 3.6%;
 }
 .location_div > div > div {
   border-radius: 20px !important;
 }
 .Input_Label {
   font-weight: 500 !important;
+  font-size: 22px !important;
+}
+.location_div {
+  height: 578px !important;
+}
+.Input_width {
+  width: 95% !important;
+  margin: auto;
 }
 @media screen and (min-width: 768px) and (max-width: 2582px) {
   .Visible {
@@ -312,7 +325,7 @@ label {
     font-size: 16px;
   }
   .address {
-    font-size: 25px;
+    font-size: 20px;
     margin: 0 !important;
   }
   .mapBox {
@@ -325,13 +338,11 @@ label {
     margin-top: 1rem !important;
     width: 100% !important;
   }
-  .heading {
-    width: 100%;
-  }
 }
 @media screen and (max-width: 768px) {
   .googleIcon {
     margin-left: 6%;
+    height: 100% !important;
   }
 
   .form-row {
@@ -372,11 +383,12 @@ label {
   .User_Name {
     font-size: 20px;
     line-height: 39px;
-    margin: 0 0 5px 0;
+    margin: 0;
     text-align: center;
   }
   .Member {
     text-align: center;
+    font-size: 16px;
   }
   .ProfileBox {
     text-align: left;
@@ -417,15 +429,20 @@ label {
   .currentLocation,
   .otherAddresses,
   .Notifications_Title {
-    font-size: 20px !important;
+    font-size: 18px !important;
     padding-top: 10px;
+  }
+  .phoneDiv {
+    margin-top: 0;
   }
   .currentLocation,
   .otherAddresses {
     font-size: 18px !important;
   }
   .Buttonbox button {
-    height: 44px;
+    height: 38px;
+    font-size: 12px;
+    padding: 0px 7px;
   }
   .map_img {
     width: 4rem !important;
@@ -442,7 +459,8 @@ label {
   }
 
   .heading {
-    width: 90% !important;
+    width: 100% !important;
+    margin: 0 auto !important;
   }
   .location_div {
     margin-bottom: 20px !important;
@@ -457,6 +475,9 @@ label {
   .storeAboutUs {
     font-size: 20px !important;
   }
+  .Input_Label {
+    font-size: 16px !important;
+  }
 }
 @media screen and (max-width: 600px) {
   .Input_width {
@@ -468,6 +489,7 @@ label {
   }
   .Input_Label {
     margin-top: 5% !important;
+    font-size: 16px !important;
   }
   .Linked_Account_Sub_Title {
     width: 100% !important;
@@ -482,7 +504,7 @@ label {
   }
   .Linked_Account_Title {
     margin: 0;
-    font-size: 20px;
+    font-size: 18px;
     padding: 0 !important;
   }
   .form-row {
@@ -516,5 +538,8 @@ label {
   }
   .Noti_span {
     font-size: 16px !important;
+  }
+  .locationTitle {
+    font-size: 25px !important;
   }
 }

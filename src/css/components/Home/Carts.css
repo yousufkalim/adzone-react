@@ -12,6 +12,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+  font-family: 'Poppins' !important;
 }
 .saleTextMain {
   line-height: 14px;
@@ -19,13 +20,14 @@
 }
 .saleText {
   font-weight: 700;
-  font-size: 24px;
+  font-size: 24px !important;
   color: #ffffff;
+  padding-bottom: 0px;
 }
 .sale_Text_Desc {
   font-weight: 400;
-  font-size: 16px;
-  line-height: 16px;
+  font-size: 16px !important;
+  line-height: 20px;
   color: #ffffff;
 }
 .cartTrending {
@@ -35,6 +37,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+  font-family: 'Poppins' !important;
 }
 .trendingTextMain {
   line-height: 14px;
@@ -42,13 +45,14 @@
 }
 .trendingText {
   font-weight: 700;
-  font-size: 24px;
+  font-size: 24px !important;
   color: #ffffff;
+  padding-bottom: 0px;
 }
 .trending_Text_Desc {
   font-weight: 400;
-  font-size: 16px;
-  line-height: 16px;
+  font-size: 16px !important;
+  line-height: 20px;
   color: #ffffff;
 }
 .cartStore {
@@ -58,6 +62,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+  font-family: 'Poppins' !important;
 }
 .storeTextMain {
   line-height: 14px;
@@ -65,18 +70,34 @@
 }
 .storeText {
   font-weight: 700;
-  font-size: 24px;
+  font-size: 24px !important;
   color: #ffffff;
+  padding-bottom: 0px;
 }
 .store_Text_Desc {
   font-weight: 400;
-  font-size: 16px;
-  line-height: 16px;
+  font-size: 16px !important;
+  line-height: 20px;
   color: #ffffff;
 }
 @media screen and (max-width: 500px) {
   .Popualar_Stores_Cards_Div {
     display: flex;
     justify-content: center;
+  }
+  .cartsImage {
+    height: 68px;
+  }
+  .saleText,
+  .trendingText,
+  .storeText {
+    font-size: 20px;
+    margin-bottom: 9px !important;
+  }
+  .cartTrending,
+  .cartSale,
+  .cartStore {
+    padding: 12px;
+    border-radius: 10px;
   }
 }

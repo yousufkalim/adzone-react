@@ -15,15 +15,27 @@
   left: 0;
   top: 4%;
 }
-
+.blk_friday {
+  display: flex;
+  align-items: center;
+  background: rgba(230, 9, 101, 0.1);
+  border-radius: 10px;
+  color: #e60965;
+  padding: 1% 1% 1% 2%;
+  font-size: 16px;
+  width: 20%;
+}
+.blk_friday_p {
+  padding-left: 10px;
+}
 .upto_50 {
   font-weight: 700;
-  font-size: 32px;
+  font-size: 40px;
   line-height: 60px;
   color: #e60965;
   font-style: normal;
   margin: 0 !important;
-  padding: 7px 0px;
+  padding: 12px 0px;
 }
 
 .calender {
@@ -31,14 +43,6 @@
   margin-top: -5px;
   align-items: center;
   padding: 7px 0;
-}
-.summer_Date {
-  margin-bottom: 0 !important;
-  margin-left: 10px !important;
-  font-weight: 600;
-  font-size: 18px;
-  line-height: 27px;
-  color: #828282;
 }
 
 .upto_off_logo {
@@ -51,15 +55,15 @@
 
 .BandTitle {
   font-style: normal;
-  font-weight: 700;
-  font-size: 18px;
+  font-weight: 600;
+  font-size: 20px;
   color: #16161e;
   margin-bottom: 0 !important;
 }
 
 .clothingText {
   font-weight: 500;
-  font-size: 14px;
+  font-size: 18px;
   line-height: 27px;
   color: #828282;
   margin-left: 12%;
@@ -79,7 +83,7 @@
 .lorem_Text_in_Summer_sale {
   font-style: normal;
   font-weight: 400;
-
+  font-size: 20px;
   line-height: 30px;
   color: #828282;
   width: 86%;
@@ -92,7 +96,7 @@
   margin-left: 4%;
   font-style: normal;
   font-weight: 400;
-  font-size: 16px;
+  font-size: 22px;
   line-height: 33px;
   color: #828282;
   margin-top: 4%;
@@ -101,11 +105,12 @@
 .vector_Arrow_pink {
   margin-left: -4%;
 }
-
-.PIA_box {
-  width: 90%;
+@media screen and (max-width: 1200px) {
+  .upto_50 {
+    font-size: 30px;
+    line-height: 42px;
+  }
 }
-
 @media screen and (max-width: 992px) {
   .Banner_Main_Image {
     position: relative !important;
@@ -120,7 +125,9 @@
   }
 
   .upto_50 {
-    margin-left: 7%;
+    font-size: 25px;
+    line-height: 42px;
+    padding: 12px 22px;
   }
 
   .calender {
@@ -135,6 +142,7 @@
   .lorem_Text_in_Summer_sale {
     margin-left: 9%;
     width: 80%;
+    font-size: 16px;
   }
 
   .PIA_box {
@@ -145,10 +153,28 @@
   .upto_off_logo {
     margin-left: 8%;
   }
+  .vectorAR {
+    width: 30px !important;
+  }
+  .clothingText {
+    font-size: 16px;
+  }
+  .Summer_Date2 {
+    font-size: 12px;
+  }
+  .BandTitle {
+    font-size: 18px;
+  }
 }
 
 @media screen and (max-width: 998px) {
   .tag_Img {
     width: 26%;
+  }
+  .blk_friday {
+    font-size: 14px;
+    width: 50% !important;
+    margin-left: 19px;
+    margin-top: 19px;
   }
 }

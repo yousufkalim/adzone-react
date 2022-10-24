@@ -3,12 +3,34 @@
   background-repeat: no-repeat;
   background-size: 100% 56%;
   background-position: center;
-  padding: 0 0 20px 0 !important;
+  padding: 0 0 15% 0 !important;
   width: 90%;
   margin: auto;
 }
 .termsDescription {
-  font-size: 14px;
+  font-size: 18px;
   color: #a0a0a0;
   margin-bottom: 2rem !important;
+}
+.trms_h4 {
+  font-size: 28px !important;
+}
+@media screen and (max-width: 600px) {
+  .salesHeading {
+    font-size: 22px !important;
+  }
+  .trms_h4 {
+    font-size: 18px !important;
+  }
+  .termsDescription {
+    font-size: 14px;
+  }
+}
+@media screen and (max-width: 900px) {
+  .salesHeading {
+    font-size: 25px !important;
+  }
+  .trms_h4 {
+    font-size: 20px !important;
+  }
 }

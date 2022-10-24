@@ -1,10 +1,9 @@
 .Side_Menu_PIA_text {
   width: 291px;
-  height: 66px;
   margin-left: 4%;
   font-style: normal;
   font-weight: 400;
-  font-size: 18px;
+  font-size: 22px;
   line-height: 28px;
   color: #828282;
   margin-bottom: 0 !important;
@@ -15,6 +14,7 @@
 }
 .upTo_off_logo_box {
   align-items: center !important;
+  padding: 7px 0 6px 10px;
 }
 
 .css-1160xiw-MuiPaper-root-MuiDrawer-paper {
@@ -49,28 +49,22 @@
   align-items: center;
   background: rgba(230, 9, 101, 0.1);
   border-radius: 10px;
-  width: 25%;
+  width: 18%;
   color: #e60965;
   padding: 1% 1% 1% 2%;
-  font-size: 18px;
+  font-size: 16px;
 }
-
 .trends_Menu {
   width: 20%;
   position: absolute !important;
-
   top: 5%;
 }
-
 .celender {
-  width: 50px;
-  /* width: 20%;
-  margin-left: -5%;
-  margin-top: -8% !important; */
+  width: 25px;
+  height: 25px !important;
 }
 .summer_Menu {
   width: 20%;
-
   margin-left: 2%;
 }
 .Celender_width {
@@ -79,14 +73,14 @@
 }
 
 .upto_Text {
-  font-weight: 700;
-  font-size: 25px;
+  font-weight: 600;
+  font-size: 30px;
   line-height: 60px;
   color: #e60965;
   font-style: normal;
 }
 .Logo_bandName {
-  margin-left: 10px !important;
+  margin-left: 15px !important;
 }
 
 .JunaidJamshaid {
@@ -120,16 +114,16 @@
 .Side_Menu_lorem_text {
   font-style: normal;
   font-weight: 400;
-  font-size: 16px;
+  font-size: 20px;
   line-height: 30px;
   color: #828282;
   padding: 0 10px;
   padding-top: 20px;
 }
 
-.PIA_Box {
-  width: 98%;
-  margin-top: 5%;
+.PIA_box {
+  width: 86% !important;
+  margin-top: 20px;
 }
 
 .Lahore {
@@ -167,38 +161,48 @@
   margin-top: -9%;
   margin-left: 4%;
 }
-/* .summer_Date {
-  color: #828282 !important;
-  font-style: normal;
-  font-weight: 600 !important;
-  font-size: 14px !;
-  line-height: 27px;
-  margin-left: 13px;
-  margin-top: 15px;
-} */
 .Summer_Date {
   color: #828282 !important;
   font-weight: 600 !important;
   margin-bottom: 0 !important;
-  margin-left: 10px;
+  font-size: 20px;
+  margin-left: 10px !important;
+  line-height: 27px;
+}
+.Summer_Date2 {
+  color: #828282 !important;
+  font-weight: 600 !important;
+  margin-bottom: 0 !important;
+  font-size: 18px;
+  margin-left: 10px !important;
+  line-height: 27px;
+}
+.Upto_and_Date {
+  padding-top: 17px;
+}
+@media screen and (min-width: 1440px) and (max-width: 1600px) {
+  .summer_center {
+    width: 21%;
+  }
+  .Side_Menu_PIA_text {
+    font-size: 18px;
+  }
+  .footerBottomDiv {
+    position: absolute;
+    bottom: 0%;
+    right: 37%;
+  }
 }
 
-@media screen and (min-width: 9401px) and (max-width: 1336px) {
-  .Celender_width {
-    width: 30% !important;
-  }
-
-  .celender {
-    width: 10% !important;
-  }
-}
-@media screen and (min-width: 801px) and (max-width: 1240px) {
+@media screen and (min-width: 801px) and (max-width: 1440px) {
   .Side_Menu_lorem_text {
     width: auto !important;
     font-size: 14px;
     line-height: 25px;
   }
-
+  .blk_friday {
+    width: 28% !important;
+  }
   .side_Menuimg {
     position: relative;
     width: 100% !important;
@@ -207,6 +211,20 @@
   }
   .summer_center {
     width: 40%;
+  }
+  .upto_Text {
+    font-size: 18px;
+    margin-bottom: 0 !important;
+    line-height: 42px;
+  }
+  .Summer_Date {
+    margin-bottom: 0 !important;
+    margin-left: 10px;
+    font-size: 15px;
+  }
+  .Side_Menu_PIA_text {
+    font-size: 16px;
+    line-height: 23px;
   }
 }
 
@@ -217,12 +235,6 @@
   .Celender_width {
     width: 100% !important;
   }
-
-  .celender {
-    width: 4%;
-    margin-left: 3%;
-  }
-
   .trends_Menu {
     width: 30%;
   }
@@ -257,6 +269,7 @@
   .upto_Text {
     font-size: 18px;
     margin-bottom: 0 !important;
+    line-height: 32px;
   }
   .JunaidJamshaid {
     font-size: 18px;
@@ -267,6 +280,7 @@
   .Summer_Date {
     margin-bottom: 0 !important;
     margin-left: 10px;
+    font-size: 15px;
   }
   .celender {
     width: 10%;
@@ -275,12 +289,20 @@
   .Celender_width {
     display: flex !important;
     align-items: center !important;
-    padding: 10px 0;
+    padding: 15px 0 20px 0;
   }
 }
 @media screen and (max-width: 600px) {
+  .location_Box {
+    width: 60px;
+  }
+  .Side_Menu_lorem_text {
+    font-size: 16px;
+    line-height: 24px;
+  }
   .Upto_and_Date {
     flex-direction: column;
+    padding-top: 0;
   }
   .celender {
     width: 10%;
@@ -289,17 +311,19 @@
   .Celender_width {
     display: flex !important;
     align-items: center !important;
-    padding: 10px 0;
+    padding: 7px 0 20px 0;
   }
   .Summer_Date {
     margin-bottom: 0 !important;
     margin-left: 10px;
+    font-size: 15px;
   }
   .css-1160xiw-MuiPaper-root-MuiDrawer-paper {
     width: 90%;
   }
   .summer_center {
     width: inherit;
+    font-size: 14px;
   }
   .upto_Text {
     font-size: 18px;
@@ -309,8 +333,13 @@
     font-size: 18px;
   }
   .Side_Menu_PIA_text {
-    font-size: 16px;
+    font-size: 14px;
     width: 100% !important;
+    margin-left: 10px;
+  }
+  .Cancel_Div {
+    padding: 12px 0;
+    height: 43px;
   }
 }
 @media screen and (max-width: 450px) {

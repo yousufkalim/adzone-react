@@ -18,7 +18,7 @@ function Favorite_Stores() {
   }, []);
 
   const getAllFavoriteStores = async () => {
-    await API('get', `/users/getFavouriteBrands/${user._id}`).then((res) => {
+    await API('get', `/users/getFavouriteBrands/${user._id}`).then(res => {
       setFavoriteStores(res.data.brands);
       console.log('getAllstores', res);
     });
@@ -28,7 +28,7 @@ function Favorite_Stores() {
     <div>
       <Appbar />
       <Favorite_Store_Header />
-      <div className='cardsPaddingCss'>
+      <div className="cardsPaddingCss storMargin">
         <Popualar_Store_Cards data={favoriteStores} />
       </div>
       <Footer />

@@ -1,14 +1,14 @@
 .dull_div {
   position: relative;
 }
-.react-multi-carousel-track {
+/* .react-multi-carousel-track {
   margin: auto !important;
-}
+} */
 
 .you_May {
   font-style: normal;
   font-weight: 600;
-  font-size: 28px;
+  font-size: 32px;
   line-height: 48px;
   display: flex;
   align-items: center;
@@ -38,6 +38,8 @@
 
 .Pia_Text_with_JunaidJamshaid_Card_Text {
   margin-left: 3%;
+  font-size: 16px;
+  font-weight: 500;
 }
 
 .locationyou {
@@ -69,7 +71,9 @@
 
 .JunaidJamshaid_Card_Text {
   margin-top: -1%;
-  font-size: 19px;
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 0 !important;
 }
 
 .trending_Card_Tags {
@@ -78,9 +82,9 @@
   top: 6%;
 }
 
-.PIA_Card {
+/* .PIA_Card {
   margin-top: -9%;
-}
+} */
 
 .card {
   border-radius: 20px;
@@ -109,9 +113,9 @@
 }
 
 .UptoText_White {
-  font-weight: 700;
-  font-size: 18px;
-  line-height: 5px;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 36px;
   color: #ffffff;
 }
 
@@ -132,6 +136,9 @@
   position: relative;
   width: 100%;
   margin-left: auto;
+}
+.add_adrs_div {
+  margin-bottom: 15%;
 }
 
 .Location_sliderMoving_div {
@@ -217,9 +224,9 @@
     display: none;
   }
 
-  .PIA_Card {
+  /* .PIA_Card {
     margin-top: -4% !important;
-  }
+  } */
 
   .Location_sliderMoving_div {
     position: relative;
@@ -263,7 +270,8 @@
 
 .JunaidJamshaid_Card_Text {
   margin-top: -1%;
-  font-size: 16px;
+  font-size: 20px;
+  line-height: 20px !important;
 }
 
 @media screen and (max-width: 1281px) {

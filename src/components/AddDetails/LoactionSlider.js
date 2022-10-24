@@ -44,7 +44,7 @@ const Sliderlocation = props => {
 
   return (
     <>
-      <div className="container-fluid  mt-5">
+      <div className="container-fluid mt-5">
         <div className="row">
           {/* <div className='col-1'></div> */}
           <div className="col">
@@ -52,7 +52,7 @@ const Sliderlocation = props => {
           </div>
         </div>
       </div>
-      <div>
+      <div className="add_adrs_div">
         <div className="Loaction_Slider_Main_Div2 ">
           <div className="opacity"></div>
           {props?.data?.length > 0 && (
@@ -82,7 +82,7 @@ const Sliderlocation = props => {
                       <img src={SaleImg1} class="card-img-top card_Image " alt="..." />
 
                       <div className="Loaction_slider_Image_Text">
-                        <p className="card-text UptoText_White   ">{obj.sale_description}</p>
+                        <p className="card-text UptoText_White">{obj.sale_description}</p>
                         <p className="card-text Card_Date ">{`${moment(
                           obj?.sale_date.start_date
                         ).format('DD-MMMM')} ${moment(obj?.sale_date.end_date).format(

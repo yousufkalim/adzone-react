@@ -164,6 +164,7 @@ function Choose_Interest(props) {
             arrows={false}
             renderArrowNext={true}
             autoPlay={false}
+            className="interest_carousel"
             customButtonGroup={<ButtonGroup />}>
             <Categories
               allCategories={allCategories}
@@ -171,6 +172,7 @@ function Choose_Interest(props) {
               setCategoryId={setCategoryId}
               categoryId={categoryIds}
             />
+
             <StoreCompanies allBrands={allBrands} brandId={brandId} setBrandId={setBrandId} />
             <InterestSales allSaleTypes={allSaleTypes} setSaleId={setSaleId} saleId={saleId} />
           </Carousel>

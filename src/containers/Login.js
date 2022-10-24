@@ -89,7 +89,7 @@ export default function Login() {
                 <Typography className="loginTitle">Sign in to AdZone!</Typography>
                 <div style={{ display: 'flex', marginTop: '3%' }}>
                   <div className="googleButton_" onClick={handleOpenConfirmationModal}>
-                    <div style={{ padding: '1%', width: '15%' }}>
+                    <div className="GL_icon" style={{ padding: '1%', width: '14%' }}>
                       <GoogleIcon className="googleIcon" />
                     </div>
                     <div
@@ -134,12 +134,12 @@ export default function Login() {
                       onChange={e => handleChange(e.target.name, e.target.value)}
                     />
                     <IconButton
-                      style={{ position: 'absolute', right: '12%' }}
+                      style={{ position: 'absolute', right: '12%', top: '10%' }}
                       aria-label="toggle password visibility"
                       onClick={handleClickShowPassword}
                       onMouseDown={handleMouseDownPassword}
                       edge="end">
-                      {values.showPassword ? <VisibilityOff /> : <Visibility />}
+                      {values.showPassword ? <Visibility /> : <VisibilityOff />}
                     </IconButton>
                   </div>
                   <div style={{ display: 'flex', justifyContent: 'flex-end', width: '90%' }}>

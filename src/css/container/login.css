@@ -26,6 +26,7 @@
   z-index: 1000;
   object-fit: cover !important;
   width: 100%;
+  height: 100%;
 }
 .loginMainDiv {
   /* display: flex;
@@ -50,25 +51,19 @@
 
 .loginTitle {
   font-weight: 700 !important;
-  font-size: 30px !important;
+  font-size: 36px !important;
   color: #828282;
+  font-family: 'Poppins' !important;
 }
 
 .googleButton_ {
-  /* background: #e60965 !important; */
   display: flex;
   background: #e60965;
   width: 60%;
   align-items: center;
   border-radius: 10px;
   height: 50px;
-  margin-right: 20px;
 }
-
-/* .googleButton 
-span{
-  background-color: orange;
-} */
 
 .facebookButton {
   display: flex !important;
@@ -113,7 +108,7 @@ span{
 .loginFieldTitle {
   font-style: normal;
   font-weight: 500;
-  font-size: 18px;
+  font-size: 22px;
   color: #828282;
   padding-left: 5px;
   margin-bottom: 11px;
@@ -132,15 +127,21 @@ span{
   border-radius: 10px !important;
   text-transform: initial !important;
   margin-top: 2% !important;
-  padding: 0 10% !important;
+  padding: 0 6% !important;
   height: 50px !important;
+  font-size: 20px !important;
+  font-weight: 600 !important;
+  font-family: 'Poppins' !important;
 }
 
 .empty {
   height: 1px;
   background: #c0c0c0;
-  width: 40%;
+  width: 43%;
   margin-top: 6%;
+}
+.sign_up_form {
+  margin-top: 4%;
 }
 
 .orDiv {
@@ -191,40 +192,44 @@ span{
   border-radius: 5px !important;
   width: 90%;
   padding: 2% 2% !important;
-
   text-transform: initial !important;
+  font-size: 20px !important;
+  font-weight: 600 !important;
+  font-family: 'Poppins' !important;
 }
 
 .forgotModalDescription {
-  font-weight: 300 !important;
-  font-size: 14px !important;
+  font-weight: 400 !important;
+  font-size: 18px !important;
   color: #0d0c0c !important;
   padding: 0 60px;
   margin: 0 !important;
+
+  font-family: 'Poppins' !important;
 }
 
 .forgotModalTitle {
-  font-weight: 600 !important;
+  font-weight: 700 !important;
   font-size: 32px !important;
-
+  font-family: 'Poppins' !important;
   color: #16161e !important;
 }
 
-/* .mainGrid{
-  background-image: url("../../assets/images/Waves.svg");
-} */
+.mainGrid {
+  height: 100vh !important;
+}
 
 .codeDiv {
   display: flex;
   justify-content: space-between;
   align-items: center;
   width: 70%;
+  margin-bottom: 10px;
 }
 
 .modalCodeInput {
   background: #ffffff;
   border: 1px solid #16161e;
-  /* box-shadow: 0px 2px 10px 8px rgba(249, 72, 146, 0.05); */
   border-radius: 5px;
   width: 50px;
   padding: 3% 3%;
@@ -238,6 +243,8 @@ span{
   width: 240px;
   height: 50px;
   text-transform: initial !important;
+  font-family: 'Poppins' !important;
+  font-size: 20px !important;
 }
 
 .DoitLaterButton {
@@ -246,10 +253,12 @@ span{
   width: 240px;
   height: 50px;
   font-weight: 600 !important;
+  font-size: 20px !important;
   color: #828282 !important;
   text-transform: initial !important;
   border: 2px solid #828282 !important;
   margin-right: 15px !important;
+  font-family: 'Poppins' !important;
 }
 .linkDecoration {
   text-decoration-line: none;
@@ -258,33 +267,59 @@ span{
   position: absolute;
   bottom: 4%;
   right: 37%;
-  /* display: flex;
-  flex-direction: column;
-  justify-content: flex-end; */
-  /* align-items: flex-end; */
-  /* height: 40%; */
-  /* background: red; */
 }
 .closeIcon_ {
   display: none;
 }
 .googleButtonText {
   color: #fff;
-  /* padding-top: 4%; */
   padding: 15px 30px !important;
   margin-bottom: 0 !important;
   font-weight: 600;
   cursor: pointer;
+  font-size: 16px;
 }
 .googleIcon {
   width: 70% !important;
 }
 @media screen and (max-width: 1366px) {
-  .googleButton_ {
-    height: 50px;
-  }
   .googleIcon {
-    width: 85%;
+    width: 85% !important;
+  }
+}
+@media screen and (min-width: 901px) and (max-width: 1201px) {
+  .GL_icon {
+    width: 20% !important;
+  }
+  .googleButtonText {
+    font-size: 15px;
+  }
+  .googleButton_ {
+    height: 42px;
+  }
+  .LoginButton {
+    height: 42px !important;
+    font-size: 16px !important;
+  }
+  .loginTitle {
+    font-size: 23px !important;
+  }
+  .loginFieldTitle {
+    font-size: 16px;
+  }
+}
+@media screen and (max-width: 968px) {
+  .loginTitle {
+    font-size: 22px !important;
+  }
+  .GL_icon {
+    width: 20% !important;
+  }
+  .footerBottomDiv {
+    position: inherit !important;
+    right: inherit !important;
+    bottom: inherit !important;
+    margin-top: 20px !important;
   }
 }
 @media screen and (max-width: 768px) {
@@ -306,14 +341,47 @@ span{
   .codeConfirmModal {
     width: 75% !important;
   }
+  .loginTitle {
+    font-size: 20px !important;
+  }
+  .googleButton_ {
+    height: 38px;
+  }
+  .googleButtonText {
+    font-size: 14px !important;
+    margin-top: 0%;
+    padding: 0 !important;
+  }
+  .GL_icon {
+    width: 19% !important;
+  }
+  .loginFieldTitle {
+    font-size: 16px;
+  }
+  .LoginButton {
+    height: 39px !important;
+    font-size: 15px !important;
+  }
+  .footerBottomDiv {
+    position: inherit !important;
+    right: inherit;
+  }
 }
 @media screen and (max-width: 600px) {
+  .GL_icon {
+    width: 24% !important;
+    height: 100%;
+  }
   .googleButton {
     width: 100% !important;
     font-size: 12px !important;
   }
   .loginTitle {
-    font-size: 20px !important;
+    font-size: 18px !important;
+    padding: 10px 0 !important;
+  }
+  .pass_login_p {
+    font-size: 14px !important;
   }
   .closeIcon {
     display: none;
@@ -328,7 +396,7 @@ span{
     margin: 3% 5% 20% 11%;
   }
   .SignupDiv {
-    margin: 2% 0% 10% 10%;
+    margin: 2% 0% 15% 10%;
   }
   .SignupFooterText {
     margin-bottom: 10px;
@@ -337,18 +405,17 @@ span{
     margin-bottom: 10px !important;
   }
   .footerBottomDiv {
-    position: absolute;
-    bottom: 0;
-    right: 0;
+    position: inherit !important;
+    right: inherit;
     width: 100%;
   }
   .LoginLeftDiv {
     height: 100%;
   }
   .googleButtonText {
-    font-size: 14px;
-    margin-top: 5%;
-    margin-left: 1.2rem;
+    font-size: 12px !important;
+    margin-top: 0%;
+    padding: 0 !important;
   }
   .codeDiv {
     flex-direction: column;
@@ -364,5 +431,26 @@ span{
   }
   .googleIcon {
     width: 100%;
+  }
+  .facebookButton {
+    height: 33px !important;
+  }
+  .loginFieldTitle {
+    font-size: 14px;
+    margin-bottom: 7px;
+    margin-top: 10px;
+  }
+  .inputField {
+    font-size: 13px !important;
+  }
+  .LoginButton {
+    height: 36px !important;
+    font-size: 13px !important;
+  }
+  .googleButton_ {
+    height: 32px;
+  }
+  .resetPasswordDiv {
+    margin: 8% 5% 10% 11%;
   }
 }

@@ -28,24 +28,24 @@
 .storeDomain {
   margin: 0;
   font-weight: 500;
-  font-size: 16px;
+  font-size: 20px;
   color: #828282;
   margin-left: 10px;
 }
 .storeData {
   display: flex;
   align-items: center;
-  /* padding-left: 4%; */
+  margin-bottom: 20px !important;
 }
 .saleData {
   margin: 0 0 0 15px;
   font-weight: 500;
-  font-size: 18px;
+  font-size: 24px;
   color: #16161e;
 }
 .saleType {
   font-weight: 400;
-  font-size: 14px;
+  font-size: 20px;
   color: #828282;
   margin: 0 0 0 5px;
 }
@@ -54,8 +54,8 @@
 }
 .AboutUsDetails {
   font-weight: 400;
-  font-size: 12px;
-  line-height: 20px;
+  font-size: 20px;
+  line-height: 30px;
   color: #828282;
 }
 .storeAboutUs {
@@ -67,22 +67,16 @@
 }
 .saleHeading {
   margin: 0;
-  font-weight: 600;
-  font-size: 24px;
+  font-weight: 500;
+  font-size: 28px;
   margin: 1% 0 0% 3%;
   color: #16161e;
 }
-.react-multi-carousel-item {
-  /* width: 100% !important; */
-  /* width: 891px !important; */
-
-  margin: 0 1px !important;
-}
 .storeDetailLogo {
-  width: 45%;
+  width: 36%;
 }
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 568px) {
   .storeDetailLogo {
     width: 30%;
   }
@@ -100,5 +94,71 @@
   .you_May {
     font-size: 21px;
     line-height: 18px;
+  }
+  .AboutUsDetails {
+    font-size: 16px;
+    line-height: 28px;
+  }
+  .storeData {
+    margin-bottom: 10px !important;
+  }
+  .saleData {
+    font-size: 18px;
+  }
+}
+@media screen and (min-width: 569px) and (max-width: 900px) {
+  .storeDetailLogo {
+    width: 18%;
+  }
+  .saleHeading {
+    font-size: 20px;
+  }
+  .AboutUsDetails {
+    font-size: 18px;
+    line-height: 28px;
+  }
+  .locationTitle,
+  .you_May {
+    font-size: 25px !important;
+  }
+}
+@media screen and (min-width: 901px) and (max-width: 1200px) {
+  .storeTitle {
+    font-size: 20px;
+  }
+  .storeDomain {
+    font-size: 16px;
+  }
+  .saleData,
+  .saleType {
+    font-size: 16px;
+  }
+  .storeAboutUs {
+    font-size: 20px !important;
+    line-height: 30px !important;
+  }
+  .AboutUsDetails {
+    font-size: 14px;
+    line-height: 22px;
+  }
+  .saleHeading {
+    font-size: 18px;
+  }
+  .JunaidJamshaid_Card_Text {
+    font-size: 16px !important;
+  }
+  .Pia_Text_with_JunaidJamshaid_Card_Text {
+    font-size: 12px;
+  }
+  .UptoText_White {
+    font-size: 16px;
+    line-height: 15px;
+  }
+  .Card_Date {
+    font-size: 12px;
+  }
+  .locationTitle,
+  .you_May {
+    font-size: 25px !important;
   }
 }

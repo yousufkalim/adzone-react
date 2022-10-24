@@ -46,7 +46,9 @@ export default function BasicModal({
                   Add <span>Address</span>
                 </p>
               </Typography>
-              <p className="descr">Enter your email and we sent your verification code</p>
+              <p className="descr">
+                Enter your email and we sent your <br /> verification code
+              </p>
             </div>
           </div>
 

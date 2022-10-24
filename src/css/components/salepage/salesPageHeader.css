@@ -7,22 +7,23 @@
 }
 .salesHeading {
   text-align: center;
-  /* border-bottom: 5px solid #e60965; */
   padding-bottom: 1%;
-  /* border-bottom-right-radius: 2px;
-    border-bottom-left-radius: 2px; */
+  font-size: 48px !important;
+  font-weight: 600;
 }
 .saleDescription {
   font-weight: 400;
-  font-size: 14px;
+  font-size: 18px;
   text-align: center;
   color: #828282;
   width: 50%;
   padding-top: 1%;
-  /* padding: 1% 5% 0% 5%; */
 }
 @media screen and (max-width: 600px) {
   .salesMainDiv {
     padding-left: 0 !important;
+  }
+  .saleDescription {
+    font-size: 14px;
   }
 }

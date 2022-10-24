@@ -34,6 +34,7 @@ import TextField from '@mui/material/TextField';
 
 //Importing Icons
 import LocationOffIcon from '@mui/icons-material/LocationOff';
+import LocatIcon from '../../assets/LocatIcon.svg';
 import SearchIcon from '@mui/icons-material/Search';
 import KeyboardArrowDownIcon from '@mui/icons-material/KeyboardArrowDown';
 import LoginPage from '../../containers/Login';
@@ -168,7 +169,8 @@ function Navbars() {
             <Navbar.Collapse id="basic-navbar-nav">
               <Nav.Link className="navigation_Link">
                 <div className="navigation">
-                  <LocationOffIcon className="locationIcon" />
+                  <img src={LocatIcon} alt="" className="locationIcon" />
+                  {/* <LocatIcon className="locationIcon" /> */}
                   <Typography className="navigationClass">
                     <div className="navigationText">
                       <div className="navigationText1">No Access</div>
@@ -373,11 +375,12 @@ function Navbars() {
             anchorOrigin={{ horizontal: 'right', vertical: 'bottom' }}>
             <MenuItem onClick={handleProfile}>
               <Avatar />
-              <div>
+              <div className="PR_user">
                 <p style={{ margin: '0', fontSize: '16px', color: '#E60965', fontWeight: '600' }}>
                   {user ? user.name : 'No user'}
                 </p>
-                <p style={{ margin: '0', fontSize: '14px', color: '#828282' }}>
+                <p
+                  style={{ margin: '0', fontSize: '14px', color: '#828282', paddingBottom: '5px' }}>
                   {user ? user.email : 'No email found'}
                 </p>
               </div>
@@ -389,7 +392,7 @@ function Navbars() {
                 <Favorite />
               </ListItemIcon>
               Favorite
-              <span className="rightArrow" style={{ marginLeft: 'auto' }}>
+              <span className="rightArrow" style={{ marginLeft: 'auto', marginRight: '10px' }}>
                 <img src={RightArrow} alt="" />
               </span>
             </MenuItem>

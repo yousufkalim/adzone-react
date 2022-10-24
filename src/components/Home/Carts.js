@@ -31,7 +31,7 @@ function Carts() {
   return (
     <div className="carts_Main_Div">
       <Box sx={{ flexGrow: 1 }}>
-        <Grid container spacing={4}>
+        <Grid container spacing={2}>
           <Grid item xs={12} md={4} sm={12} onClick={handleSale} sx={{ cursor: 'pointer' }}>
             <Item style={{ boxShadow: 'none' }}>
               <div className="cartSale">

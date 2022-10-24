@@ -46,7 +46,7 @@ const Notifications = () => {
               <div className="Notifications_Text">
                 <Typography>
                   <h4>Grand Festive Sale up to 25% off</h4>
-                  <span>
+                  <span className="grand_p">
                     Lorem Ipsum is simply dummy text of the printing and typesetting industry
                   </span>
                 </Typography>
@@ -64,7 +64,7 @@ const Notifications = () => {
               <div className="Notifications_Text">
                 <Typography>
                   <h4>Grand Festive Sale up to 25% off</h4>
-                  <span>
+                  <span className="grand_p">
                     Lorem Ipsum is simply dummy text of the printing and typesetting industry
                   </span>
                 </Typography>
@@ -82,7 +82,7 @@ const Notifications = () => {
               <div className="Notifications_Text">
                 <Typography>
                   <h4>Grand Festive Sale up to 25% off</h4>
-                  <span>
+                  <span className="grand_p">
                     Lorem Ipsum is simply dummy text of the printing and typesetting industry
                   </span>
                 </Typography>
@@ -108,7 +108,7 @@ const Notifications = () => {
               <div className="Notifications_Text">
                 <Typography>
                   <h4>Stylo Shoes Super Summer Sale UP TO 51% OFF</h4>
-                  <span>
+                  <span className="grand_p">
                     Lorem Ipsum is simply dummy text of the printing and typesetting industry
                   </span>
                 </Typography>
@@ -126,7 +126,7 @@ const Notifications = () => {
               <div className="Notifications_Text">
                 <Typography>
                   <h4>Breakout Summer sale! Flat 30%</h4>
-                  <span>
+                  <span className="grand_p">
                     Lorem Ipsum is simply dummy text of the printing and typesetting industry
                   </span>
                 </Typography>
@@ -144,7 +144,7 @@ const Notifications = () => {
               <div className="Notifications_Text">
                 <Typography>
                   <h4>Sana Safinaz Summer Sale! FLAT 30% OFF</h4>
-                  <span>
+                  <span className="grand_p">
                     Lorem Ipsum is simply dummy text of the printing and typesetting industry
                   </span>
                 </Typography>
