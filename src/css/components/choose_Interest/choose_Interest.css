@@ -95,9 +95,10 @@
   margin-top: -17%;
   margin-left: 14%;
 }
-/* .progress {
-  margin: 0 0 0 -16px !important;
-} */
+.progress {
+  margin: 0 0 0 3px !important;
+  width: 100% !important;
+}
 @media screen and (max-width: 1366px) {
   .carousel-button-group {
     margin-top: 3%;

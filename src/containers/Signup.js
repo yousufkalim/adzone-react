@@ -71,7 +71,7 @@ export default function Signup() {
             </div>
           </Link>
           <div className="SignupDiv">
-            <Typography className="loginTitle">Sign in to AdZone!</Typography>
+            <Typography className="loginTitle">Sign up to AdZone!</Typography>
             <div style={{ display: 'flex', marginTop: '2%' }}>
               <div
                 // onClick={handleOpenConfirmationModal}
