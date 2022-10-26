@@ -50,10 +50,7 @@ function Carts() {
               <div className="cartTrending">
                 <div className="trendingTextMain">
                   <p className="trendingText">Trending</p>
-                  <p1 className="trending_Text_Desc">
-                    Explore the Ads and Stores <br />
-                    of users choice
-                  </p1>
+                  <p1 className="trending_Text_Desc">Explore the Ads and Stores of users choice</p1>
                 </div>
                 <div className="cartsImage">
                   <img src={trending} style={{ height: '100%' }} />

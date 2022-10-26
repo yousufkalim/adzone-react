@@ -75,6 +75,12 @@
 .storeDetailLogo {
   width: 36%;
 }
+.seeMore_btn {
+  font-size: 20px;
+  line-height: 30px;
+  color: #e60965;
+  cursor: pointer;
+}
 
 @media screen and (max-width: 568px) {
   .storeDetailLogo {

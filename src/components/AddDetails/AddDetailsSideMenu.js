@@ -63,11 +63,7 @@ export default function TemporaryDrawer(props) {
 
               <div className=" d-flex Celender_width">
                 <img className="img-fluid celender  " src={Addetails[1].summerIcon} alt="" />
-                <p className="Summer_Date">
-                  {`${moment(props?.addDetail?.sale_date?.end_date).format('DD-MMMM')} ${moment(
-                    props?.addDetail?.sale_date?.start_date
-                  ).format('DD-MMMM')} `}
-                </p>
+                <p className="Summer_Date">15 - 23 March</p>
               </div>
             </div>
           </div>

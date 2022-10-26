@@ -13,7 +13,9 @@
   width: 8%;
   border-radius: 50px;
   padding: 0.2%;
+  opacity: 1;
 }
+
 .sales_Header_Desc {
   font-size: 18px;
   font-weight: 400;
@@ -26,6 +28,10 @@
 }
 .load_More_Header a {
   color: #e60965;
+}
+.cat_img {
+  width: 30px;
+  height: 30px;
 }
 @media screen and (max-width: 1366px) {
   .sales_Header_Line {

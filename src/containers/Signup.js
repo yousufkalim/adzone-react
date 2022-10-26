@@ -20,6 +20,7 @@ import ReCAPTCHA from 'react-google-recaptcha';
 import { motion } from 'framer-motion';
 
 export default function Signup() {
+  const [showPassword, setShowPassword] = React.useState(false);
   const [signUp, setSignUp] = React.useState({
     name: '',
     email: '',
@@ -48,10 +49,11 @@ export default function Signup() {
   }
 
   const handleClickShowPassword = () => {
-    setValues({
-      ...values,
-      showPassword: !values.showPassword
-    });
+    setShowPassword(!showPassword);
+    // setValues({
+    //   ...values,
+    //   showPassword: !values.showPassword
+    // });
   };
 
   const handleMouseDownPassword = event => {
@@ -121,7 +123,7 @@ export default function Signup() {
               <p className="loginFieldTitle">Password</p>
               <div style={{ position: 'relative' }}>
                 <input
-                  type="password"
+                  type={showPassword ? 'text' : 'password'}
                   className="inputField"
                   placeholder="Enter your Password"
                   name="password"
@@ -134,7 +136,7 @@ export default function Signup() {
                   onClick={handleClickShowPassword}
                   onMouseDown={handleMouseDownPassword}
                   edge="end">
-                  {values.showPassword ? <Visibility /> : <VisibilityOff />}
+                  {showPassword ? <Visibility /> : <VisibilityOff />}
                 </IconButton>
               </div>
 

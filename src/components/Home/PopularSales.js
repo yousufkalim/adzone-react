@@ -21,7 +21,6 @@ function PopularSales(props) {
         <br />
         Lorem Ipsum has been the industry's standard dummy text.
       </p>
-      {console.log('------->', props.interestAdds)}
       {user ? (
         <>
           <Popualar_Sales_Cards

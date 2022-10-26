@@ -38,11 +38,7 @@ function TrendingUpToOff(props) {
             <div className="calender">
               <div className="calender">
                 <img src={Perbar[1].summerIcon} className="img-fluid " alt="..." />
-                <p className="Summer_Date2">{`${moment(
-                  props?.addDetail?.sale_date?.end_date
-                ).format('DD-MMMM')} ${moment(props?.addDetail?.sale_date?.start_date).format(
-                  'DD-MMMM'
-                )} `}</p>
+                <p className="Summer_Date2">15 - 23 March</p>
               </div>
               <div className="calender">
                 <img src={Perbar[1].Vectorfull} className="img-fluid vectorArroww " alt="..." />

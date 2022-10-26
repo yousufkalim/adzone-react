@@ -20,7 +20,7 @@ import VisibilityOff from '@mui/icons-material/VisibilityOff';
 
 export default function Login() {
   const history = useHistory();
-
+  const [showPassword, setShowPassword] = React.useState(false);
   const [open, setOpen] = React.useState(false);
   const [openConfirmationCode, setOpenConfirmationCode] = React.useState(false);
   const [values, setValues] = React.useState({
@@ -57,10 +57,11 @@ export default function Login() {
   };
 
   const handleClickShowPassword = () => {
-    setValues({
-      ...values,
-      showPassword: !values.showPassword
-    });
+    setShowPassword(!showPassword);
+    // setValues({
+    //   ...values,
+    //   showPassword: !values.showPassword
+    // });
   };
 
   const handleMouseDownPassword = event => {
@@ -126,7 +127,7 @@ export default function Login() {
                   <p className="loginFieldTitle">Password</p>
                   <div style={{ position: 'relative' }}>
                     <input
-                      type="password"
+                      type={showPassword ? 'text' : 'password'}
                       className="inputField"
                       placeholder="Enter your password"
                       name="password"
@@ -139,7 +140,7 @@ export default function Login() {
                       onClick={handleClickShowPassword}
                       onMouseDown={handleMouseDownPassword}
                       edge="end">
-                      {values.showPassword ? <Visibility /> : <VisibilityOff />}
+                      {showPassword ? <Visibility /> : <VisibilityOff />}
                     </IconButton>
                   </div>
                   <div style={{ display: 'flex', justifyContent: 'flex-end', width: '90%' }}>

@@ -60,7 +60,7 @@ function Footer(props) {
           </div>
           <div className="footer_Grid">
             <Grid container spacing={2} className="footer_Container">
-              <Grid item xs={5}>
+              <Grid item xs={6} md={6}>
                 <div className="footer_Text_Adzone">
                   <div className="footer_Logo_Div">
                     <img className="footer_Logo" src={footer_Logo} />
@@ -84,7 +84,7 @@ function Footer(props) {
                   </div>
                 </div>
               </Grid>
-              <Grid item xs={2}>
+              <Grid item xs={6} md={2}>
                 <div className="footer_Text_Focus">
                   <h2>Focus</h2>
                   <ul>
@@ -95,7 +95,7 @@ function Footer(props) {
                   </ul>
                 </div>
               </Grid>
-              <Grid item xs={2}>
+              <Grid item xs={6} md={2}>
                 <div className="footer_Text_Contact_Information">
                   <h2>Contact Information</h2>
                   <p>
@@ -104,12 +104,14 @@ function Footer(props) {
                   </p>
                 </div>
               </Grid>
-              <Grid item xs={2}>
+              <Grid item xs={6} md={2}>
                 <div className="footer_Text_Privacy_Policy">
                   <h2>Privacy policy</h2>
                   <ul>
                     <li>Cookies</li>
-                    <li>Terms and Service</li>
+                    <a href="" style={{ textDecoration: 'none' }}>
+                      <li>Terms and Service</li>
+                    </a>
                   </ul>
                 </div>
               </Grid>
@@ -121,7 +123,7 @@ function Footer(props) {
               <div className="footer_Copyrights_Text_Div">
                 <div className="footer_Copyrights_Text">
                   <CopyrightIcon className="CopyrightIcon" />
-                  <p>
+                  <p className="footer_content" style={{ marginBottom: '0' }}>
                     2022 <span>Adzone</span>, Developed by&nbsp;
                     <a href="#">Falcon Consulting</a>. All rights reserved.
                   </p>

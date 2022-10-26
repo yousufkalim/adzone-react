@@ -25,10 +25,23 @@ const Item = styled(Paper)(({ theme }) => ({
 
 const Popualar_Sales_Cards = props => {
   const [state, setState] = React.useState({});
+  const [loadMore, setLoadMore] = useState(false);
+  const [ads, setAds] = useState([]);
 
   const [user, setUser] = useState(JSON.parse(localStorage.getItem('user')));
 
   const history = useHistory();
+
+  useEffect(() => {
+    if (props?.data?.ads?.length) {
+      if (!loadMore) {
+        const data = props?.data?.ads?.filter((item, index) => index < 10);
+        setAds(data);
+      } else {
+        setAds(props?.data?.ads);
+      }
+    }
+  }, [loadMore, props?.data?.ads]);
 
   const toggleDrawer = (anchor, open) => event => {
     if (event.type === 'keydown' && (event.key === 'Tab' || event.key === 'Shift')) {
@@ -51,6 +64,8 @@ const Popualar_Sales_Cards = props => {
     });
   };
 
+  console.log('Load more ', ads);
+
   return (
     <div
       className={`Popualar_Sales_Cards_Main_Div ${
@@ -58,14 +73,14 @@ const Popualar_Sales_Cards = props => {
       }`}>
       <Grid container spacing={2} className="Popualar_Sales_Cards_Div">
         {console.log('fgjh', props?.data)}
-        {props?.data?.ads?.map((obj, index) => {
+        {ads?.map((obj, index) => {
           return (
             <Grid
               item
               sx={12}
               md={3}
               lg={2.4}
-              onClick={() => {
+              onClick={e => {
                 props.getAddDetailById(obj);
               }}
               className="gridddd">
@@ -89,11 +104,12 @@ const Popualar_Sales_Cards = props => {
                       <img
                         className="cardHeartIcon"
                         src={user?.favourites?.ads?.includes(obj._id) ? FillHeart : heartIcon}
-                        onClick={() =>
+                        onClick={e => {
+                          e.stopPropagation();
                           user?.favourites?.ads?.includes(obj._id)
                             ? removeFromFavorite(obj._id)
-                            : addToFavorite(obj._id)
-                        }
+                            : addToFavorite(obj._id);
+                        }}
                       />
                     </div>
                   </div>
@@ -102,9 +118,7 @@ const Popualar_Sales_Cards = props => {
                       <h1>{obj?.sale_description}</h1>
                       <div className="distanceDiv">
                         <div className="date">
-                          <h2>{`${moment(obj?.sale_date.start_date).format('DD-MMMM')} ${moment(
-                            obj?.sale_date.end_date
-                          ).format('DD-MMMM')} `}</h2>
+                          <h2>15-23 March</h2>
                         </div>
                         <div className="distance">
                           <img src={obj?.distance} />
@@ -123,10 +137,10 @@ const Popualar_Sales_Cards = props => {
                         {obj?.brand?.stores?.[0]?.location?.area ?? 'XYZ'}
                       </div>
                       {/* {obj?.brand?.stores?.map((item) => (
-                        <div className='card_Text_Location_Text'>
-                          <p>{item?.location?.area ?? 'XYZ'}</p>
-                        </div>
-                      ))} */}
+                          <div className='card_Text_Location_Text'>
+                            <p>{item?.location?.area ?? 'XYZ'}</p>
+                          </div>
+                        ))} */}
                     </div>
                   </div>
                 </div>
@@ -136,7 +150,7 @@ const Popualar_Sales_Cards = props => {
         })}
       </Grid>
       <Drawer anchor={'K'} open={state['K']} onClose={toggleDrawer('K', false)}></Drawer>
-      <LoadMore />
+      {!loadMore && <LoadMore setLoadMore={setLoadMore} />}
     </div>
   );
 };
