@@ -50,6 +50,9 @@
   width: 60px;
   height: 60px;
 }
+.upto_off_logo > img {
+  border-radius: 50%;
+}
 
 .vectorArroww {
   margin-left: 20px;
@@ -106,6 +109,9 @@
 
 .vector_Arrow_pink {
   margin-left: -4%;
+}
+.vectorAR {
+  cursor: pointer;
 }
 @media screen and (max-width: 1200px) {
   .upto_50 {

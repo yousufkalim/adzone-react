@@ -157,7 +157,7 @@ const Popualar_Sales_Cards = props => {
         })}
       </Grid>
       <Drawer anchor={'K'} open={state['K']} onClose={toggleDrawer('K', false)}></Drawer>
-      {!loadMore && <LoadMore setLoadMore={setLoadMore} />}
+      {!loadMore && props?.data?.ads?.length > 10 && <LoadMore setLoadMore={setLoadMore} />}
     </div>
   );
 };
