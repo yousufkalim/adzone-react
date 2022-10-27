@@ -5,8 +5,10 @@ import hearticon from '../../assets/Hearticon.svg';
 import Vectorlocation from '../../assets/Vectorlocation.svg';
 import moment from 'moment';
 import { useHistory } from 'react-router-dom';
+import { mediaUrl } from '../../config';
 
 const StoreDetailCarousel = props => {
+  console.log('lllllll', props);
   const responsive = {
     superLargeDesktop: {
       // the naming can be any, depends on you.
@@ -48,7 +50,7 @@ const StoreDetailCarousel = props => {
                     infinite={true}
                     arrows={true}
                     renderArrowNext={true}
-                    autoPlay={true}
+                    autoPlay={false}
                     className="py-3">
                     {/* {obj?.data?.length > 0 && ( */}
 
@@ -72,12 +74,17 @@ const StoreDetailCarousel = props => {
                               <img src={hearticon} class="card_Heart " alt="..." />
                               <img src={obj?.tag} class="trending_Card_Tags " />
 
-                              <img src={SaleImg1} class="card-img-top card_Image " alt="..." />
+                              {/* <img src={SaleImg1} class="card-img-top card_Image " alt="..." /> */}
+                              <img
+                                class="card-img-top card_Image "
+                                src={mediaUrl + data?.picture}
+                              />
+                              {/* {console.log('kkkkkkk', data)} */}
 
                               <div className="Loaction_slider_Image_Text">
                                 <p className="card-text UptoText_White">{data?.sale_description}</p>
                                 <p className="card-text Card_Date ">
-                                  {moment(data?.sale_date?.start_date).format('DD MMMM')} {'- '}
+                                  {moment(data?.sale_date?.start_date).format('DD')} {'- '}
                                   {moment(data?.sale_date?.end_date).format('DD MMMM')}
                                 </p>
                               </div>

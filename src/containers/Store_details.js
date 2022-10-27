@@ -47,39 +47,39 @@ function StoreDetails(_id) {
   // };
 
   const getBrandById = async () => {
-    await API('put', `/brands/${id}`).then((res) => {
+    await API('put', `/brands/${id}`).then(res => {
       setBrandById(res.data);
       setBrandId(res.data.brand._id);
       setCategoryId(res.data.brand.category);
+      console.log('qqqqqq', res);
     });
   };
   const getCategoryById = async () => {
-    await API('get', `/categories/${categoryId}`).then((res) => {
+    await API('get', `/categories/${categoryId}`).then(res => {
       setCategoryName(res.data.category);
     });
   };
   const getGroupAddsBySaleType = async () => {
-    await API('post', `/brands/groupAdsbySaleType`, { brand: brandId }).then((res) => {
+    await API('post', `/brands/groupAdsbySaleType`, { brand: brandId }).then(res => {
       setGroupAdds(res.data.ads);
       // setCategoryName(res.data.category);
     });
   };
   const getBrandsByCategoryId = async () => {
-    await API('post', `/brands/getBrandsByCategory`, { categories: [categoryId] }).then((res) => {
+    await API('post', `/brands/getBrandsByCategory`, { categories: [categoryId] }).then(res => {
       setBrandsByCategoryId(res.data.brands);
     });
   };
-
   return (
     <>
       <Appbar />
-      <StoreDetailHeader />
+      <StoreDetailHeader brandById={brandById} categoryName={categoryName} groupAdds={groupAdds} />
       <StoreInformation brandById={brandById} categoryName={categoryName} groupAdds={groupAdds} />
       <Map />
 
-      <p className='you_May'>Related Stores</p>
+      <p className="you_May">Related Stores</p>
       <PopularStoreCards data={brandsByCategoryId} />
-      {/* <RelatedStoreSlider data={Relatedstoredata} heading='Related Stores' /> */}
+      {/* <RelatedStoreSlider data={Relatedstoredata} heading="Related Stores" /> */}
 
       <Footer />
     </>

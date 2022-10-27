@@ -10,6 +10,7 @@ import locationIconCard from '../../../assets/Popular_Sales_Cards_Data/locationI
 import FillHeart from '../../../assets/Popular_Store_Cards_Data/fillHeartIcon.svg';
 import Drawer from '@mui/material/Drawer';
 import { useHistory } from 'react-router-dom';
+import { mediaUrl } from '../../../config';
 
 import API from '../../../api';
 
@@ -24,6 +25,7 @@ const Item = styled(Paper)(({ theme }) => ({
 }));
 
 const Popualar_Sales_Cards = props => {
+  console.log('rrrrrrrrr', props);
   const [state, setState] = React.useState({});
   const [loadMore, setLoadMore] = useState(false);
   const [ads, setAds] = useState([]);
@@ -88,7 +90,8 @@ const Popualar_Sales_Cards = props => {
                 <div className="cardImageMain">
                   <div className="cardImageGradient"></div>
                   <div className="cardImageDiv">
-                    <img className="cardImage" src={cardImageA} />
+                    {/* <img className="cardImage" src={cardImageA} /> */}
+                    <img src={mediaUrl + obj.picture} />
                   </div>
                   <div className="cardImageIcons">
                     {obj?.views > 3 ? (
@@ -118,7 +121,11 @@ const Popualar_Sales_Cards = props => {
                       <h1>{obj?.sale_description}</h1>
                       <div className="distanceDiv">
                         <div className="date">
-                          <h2>15-23 March</h2>
+                          <h2>
+                            {`${moment(obj?.sale_date?.start_date).format('DD')}- ${moment(
+                              obj?.sale_date?.end_date
+                            ).format('DD MMMM')} `}
+                          </h2>
                         </div>
                         <div className="distance">
                           <img src={obj?.distance} />

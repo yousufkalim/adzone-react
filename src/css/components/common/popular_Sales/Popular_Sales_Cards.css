@@ -14,6 +14,7 @@
 }
 .cardImageMain {
   position: relative;
+  height: 250px;
 }
 .cardImageGradient {
   position: absolute;
@@ -23,6 +24,11 @@
 }
 .cardImageDiv {
   width: 100%;
+  height: 100%;
+}
+.cardImageDiv > img {
+  width: 100%;
+  height: 100%;
 }
 .cardImage {
   width: 100%;

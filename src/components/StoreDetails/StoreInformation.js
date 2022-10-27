@@ -8,25 +8,27 @@ import StoreIcon from '../../assets/images/StoreIcon.svg';
 import FlagIcon from '../../assets/images/FlagIcon.svg';
 import StoreDetailCarousel from '../../components/StoreDetails/StoreDetailCarousel';
 import { Locationcard } from '../AddDetails/LocationCardData';
+import { mediaUrl } from '../../config';
 
 function StoreInformation(props) {
-  const data = [
-    {
-      icon: CalendarIcon,
-      amount: '15-20',
-      saleType: 'Sale Annual'
-    },
-    {
-      icon: StoreIcon,
-      amount: '50+',
-      saleType: 'Stores'
-    },
-    {
-      icon: FlagIcon,
-      amount: '2008',
-      saleType: 'Founded'
-    }
-  ];
+  // console.log('oooooooo', props);
+  // const data = [
+  //   {
+  //     icon: CalendarIcon,
+  //     amount: '15-20',
+  //     saleType: 'Sale Annual'
+  //   },
+  //   {
+  //     icon: StoreIcon,
+  //     amount: '50+',
+  //     saleType: 'Stores'
+  //   },
+  //   {
+  //     icon: FlagIcon,
+  //     amount: '2008',
+  //     saleType: 'Founded'
+  //   }
+  // ];
   const [first, setfirst] = useState('');
   const [state, setState] = React.useState(false);
   const [seeMore, setSeeMore] = React.useState(false);
@@ -41,7 +43,8 @@ function StoreInformation(props) {
         <Grid xs={12} sm={12} md={3} className="storeInformationLeftGrid">
           <div className="storeLogo">
             <div style={{ display: 'flex', justifyContent: 'center' }}>
-              <img src={StoreLogo} className="storeDetailLogo" />
+              {/* <img src={StoreLogo} className="storeDetailLogo" /> */}
+              <img className="storeDetailLogo" src={mediaUrl + props?.brandById?.brand?.picture} />
             </div>
             <p className="storeTitle">{props.brandById?.brand?.name}</p>
             <div className="storeData" style={{ paddingLeft: '4%' }}>

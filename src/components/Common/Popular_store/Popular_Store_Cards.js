@@ -15,6 +15,7 @@ import cardStoreArrow from '../../../assets//Popular_Store_Cards_Data/cardStoreA
 import locationStoreIcon from '../../../assets/Popular_Store_Cards_Data/locationStoreIcon.svg';
 import { useHistory } from 'react-router-dom';
 import API from '../../../api';
+import { mediaUrl } from '../../../config';
 
 const Item = styled(Paper)(({ theme }) => ({
   backgroundColor: theme.palette.mode === 'dark' ? '#1A2027' : '#fff',
@@ -25,6 +26,7 @@ const Item = styled(Paper)(({ theme }) => ({
 }));
 
 const Popualar_Store_Cards = props => {
+  // console.log('sssssss', props);
   const [user, setUser] = useState(JSON.parse(localStorage.getItem('user')));
 
   const history = useHistory();
@@ -37,6 +39,7 @@ const Popualar_Store_Cards = props => {
       setUser(res.data.user);
     });
   };
+  console.log('Daa ====> ', props);
   const removeFromFavorite = _id => {
     API('put', `/users/RemoveFavourites/${user._id}`, { favid: _id }).then(res => {
       localStorage.setItem('user', JSON.stringify(res.data.user));
@@ -58,7 +61,9 @@ const Popualar_Store_Cards = props => {
                   <div className="storeImageMain">
                     <div className="storeImageGradient"></div>
                     <div className="storeImageDiv">
-                      <img className="storeImage" src={cardStoreImageA} />
+                      {/* <img className="storeImage" src={cardStoreImageA} /> */}
+                      <img src={mediaUrl + obj.stores[0].picture} />
+                      {/* {console.log('this obg', obj)} */}
                       {obj.views > 2 ? (
                         <>
                           <div className="storeTagDiv">
@@ -83,7 +88,8 @@ const Popualar_Store_Cards = props => {
                   </div>
                   <div className="storeCardText">
                     <div className="storeIconDiv">
-                      <img className="storeIcon" src={cardStoreIconA} />
+                      {/* <img className="storeIcon" src={cardStoreIconA} /> */}
+                      <img src={mediaUrl + obj.picture} />
                     </div>
                     <div className="storeCardTextDiv">
                       <h1>{obj?.name}</h1>

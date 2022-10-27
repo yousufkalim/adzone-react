@@ -73,7 +73,9 @@
   color: #16161e;
 }
 .storeDetailLogo {
-  width: 36%;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
 }
 .seeMore_btn {
   font-size: 20px;

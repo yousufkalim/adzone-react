@@ -40,7 +40,7 @@ export default function Home(props) {
 
   const getALlBrands = async () => {
     await API('get', `/brands`).then(res => {
-      console.log('getALlBrands', res);
+      console.log('getALlBrandssssss', res);
       setAllBrands(res?.data.brands);
     });
   };

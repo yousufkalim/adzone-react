@@ -2,6 +2,7 @@ import React from 'react';
 import Perbar from './add_Details_Data';
 import Tag from '../../assets/Tag.svg';
 import moment from 'moment';
+import { mediaUrl } from '../../config';
 
 function TrendingUpToOff(props) {
   return (
@@ -13,10 +14,14 @@ function TrendingUpToOff(props) {
           {/* ---------TRENDING PICTURE AND TAG--------------- */}
           <div className="col-lx-5 col-lg-5 col-md-12 col-sm-12 col-12  ">
             <div className="Banner_Main_Image ">
-              <img
+              {/* <img
                 src={Perbar[1].trendingimg}
                 className="img-fluid w-100 h-100 banner_Image"
                 alt="..."
+              /> */}
+              <img
+                className="img-fluid w-100 h-100 banner_Image"
+                src={mediaUrl + props?.addDetail?.picture}
               />
               <img src={Perbar[1].tag} className="img-fluid tag_Img " alt="..." />
             </div>
@@ -38,7 +43,11 @@ function TrendingUpToOff(props) {
             <div className="calender">
               <div className="calender">
                 <img src={Perbar[1].summerIcon} className="img-fluid " alt="..." />
-                <p className="Summer_Date2">15 - 23 March</p>
+                <p className="Summer_Date2">{`${moment(
+                  props?.addDetail?.sale_date?.start_date
+                ).format('DD')}- ${moment(props?.addDetail?.sale_date?.end_date).format(
+                  'DD MMMM'
+                )} `}</p>
               </div>
               <div className="calender">
                 <img src={Perbar[1].Vectorfull} className="img-fluid vectorArroww " alt="..." />
@@ -48,7 +57,8 @@ function TrendingUpToOff(props) {
             {/* ----------------------------------------------------- */}
             <div className="upTo_off_logo_box  d-flex band">
               <div className="upto_off_logo  ">
-                <img src={Perbar[1].Jj} className="img-fluid  " alt="..." />
+                {/* <img src={Perbar[1].Jj} className="img-fluid  " alt="..." /> */}
+                <img className="img-fluid" src={mediaUrl + props?.addDetail?.brand?.picture} />
               </div>
               <div className="Logo_bandName  -danger w-100">
                 <p className="BandTitle ">{props?.addDetail?.brand?.name}</p>

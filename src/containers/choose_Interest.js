@@ -140,6 +140,7 @@ function Choose_Interest(props) {
   };
   const putInterestBrand = async () => {
     await API('put', `/users/InterestBrand/${user._id}`, { brands: brandId }).then(res => {
+      console.log('res--->InterestBrand', res);
       localStorage.setItem('user', JSON.stringify(res.data.user));
     });
   };

@@ -1,6 +1,9 @@
 import React from 'react';
 import Popularcard from '../Popular_Sales/PopularsaleCardData';
-const Popular_sale_card = () => {
+import moment from 'moment';
+import { mediaUrl } from '../../../config';
+
+const Popular_sale_card = props => {
   return (
     <>
       <div className="container-fluid ">
@@ -30,7 +33,11 @@ const Popular_sale_card = () => {
                           }}></div>
                         <div className="Card_Image_Text" style={{}}>
                           <p className="card-text UptoText_White">{obj.upto}</p>
-                          <p className="card-text Card_Date ">{obj.date}</p>
+                          <p className="card-text Card_Date ">{`${moment(
+                            props?.addDetail?.sale_date?.start_date
+                          ).format('DD')}- ${moment(props?.addDetail?.sale_date?.end_date).format(
+                            'DD MMMM'
+                          )} `}</p>
                         </div>
 
                         <div className="card-body j ">
