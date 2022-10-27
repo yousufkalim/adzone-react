@@ -2,6 +2,8 @@
 // let mediaUrl = 'http://localhost:5000/';
 let baseUrl = 'https://shuja.loca.lt/api';
 let mediaUrl = 'https://shuja.loca.lt/';
+// let baseUrl = 'https://adzone-api-dev.falconweb.app/api';
+// let mediaUrl = 'https://adzone-api-dev.falconweb.app/';
 
 if (window.location.host === 'adzone-dev.falconweb.app') {
   baseUrl = 'https://adzone-api-dev.falconweb.app/api';

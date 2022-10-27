@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import Grid from '@mui/material/Grid';
 import Loginleftimg from '../assets/images/Signupleft.svg';
 import CloseRoundedIcon from '@mui/icons-material/CloseRounded';
@@ -9,7 +9,7 @@ import { ReactComponent as FacebookIcon } from '../assets/images/facebookIcon.sv
 import Footersvg from '../assets/images/Waves.svg';
 import Logo from '../assets/images/Logo.svg';
 
-import { Link } from 'react-router-dom';
+import { Link, useHistory } from 'react-router-dom';
 import { toast } from 'react-toastify';
 import API from '../api';
 import IconButton from '@mui/material/IconButton';
@@ -20,32 +20,40 @@ import ReCAPTCHA from 'react-google-recaptcha';
 import { motion } from 'framer-motion';
 
 export default function Signup() {
+  const history = useHistory();
   const [showPassword, setShowPassword] = React.useState(false);
-  const [signUp, setSignUp] = React.useState({
+  const [signUp, setSignUp] = useState({
     name: '',
     email: '',
     password: ''
   });
-  const [values, setValues] = React.useState({
+  const [values, setValues] = useState({
     password: '',
     showPassword: false
   });
+  const [captcha, setCaptcha] = useState(false);
 
   const handleSignup = () => {
-    API('post', `/users`, signUp).then(res => {
-      toast.success('User Created Sucessfully');
-      setSignUp({
-        name: '',
-        email: '',
-        password: ''
+    if (captcha) {
+      API('post', `/users`, signUp).then(res => {
+        toast.success('User Created Sucessfully');
+        history.push('/login');
+        setSignUp({
+          name: '',
+          email: '',
+          password: ''
+        });
       });
-    });
+    } else {
+      toast.error('Please fill CAPTCHA');
+    }
   };
   const handleChange = (name, value) => {
     setSignUp({ ...signUp, [name]: value });
   };
   function onChange(value) {
     console.log('Captcha value:', value);
+    setCaptcha(value);
   }
 
   const handleClickShowPassword = () => {

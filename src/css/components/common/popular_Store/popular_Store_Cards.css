@@ -14,7 +14,8 @@
 }
 .storeImageMain {
   position: relative;
-  height: 150px;
+  height: 226px;
+  width: 100%;
 }
 .storeImageGradient {
   position: absolute;
@@ -102,7 +103,7 @@
   margin-top: 38px;
 }
 .storMargin {
-  margin-bottom: 12% !important;
+  margin-bottom: 25% !important;
 }
 
 @media screen and (max-width: 900px) {
@@ -115,5 +116,10 @@
   }
   .storeCard_Text_Location_Text {
     font-size: 16px;
+  }
+  .storeImageMain {
+    position: relative;
+    height: 226px;
+    width: 380px;
   }
 }

@@ -109,7 +109,7 @@ function Footer(props) {
                   <h2>Privacy policy</h2>
                   <ul>
                     <li>Cookies</li>
-                    <a href="" style={{ textDecoration: 'none' }}>
+                    <a href="/termsandconditions" style={{ textDecoration: 'none' }}>
                       <li>Terms and Service</li>
                     </a>
                   </ul>
