@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import Stack from '@mui/material/Stack';
 import AccountCircleOutlinedIcon from '@mui/icons-material/AccountCircleOutlined';
 import Button from '@mui/material/Button';
@@ -9,18 +9,20 @@ import moment from 'moment';
 import API from '../../api';
 import { toast } from 'react-toastify';
 import { useHistory } from 'react-router-dom';
+import { mediaUrl } from '../../config';
 
 import Profile_Slidebar from '../Common/Profile_Slide_Bar';
 const USerProfile = () => {
   const user = JSON.parse(localStorage.getItem('user'));
   const history = useHistory();
 
-  const [showButton, setShowButton] = React.useState(false);
-  const [updateData, setUpdateData] = React.useState({
+  const [showButton, setShowButton] = useState(false);
+  const [updateData, setUpdateData] = useState({
     name: user.name,
     phone_number: user.phone_number,
-    image: user.image
+    image: user.photo
   });
+  const [updateImage, setUpdateImage] = useState(false);
 
   const handleChange = (name, value) => {
     setUpdateData({ ...updateData, [name]: value });
@@ -45,11 +47,20 @@ const USerProfile = () => {
     formdata.append('image', updateData.image);
 
     API('put', `/users/${user._id}`, formdata).then(res => {
+      console.log('rsrsrsrs', res.data.user);
       localStorage.setItem('user', JSON.stringify(res.data.user));
       window.location.reload();
       // setAllCategories(res.data);
     });
   };
+
+  const removeImgEvent = event => {
+    event.target.value = null;
+    setUpdateImage(true);
+    setUpdateData({ ...updateData, image: null });
+  };
+
+  console.log('Update imag ', updateData);
 
   return (
     <>
@@ -87,21 +98,28 @@ const USerProfile = () => {
                           placeholder="Ref."
                           accept="image/*"
                           name="image"
-                          onChange={e => handleChange(e.target.name, e.target.files[0])}
+                          onChange={e => {
+                            setUpdateImage(true);
+                            handleChange(e.target.name, e.target.files[0]);
+                          }}
                           onClick={event => {
-                            event.target.value = null;
                             setShowButton(true);
                           }}
                         />
-                        {user.photo ? (
+                        {updateData?.image ? (
                           <>
                             <img
-                              src={`${process.env.REACT_APP_SERVER_URL_MEDIA}${user.photo}`}
+                              src={
+                                updateImage
+                                  ? URL.createObjectURL(updateData?.image)
+                                  : `${mediaUrl}${user.photo}`
+                              }
                               style={{
                                 width: '200px',
                                 borderRadius: '50%',
                                 height: '200px'
-                              }}></img>
+                              }}
+                            />
                           </>
                         ) : (
                           <AccountCircleOutlinedIcon className="User_Pic " type="file" />
@@ -109,7 +127,9 @@ const USerProfile = () => {
 
                         <img className="UserEdit_icon " src={Edit} type="file" />
                       </label>
-                      <p className="Remove_Title mt-1">Remove</p>
+                      <p className="Remove_Title mt-1" onClick={removeImgEvent}>
+                        Remove
+                      </p>
                     </div>
                   </div>
                 </div>
