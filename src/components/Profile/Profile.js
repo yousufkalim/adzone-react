@@ -22,6 +22,8 @@ const USerProfile = () => {
     phone_number: user.phone_number,
     image: user.photo
   });
+
+  console.log('this input Data', updateData);
   const [updateImage, setUpdateImage] = useState(false);
 
   const handleChange = (name, value) => {

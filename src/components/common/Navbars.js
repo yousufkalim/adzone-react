@@ -106,6 +106,7 @@ function Navbars() {
 
   const handleLogout = () => {
     localStorage.removeItem('token');
+    localStorage.removeItem('flag');
     localStorage.removeItem('user');
     history.push('/');
     window.location.reload();

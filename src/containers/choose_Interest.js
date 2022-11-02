@@ -67,12 +67,13 @@ function Choose_Interest(props) {
     return (
       <div
         className="carousel-button-group"
-        style={{ position: 'absolute', right: '5%', top: '29%' }}>
+        style={{ position: 'absolute', right: '5%', top: '23%' }}>
         {currentSlide === 4 ? (
           <>
             <Fab
               className="rightIcon"
               onClick={() => {
+                localStorage.setItem('flag', true);
                 putInterestSaleType();
                 props.setOpen(false);
               }}>

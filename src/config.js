@@ -1,7 +1,7 @@
-// let baseUrl = 'http://localhost:5000/api';
-// let mediaUrl = 'http://localhost:5000/';
-let baseUrl = 'https://shuja.loca.lt/api';
-let mediaUrl = 'https://shuja.loca.lt/';
+let baseUrl = 'http://localhost:4000/api';
+let mediaUrl = 'http://localhost:4000/';
+// let baseUrl = 'https://shuja.loca.lt/api';
+// let mediaUrl = 'https://shuja.loca.lt/';
 // let baseUrl = 'https://adzone-api-dev.falconweb.app/api';
 // let mediaUrl = 'https://adzone-api-dev.falconweb.app/';
 

@@ -53,7 +53,7 @@ const Categories = props => {
           <div className="cartsSubDiv">
             <Grid container spacing={2}>
               {props.allCategories?.categories?.map((obj, index) => (
-                <Grid item sx={12} md={2.4} lg={2.4}>
+                <Grid item sx={4} xs={4} md={2.4} lg={2.4}>
                   <div className="column">
                     <div className="image-shadow"></div>
                     <div className="imageDiv">

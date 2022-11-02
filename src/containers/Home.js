@@ -26,6 +26,7 @@ export default function Home(props) {
   const [interestBrands, setInterestBrands] = React.useState([]);
 
   const [allCategories, setAllCategories] = React.useState();
+  const [flag, setFlag] = React.useState(false);
   const user = JSON.parse(localStorage.getItem('user'));
 
   useEffect(() => {
@@ -37,6 +38,10 @@ export default function Home(props) {
     getFavoritesInterestsAds();
     getFavoritesInterestsBrands();
   }, []);
+
+  useEffect(() => {
+    setFlag(localStorage.getItem('flag'));
+  }, [localStorage.getItem('flag')]);
 
   const getALlBrands = async () => {
     await API('get', `/brands`).then(res => {
@@ -113,11 +118,7 @@ export default function Home(props) {
           categoryId={categoryId}
         />
       </div>
-      {user && (
-        <div>
-          <ChooseInterest open={open} setOpen={setOpen} />
-        </div>
-      )}
+      {user && <div>{flag ? '' : <ChooseInterest open={open} setOpen={setOpen} />}</div>}
     </>
   );
 }

@@ -45,7 +45,7 @@ const InterestSales = props => {
         </div>
         <div className="subDetail">
           <div className="sub-detail-category">
-            <p>Sales</p>
+            <p>Sales1</p>
           </div>
         </div>
 
@@ -53,7 +53,7 @@ const InterestSales = props => {
           <div className="cartsSubDiv">
             <Grid container spacing={2}>
               {props.allSaleTypes?.sales?.map((obj, index) => (
-                <Grid item sx={12} md={2.4} lg={2.4}>
+                <Grid item xs={4} sx={4} md={2.4} lg={2.4}>
                   <div className="column">
                     <div className="image-shadow"></div>
                     <div className="imageDiv">
