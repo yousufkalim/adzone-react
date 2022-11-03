@@ -12,7 +12,7 @@ import Shirt from '../../assets/Notifications/Shirt.svg';
 import API from '../../api';
 
 const Notifications = () => {
-  const [seenUser, setSeenUser] = useState();
+  // const [seenUser, setSeenUser] = useState();
   const [today, setToday] = useState();
   const [past, setPast] = useState();
   useEffect(() => {
@@ -31,7 +31,7 @@ const Notifications = () => {
           new Date(item.createdAt) >= todayStartDate && new Date(item.createdAt) <= todayEndDate
       );
       // const futureNotifications = data?.filter(item => new Date(item.createdAt) >= todayEndDate);
-      setSeenUser(res?.data.notifications);
+      // setSeenUser(res?.data.notifications);
       setToday(todayNotification);
       setPast(oldNotifications);
     });

@@ -67,6 +67,12 @@ export default function Signup() {
   const handleMouseDownPassword = event => {
     event.preventDefault();
   };
+
+  const googleSignEvent = async () => {
+    window.location.href = 'http://localhost:5000/api/auth/google';
+    // await API('get', `/auth/google`).then(res => {});
+  };
+
   return (
     <>
       {/* <motion.div animate={{ opacity: [0, 1] }} transition={{ ease: "easeOut", duration: 1 }}> */}
@@ -94,7 +100,9 @@ export default function Signup() {
                     textAlign: 'center',
                     width: '80%'
                   }}>
-                  <p className="googleButtonText">Sign up with Google</p>
+                  <p className="googleButtonText" onClick={() => googleSignEvent()}>
+                    Sign up with Google
+                  </p>
                 </div>
               </div>
               <Button

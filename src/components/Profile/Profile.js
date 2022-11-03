@@ -23,7 +23,6 @@ const USerProfile = () => {
     image: user.photo
   });
 
-  console.log('this input Data', updateData);
   const [updateImage, setUpdateImage] = useState(false);
 
   const handleChange = (name, value) => {
@@ -49,7 +48,6 @@ const USerProfile = () => {
     formdata.append('image', updateData.image);
 
     API('put', `/users/${user._id}`, formdata).then(res => {
-      console.log('rsrsrsrs', res.data.user);
       localStorage.setItem('user', JSON.stringify(res.data.user));
       window.location.reload();
       // setAllCategories(res.data);
@@ -61,8 +59,7 @@ const USerProfile = () => {
     setUpdateImage(true);
     setUpdateData({ ...updateData, image: null });
   };
-
-  console.log('Update imag ', updateData);
+  const googleSignEvent = () => {};
 
   return (
     <>
@@ -218,7 +215,9 @@ const USerProfile = () => {
                       textAlign: 'center',
                       width: '80%'
                     }}>
-                    <p className="googleButtonText_">Sign in with Google</p>
+                    <p className="googleButtonText_" onClick={() => googleSignEvent()}>
+                      Sign in with Google
+                    </p>
                   </div>
                 </div>
                 <Stack spacing={2} direction="row">

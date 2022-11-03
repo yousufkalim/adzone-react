@@ -31,6 +31,7 @@ import restaurants from '../../assets/headerImages/restaurants.svg';
 import saloon from '../../assets/headerImages/saloon.svg';
 import currentLocation from '../../assets/navbar/currentLocation.svg';
 import TextField from '@mui/material/TextField';
+import { mediaUrl } from '../../config';
 
 //Importing Icons
 import LocationOffIcon from '@mui/icons-material/LocationOff';
@@ -71,8 +72,13 @@ function Navbars() {
 
   const [open, setOpen] = React.useState(false);
   const [openFavorite, setOpenFavorite] = React.useState(false);
-
   const [selected, setSelected] = React.useState('');
+  const [updateData, setUpdateData] = useState({
+    name: user?.name,
+    phone_number: user?.phone_number,
+    image: user?.photo
+  });
+  const [updateImage, setUpdateImage] = useState(false);
 
   const updateStore = UpdateStore();
   const handleOpen = () => setOpen(true);
@@ -223,7 +229,7 @@ function Navbars() {
               </div>
               <Nav.Link className="navigation_Link">
                 <div className="avatar">
-                  <IconButton
+                  {/* <IconButton
                     direction="row"
                     spacing={2}
                     onClick={handleClick}
@@ -231,9 +237,29 @@ function Navbars() {
                     sx={{ ml: 2 }}
                     aria-controls={open ? 'account-menu' : undefined}
                     aria-haspopup="true"
-                    aria-expanded={open ? 'true' : undefined}>
+                    aria-expanded={open ? 'true' : undefined}> */}
+                  {/* <Avatar alt="Remy Sharp" /> */}
+                  {/* </IconButton> */}
+                  {updateData?.image ? (
+                    <>
+                      <img
+                        src={
+                          updateImage
+                            ? URL.createObjectURL(updateData?.image)
+                            : `${mediaUrl}${user.photo}`
+                        }
+                        style={{
+                          width: '44px',
+                          borderRadius: '50%',
+                          height: '44px'
+                        }}
+                        onClick={handleClick}
+                      />
+                    </>
+                  ) : (
                     <Avatar alt="Remy Sharp" />
-                  </IconButton>
+                  )}
+                  {/* my profile  */}
                   &nbsp;
                   <Typography>
                     <div className="avatar_Text">
@@ -375,7 +401,26 @@ function Navbars() {
             transformOrigin={{ horizontal: 'right', vertical: 'top' }}
             anchorOrigin={{ horizontal: 'right', vertical: 'bottom' }}>
             <MenuItem onClick={handleProfile}>
-              <Avatar />
+              {updateData?.image ? (
+                <>
+                  <img
+                    src={
+                      updateImage
+                        ? URL.createObjectURL(updateData?.image)
+                        : `${mediaUrl}${user.photo}`
+                    }
+                    style={{
+                      width: '44px',
+                      borderRadius: '50%',
+                      height: '44px'
+                    }}
+                    onClick={handleClick}
+                  />
+                </>
+              ) : (
+                <Avatar alt="Remy Sharp" />
+              )}
+              &nbsp;
               <div className="PR_user">
                 <p style={{ margin: '0', fontSize: '16px', color: '#E60965', fontWeight: '600' }}>
                   {user ? user.name : 'No user'}
