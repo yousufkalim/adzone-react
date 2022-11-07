@@ -56,7 +56,6 @@ const StoreCompanies = props => {
                   <div className="column">
                     <div className="image-shadow"></div>
                     <div className="imageDiv">
-                      {console.log(props.brandId, 'props.brandId')}
                       <img
                         className="divImage"
                         src={picture2}

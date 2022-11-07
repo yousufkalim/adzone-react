@@ -24,9 +24,7 @@ const style = {
 export default function ForgotEmail(props) {
   const handleClose = () => props.setOpen(false);
 
-  const closeHandle = () => {
-    console.log('clik');
-  };
+  const closeHandle = () => {};
 
   return (
     <div>

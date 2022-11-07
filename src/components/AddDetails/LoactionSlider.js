@@ -12,7 +12,6 @@ import moment from 'moment';
 import { mediaUrl } from '../../config';
 
 const Sliderlocation = props => {
-  console.log('vvvvvvvv', props);
   let [reviews, setReviews] = useState([]);
   const ref = React.useRef();
 
@@ -82,7 +81,6 @@ const Sliderlocation = props => {
                       <img src={obj.tag} class="trending_Card_Tags " />
 
                       {/* <img src={SaleImg1} class="card-img-top card_Image " alt="..." /> */}
-                      {console.log('eeeeeee', obj?.picture)}
                       <img class="card-img-top card_Image" src={mediaUrl + obj?.picture} />
 
                       <div className="Loaction_slider_Image_Text">

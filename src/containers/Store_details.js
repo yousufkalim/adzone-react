@@ -41,7 +41,6 @@ function StoreDetails(_id) {
 
   // const getALlBrands = async () => {
   //   await API('get', `/brands`).then((res) => {
-  //     console.log('res.data.brands', res.data.brands);
   //     setAllBrands(res?.data);
   //   });
   // };
@@ -51,7 +50,6 @@ function StoreDetails(_id) {
       setBrandById(res.data);
       setBrandId(res.data.brand._id);
       setCategoryId(res.data.brand.category);
-      console.log('qqqqqq', res);
     });
   };
   const getCategoryById = async () => {

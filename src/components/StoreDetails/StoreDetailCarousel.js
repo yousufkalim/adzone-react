@@ -8,7 +8,6 @@ import { useHistory } from 'react-router-dom';
 import { mediaUrl } from '../../config';
 
 const StoreDetailCarousel = props => {
-  console.log('lllllll', props);
   const responsive = {
     superLargeDesktop: {
       // the naming can be any, depends on you.
@@ -79,7 +78,6 @@ const StoreDetailCarousel = props => {
                                 class="card-img-top card_Image "
                                 src={mediaUrl + data?.picture}
                               />
-                              {/* {console.log('kkkkkkk', data)} */}
 
                               <div className="Loaction_slider_Image_Text">
                                 <p className="card-text UptoText_White">{data?.sale_description}</p>

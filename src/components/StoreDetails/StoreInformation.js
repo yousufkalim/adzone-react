@@ -11,7 +11,6 @@ import { Locationcard } from '../AddDetails/LocationCardData';
 import { mediaUrl } from '../../config';
 
 function StoreInformation(props) {
-  // console.log('oooooooo', props);
   // const data = [
   //   {
   //     icon: CalendarIcon,

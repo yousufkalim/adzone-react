@@ -90,7 +90,6 @@ function Navbars() {
   const [anchorEl, setAnchorEl] = React.useState(null);
   const openMenu = Boolean(anchorEl);
   const handleClick = event => {
-    console.log('Clicked ==> ', event);
     setAnchorEl(event.currentTarget);
   };
   const handleCloseMenu = () => {
@@ -137,7 +136,6 @@ function Navbars() {
     history.push('/privacy');
   };
 
-  console.log('USer ', user);
   return (
     <>
       <>

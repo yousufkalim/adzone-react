@@ -18,16 +18,15 @@ function Favorite_Sales() {
   }, []);
 
   const getAllFavoriteAds = async () => {
-    await API('get', `/users/getFavouriteAds/${user._id}`).then((res) => {
+    await API('get', `/users/getFavouriteAds/${user._id}`).then(res => {
       setFavoriteSales(res.data);
-      console.log('getAllFavoriteAds', res.data);
     });
   };
   return (
     <div>
       <Appbar />
       <Favorite_Sale_Header />
-      <div className='cardsPaddingCss'>
+      <div className="cardsPaddingCss">
         <Popular_Sales_Cards data={favoriteSales} />
       </div>
       <Footer />

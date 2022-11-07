@@ -46,8 +46,6 @@ const SignupByFacebook = queryParams.get('SignupByFacebook');
 const Index = () => {
   const history = useHistory(null);
 
-  console.log('Params ', history);
-
   const [user, setUser] = React.useState();
   useEffect(() => {
     handleGoogleAuth();
@@ -76,10 +74,6 @@ const Index = () => {
               localStorage.setItem('token', token);
               history.push('/');
             }
-            console.log('Token => ', token);
-            console.log(response.data, '<--------');
-            // localStorage.setItem('token', token);
-            // localStorage.setItem('token', token);
           })
           .catch(error => {
             console.log(error);
@@ -112,10 +106,6 @@ const Index = () => {
               localStorage.setItem('token', token);
               history.push('/');
             }
-            console.log('Token => ', token);
-            console.log(response.data, '<--------');
-            // localStorage.setItem('token', token);
-            // localStorage.setItem('token', token);
           })
           .catch(error => {
             console.log(error);

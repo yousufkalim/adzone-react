@@ -54,7 +54,6 @@ function Header(props) {
                     <Link to="/">
                       <li>
                         {' '}
-                        {console.log('mediaUrl + item?.photo', mediaUrl + item?.photo)}
                         <img className="cat_img" src={mediaUrl + item?.photo} /> &nbsp; {item.name}
                       </li>
                     </Link>

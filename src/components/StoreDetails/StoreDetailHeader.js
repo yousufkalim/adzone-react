@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import { mediaUrl } from '../../config';
 import StoreDetailCover from '../../assets/images/storedetailcover.svg';
 function StoreDetailHeader(props) {
-  // console.log('mmmmmmmmmm', props);
   return (
     <>
       {/* <img

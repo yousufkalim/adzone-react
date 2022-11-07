@@ -61,7 +61,6 @@ const Popualar_Store_Cards = props => {
                     <div className="storeImageDiv">
                       {/* <img className="storeImage" src={cardStoreImageA} /> */}
                       <img src={mediaUrl + obj.stores[0].picture} />
-                      {/* {console.log('this obg', obj)} */}
                       {obj.views > 2 ? (
                         <>
                           <div className="storeTagDiv">

@@ -18,7 +18,8 @@ const USerProfile = () => {
 
   const [showButton, setShowButton] = useState(false);
   const [updateData, setUpdateData] = useState({
-    name: user.name,
+    fname: user.first_name,
+    lname: user.last_name,
     phone_number: user.phone_number,
     image: user.photo
   });
@@ -77,7 +78,7 @@ const USerProfile = () => {
                 <div className="col-12 col-ms-6 col-md-6 col-xl-6 col-lg-6   ">
                   {/*-----------User Section--------------  */}
                   <div className="User">
-                    <p className="User_Name">{user ? user.name : 'John Doe'}</p>
+                    <p className="User_Name">{user ? user.first_name : 'John Doe'}</p>
                     <p className="Member">
                       Member Since:{' '}
                       {`${moment(user ? user.createdAt : 'No date found').format('YYYY')}`}
@@ -146,8 +147,8 @@ const USerProfile = () => {
                   <input
                     className="form_Input  "
                     // value={update.name}
-                    value={updateData.name}
-                    name="name"
+                    value={updateData?.fname}
+                    name="fname"
                     onClick={() => setShowButton(true)}
                     onChange={e => handleChange(e.target.name, e.target.value)}
                   />
@@ -158,6 +159,8 @@ const USerProfile = () => {
                     Last Name
                   </label>
                   <input
+                    name="lname"
+                    value={updateData.lname}
                     className="form_Input  "
                     defaultValue={user ? user.name : 'No user found'}
                     onClick={() => setShowButton(true)}

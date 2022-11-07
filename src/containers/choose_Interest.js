@@ -44,7 +44,6 @@ function Choose_Interest(props) {
       getAllBrands();
     }
   }, [categoryIds]);
-  console.log('categoryId', categoryIds);
   const responsive = {
     desktop: {
       breakpoint: { max: 3000, min: 1440 },
@@ -117,13 +116,11 @@ function Choose_Interest(props) {
 
   const getAllCategories = async () => {
     await API('get', `/categories`).then(res => {
-      console.log('cat', res.data);
       setAllCategories(res.data);
     });
   };
   const getAllBrands = async () => {
     await API('post', `/brands/getBrandsByCategory`, { categories: categoryIds }).then(res => {
-      console.log('getAllBrandsgetAllBrands', res);
       setAllBrands(res.data);
     });
   };
@@ -141,13 +138,11 @@ function Choose_Interest(props) {
   };
   const putInterestBrand = async () => {
     await API('put', `/users/InterestBrand/${user._id}`, { brands: brandId }).then(res => {
-      console.log('res--->InterestBrand', res);
       localStorage.setItem('user', JSON.stringify(res.data.user));
     });
   };
   const putInterestSaleType = async () => {
     await API('put', `/users/InterestSale/${user._id}`, { sale: saleId }).then(res => {
-      console.log('res--->sale', res);
       localStorage.setItem('user', JSON.stringify(res.data.user));
     });
   };
