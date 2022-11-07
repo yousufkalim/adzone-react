@@ -25,7 +25,6 @@ const Item = styled(Paper)(({ theme }) => ({
 }));
 
 const Popualar_Sales_Cards = props => {
-  console.log('rrrrrrrrr', props);
   const [state, setState] = React.useState({});
   const [loadMore, setLoadMore] = useState(false);
   const [ads, setAds] = useState([]);
@@ -66,15 +65,12 @@ const Popualar_Sales_Cards = props => {
     });
   };
 
-  console.log('Load more ', ads);
-
   return (
     <div
       className={`Popualar_Sales_Cards_Main_Div ${
         history.location.pathname.includes('/favoritesales') && 'storMargin'
       }`}>
       <Grid container spacing={2} className="Popualar_Sales_Cards_Div">
-        {console.log('fgjh', props?.data)}
         {ads?.map((obj, index) => {
           return (
             <Grid

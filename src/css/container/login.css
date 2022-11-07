@@ -265,11 +265,13 @@
 @media screen and (max-width: 1366px) {
   .googleIcon {
     width: 85% !important;
+    height: 100%;
   }
 }
 @media screen and (min-width: 901px) and (max-width: 1201px) {
   .GL_icon {
     width: 20% !important;
+    height: 100%;
   }
   .googleButtonText {
     font-size: 15px;

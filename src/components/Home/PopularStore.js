@@ -3,7 +3,6 @@ import PopularStoreCards from '../Common/Popular_Store/Popular_Store_Cards';
 import { Popular_Store_Home_Data } from '../Common/Popular_Store/Popular_Store_Cards_Data';
 
 function PopularStore(props) {
-  console.log('ffffff', props);
   const user = JSON.parse(localStorage.getItem('user'));
 
   return (

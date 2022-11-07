@@ -15,7 +15,6 @@ export default function TemporaryDrawer(props) {
   const Navigtae = _id => {
     history.push(`/adddetails/${_id}`);
   };
-  console.log('props.addttttttttt', props.addDetail);
   // useEffect(() => {
   //   getAddDetailById();
   // }, []);

@@ -26,7 +26,6 @@ const Item = styled(Paper)(({ theme }) => ({
 }));
 
 const Popualar_Store_Cards = props => {
-  // console.log('sssssss', props);
   const [user, setUser] = useState(JSON.parse(localStorage.getItem('user')));
 
   const history = useHistory();
@@ -39,7 +38,6 @@ const Popualar_Store_Cards = props => {
       setUser(res.data.user);
     });
   };
-  console.log('Daa ====> ', props);
   const removeFromFavorite = _id => {
     API('put', `/users/RemoveFavourites/${user._id}`, { favid: _id }).then(res => {
       localStorage.setItem('user', JSON.stringify(res.data.user));

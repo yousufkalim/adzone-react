@@ -3,7 +3,6 @@ import { Popular_Sales_Home_Data } from '../Common/Popular_Sales/Popular_Sales_C
 
 function PopularSales(props) {
   const user = JSON.parse(localStorage.getItem('user'));
-  console.log('userinttt', user);
   return (
     <div className="popular_Sales_Main">
       {user ? (

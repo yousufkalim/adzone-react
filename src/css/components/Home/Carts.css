@@ -100,4 +100,10 @@
     padding: 12px;
     border-radius: 10px;
   }
+  .trending_Text_Desc,
+  .sale_Text_Desc,
+  .store_Text_Desc {
+    font-size: 12px !important;
+    line-height: 17px;
+  }
 }

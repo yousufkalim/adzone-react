@@ -23,13 +23,10 @@ export default function Signup() {
   const history = useHistory();
   const [showPassword, setShowPassword] = React.useState(false);
   const [signUp, setSignUp] = useState({
-    name: '',
+    fname: '',
+    lname: '',
     email: '',
     password: ''
-  });
-  const [values, setValues] = useState({
-    password: '',
-    showPassword: false
   });
   const [captcha, setCaptcha] = useState(false);
 
@@ -39,7 +36,8 @@ export default function Signup() {
         toast.success('User Created Sucessfully');
         history.push('/login');
         setSignUp({
-          name: '',
+          fname: '',
+          lname: '',
           email: '',
           password: ''
         });
@@ -52,16 +50,11 @@ export default function Signup() {
     setSignUp({ ...signUp, [name]: value });
   };
   function onChange(value) {
-    console.log('Captcha value:', value);
     setCaptcha(value);
   }
 
   const handleClickShowPassword = () => {
     setShowPassword(!showPassword);
-    // setValues({
-    //   ...values,
-    //   showPassword: !values.showPassword
-    // });
   };
 
   const handleMouseDownPassword = event => {
@@ -69,7 +62,7 @@ export default function Signup() {
   };
 
   const googleSignEvent = async () => {
-    window.location.href = 'http://localhost:5000/api/auth/google';
+    window.location.href = 'http://localhost:5000/api/auth/google-login-callback';
     // await API('get', `/auth/google`).then(res => {});
   };
 
@@ -118,13 +111,22 @@ export default function Signup() {
             </div>
 
             <div className="sign_up_form">
-              <p className="loginFieldTitle">Name</p>
+              <p className="loginFieldTitle">First Name</p>
               <input
                 type="text"
                 className="inputField"
-                placeholder="Enter your name"
-                name="name"
-                value={signUp.name}
+                placeholder="Enter your first name"
+                name="fname"
+                value={signUp.fname}
+                onChange={e => handleChange(e.target.name, e.target.value)}
+              />
+              <p className="loginFieldTitle">Last Name</p>
+              <input
+                type="text"
+                className="inputField"
+                placeholder="Enter your last name"
+                name="lname"
+                value={signUp.lname}
                 onChange={e => handleChange(e.target.name, e.target.value)}
               />
               <p className="loginFieldTitle">Email</p>

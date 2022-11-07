@@ -90,6 +90,7 @@ function Navbars() {
   const [anchorEl, setAnchorEl] = React.useState(null);
   const openMenu = Boolean(anchorEl);
   const handleClick = event => {
+    console.log('Clicked ==> ', event);
     setAnchorEl(event.currentTarget);
   };
   const handleCloseMenu = () => {
@@ -135,6 +136,8 @@ function Navbars() {
   const handlePrivacyPolicy = () => {
     history.push('/privacy');
   };
+
+  console.log('USer ', user);
   return (
     <>
       <>
@@ -257,7 +260,7 @@ function Navbars() {
                       />
                     </>
                   ) : (
-                    <Avatar alt="Remy Sharp" />
+                    <Avatar onClick={handleClick} alt="Remy Sharp" />
                   )}
                   {/* my profile  */}
                   &nbsp;
@@ -267,7 +270,7 @@ function Navbars() {
                       {user ? (
                         <>
                           <div className="avatar_Text2">
-                            <a href="#">{user ? user.name : 'Register'}</a>
+                            <a href="#">{user ? user.first_name : 'Register'}</a>
                           </div>
                         </>
                       ) : (
