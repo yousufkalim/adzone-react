@@ -164,7 +164,7 @@ const USerProfile = () => {
                     className="form_Input  "
                     defaultValue={user ? user.name : 'No user found'}
                     onClick={() => setShowButton(true)}
-                    disabled
+                    onChange={e => handleChange(e.target.name, e.target.value)}
                   />
                 </div>
               </div>

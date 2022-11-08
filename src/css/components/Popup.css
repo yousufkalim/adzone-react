@@ -67,16 +67,19 @@
   letter-spacing: 0;
   text-transform: none;
 }
-.noHover {
-  pointer-events: none;
-}
 .discard.MuiButton-root {
   border: 2px solid #e60965;
   color: #16161e;
 }
+.discard.MuiButton-root:hover {
+  border: 2px solid #e60965;
+}
 
 .add.MuiButton-root {
   background-color: #e60965;
+}
+.add.MuiButton-root:hover {
+  background-color: #de3a7e;
 }
 @media screen and (min-width: 821px) and (max-width: 1200px) {
   .form-control {

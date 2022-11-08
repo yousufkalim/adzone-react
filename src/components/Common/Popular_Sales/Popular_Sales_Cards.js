@@ -78,9 +78,7 @@ const Popualar_Sales_Cards = props => {
               sx={12}
               md={3}
               lg={2.4}
-              onClick={e => {
-                props.getAddDetailById(obj);
-              }}
+              onClick={e => props.getAddDetailById(obj)}
               className="gridddd">
               <div className="salesMain">
                 <div className="cardImageMain">

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { styled } from '@mui/material/styles';
 import Paper from '@mui/material/Paper';
 import Grid from '@mui/material/Grid';
@@ -27,6 +27,21 @@ const Item = styled(Paper)(({ theme }) => ({
 
 const Popualar_Store_Cards = props => {
   const [user, setUser] = useState(JSON.parse(localStorage.getItem('user')));
+  const [loadMore, setLoadMore] = useState(false);
+  const [ads, setAds] = useState([]);
+
+  useEffect(() => {
+    if (props?.data?.length) {
+      if (!loadMore) {
+        const data = props?.data.filter((item, index) => index < 6);
+        setAds(data);
+      } else {
+        setAds(props?.data);
+      }
+    }
+  }, [loadMore, props?.data]);
+
+  console.log('DATA ', props.data);
 
   const history = useHistory();
   const Navigtae = _id => {
@@ -50,9 +65,9 @@ const Popualar_Store_Cards = props => {
       className={`Popualar_Store_Cards_Main_Div ${
         history.location.pathname.includes('/storedetail') && 'storMargin'
       }`}>
-      {props.data?.length > 0 && (
+      {ads.length > 0 && (
         <Grid container spacing={2} className="Popualar_Stores_Cards_Div">
-          {props?.data?.map((obj, index) => {
+          {ads.map((obj, index) => {
             return (
               <Grid item sx={12} md={4} lg={4} onClick={() => Navigtae(obj._id)}>
                 <div className="storeMain">
@@ -74,11 +89,12 @@ const Popualar_Store_Cards = props => {
                         <img
                           className="storeHeartIcon"
                           src={user?.favourites?.brands?.includes(obj._id) ? FillHeart : heartIcon}
-                          onClick={() =>
+                          onClick={e => {
+                            e.stopPropagation();
                             user?.favourites?.brands?.includes(obj._id)
                               ? removeFromFavorite(obj._id)
-                              : addToFavorite(obj._id)
-                          }
+                              : addToFavorite(obj._id);
+                          }}
                         />
                       </div>
                     </div>
@@ -108,7 +124,7 @@ const Popualar_Store_Cards = props => {
           })}
         </Grid>
       )}
-      <LoadMore />
+      {!loadMore && props?.data?.length > 6 && <LoadMore setLoadMore={setLoadMore} />}
     </div>
   );
 };

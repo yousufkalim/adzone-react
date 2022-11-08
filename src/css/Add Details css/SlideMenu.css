@@ -202,11 +202,6 @@
   .Side_Menu_PIA_text {
     font-size: 18px;
   }
-  .footerBottomDiv {
-    position: absolute;
-    bottom: 0%;
-    right: 37%;
-  }
 }
 
 @media screen and (min-width: 801px) and (max-width: 1440px) {

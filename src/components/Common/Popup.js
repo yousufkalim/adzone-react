@@ -27,7 +27,9 @@ export default function BasicModal({
 }) {
   const [open, setOpen] = React.useState(false);
   const handleOpen = () => setOpen(true);
-  const handleClose = () => setOpen(false);
+  const handleClose = () => {
+    setOpen(false);
+  };
 
   return (
     <div>
@@ -42,13 +44,10 @@ export default function BasicModal({
             <div className="addressDescr">
               <Typography id="modal-modal-title">
                 <p className="address_heading">
-                  {' '}
                   Add <span>Address</span>
                 </p>
               </Typography>
-              <p className="descr">
-                Enter your email and we sent your <br /> verification code
-              </p>
+              <p className="descr">Enter your address</p>
             </div>
           </div>
 
@@ -81,10 +80,10 @@ export default function BasicModal({
           </div>
 
           <div className="addDiscard">
-            <Button className="popupButtons discard noHover" variant="outlined">
+            <Button className="popupButtons discard" variant="outlined" onClick={handleClose}>
               Discard
             </Button>
-            <Button className="popupButtons add noHover" variant="contained">
+            <Button className="popupButtons add" variant="contained">
               Add
             </Button>
           </div>

@@ -19,9 +19,10 @@ const Profile_Address = () => {
     lat: '',
     lng: ''
   });
+  console.log('locatation console', allAddresses);
   // Getting all Addresses
   const handleGetAddress = async ({ target }) => {
-    const { data } = await Api('get', `/api/places?name=${target.value}`);
+    const data = await Api('get', `/api/places?name=${target.value}`);
     setAllAddresses(data.places);
   };
   // Handling Address Change

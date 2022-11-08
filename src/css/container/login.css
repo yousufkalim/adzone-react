@@ -244,9 +244,7 @@
   color: #000000 !important;
 }
 .footerBottomDiv {
-  position: absolute;
-  bottom: 4%;
-  right: 37%;
+  margin-top: 5%;
 }
 .closeIcon_ {
   display: none;

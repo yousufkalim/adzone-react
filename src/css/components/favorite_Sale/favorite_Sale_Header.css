@@ -30,9 +30,25 @@
   color: #828282;
   margin-bottom: 3%;
 }
+@media screen and (max-width: 1566px) {
+  .css-7zfzsu-MuiPaper-root-MuiMenu-paper-MuiPaper-root-MuiPopover-paper {
+    width: 24% !important;
+    left: 930px !important;
+  }
+}
 @media screen and (max-width: 1366px) {
+  .css-7zfzsu-MuiPaper-root-MuiMenu-paper-MuiPaper-root-MuiPopover-paper {
+    width: 26% !important;
+    left: 800px !important;
+  }
+}
+@media screen and (max-width: 1166px) {
   .favorite_Header_Line {
     width: 11%;
+  }
+  .css-7zfzsu-MuiPaper-root-MuiMenu-paper-MuiPaper-root-MuiPopover-paper {
+    width: 26% !important;
+    left: 700px !important;
   }
 }
 @media screen and (max-width: 900px) {
