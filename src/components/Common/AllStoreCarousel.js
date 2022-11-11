@@ -28,7 +28,7 @@ const Sliderlocation = props => {
     superLargeDesktop: {
       // the naming can be any, depends on you.
       breakpoint: { max: 2560, min: 1024 },
-      items: 3.3
+      items: 3.5
     },
     desktop: {
       breakpoint: { max: 1024, min: 700 },
@@ -69,7 +69,9 @@ const Sliderlocation = props => {
                       className="py-3">
                       {obj?.data?.map(item => {
                         return (
-                          <div className="container   Store_Slider_one  border-danger  ">
+                          <div
+                            className="container Store_Slider_one border-danger"
+                            style={{ paddingLeft: '0' }}>
                             <div
                               className=" StoreCard_Card "
                               onClick={() => {

@@ -69,7 +69,7 @@ const Sliderlocation = props => {
               // autoPlay={true}
               className="py-3   Store_Carousel ">
               {props.data.map((obj, index) => (
-                <div className="container   Store_Slider_one  border-danger  ">
+                <div className="container Store_Slider_one border-danger">
                   <div
                     className=" StoreCard_Card "
                     onClick={() => {
