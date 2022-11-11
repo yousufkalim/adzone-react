@@ -14,6 +14,7 @@ import { mediaUrl } from '../../config';
 import Profile_Slidebar from '../Common/Profile_Slide_Bar';
 const USerProfile = () => {
   const user = JSON.parse(localStorage.getItem('user'));
+  console.log('doit', user);
   const history = useHistory();
 
   const [showButton, setShowButton] = useState(false);
@@ -44,7 +45,8 @@ const USerProfile = () => {
   };
   const updateUserData = async () => {
     var formdata = new FormData();
-    formdata.append('name', updateData.name);
+    formdata.append('first_name', updateData.fname);
+    formdata.append('last_name', updateData.lname);
     formdata.append('phone_number', updateData.phone_number);
     formdata.append('image', updateData.image);
 
@@ -73,21 +75,23 @@ const USerProfile = () => {
           </div>
 
           <div className=" col-xl-9  col-lg-9 col-md-9 col-sm-9 col-9 Profile_Coloum">
-            <div className="ProfileBox container  mt-5 ">
+            <div className="ProfileBox container mt-5">
               <div className="row">
-                <div className="col-12 col-ms-6 col-md-6 col-xl-6 col-lg-6   ">
+                <div className="col-12 col-ms-6 col-md-6 col-xl-6 col-lg-6">
                   {/*-----------User Section--------------  */}
                   <div className="User">
-                    <p className="User_Name">{user ? user.first_name : 'John Doe'}</p>
+                    <p className="User_Name">
+                      {user ? user.first_name + ' ' + user.last_name : 'John Doe'}
+                    </p>
                     <p className="Member">
-                      Member Since:{' '}
+                      Member Since:
                       {`${moment(user ? user.createdAt : 'No date found').format('YYYY')}`}
                     </p>
                   </div>
                 </div>
                 <div className="col-12 col-ms-6 col-md-6 col-xl-6 col-lg-6 ">
-                  <div className="User_Image_div ">
-                    <div className="Profile_img_box  ">
+                  <div className="User_Image_div">
+                    <div className="Profile_img_box">
                       <label>
                         <input
                           style={{
@@ -109,6 +113,7 @@ const USerProfile = () => {
                         {updateData?.image ? (
                           <>
                             <img
+                              className="prfl_img"
                               src={
                                 updateImage
                                   ? URL.createObjectURL(updateData?.image)
@@ -122,10 +127,10 @@ const USerProfile = () => {
                             />
                           </>
                         ) : (
-                          <AccountCircleOutlinedIcon className="User_Pic " type="file" />
+                          <AccountCircleOutlinedIcon className="User_Pic" type="file" />
                         )}
 
-                        <img className="UserEdit_icon " src={Edit} type="file" />
+                        <img className="UserEdit_icon" src={Edit} type="file" />
                       </label>
                       <p className="Remove_Title mt-1" onClick={removeImgEvent}>
                         Remove
@@ -140,12 +145,12 @@ const USerProfile = () => {
               {/* ----------<form>-------------- */}
 
               <div class="form-row d-flex justify-content-between mt-4">
-                <div class="form-group Form_Group  col-md-6">
+                <div class="form-group Form_Group col-md-6">
                   <label className="Input_Label " for="inputEmail4">
                     First Name
                   </label>
                   <input
-                    className="form_Input  "
+                    className="form_Input"
                     // value={update.name}
                     value={updateData?.fname}
                     name="fname"
@@ -185,7 +190,7 @@ const USerProfile = () => {
                     Phone number
                   </label>
                   <input
-                    className="form_Input  "
+                    className="form_Input"
                     placeholder="Phone"
                     onClick={() => setShowButton(true)}
                     name="phone_number"

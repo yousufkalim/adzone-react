@@ -23,8 +23,8 @@ export default function Signup() {
   const history = useHistory();
   const [showPassword, setShowPassword] = React.useState(false);
   const [signUp, setSignUp] = useState({
-    fname: '',
-    lname: '',
+    first_name: '',
+    last_name: '',
     email: '',
     password: ''
   });
@@ -36,8 +36,8 @@ export default function Signup() {
         toast.success('User Created Sucessfully');
         history.push('/login');
         setSignUp({
-          fname: '',
-          lname: '',
+          first_name: '',
+          last_name: '',
           email: '',
           password: ''
         });
@@ -116,8 +116,8 @@ export default function Signup() {
                 type="text"
                 className="inputField"
                 placeholder="Enter your first name"
-                name="fname"
-                value={signUp.fname}
+                name="first_name"
+                value={signUp.first_name}
                 onChange={e => handleChange(e.target.name, e.target.value)}
               />
               <p className="loginFieldTitle">Last Name</p>
@@ -125,8 +125,8 @@ export default function Signup() {
                 type="text"
                 className="inputField"
                 placeholder="Enter your last name"
-                name="lname"
-                value={signUp.lname}
+                name="last_name"
+                value={signUp.last_name}
                 onChange={e => handleChange(e.target.name, e.target.value)}
               />
               <p className="loginFieldTitle">Email</p>

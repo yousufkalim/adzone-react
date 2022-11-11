@@ -219,7 +219,11 @@
   );
   transform: rotate(-180deg);
 }
-
+@media screen and (min-width: 900px) and (max-width: 1200px) {
+  .Loaction_slider_Image_Box {
+    height: 170px;
+  }
+}
 @media screen and (max-width: 500px) {
   .opacity2 {
     display: none;

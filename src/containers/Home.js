@@ -79,12 +79,17 @@ export default function Home(props) {
   };
 
   const getAddDetailById = async item => {
-    await API('get', `/ads/${item._id}`).then(res => {
-      setState(true);
+    console.log('api de utte', item._id);
+    await API('get', `/ads/${item._id}`)
+      .then(res => {
+        setState(true);
 
-      setCategoryId(res?.data?.ad?.category?._id);
-      setAddDetail(res.data.ad);
-    });
+        setCategoryId(res?.data?.ad?.category?._id);
+        setAddDetail(res.data.ad);
+      })
+      .catch(err => {
+        console.log('pta lage kaha pe ha', err);
+      });
   };
 
   return (

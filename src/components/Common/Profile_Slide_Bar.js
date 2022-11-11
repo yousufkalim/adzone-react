@@ -45,8 +45,8 @@ const Profile_Slidebar = () => {
               </li>
               {/* </div> */}
               {/* <div className="Hover_Div   "> */}
-              <li className="  List_div">
-                <Link className={`${isActive === 2 && 'active'} Account`} to="/profile-address">
+              <li className="List_div">
+                <Link className={`${isActive === 2 && 'active'} Account`} to="/profileaddress">
                   <div className="Icondesc">
                     <FmdGoodIcon className="icons2" />
                     Address
@@ -55,7 +55,8 @@ const Profile_Slidebar = () => {
               </li>
               {/* </div> */}
               {/* <div className="Hover_Div   "> */}
-              <li className="  List_div">
+
+              <li className="List_div">
                 <Link className={`${isActive === 3 && 'active'} Account`} to="/profilenotification">
                   <div className="Icondesc">
                     <NotificationsIcon className="icons3" />
@@ -65,7 +66,7 @@ const Profile_Slidebar = () => {
               </li>
               {/* </div> */}
               {/* <div className="Hover_Div   "> */}
-              <li className="  List_div ">
+              <li className="List_div ">
                 <Link className={`${isActive === 4 && 'active'} Account`} to="/profilepassword">
                   <div className="Icondesc">
                     <LockOutlinedIcon className="icons4" />
@@ -75,7 +76,7 @@ const Profile_Slidebar = () => {
               </li>
               {/* </div> */}
               {/* <div className="Hover_Div   "> */}
-              <li className=" List_div">
+              <li className="List_div">
                 <Link className={`${isActive === 5 && 'active'} Account`} to="/termsandconditions">
                   <div className="Icondesc">
                     <InfoOutlinedIcon className="icons5" />
@@ -100,7 +101,7 @@ const Profile_Slidebar = () => {
             <div className="Hover_Div d-flex justify-content-center  ">
               <li className="d-flex justify-content-center List_div">
                 {/* <Link className={`${isActive === 2 && 'active'} Account`} to="/profileedit"> */}
-                <Link className={`${isActive === 2 && 'active'} Account`} to="/profile-address">
+                <Link className={`${isActive === 2 && 'active'} Account`} to="/profileaddress">
                   <FmdGoodIcon className="icons2" />
                 </Link>
               </li>

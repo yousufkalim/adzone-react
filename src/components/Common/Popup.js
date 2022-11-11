@@ -1,10 +1,11 @@
 import * as React from 'react';
+import { useState } from 'react';
 import Box from '@mui/material/Box';
 import Typography from '@mui/material/Typography';
 import Modal from '@mui/material/Modal';
 import Autocomplete from '@mui/material/Autocomplete';
 import TextField from '@mui/material/TextField';
-
+import API from '../../api';
 import { Button } from '@mui/material';
 
 const style = {
@@ -20,17 +21,46 @@ const style = {
 };
 
 export default function BasicModal({
+  city,
+  address,
+  setAddress,
+  setCity,
   allAddresses,
+  setAllAddresses,
   handleSubmit,
   handleGetAddress,
   handleAddressChange
 }) {
   const [open, setOpen] = React.useState(false);
+  const [showLocaiton, setLocation] = useState();
+
+  const userInfo = localStorage.getItem('user');
+
+  const user = JSON.parse(userInfo);
+
   const handleOpen = () => setOpen(true);
   const handleClose = () => {
     setOpen(false);
   };
 
+  const handleAddAddress = async () => {
+    const { area, lat, lng } = address;
+    const data = { area, lat, lng, city: city };
+    await API('put', `/users/addAddress/${user?._id}`, { address: data }).then(res => {
+      console.log('rrrrrr', res);
+      setCity('');
+      setAddress({
+        area: '',
+        lat: '',
+        lng: ''
+      });
+      setAllAddresses([]);
+      setOpen(false);
+      window.location.reload();
+    });
+  };
+
+  console.log('Address ', allAddresses);
   return (
     <div>
       <button onClick={handleOpen}>+ Add New Address</button>
@@ -55,10 +85,12 @@ export default function BasicModal({
             <form>
               <div class="form-group_" style={{ marginBottom: '2%' }}>
                 <input
-                  type="email"
+                  type="text"
                   class="form-control"
                   id="exampleInputEmail1"
                   aria-describedby="emailHelp"
+                  value={city}
+                  onChange={e => handleGetAddress(e)}
                   placeholder="Lahore. Pakistan"
                 />
               </div>
@@ -67,13 +99,20 @@ export default function BasicModal({
             <Autocomplete
               id="combo-box-demo"
               options={allAddresses}
-              onChange={e => handleAddressChange(e)}
+              // onChange={e => handleAddressChange(e)}
+              value={address?.area}
+              onInputChange={(event, newInputValue) => {
+                handleAddressChange(newInputValue);
+                console.log('Change value ', newInputValue);
+                // setInputValue(newInputValue);
+              }}
+              getOptionLabel={option => option?.area}
               renderInput={params => (
                 <TextField
                   {...params}
                   label="Address"
                   variant="outlined"
-                  onChange={e => handleGetAddress(e)}
+                  // onChange={e => handleGetAddress(e)}
                 />
               )}
             />
@@ -83,7 +122,10 @@ export default function BasicModal({
             <Button className="popupButtons discard" variant="outlined" onClick={handleClose}>
               Discard
             </Button>
-            <Button className="popupButtons add" variant="contained">
+            <Button
+              className="popupButtons add"
+              variant="contained"
+              onClick={() => handleAddAddress()}>
               Add
             </Button>
           </div>

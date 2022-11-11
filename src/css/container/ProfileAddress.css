@@ -112,7 +112,7 @@ iframe {
   }
   .heading {
     flex-direction: column;
-    width: 100% !important;
+    width: 90% !important;
   }
   .Buttonbox {
     align-self: flex-start;

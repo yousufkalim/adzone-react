@@ -14,6 +14,7 @@ const Profile_Address = () => {
   const [location, setlocation] = useState({ lat: 50.2276, lng: 2.2137 });
 
   const [allAddresses, setAllAddresses] = useState([]);
+  const [city, setCity] = useState('');
   const [address, setAddress] = useState({
     label: '',
     lat: '',
@@ -22,26 +23,29 @@ const Profile_Address = () => {
   console.log('locatation console', allAddresses);
   // Getting all Addresses
   const handleGetAddress = async ({ target }) => {
-    const data = await Api('get', `/api/places?name=${target.value}`);
-    setAllAddresses(data.places);
+    setCity(target.value);
+    const data = await Api('get', `/address/getAddress?text=${target.value}`);
+    console.log('Find Address ', data);
+    setAllAddresses(data.data?.results);
   };
   // Handling Address Change
-  const handleAddressChange = async ({ target }) => {
-    if (target.textContent) {
-      const index = allAddresses.findIndex(a => a.formatted_address === target.textContent);
-      setAddress({
-        label: allAddresses[index].formatted_address,
-        lat: allAddresses[index].geometry?.location?.lat,
-        lng: allAddresses[index].geometry?.location?.lng
-      });
+  const handleAddressChange = async value => {
+    console.log('Target ', value);
+    if (value) {
+      const selectedAddress = allAddresses.find(a => a.area === value);
+      console.log('ADDRSSSS ', selectedAddress);
+      setAddress(selectedAddress);
     } else {
       setAddress({
-        label: '',
+        area: '',
         lat: '',
         lng: ''
       });
     }
   };
+
+  console.log('Select Address ', address);
+  console.log('Find address ', city);
 
   // On Submit handler
   const handleSubmit = () => {
@@ -80,6 +84,11 @@ const Profile_Address = () => {
                 </div>
                 <div className="Buttonbox">
                   <BasicModal
+                    address={address}
+                    setAddress={setAddress}
+                    setAllAddresses={setAllAddresses}
+                    city={city}
+                    setCity={setCity}
                     allAddresses={allAddresses}
                     handleSubmit={handleSubmit}
                     handleGetAddress={handleGetAddress}

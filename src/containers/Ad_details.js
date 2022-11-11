@@ -32,10 +32,15 @@ function Ad_details(_id) {
   }, [categoryId]);
 
   const getAddDetailById = async () => {
-    await API('get', `/ads/${id}`).then(res => {
-      setCategoryId(res?.data?.ad?.category?._id);
-      setAddDetail(res.data.ad);
-    });
+    console.log('params id', id);
+    await API('get', `/ads/${id}`)
+      .then(res => {
+        setCategoryId(res?.data?.ad?.category?._id);
+        setAddDetail(res.data.ad);
+      })
+      .catch(err => {
+        console.log('shayed yaha error hu', err);
+      });
   };
   const getRelatedAdds = async () => {
     await API('get', `/ads/relatedAds/${categoryId}`).then(res => {

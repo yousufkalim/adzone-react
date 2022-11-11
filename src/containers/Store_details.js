@@ -46,14 +46,14 @@ function StoreDetails(_id) {
   // };
 
   const getBrandById = async () => {
-    await API('put', `/brands/${id}`).then(res => {
+    await API('get', `/brands/${id}`).then(res => {
       setBrandById(res.data);
       setBrandId(res.data.brand._id);
       setCategoryId(res.data.brand.category);
     });
   };
   const getCategoryById = async () => {
-    await API('get', `/categories/${categoryId}`).then(res => {
+    await API('get', `/categories/${categoryId?._id}`).then(res => {
       setCategoryName(res.data.category);
     });
   };

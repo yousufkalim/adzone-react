@@ -2,15 +2,15 @@ import React, { useState, useEffect } from 'react';
 import { styled } from '@mui/material/styles';
 import Paper from '@mui/material/Paper';
 import Grid from '@mui/material/Grid';
-import { Container } from '@mui/system';
+// import { Container } from '@mui/system';
 import LoadMore from '../LoadMore';
 import storeTrendingTag from '../../../assets/Popular_Store_Cards_Data/storeTrendingTag.svg';
 import cardStoreImageA from '../../../assets/Popular_Store_Cards_Data/cardStoreImageA.svg';
-import cardStoreHeart from '../../../assets/Popular_Store_Cards_Data/cardStoreHeart.svg';
+// import cardStoreHeart from '../../../assets/Popular_Store_Cards_Data/cardStoreHeart.svg';
 import FillHeart from '../../../assets/Popular_Store_Cards_Data/fillHeartIcon.svg';
 import heartIcon from '../../../assets/Popular_Sales_Cards_Data/Heart.svg';
 
-import cardStoreIconA from '../../../assets/Popular_Store_Cards_Data/cardStoreIconA.svg';
+// import cardStoreIconA from '../../../assets/Popular_Store_Cards_Data/cardStoreIconA.svg';
 import cardStoreArrow from '../../../assets//Popular_Store_Cards_Data/cardStoreArrow.svg';
 import locationStoreIcon from '../../../assets/Popular_Store_Cards_Data/locationStoreIcon.svg';
 import { useHistory } from 'react-router-dom';

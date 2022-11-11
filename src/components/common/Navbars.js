@@ -70,6 +70,8 @@ function Navbars() {
   const user = JSON.parse(localStorage.getItem('user'));
   const history = useHistory();
 
+  console.log('user Data', user);
+
   const [open, setOpen] = React.useState(false);
   const [openFavorite, setOpenFavorite] = React.useState(false);
   const [selected, setSelected] = React.useState('');
@@ -424,7 +426,7 @@ function Navbars() {
               &nbsp;
               <div className="PR_user">
                 <p style={{ margin: '0', fontSize: '16px', color: '#E60965', fontWeight: '600' }}>
-                  {user ? user.name : 'No user'}
+                  {user ? user.first_name + ' ' + user.last_name : 'No user'}
                 </p>
                 <p
                   style={{ margin: '0', fontSize: '14px', color: '#828282', paddingBottom: '5px' }}>
