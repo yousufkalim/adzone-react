@@ -19,7 +19,6 @@ function Favorite_Stores() {
 
   const getAllFavoriteStores = async () => {
     await API('get', `/users/getFavouriteBrands/${user._id}`).then(res => {
-      console.log('Favorite brands', res);
       setFavoriteStores(res.data.brands);
     });
   };

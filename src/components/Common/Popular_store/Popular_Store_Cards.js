@@ -13,8 +13,8 @@ import heartIcon from '../../../assets/Popular_Sales_Cards_Data/Heart.svg';
 // import cardStoreIconA from '../../../assets/Popular_Store_Cards_Data/cardStoreIconA.svg';
 import cardStoreArrow from '../../../assets//Popular_Store_Cards_Data/cardStoreArrow.svg';
 import locationStoreIcon from '../../../assets/Popular_Store_Cards_Data/locationStoreIcon.svg';
-import { useHistory } from 'react-router-dom';
 import API from '../../../api';
+import { useHistory } from 'react-router-dom';
 import { mediaUrl } from '../../../config';
 
 const Item = styled(Paper)(({ theme }) => ({
@@ -40,8 +40,6 @@ const Popualar_Store_Cards = props => {
       }
     }
   }, [loadMore, props?.data]);
-
-  console.log('DATA ', props.data);
 
   const history = useHistory();
   const Navigtae = _id => {

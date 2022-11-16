@@ -14,7 +14,6 @@ import { mediaUrl } from '../../config';
 import Profile_Slidebar from '../Common/Profile_Slide_Bar';
 const USerProfile = () => {
   const user = JSON.parse(localStorage.getItem('user'));
-  console.log('doit', user);
   const history = useHistory();
 
   const [showButton, setShowButton] = useState(false);

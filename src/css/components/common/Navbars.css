@@ -154,6 +154,8 @@ a[aria-expanded='true']::before {
   font-size: 16px !important;
   color: #828282 !important;
   /* overflow: scroll !important; */
+  display: block !important;
+  padding: 9px !important;
 }
 .NavMenuItems::-webkit-scrollbar {
   width: 0;
@@ -206,8 +208,23 @@ a[aria-expanded='true']::before {
 }
 @media screen and (max-width: 991px) {
   .navigation_Link {
+    display: block;
+  }
+  .flag_Link,
+  .navigation {
     display: none;
   }
+  .avatar {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    padding: 2% 0;
+  }
+  .css-7zfzsu-MuiPaper-root-MuiMenu-paper-MuiPaper-root-MuiPopover-paper {
+    width: 30% !important;
+    left: 500px !important;
+  }
+
   .navbar_Slider {
     display: block;
     height: 30vh;
@@ -236,7 +253,17 @@ a[aria-expanded='true']::before {
     border-radius: 10px;
   }
   .navbar_Slider::-webkit-scrollbar-thumb {
-    background: #ffa1c9;
+    background: #e60965;
     border-radius: 10px;
   }
+}
+.pop {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 500px;
+  z-index: 99999;
+  background-color: white;
+  padding: 10px;
 }

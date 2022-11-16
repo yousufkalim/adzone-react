@@ -32,7 +32,6 @@ function Ad_details(_id) {
   }, [categoryId]);
 
   const getAddDetailById = async () => {
-    console.log('params id', id);
     await API('get', `/ads/${id}`)
       .then(res => {
         setCategoryId(res?.data?.ad?.category?._id);

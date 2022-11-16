@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import Navbar from '../components/Common/Navbars';
 // import Profile_Slidebar from '../components/Common/Profile/Profile_Slidebar';
 import Addetails from '../components/AddDetails/add_Details_Data';
@@ -14,26 +14,31 @@ const Profile_Address = () => {
   const [location, setlocation] = useState({ lat: 50.2276, lng: 2.2137 });
 
   const [allAddresses, setAllAddresses] = useState([]);
+  const [myAddresses, setMyAddresses] = useState([]);
   const [city, setCity] = useState('');
   const [address, setAddress] = useState({
     label: '',
     lat: '',
     lng: ''
   });
-  console.log('locatation console', allAddresses);
   // Getting all Addresses
   const handleGetAddress = async ({ target }) => {
     setCity(target.value);
     const data = await Api('get', `/address/getAddress?text=${target.value}`);
-    console.log('Find Address ', data);
     setAllAddresses(data.data?.results);
+    // setMYAddresses(data.data?.results);
+  };
+  const handleGetAddress2 = async () => {
+    const userInfo = JSON.parse(localStorage.getItem('user'));
+    const data = await Api('get', `/users/${userInfo?._id}`);
+    console.log(data?.data, 'this dataaa');
+    setMyAddresses(data.data?.user?.locations);
+    // console.log('USer info ');
   };
   // Handling Address Change
   const handleAddressChange = async value => {
-    console.log('Target ', value);
     if (value) {
       const selectedAddress = allAddresses.find(a => a.area === value);
-      console.log('ADDRSSSS ', selectedAddress);
       setAddress(selectedAddress);
     } else {
       setAddress({
@@ -43,9 +48,6 @@ const Profile_Address = () => {
       });
     }
   };
-
-  console.log('Select Address ', address);
-  console.log('Find address ', city);
 
   // On Submit handler
   const handleSubmit = () => {
@@ -64,6 +66,10 @@ const Profile_Address = () => {
       localStorage.setItem('address', JSON.stringify([address.lat, address.lng]));
     }
   };
+
+  useEffect(() => {
+    handleGetAddress2();
+  }, []);
   return (
     <>
       <Navbar />
@@ -93,6 +99,7 @@ const Profile_Address = () => {
                     handleSubmit={handleSubmit}
                     handleGetAddress={handleGetAddress}
                     handleAddressChange={handleAddressChange}
+                    handleGetAddress2={handleGetAddress2}
                   />
                 </div>
               </div>
@@ -113,30 +120,21 @@ const Profile_Address = () => {
 
                   <div className="otherMaps">
                     <p className="otherAddresses">Other Addresses</p>
-
-                    <ol>
-                      <li className="greyMap">
-                        <div className="number">
-                          <span>1</span>
-                        </div>
-                        <img src={Location} className="map_img" />
-                        <p className="Side_Menu_PIA_text">
-                          {Addetails[1].PIARoadJoharTownLahore}
-                          <p className="Lahore">Lahore</p>
-                        </p>
-                      </li>
-
-                      <li className="greyMap">
-                        <div className="number">
-                          <span>2</span>
-                        </div>
-                        <img src={Location} className="map_img" />
-                        <p className="Side_Menu_PIA_text">
-                          {Addetails[1].PIARoadJoharTownLahore}
-                          <p className="Lahore">Lahore</p>
-                        </p>
-                      </li>
-                    </ol>
+                    {myAddresses.length > 0 &&
+                      myAddresses?.map((item, index) => (
+                        <ol>
+                          <li className="greyMap">
+                            <div className="number">
+                              <span>{index + 1}</span>
+                            </div>
+                            <img src={Location} className="map_img" />
+                            <p className="Side_Menu_PIA_text">
+                              {item?.area}
+                              <p className="Lahore">{item?.city}</p>
+                            </p>
+                          </li>
+                        </ol>
+                      ))}
                   </div>
                 </div>
                 <div className="mapBox">

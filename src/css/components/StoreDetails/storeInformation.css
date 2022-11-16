@@ -1,3 +1,7 @@
+.store_main_div {
+  width: 96%;
+  margin: auto;
+}
 .storeInformationLeftGrid {
   background: #fafafa;
   border-radius: 0px 0px 15px 15px;
@@ -82,6 +86,10 @@
   line-height: 30px;
   color: #e60965;
   cursor: pointer;
+}
+.google_map_main {
+  width: 95%;
+  margin: auto;
 }
 
 @media screen and (max-width: 568px) {

@@ -30,30 +30,34 @@
   color: #828282;
   margin-bottom: 3%;
 }
-@media screen and (max-width: 1566px) {
+@media screen and (min-width: 1366px) and (max-width: 1566px) {
   .css-7zfzsu-MuiPaper-root-MuiMenu-paper-MuiPaper-root-MuiPopover-paper {
     width: 24% !important;
     left: 930px !important;
   }
 }
-@media screen and (max-width: 1366px) {
+@media screen and (min-width: 1166px) and (max-width: 1366px) {
   .css-7zfzsu-MuiPaper-root-MuiMenu-paper-MuiPaper-root-MuiPopover-paper {
     width: 26% !important;
     left: 800px !important;
   }
 }
-@media screen and (max-width: 1166px) {
+@media screen and (min-width: 900px) and (max-width: 1166px) {
   .favorite_Header_Line {
     width: 11%;
   }
   .css-7zfzsu-MuiPaper-root-MuiMenu-paper-MuiPaper-root-MuiPopover-paper {
-    width: 26% !important;
-    left: 700px !important;
+    width: 30vw !important;
+    left: 60% !important;
   }
 }
-@media screen and (max-width: 900px) {
+@media screen and (min-width: 600px) and (max-width: 900px) {
   .favorite_Header_Line {
     width: 20%;
+  }
+  .css-7zfzsu-MuiPaper-root-MuiMenu-paper-MuiPaper-root-MuiPopover-paper {
+    width: 40vw !important;
+    left: 50% !important;
   }
 }
 @media screen and (max-width: 600px) {
@@ -62,5 +66,9 @@
   }
   .favorite_Header_Description {
     font-size: 14px;
+  }
+  .css-7zfzsu-MuiPaper-root-MuiMenu-paper-MuiPaper-root-MuiPopover-paper {
+    width: 70% !important;
+    left: 20% !important;
   }
 }

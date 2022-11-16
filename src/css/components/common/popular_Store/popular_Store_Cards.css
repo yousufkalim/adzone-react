@@ -1,5 +1,5 @@
 .Popualar_Store_Cards_Main_Div {
-  width: 82%;
+  width: 90%;
   margin: auto;
 }
 .storeMain {
@@ -70,11 +70,12 @@
 }
 .storeIconDiv {
   width: 50px !important;
-  height: 50px !important;
+  height: 40px !important;
 }
 .storeIconDiv > img {
   width: 100%;
   height: 100%;
+  border-radius: 50%;
 }
 .storeIcon {
   width: 100%;

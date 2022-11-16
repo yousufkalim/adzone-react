@@ -158,13 +158,14 @@ export default function Signup() {
                 </IconButton>
               </div>
 
+              <div style={{ margin: '20px 0' }}>
+                <ReCAPTCHA sitekey="6LenfLYgAAAAAIH4kKJgYIRe94GLxKKCz4tFu1kq" onChange={onChange} />
+              </div>
+
               <div style={{ display: 'flex', justifyContent: 'flex-end', width: '90%' }}>
                 {/* <p className="forgetPassword" onClick={() => handleOpen()}>
                   Forgot password?
                 </p> */}
-              </div>
-              <div style={{ margin: '20px 0' }}>
-                <ReCAPTCHA sitekey="6LenfLYgAAAAAIH4kKJgYIRe94GLxKKCz4tFu1kq" onChange={onChange} />
               </div>
 
               <Button variant="contained" className="LoginButton" onClick={() => handleSignup()}>

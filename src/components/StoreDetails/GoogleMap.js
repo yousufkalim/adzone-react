@@ -14,7 +14,7 @@ function Map(props) {
 
   return (
     // Important! Always set the container height explicitly
-    <div>
+    <div className="google_map_main">
       <p
         className="locationTitle"
         style={{ padding: '2% 0 1% 9%', fontWeight: '600', fontSize: '32px', color: '#16161E' }}>

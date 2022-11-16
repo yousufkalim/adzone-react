@@ -79,7 +79,6 @@ export default function Home(props) {
   };
 
   const getAddDetailById = async item => {
-    console.log('api de utte', item._id);
     await API('get', `/ads/${item._id}`)
       .then(res => {
         setState(true);
@@ -95,7 +94,7 @@ export default function Home(props) {
   return (
     <>
       <div>
-        <Navbars />
+        <Navbars allBrands={allBrands} allCategories={allCategories} />
         <Header allBrands={allBrands} allCategories={allCategories} />
         <Carts />
         <PopularSales

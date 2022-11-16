@@ -13,9 +13,10 @@
   display: flex;
   align-items: center;
   color: #16161e;
-  width: 83%;
+  width: 78%;
   margin: auto;
   padding-top: 2%;
+  padding-bottom: 1%;
   padding-left: 0 !important;
 }
 
@@ -96,7 +97,7 @@
 
 .Loaction_slider_Image_Box {
   position: relative;
-  height: 260px;
+  height: 220px;
 }
 .card_Image {
   width: 100%;
@@ -134,7 +135,7 @@
 
 .Loaction_Slider_Main_Div {
   position: relative;
-  width: 93%;
+  width: 89%;
   margin-left: auto;
 }
 .Loaction_Slider_Main_Div2 {

@@ -28,15 +28,19 @@ const Sliderlocation = props => {
     superLargeDesktop: {
       // the naming can be any, depends on you.
       breakpoint: { max: 2560, min: 1024 },
-      items: 3.5
+      items: props.superLargeDesktopitems ? props.superLargeDesktopitems : 3.5
     },
     desktop: {
       breakpoint: { max: 1024, min: 700 },
-      items: 2
+      items: props.desktopitems ? props.desktopitems : 3
     },
     tablet: {
-      breakpoint: { max: 700, min: 0 },
-      items: 1
+      breakpoint: { max: 700, min: 500 },
+      items: props.tabletitems ? props.tabletitems : 2
+    },
+    mobile: {
+      breakpoint: { max: 500, min: 0 },
+      items: props.mobileitems ? props.mobileitems : 1
     }
   };
   const CustomRightArrow = ({ onClick, ...rest }) => {
@@ -58,7 +62,7 @@ const Sliderlocation = props => {
                   {obj._id}
                 </p>
                 <div>
-                  <div className="Loaction_Slider_Main_Div  ">
+                  <div className="Loaction_Slider_Main_Div">
                     <Carousel
                       partialVisible={false}
                       responsive={responsive}
@@ -66,7 +70,7 @@ const Sliderlocation = props => {
                       arrows={true}
                       renderArrowNext={true}
                       // autoPlay={true}
-                      className="py-3">
+                      className="cursl_menu">
                       {obj?.data?.map(item => {
                         return (
                           <div
@@ -91,7 +95,6 @@ const Sliderlocation = props => {
                                 {item.views > 2 && (
                                   <img src={trendingtag} class="trending_Card_Tag" />
                                 )}
-                                {console.log('this img', item?.stores?.picture)}
                                 <img
                                   src={mediaUrl + item?.stores?.picture}
                                   class="card-img-top"

@@ -1,12 +1,12 @@
 import React, { useState } from 'react';
 import Box from '@mui/material/Box';
-import Button from '@mui/material/Button';
+// import Button from '@mui/material/Button';
 import Modal from '@mui/material/Modal';
 import Menu from '@mui/material/Menu';
 import MenuItem from '@mui/material/MenuItem';
 import ListItemIcon from '@mui/material/ListItemIcon';
 import Divider from '@mui/material/Divider';
-import IconButton from '@mui/material/IconButton';
+// import IconButton from '@mui/material/IconButton';
 import Typography from '@mui/material/Typography';
 import { Navbar, NavDropdown, Nav, Form, FormControl } from 'react-bootstrap';
 import { Link } from 'react-router-dom';
@@ -19,30 +19,30 @@ import Line1 from '../../assets/navbar/Line1.svg';
 import pakistanflag from '../../assets//navbar/pakistanflag.svg';
 
 //Header Slider Images
-import cafe from '../../assets/headerImages/cafe.svg';
-import electronics from '../../assets/headerImages/electronics.svg';
-import football from '../../assets/headerImages/football.svg';
-import game from '../../assets/headerImages/game.svg';
-import hotels from '../../assets/headerImages/hotels.svg';
-import menclothes from '../../assets/headerImages/menclothes.svg';
-import womenclothes from '../../assets/headerImages/womenclothes.svg';
-import phone from '../../assets/headerImages/phone.svg';
-import restaurants from '../../assets/headerImages/restaurants.svg';
-import saloon from '../../assets/headerImages/saloon.svg';
+// import cafe from '../../assets/headerImages/cafe.svg';
+// import electronics from '../../assets/headerImages/electronics.svg';
+// import football from '../../assets/headerImages/football.svg';
+// import game from '../../assets/headerImages/game.svg';
+// import hotels from '../../assets/headerImages/hotels.svg';
+// import menclothes from '../../assets/headerImages/menclothes.svg';
+// import womenclothes from '../../assets/headerImages/womenclothes.svg';
+// import phone from '../../assets/headerImages/phone.svg';
+// import restaurants from '../../assets/headerImages/restaurants.svg';
+// import saloon from '../../assets/headerImages/saloon.svg';
 import currentLocation from '../../assets/navbar/currentLocation.svg';
 import TextField from '@mui/material/TextField';
 import { mediaUrl } from '../../config';
 
 //Importing Icons
-import LocationOffIcon from '@mui/icons-material/LocationOff';
+// import LocationOffIcon from '@mui/icons-material/LocationOff';
 import LocatIcon from '../../assets/LocatIcon.svg';
 import SearchIcon from '@mui/icons-material/Search';
 import KeyboardArrowDownIcon from '@mui/icons-material/KeyboardArrowDown';
-import LoginPage from '../../containers/Login';
+// import LoginPage from '../../containers/Login';
 
 //Importing Avatar
 import Avatar from '@mui/material/Avatar';
-import Stack from '@mui/material/Stack';
+// import Stack from '@mui/material/Stack';
 import { ReactComponent as Favorite } from '../../assets/navbar/favorite.svg';
 import { ReactComponent as Notification } from '../../assets/navbar/notification.svg';
 import { ReactComponent as Terms } from '../../assets/navbar/terms.svg';
@@ -66,11 +66,9 @@ const style = {
   p: 4
 };
 
-function Navbars() {
+function Navbars(props) {
   const user = JSON.parse(localStorage.getItem('user'));
   const history = useHistory();
-
-  console.log('user Data', user);
 
   const [open, setOpen] = React.useState(false);
   const [openFavorite, setOpenFavorite] = React.useState(false);
@@ -290,12 +288,18 @@ function Navbars() {
               <Nav className="navbar_Slider flex-column">
                 <ul>
                   <div className="list_Items_Navbar">
-                    <Link to="/">
-                      <li>
-                        <img src={womenclothes} /> &nbsp; Women Clothes
-                      </li>
-                    </Link>
-                    <Link to="/">
+                    {props?.allCategories?.categories?.map(item => {
+                      return (
+                        <Link to="/">
+                          <li>
+                            {' '}
+                            <img className="cat_img" src={mediaUrl + item?.photo} /> &nbsp;{' '}
+                            {item.name}
+                          </li>
+                        </Link>
+                      );
+                    })}
+                    {/* <Link to="/">
                       <li>
                         <img src={menclothes} /> &nbsp; Men Clothes
                       </li>
@@ -340,6 +344,7 @@ function Navbars() {
                         <img src={saloon} /> &nbsp; Saloon & Spa
                       </li>
                     </Link>
+                  </div> */}
                   </div>
                 </ul>
               </Nav>

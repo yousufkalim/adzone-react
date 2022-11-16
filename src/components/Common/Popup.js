@@ -7,6 +7,7 @@ import Autocomplete from '@mui/material/Autocomplete';
 import TextField from '@mui/material/TextField';
 import API from '../../api';
 import { Button } from '@mui/material';
+import { useHistory } from 'react-router-dom';
 
 const style = {
   position: 'absolute',
@@ -29,7 +30,8 @@ export default function BasicModal({
   setAllAddresses,
   handleSubmit,
   handleGetAddress,
-  handleAddressChange
+  handleAddressChange,
+  handleGetAddress2
 }) {
   const [open, setOpen] = React.useState(false);
   const [showLocaiton, setLocation] = useState();
@@ -38,29 +40,38 @@ export default function BasicModal({
 
   const user = JSON.parse(userInfo);
 
-  const handleOpen = () => setOpen(true);
+  const handleOpen = () => {
+    console.log('openinggggg');
+
+    setOpen(true);
+  };
   const handleClose = () => {
+    console.log('closingggggg');
     setOpen(false);
   };
-
+  const history = useHistory();
   const handleAddAddress = async () => {
     const { area, lat, lng } = address;
     const data = { area, lat, lng, city: city };
-    await API('put', `/users/addAddress/${user?._id}`, { address: data }).then(res => {
-      console.log('rrrrrr', res);
-      setCity('');
-      setAddress({
-        area: '',
-        lat: '',
-        lng: ''
+    await API('put', `/users/addAddress/${user?._id}`, { address: data })
+      .then(res => {
+        setCity('');
+        setAddress({
+          area: '',
+          lat: '',
+          lng: ''
+        });
+        setAllAddresses([]);
+        setOpen(false);
+        window.reload();
+        // history.go(0);
+        // handleGetAddress2();
+      })
+      .catch(err => {
+        console.log('err', err);
       });
-      setAllAddresses([]);
-      setOpen(false);
-      window.location.reload();
-    });
   };
 
-  console.log('Address ', allAddresses);
   return (
     <div>
       <button onClick={handleOpen}>+ Add New Address</button>
@@ -103,7 +114,6 @@ export default function BasicModal({
               value={address?.area}
               onInputChange={(event, newInputValue) => {
                 handleAddressChange(newInputValue);
-                console.log('Change value ', newInputValue);
                 // setInputValue(newInputValue);
               }}
               getOptionLabel={option => option?.area}
