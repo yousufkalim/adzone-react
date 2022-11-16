@@ -8,6 +8,7 @@ import TextField from '@mui/material/TextField';
 import API from '../../api';
 import { Button } from '@mui/material';
 import { useHistory } from 'react-router-dom';
+import Data from '../../utils/Data.json';
 
 const style = {
   position: 'absolute',
@@ -34,19 +35,15 @@ export default function BasicModal({
   handleGetAddress2
 }) {
   const [open, setOpen] = React.useState(false);
-  const [showLocaiton, setLocation] = useState();
 
   const userInfo = localStorage.getItem('user');
 
   const user = JSON.parse(userInfo);
 
   const handleOpen = () => {
-    console.log('openinggggg');
-
     setOpen(true);
   };
   const handleClose = () => {
-    console.log('closingggggg');
     setOpen(false);
   };
   const history = useHistory();
@@ -63,8 +60,8 @@ export default function BasicModal({
         });
         setAllAddresses([]);
         setOpen(false);
-        window.reload();
-        // history.go(0);
+        // window.reload();
+        history.go(0);
         // handleGetAddress2();
       })
       .catch(err => {
@@ -95,14 +92,24 @@ export default function BasicModal({
           <div className="allForms">
             <form>
               <div class="form-group_" style={{ marginBottom: '2%' }}>
-                <input
+                {/* <input
                   type="text"
                   class="form-control"
                   id="exampleInputEmail1"
                   aria-describedby="emailHelp"
                   value={city}
                   onChange={e => handleGetAddress(e)}
+                  getOptionLabel={Data => Data.name}
                   placeholder="Lahore. Pakistan"
+                /> */}
+                <Autocomplete
+                  style={{ width: '100%' }}
+                  id="combo-box-demo"
+                  options={Data}
+                  getOptionLabel={Data => Data.name}
+                  onInputChange={(e, value) => handleGetAddress(value)}
+                  freeSolo
+                  renderInput={params => <TextField {...params} label="Lahore. Pakistan" />}
                 />
               </div>
             </form>
@@ -110,21 +117,12 @@ export default function BasicModal({
             <Autocomplete
               id="combo-box-demo"
               options={allAddresses}
-              // onChange={e => handleAddressChange(e)}
               value={address?.area}
               onInputChange={(event, newInputValue) => {
                 handleAddressChange(newInputValue);
-                // setInputValue(newInputValue);
               }}
               getOptionLabel={option => option?.area}
-              renderInput={params => (
-                <TextField
-                  {...params}
-                  label="Address"
-                  variant="outlined"
-                  // onChange={e => handleGetAddress(e)}
-                />
-              )}
+              renderInput={params => <TextField {...params} label="Address" variant="outlined" />}
             />
           </div>
 

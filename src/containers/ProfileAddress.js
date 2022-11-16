@@ -22,9 +22,10 @@ const Profile_Address = () => {
     lng: ''
   });
   // Getting all Addresses
-  const handleGetAddress = async ({ target }) => {
-    setCity(target.value);
-    const data = await Api('get', `/address/getAddress?text=${target.value}`);
+  const handleGetAddress = async value => {
+    console.log('Selected city ', value);
+    setCity(value);
+    const data = await Api('get', `/address/getAddress?text=${value}`);
     setAllAddresses(data.data?.results);
     // setMYAddresses(data.data?.results);
   };

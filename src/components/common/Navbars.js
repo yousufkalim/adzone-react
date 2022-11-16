@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import Box from '@mui/material/Box';
 // import Button from '@mui/material/Button';
 import Modal from '@mui/material/Modal';
@@ -12,6 +12,7 @@ import { Navbar, NavDropdown, Nav, Form, FormControl } from 'react-bootstrap';
 import { Link } from 'react-router-dom';
 import { useHistory } from 'react-router-dom';
 import RightArrow from '../../assets/RightArrow.svg';
+import { useGeolocated } from 'react-geolocated';
 
 //Importing Pictures
 import Logo from '../../assets/navbar/Logo.svg';
@@ -50,6 +51,7 @@ import { ReactComponent as Privacy } from '../../assets/navbar/privacy.svg';
 import { ReactComponent as SignOut } from '../../assets/navbar/signout.svg';
 import { ReactComponent as Stores } from '../../assets/navbar/stores.svg';
 import { ReactComponent as Sales } from '../../assets/navbar/sales.svg';
+import API from '../../api';
 
 import { UpdateStore } from '../../StoreContext';
 
@@ -70,6 +72,8 @@ function Navbars(props) {
   const user = JSON.parse(localStorage.getItem('user'));
   const history = useHistory();
 
+  const [lat, setLat] = useState();
+  const [lon, setLon] = useState();
   const [open, setOpen] = React.useState(false);
   const [openFavorite, setOpenFavorite] = React.useState(false);
   const [selected, setSelected] = React.useState('');
@@ -136,6 +140,35 @@ function Navbars(props) {
     history.push('/privacy');
   };
 
+  useEffect(() => {
+    navigator.geolocation.getCurrentPosition(postion => {
+      console.log(postion, 'postion');
+      setLat(postion.coords.latitude);
+      setLon(postion.coords.longitude);
+    });
+  });
+
+  console.log(lat, lon, 'kdj');
+  // React.useEffect(() => {
+  //   componentDidMount();
+  // }, []);
+
+  // const componentDidMount = () => {
+  //   navigator.geolocation.getCurrentPosition(function (position) {
+  //     console.log('Latitude is :', position.coords.latitude);
+  //     console.log('Longitude is :', position.coords.longitude);
+  //   });
+  // };
+
+  const get_lAt_lang = async () => {
+    console.log(lat, lon);
+    await API('get', `/address/getArea?lat=${lat}&lng=${lon}`).then(res => {
+      console.log(res.data, 'this location');
+      // const data = res?.data.notifications;
+      setSearchData(res.data);
+      console.log(res, 'res');
+    });
+  };
   return (
     <>
       <>
@@ -156,9 +189,15 @@ function Navbars(props) {
                   </Typography>
                 </div>
                 <div className="navbarModalTextField">
-                  <TextField className="" id="standard-basic" label="Set your location" />
+                  <TextField
+                    className=""
+                    value={searchData?.address?.area}
+                    id="standard-basic"
+                    // label="Set your location"
+                  />
+                  {console.log(searchData?.address?.area, 'sd')}
                   <div>
-                    <img src={currentLocation} />
+                    <img onClick={get_lAt_lang} src={currentLocation} />
                   </div>
                 </div>
               </div>
