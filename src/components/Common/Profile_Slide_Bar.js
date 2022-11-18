@@ -12,7 +12,7 @@ const Profile_Slidebar = () => {
     const currentPath = window.location.pathname;
     if (currentPath === '/profile') {
       setActive(1);
-    } else if (currentPath === '/profileedit') {
+    } else if (currentPath === '/profileaddress') {
       setActive(2);
     } else if (currentPath === '/profilenotification') {
       setActive(3);
@@ -32,7 +32,6 @@ const Profile_Slidebar = () => {
           </div>
           <ul class="list-unstyled components Hidden ">
             <div className="alignSide">
-              {/* <div className="Hover_Div "> */}
               <li className="List_div">
                 <Link className={`${isActive === 1 && 'active'} Account`} to="/profile">
                   <div className="IcondescContainer">
@@ -43,8 +42,6 @@ const Profile_Slidebar = () => {
                   </div>
                 </Link>
               </li>
-              {/* </div> */}
-              {/* <div className="Hover_Div   "> */}
               <li className="List_div">
                 <Link className={`${isActive === 2 && 'active'} Account`} to="/profileaddress">
                   <div className="Icondesc">
@@ -53,9 +50,6 @@ const Profile_Slidebar = () => {
                   </div>
                 </Link>
               </li>
-              {/* </div> */}
-              {/* <div className="Hover_Div   "> */}
-
               <li className="List_div">
                 <Link className={`${isActive === 3 && 'active'} Account`} to="/profilenotification">
                   <div className="Icondesc">
@@ -64,8 +58,6 @@ const Profile_Slidebar = () => {
                   </div>
                 </Link>
               </li>
-              {/* </div> */}
-              {/* <div className="Hover_Div   "> */}
               <li className="List_div ">
                 <Link className={`${isActive === 4 && 'active'} Account`} to="/profilepassword">
                   <div className="Icondesc">
@@ -74,8 +66,6 @@ const Profile_Slidebar = () => {
                   </div>
                 </Link>
               </li>
-              {/* </div> */}
-              {/* <div className="Hover_Div   "> */}
               <li className="List_div">
                 <Link className={`${isActive === 5 && 'active'} Account`} to="/termsandconditions">
                   <div className="Icondesc">
@@ -84,7 +74,6 @@ const Profile_Slidebar = () => {
                   </div>
                 </Link>
               </li>
-              {/* </div> */}
             </div>
           </ul>
           <div class="sidebar-header ">

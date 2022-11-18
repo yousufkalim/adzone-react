@@ -1,6 +1,6 @@
-.Popualar_Sales_Cards_Main_Div {
+/* .Popualar_Sales_Cards_Main_Div {
   padding: 0% 6%;
-}
+} */
 .salesMain {
   text-align: center;
   margin-top: 5%;
@@ -131,9 +131,9 @@
   .cartsImage {
     height: 64px;
   }
-  .carts_Main_Div {
+  /* .carts_Main_Div {
     padding: 0% 9%;
-  }
+  } */
   .saleText,
   .trendingText,
   .storeText {
@@ -160,7 +160,7 @@
     line-height: 8px !important;
   }
   .Popualar_Store_Cards_Main_Div {
-    width: 90%;
+    width: 100%;
   }
   .storeCardTextDiv > h1 {
     font-size: 18px !important;

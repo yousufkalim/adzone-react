@@ -1,6 +1,6 @@
 import Carousel from 'react-multi-carousel';
 import 'react-multi-carousel/lib/styles.css';
-import SaleImg1 from '../../assets/images/salesimg1.svg';
+// import SaleImg1 from '../../assets/images/salesimg1.svg';
 import hearticon from '../../assets/Hearticon.svg';
 import Vectorlocation from '../../assets/Vectorlocation.svg';
 import moment from 'moment';
@@ -56,7 +56,7 @@ const StoreDetailCarousel = props => {
                     {obj?.data?.map(data => {
                       return (
                         <div
-                          className="container"
+                          className="container Store_Slider_one"
                           style={{ width: '100%' }}
                           onClick={() => Navigtae(data._id)}>
                           <div className="storeCard" style={{ marginLeft: '5%' }}>

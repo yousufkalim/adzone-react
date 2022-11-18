@@ -1,6 +1,7 @@
 .carts_Main_Div {
-  padding: 0% 10%;
   margin-top: 4%;
+  width: 80%;
+  margin: auto;
 }
 .cartsImage {
   height: 100px;

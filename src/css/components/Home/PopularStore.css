@@ -1,6 +1,7 @@
 .popular_Store_Main {
   text-align: center;
-  margin: 5% 7%;
+  margin: 5% auto;
+  width: 80%;
 }
 .popular_Store_Heading {
   color: #16161e;

@@ -1,7 +1,6 @@
 import React from 'react';
 import Popularcard from '../Popular_Sales/PopularsaleCardData';
 import moment from 'moment';
-import { mediaUrl } from '../../../config';
 
 const Popular_sale_card = props => {
   return (

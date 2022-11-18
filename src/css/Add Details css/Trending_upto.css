@@ -1,13 +1,22 @@
 .Banner_Main_Image {
   position: relative;
-
   width: 100%;
   height: 100%;
 }
-
+.removePadding {
+  padding: 0 !important;
+}
+.add_Details_row {
+  display: flex;
+  justify-content: space-between;
+}
 .banner_Image {
   object-fit: cover;
   border-radius: 15px;
+}
+.add_Details_page {
+  width: 80%;
+  margin: auto;
 }
 
 .tag_Img {

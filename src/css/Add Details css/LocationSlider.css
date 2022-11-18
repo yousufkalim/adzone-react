@@ -13,7 +13,7 @@
   display: flex;
   align-items: center;
   color: #16161e;
-  width: 78%;
+  width: 80%;
   margin: auto;
   padding-top: 2%;
   padding-bottom: 1%;
@@ -135,7 +135,7 @@
 
 .Loaction_Slider_Main_Div {
   position: relative;
-  width: 89%;
+  /* width: 90%; */
   margin-left: auto;
 }
 .Loaction_Slider_Main_Div2 {
@@ -153,7 +153,7 @@
 
 .opacity {
   position: absolute;
-  width: 9%;
+  width: 10%;
   height: 100%;
   z-index: 100;
   background: linear-gradient(
@@ -201,7 +201,7 @@
   position: absolute !important;
   top: 0 !important;
   right: 0;
-  width: 9%;
+  width: 11%;
   height: 100%;
   z-index: 100;
   background: linear-gradient(

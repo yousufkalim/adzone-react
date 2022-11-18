@@ -1,6 +1,6 @@
 // Init
 import React, { useEffect } from 'react';
-import { Route, Switch, Redirect, useHistory } from 'react-router-dom';
+import { Route, Switch, useHistory } from 'react-router-dom';
 
 import Ad_details from '../containers/Ad_details.js';
 import Signup from '../containers/Signup.js';
@@ -12,10 +12,8 @@ import Stores from '../containers/Stores';
 import SearchAll from '../containers/SearchAll.js';
 import Search404 from '../containers/Search404';
 import ProfileAdress from '../containers/ProfileAddress';
-
 // Routes
 import TermsAndConditions from '../containers/TermsAndConditions';
-import PrivacyPolicy from '../containers/PrivacyPolicy';
 // Routes
 import Home from '../containers/Home.js';
 import summer_Sale from '../containers/summer_Sale.js';
@@ -24,7 +22,6 @@ import favorite_Stores from '../containers/favorite_Stores.js';
 import SearchAds from '../containers/SearchAds.js';
 import SearchStores from '../containers/SearchStores.js';
 import Notification from '../containers/Notification.js';
-
 import Privacy_Policy from '../containers/Privacy';
 import Profile from '../containers/Profile.js';
 import ProEdit from '../containers/ProfileEdit';
@@ -33,7 +30,6 @@ import ProfileNotifications from '../containers/ProfileNotifications.js';
 import { toast } from 'react-toastify';
 import { baseUrl } from '../config.js';
 import axios from 'axios';
-import API from '../api/index';
 
 const queryParams = new URLSearchParams(window.location.search);
 const SignupByGoogle = queryParams.get('SignupByGoogle');

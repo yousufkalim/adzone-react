@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from 'react';
 import Navbar from '../components/Common/Navbars';
-// import Profile_Slidebar from '../components/Common/Profile/Profile_Slidebar';
 import Addetails from '../components/AddDetails/add_Details_Data';
 import ColorLocation from '../assets/images/ColoredIconLocation.svg';
 import Location from '../assets/images/location.svg';
@@ -23,7 +22,6 @@ const Profile_Address = () => {
   });
   // Getting all Addresses
   const handleGetAddress = async value => {
-    console.log('Selected city ', value);
     setCity(value);
     const data = await Api('get', `/address/getAddress?text=${value}`);
     setAllAddresses(data.data?.results);
@@ -32,9 +30,7 @@ const Profile_Address = () => {
   const handleGetAddress2 = async () => {
     const userInfo = JSON.parse(localStorage.getItem('user'));
     const data = await Api('get', `/users/${userInfo?._id}`);
-    console.log(data?.data, 'this dataaa');
     setMyAddresses(data.data?.user?.locations);
-    // console.log('USer info ');
   };
   // Handling Address Change
   const handleAddressChange = async value => {
@@ -59,11 +55,6 @@ const Profile_Address = () => {
         lat: address.lat,
         lng: address.lng
       });
-      // getFilteredVendors({
-      //   lat: address.lat,
-      //   lng: address.lng,
-      // });
-
       localStorage.setItem('address', JSON.stringify([address.lat, address.lng]));
     }
   };

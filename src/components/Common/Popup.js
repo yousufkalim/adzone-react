@@ -1,5 +1,4 @@
 import * as React from 'react';
-import { useState } from 'react';
 import Box from '@mui/material/Box';
 import Typography from '@mui/material/Typography';
 import Modal from '@mui/material/Modal';
@@ -29,10 +28,8 @@ export default function BasicModal({
   setCity,
   allAddresses,
   setAllAddresses,
-  handleSubmit,
   handleGetAddress,
-  handleAddressChange,
-  handleGetAddress2
+  handleAddressChange
 }) {
   const [open, setOpen] = React.useState(false);
 
@@ -60,9 +57,7 @@ export default function BasicModal({
         });
         setAllAddresses([]);
         setOpen(false);
-        // window.reload();
         history.go(0);
-        // handleGetAddress2();
       })
       .catch(err => {
         console.log('err', err);
@@ -92,16 +87,6 @@ export default function BasicModal({
           <div className="allForms">
             <form>
               <div class="form-group_" style={{ marginBottom: '2%' }}>
-                {/* <input
-                  type="text"
-                  class="form-control"
-                  id="exampleInputEmail1"
-                  aria-describedby="emailHelp"
-                  value={city}
-                  onChange={e => handleGetAddress(e)}
-                  getOptionLabel={Data => Data.name}
-                  placeholder="Lahore. Pakistan"
-                /> */}
                 <Autocomplete
                   style={{ width: '100%' }}
                   id="combo-box-demo"

@@ -1,18 +1,12 @@
-import React, { useEffect, useState } from 'react';
-
+import React from 'react';
 import Carousel from 'react-multi-carousel';
 import 'react-multi-carousel/lib/styles.css';
-// import Drawer from '@mui/material/Drawer';
-// import { Locationcard } from './LocationCardData';
-// import rightArrow from '../../assets/NextButton.png';
-import SaleImg1 from '../../assets/images/salesimg1.svg';
 import hearticon from '../../assets/Hearticon.svg';
 import Vectorlocation from '../../assets/Vectorlocation.svg';
 import moment from 'moment';
 import { mediaUrl } from '../../config';
 
 const Sliderlocation = props => {
-  let [reviews, setReviews] = useState([]);
   const ref = React.useRef();
 
   const responsive = {
@@ -34,21 +28,20 @@ const Sliderlocation = props => {
       items: 1
     }
   };
-  const CustomRightArrow = ({ onClick, ...rest }) => {
-    const {
-      onMove,
-      carouselState: { currentSlide, deviceType }
-    } = rest;
+  // const CustomRightArrow = ({ onClick, ...rest }) => {
+  //   const {
+  //     onMove,
+  //     carouselState: { currentSlide, deviceType }
+  //   } = rest;
 
-    return <button onClick={() => onClick()} />;
-  };
+  //   return <button onClick={() => onClick()} />;
+  // };
 
   return (
     <>
-      <div className="container-fluid mt-5">
+      <div className="container-fluid mt-5 p-0">
         <div className="row">
-          {/* <div className='col-1'></div> */}
-          <div className="col">
+          <div className="p-0">
             <p className="you_May">You may also like</p>
           </div>
         </div>
@@ -76,13 +69,9 @@ const Sliderlocation = props => {
                           background:
                             ' linear-gradient(180deg, rgba(196, 196, 196, 0) 0%, rgba(0, 0, 0, 0.8) 100%)'
                         }}></div>
-
                       <img src={hearticon} class="card_Heart " alt="..." />
                       <img src={obj.tag} class="trending_Card_Tags " />
-
-                      {/* <img src={SaleImg1} class="card-img-top card_Image " alt="..." /> */}
                       <img class="card-img-top card_Image" src={mediaUrl + obj?.picture} />
-
                       <div className="Loaction_slider_Image_Text">
                         <p className="card-text UptoText_White">{obj.sale_description}</p>
                         <p className="card-text Card_Date ">{`${moment(
@@ -99,7 +88,6 @@ const Sliderlocation = props => {
                         <p className="card-text Pia_Text_with_JunaidJamshaid_Card_Text">
                           {obj.brand.stores[0].location.area}
                         </p>
-                        {/* ?.stores[0]?.location.area */}
                       </div>
                     </div>
                   </div>

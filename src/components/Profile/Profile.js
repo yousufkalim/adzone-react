@@ -29,12 +29,6 @@ const USerProfile = () => {
   const handleChange = (name, value) => {
     setUpdateData({ ...updateData, [name]: value });
   };
-
-  // const handleImageSelect = (event) => {
-  //   const image = event.target.les[0];
-  //   setUpdateData(image);
-  // };
-
   const deleteUser = async () => {
     API('delete', `/users/${user._id}`).then(res => {
       toast.success('User deleted successfully');

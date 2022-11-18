@@ -1,5 +1,5 @@
 .store_main_div {
-  width: 96%;
+  width: 80%;
   margin: auto;
 }
 .storeInformationLeftGrid {
@@ -77,8 +77,8 @@
   color: #16161e;
 }
 .storeDetailLogo {
-  width: 200px;
-  height: 200px;
+  width: 160px;
+  height: 160px;
   border-radius: 50%;
 }
 .seeMore_btn {
@@ -88,7 +88,7 @@
   cursor: pointer;
 }
 .google_map_main {
-  width: 95%;
+  width: 80%;
   margin: auto;
 }
 

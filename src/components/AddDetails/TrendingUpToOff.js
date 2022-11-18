@@ -7,12 +7,11 @@ import { mediaUrl } from '../../config';
 function TrendingUpToOff(props) {
   return (
     <>
-      <div className="container-fluid mt-3  ">
-        <div className="row ">
-          <div className="col-1 "></div>
-
+      <div className="container-fluid mt-3 add_Details_page">
+        <div className="row add_Details_row">
+          {/* <div className="col-1 "></div> */}
           {/* ---------TRENDING PICTURE AND TAG--------------- */}
-          <div className="col-lx-5 col-lg-5 col-md-12 col-sm-12 col-12  ">
+          <div className="col-lx-5 col-lg-5 col-md-12 col-sm-12 col-12 removePadding">
             <div className="Banner_Main_Image ">
               {/* <img
                 src={Perbar[1].trendingimg}
@@ -29,7 +28,9 @@ function TrendingUpToOff(props) {
           {/* ------------------------------------------------------- */}
 
           {/* ---------------SUMMER SALES AND DETAILS---------------- */}
-          <div className="col-lx-6 col-lg-6 col-md-12 col-sm-12 col-12   ">
+          <div
+            style={{ paddingLeft: '2%' }}
+            className="col-lx-6 col-lg-7 col-md-12 col-sm-12 col-12">
             {/* <img src={Perbar[1].summer} className='img-fluid mb-4 summer_tag_Sale ' alt='...' /> */}
             <div className="blk_friday">
               <img src={Tag}></img>

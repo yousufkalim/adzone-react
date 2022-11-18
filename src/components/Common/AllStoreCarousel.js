@@ -77,11 +77,11 @@ const Sliderlocation = props => {
                             className="container Store_Slider_one border-danger"
                             style={{ paddingLeft: '0' }}>
                             <div
-                              className=" StoreCard_Card "
+                              className="StoreCard_Card "
                               onClick={() => {
                                 props.setState(true);
                               }}>
-                              <div style={{ position: 'relative' }}>
+                              <div className="Loaction_slider_Image_Box">
                                 <div
                                   style={{
                                     position: 'absolute',
@@ -97,7 +97,7 @@ const Sliderlocation = props => {
                                 )}
                                 <img
                                   src={mediaUrl + item?.stores?.picture}
-                                  class="card-img-top"
+                                  class="card_Image"
                                   alt="..."
                                 />
                               </div>

@@ -1,11 +1,7 @@
 import React, { useState } from 'react';
-
-// import { setState } from 'react';
 import Tick from '../../assets/chooseInterest/Tick.svg';
 import ProgressBar from 'react-bootstrap/ProgressBar';
-import StoreCompaniesDataFile from './StoreCompaniesDataFile';
 import picture2 from '../../assets/chooseInterest/Picture2.svg';
-
 import { styled } from '@mui/material/styles';
 import Paper from '@mui/material/Paper';
 import Grid from '@mui/material/Grid';
