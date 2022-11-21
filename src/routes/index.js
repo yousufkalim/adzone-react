@@ -50,7 +50,6 @@ const Index = () => {
   useEffect(() => {
     setUser(JSON.parse(localStorage.getItem('user')));
   }, [localStorage.getItem('user')]);
-  // const user = JSON.parse(localStorage.getItem('user'));
   const handleGoogleAuth = () => {
     if (LoginByGoogle === 'true' || SignupByGoogle === 'true') {
       if (token) {
