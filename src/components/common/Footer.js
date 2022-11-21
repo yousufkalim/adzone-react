@@ -12,7 +12,9 @@ import Grid from '@mui/material/Grid';
 import mobilePic from '../../assets/add/mobilePic.png';
 import appleLogo from '../../assets/add/appleLogo.svg';
 import googleLogo from '../../assets/add/googleLogo.svg';
-import { Container } from 'react-bootstrap';
+import { useHistory } from 'react-router-dom';
+
+// import { Container } from 'react-bootstrap';
 
 const Item = styled(Paper)(({ theme }) => ({
   backgroundColor: theme.palette.mode === 'dark' ? '#1A2027' : '#fff',
@@ -23,6 +25,7 @@ const Item = styled(Paper)(({ theme }) => ({
 }));
 
 function Footer(props) {
+  const history = useHistory();
   return (
     <>
       {props.footerAdd && (
@@ -75,14 +78,18 @@ function Footer(props) {
                     typesetting industry
                   </p>
                 </div>
-                <div className="logo_Image2">
-                  <div>
-                    <img src={appleLogo} className="applePic2" />
+                {history.location.pathname == '/' ? (
+                  ''
+                ) : (
+                  <div className="logo_Image2">
+                    <div>
+                      <img src={appleLogo} className="applePic2" />
+                    </div>
+                    <div>
+                      <img src={googleLogo} className="googlePic2" />
+                    </div>
                   </div>
-                  <div>
-                    <img src={googleLogo} className="googlePic2" />
-                  </div>
-                </div>
+                )}
               </Grid>
               <Grid item xs={6} md={2}>
                 <div className="footer_Text_Focus">
