@@ -37,7 +37,6 @@ const Profile_Edit = () => {
             </div>
             <hr style={{ width: '95%' }} />
             <div className="container Input_width">
-              {/* <form> */}
               <div class="form-row d-flex justify-content-between mt-4">
                 <div class="form-group Form_Group col-md-6">
                   <label className="Input_Label " for="inputEmail4">
@@ -67,8 +66,6 @@ const Profile_Edit = () => {
                   <input className="form_Input  " placeholder="Phone" />
                 </div>
               </div>
-
-              {/* </form> */}
             </div>
             <hr style={{ width: '95%', marginTop: '5%' }} />
             <div className="Linked_Account_Div">

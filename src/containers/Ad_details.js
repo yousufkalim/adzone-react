@@ -1,27 +1,19 @@
-import React, { useState, useEffect } from 'react';
+import React, { useEffect } from 'react';
 import LoactionSlider from '../components/AddDetails/LoactionSlider';
 import Perbar from '../components/AddDetails/Perbar';
-// import RelatedStoreSlider from '../components/AddDetails/RelatedStoreSlider';
 import TrendingUpToOff from '../components/AddDetails/TrendingUpToOff';
 
 import Appbar from '../components/Common/Navbars';
 import Footer from '../components/Common/Footer';
-// import { Relatedstoredata } from '../components/AddDetails/RelatedStorData';
 import { useParams } from 'react-router-dom';
 import API from '../api';
 
 function Ad_details(_id) {
   const params = useParams();
   const { id } = params;
-  const [first, setfirst] = useState('');
-  const [state, setState] = React.useState(false);
   const [addDetail, setAddDetail] = React.useState();
   const [categoryId, setCategoryId] = React.useState();
   const [relatedAds, setRelatedAds] = React.useState();
-
-  const passData = data => {
-    setfirst(data);
-  };
 
   useEffect(() => {
     getAddDetailById();
@@ -52,7 +44,7 @@ function Ad_details(_id) {
       <Perbar />
       <TrendingUpToOff addDetail={addDetail} />
       <div>
-        <LoactionSlider data={relatedAds} setState={setState} />
+        <LoactionSlider data={relatedAds} />
       </div>
       {/* <RelatedStoreSlider
         passData={passData}

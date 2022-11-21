@@ -66,7 +66,6 @@ function Navbars(props) {
   });
   const [updateImage, setUpdateImage] = useState(false);
 
-  // const updateStore = UpdateStore();
   const handleOpen = () => setOpen(true);
   const handleClose = () => setOpen(false);
   const [openLogin, setOpenLogin] = useState(false);
@@ -168,9 +167,6 @@ function Navbars(props) {
   return (
     <>
       <>
-        {/* {openLogin ? (
-        <LoginPage openLogin={openLogin} setOpenLogin={setOpenLogin} />
-      ) : ( */}
         <div>
           <Modal
             open={open}
@@ -289,7 +285,6 @@ function Navbars(props) {
                   ) : (
                     <Avatar onClick={handleClick} alt="Remy Sharp" />
                   )}
-                  {/* my profile  */}
                   &nbsp;
                   <Typography>
                     <div className="avatar_Text">
@@ -342,7 +337,6 @@ function Navbars(props) {
             id="account-menu"
             open={openMenu}
             onClose={handleCloseMenu}
-            // onClick={handleCloseMenu}
             PaperProps={{
               elevation: 0,
               sx: {

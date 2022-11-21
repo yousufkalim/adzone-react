@@ -1,11 +1,7 @@
-import React, { useState } from 'react';
-
-// import { setState } from 'react';
+import React from 'react';
 import Tick from '../../assets/chooseInterest/Tick.svg';
 import ProgressBar from 'react-bootstrap/ProgressBar';
-import InterestSalesDataFile from './InterestSalesDataFile';
 import picture6 from '../../assets/chooseInterest/Picture6.svg';
-
 import { styled } from '@mui/material/styles';
 import Paper from '@mui/material/Paper';
 import Grid from '@mui/material/Grid';
@@ -19,10 +15,6 @@ const Item = styled(Paper)(({ theme }) => ({
 }));
 
 const InterestSales = props => {
-  const [select, setSelect] = useState(false);
-  const selectHandler = () => {
-    setSelect(true);
-  };
   const val = 100;
   return (
     <div>

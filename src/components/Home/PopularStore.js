@@ -1,6 +1,5 @@
 import React from 'react';
 import PopularStoreCards from '../Common/Popular_Store/Popular_Store_Cards';
-import { Popular_Store_Home_Data } from '../Common/Popular_Store/Popular_Store_Cards_Data';
 
 function PopularStore(props) {
   const user = JSON.parse(localStorage.getItem('user'));
@@ -28,15 +27,11 @@ function PopularStore(props) {
                     ? props.allBrands
                     : [...props.interestBrands]
                 }
-                // data={[...props.allBrands]}
               />
             </>
           ) : (
             <>
-              <PopularStoreCards
-                data={[...props.allBrands]}
-                // data={[...props.allBrands]}
-              />
+              <PopularStoreCards data={[...props.allBrands]} />
             </>
           )}
         </div>

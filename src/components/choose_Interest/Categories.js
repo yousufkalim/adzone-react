@@ -1,9 +1,6 @@
 import React, { useState } from 'react';
-
-// import { setState } from 'react';
 import Tick from '../../assets/chooseInterest/Tick.svg';
 import ProgressBar from 'react-bootstrap/ProgressBar';
-import CategoriesDataFile from './CategoriesDataFile';
 import picture from '../../assets/chooseInterest/Picture.svg';
 import shirtIcon from '../../assets/chooseInterest/shirtIcon.svg';
 
@@ -82,7 +79,6 @@ const Categories = props => {
                         <span>&nbsp; {obj.name}</span>
                       </div>
                     </div>
-                    {/* {select && ( */}
                     <div className="checkIcon">
                       {props.categoryId.includes(obj._id) ? (
                         <>
@@ -92,7 +88,6 @@ const Categories = props => {
                         ''
                       )}
                     </div>
-                    {/* )} */}
                   </div>
                 </Grid>
               ))}

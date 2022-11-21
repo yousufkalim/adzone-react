@@ -31,9 +31,6 @@ export default function ConfirmationCode(props) {
         aria-labelledby="keep-mounted-modal-title"
         aria-describedby="keep-mounted-modal-description">
         <Box sx={style} className="codeConfirmModal">
-          {/* <div style={{ display: "flex", justifyContent: "flex-end", alignItems: "flex-end", zIndex: "1", marginRight: "-12%" }}>
-            <CloseRoundedIcon onCLick={handleClose} />
-          </div> */}
           <Typography
             id="keep-mounted-modal-title"
             variant="h6"

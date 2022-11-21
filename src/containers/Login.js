@@ -58,10 +58,6 @@ export default function Login() {
 
   const handleClickShowPassword = () => {
     setShowPassword(!showPassword);
-    // setValues({
-    //   ...values,
-    //   showPassword: !values.showPassword
-    // });
   };
 
   const handleMouseDownPassword = event => {
@@ -70,11 +66,9 @@ export default function Login() {
 
   const googleSignEvent = async () => {
     window.location.href = 'http://localhost:5000/api/auth/google-login-callback';
-    // await API('get', `/auth/google`).then(res => {});
   };
   const facebookEvent = async () => {
     window.location.href = 'http://localhost:5000/api/auth/facebook-login-callback';
-    // await API('get', `/auth/google`).then(res => {});
   };
 
   return (
@@ -99,10 +93,7 @@ export default function Login() {
               <div className="loginDiv" style={{ positon: 'relative' }}>
                 <Typography className="loginTitle">Sign in to AdZone!</Typography>
                 <div style={{ display: 'flex', marginTop: '3%' }}>
-                  <div
-                    className="googleButton_"
-                    //  onClick={handleOpenConfirmationModal}
-                    onClick={() => googleSignEvent()}>
+                  <div className="googleButton_" onClick={() => googleSignEvent()}>
                     <div className="GL_icon" style={{ padding: '1%', width: '14%' }}>
                       <GoogleIcon className="googleIcon" />
                     </div>

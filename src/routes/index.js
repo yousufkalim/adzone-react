@@ -73,10 +73,8 @@ const Index = () => {
           .catch(error => {
             console.log(error);
           });
-        // history.push('/');
       }
     } else if (LoginByGoogle === 'false' || SignupByGoogle === 'false') {
-      // history.push('/login');
       toast.warning(message);
     }
   };
@@ -105,10 +103,8 @@ const Index = () => {
           .catch(error => {
             console.log(error);
           });
-        // history.push('/');
       }
     } else if (LoginByFacebook === 'false' || SignupByFacebook === 'false') {
-      // history.push('/login');
       toast.warning(message);
     }
   };
@@ -131,7 +127,6 @@ const Index = () => {
       <Route exact path="/search-all" component={SearchAll} />
       <Route exact path="/search-404" component={Search404} />
       <Route exact path="/profileaddress" component={ProfileAdress} />
-      {/* {user ? ( */}
       <>
         <Route exact path="/termsandconditions" component={TermsAndConditions} />
         <Route exact path="/privacy" component={Privacy_Policy} />

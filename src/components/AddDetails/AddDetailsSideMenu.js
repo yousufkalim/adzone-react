@@ -15,17 +15,6 @@ export default function TemporaryDrawer(props) {
   const Navigtae = _id => {
     history.push(`/adddetails/${_id}`);
   };
-  // useEffect(() => {
-  //   getAddDetailById();
-  // }, []);
-
-  // const getAddDetailById = async () => {
-  //   await API('get', `/ads/${props?.objId}`).then((res) => {
-  //     console.log('wertyuiertyui', res);
-  //     setCategoryId(res?.data?.ad?.category?._id);
-  //     setAddDetail(res.data.ad);
-  //   });
-  // };
   const list = anchor => (
     <Box sx={{ marginTop: '1px' }} role="presentation">
       <div className="container-fluid  ">
@@ -40,7 +29,6 @@ export default function TemporaryDrawer(props) {
           />
         </div>
         <div className="row side_Menuimg">
-          {/* <img src={Addetails[1].sidemenubannerr} alt="..." /> */}
           <img src={mediaUrl + props?.addDetail?.picture} className="trends_img" />
           <img src={Addetails[1].tag} className="trends_Menu" alt="..." />
           <img src={Addetails[1].DistanceImage} className="Side_Menu_Distance_Image" alt="..." />
@@ -78,7 +66,6 @@ export default function TemporaryDrawer(props) {
           <div className="row  ">
             <div className="upTo_off_logo_box  box2 d-flex band">
               <div className="logo1 ">
-                {/* <img src={Addetails[1].Jj} className="img-fluid  " alt="..." /> */}
                 <img src={mediaUrl + props?.addDetail?.brand?.picture} />
               </div>
               <div className="Logo_bandName  border-danger w-100">

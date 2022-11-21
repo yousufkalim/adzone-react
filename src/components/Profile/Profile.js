@@ -59,11 +59,9 @@ const USerProfile = () => {
 
   return (
     <>
-      {/* -------------Profile Component--------------- */}
       <div className="container-fluid">
         <div className="row Profile_Main_Box">
           <div className="col-xl-3 col-lg-3 col-md-3 col-sm-3 col-3  Profile_SideBar_Coloum">
-            {/* -------Profile Side Bar------- */}
             <Profile_Slidebar />
           </div>
 
@@ -71,7 +69,6 @@ const USerProfile = () => {
             <div className="ProfileBox container mt-5">
               <div className="row">
                 <div className="col-12 col-ms-6 col-md-6 col-xl-6 col-lg-6">
-                  {/*-----------User Section--------------  */}
                   <div className="User">
                     <p className="User_Name">
                       {user ? user.first_name + ' ' + user.last_name : 'John Doe'}
@@ -192,13 +189,8 @@ const USerProfile = () => {
                   />
                 </div>
               </div>
-
-              {/* </form> */}
             </div>
-            {/* -----------------HZ Line--------------- */}
             <hr style={{ width: '95%' }} />
-
-            {/*  */}
             <div className="Linked_Account_Div">
               <div className="Linked_Account_Div_P_Text ">
                 <p className=" container Linked_Account_Title">Linked Account</p>

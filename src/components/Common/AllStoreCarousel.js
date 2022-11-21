@@ -2,7 +2,6 @@ import React, { useEffect, useState } from 'react';
 import hearticon from '../../assets/Hearticon.svg';
 import pinkarrow from '../../assets/pinkarrow.svg';
 import locationgrey from '../../assets/locationgrey.svg';
-// import band1 from '../../assets/Profilejj.svg';
 import Storeimg1 from '../../assets/cardstoreimg1.svg';
 import trendingtag from '../../assets/trendingTAG.svg';
 import { mediaUrl } from '../../config';
@@ -26,7 +25,6 @@ const Sliderlocation = props => {
 
   const responsive = {
     superLargeDesktop: {
-      // the naming can be any, depends on you.
       breakpoint: { max: 2560, min: 1024 },
       items: props.superLargeDesktopitems ? props.superLargeDesktopitems : 3.5
     },
@@ -43,14 +41,7 @@ const Sliderlocation = props => {
       items: props.mobileitems ? props.mobileitems : 1
     }
   };
-  const CustomRightArrow = ({ onClick, ...rest }) => {
-    const {
-      onMove,
-      carouselState: { currentSlide, deviceType }
-    } = rest;
 
-    return <button onClick={() => onClick()} />;
-  };
   return (
     <>
       <div className="container-fluid  mt-5 allStore">

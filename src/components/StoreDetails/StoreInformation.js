@@ -47,7 +47,6 @@ function StoreInformation(props) {
                     <p className="saleType">Founded</p>
                   </div>
                 </>
-                {/* ))} */}
               </div>
               <div className="aboutUsSection">
                 <Typography className="storeAboutUs">About us</Typography>

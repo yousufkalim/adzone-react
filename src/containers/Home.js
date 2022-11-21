@@ -1,7 +1,6 @@
 // Init
 import React from 'react';
 import { useEffect } from 'react';
-
 // Importing Components
 import Header from '../components/Home/Header';
 import Navbars from '../components/Common/Navbars';
@@ -11,9 +10,7 @@ import PopularStore from '../components/Home/PopularStore';
 import Footer from '../components/Common/Footer';
 import ChooseInterest from './choose_Interest';
 import AddetailsSideMenu from '../components/AddDetails/AddDetailsSideMenu';
-
 import API from '../api';
-
 // Home Component
 export default function Home(props) {
   const [open, setOpen] = React.useState(false);

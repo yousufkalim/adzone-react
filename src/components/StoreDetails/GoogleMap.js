@@ -13,7 +13,6 @@ function Map(props) {
   };
 
   return (
-    // Important! Always set the container height explicitly
     <div className="google_map_main">
       <p
         className="locationTitle"
@@ -22,7 +21,6 @@ function Map(props) {
       </p>
       <div style={{ height: '80vh', width: '100%' }} className="location_div">
         <GoogleMapReact
-          // key={"GOOGLE_API_KEY_REDACTED"}
           bootstrapURLKeys={{ key: 'GOOGLE_API_KEY_REDACTED' }}
           defaultCenter={defaultProps.center}
           defaultZoom={defaultProps.zoom}>

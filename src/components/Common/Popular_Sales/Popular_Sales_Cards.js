@@ -3,7 +3,6 @@ import { styled } from '@mui/material/styles';
 import Paper from '@mui/material/Paper';
 import Grid from '@mui/material/Grid';
 import LoadMore from '../LoadMore';
-import cardImageA from '../../../assets/Popular_Sales_Cards_Data/cardImageA.svg';
 import trendingTag from '../../../assets/Popular_Sales_Cards_Data/trendingTag.svg';
 import heartIcon from '../../../assets/Popular_Sales_Cards_Data/Heart.svg';
 import locationIconCard from '../../../assets/Popular_Sales_Cards_Data/locationIconCard.svg';
@@ -71,7 +70,7 @@ const Popualar_Sales_Cards = props => {
         history.location.pathname.includes('/favoritesales') && 'storMargin'
       }`}>
       <Grid container spacing={2} className="Popualar_Sales_Cards_Div">
-        {ads?.map((obj, index) => {
+        {ads?.map(obj => {
           return (
             <Grid
               item
@@ -84,7 +83,6 @@ const Popualar_Sales_Cards = props => {
                 <div className="cardImageMain">
                   <div className="cardImageGradient"></div>
                   <div className="cardImageDiv">
-                    {/* <img className="cardImage" src={cardImageA} /> */}
                     <img src={mediaUrl + obj.picture} />
                   </div>
                   <div className="cardImageIcons">
@@ -137,11 +135,6 @@ const Popualar_Sales_Cards = props => {
                       <div className="card_Text_Location_Text">
                         {obj?.brand?.stores?.[0]?.location?.area ?? 'XYZ'}
                       </div>
-                      {/* {obj?.brand?.stores?.map((item) => (
-                          <div className='card_Text_Location_Text'>
-                            <p>{item?.location?.area ?? 'XYZ'}</p>
-                          </div>
-                        ))} */}
                     </div>
                   </div>
                 </div>

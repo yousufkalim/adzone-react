@@ -2,15 +2,11 @@ import React, { useState, useEffect } from 'react';
 import { styled } from '@mui/material/styles';
 import Paper from '@mui/material/Paper';
 import Grid from '@mui/material/Grid';
-// import { Container } from '@mui/system';
 import LoadMore from '../LoadMore';
 import storeTrendingTag from '../../../assets/Popular_Store_Cards_Data/storeTrendingTag.svg';
 import cardStoreImageA from '../../../assets/Popular_Store_Cards_Data/cardStoreImageA.svg';
-// import cardStoreHeart from '../../../assets/Popular_Store_Cards_Data/cardStoreHeart.svg';
 import FillHeart from '../../../assets/Popular_Store_Cards_Data/fillHeartIcon.svg';
 import heartIcon from '../../../assets/Popular_Sales_Cards_Data/Heart.svg';
-
-// import cardStoreIconA from '../../../assets/Popular_Store_Cards_Data/cardStoreIconA.svg';
 import cardStoreArrow from '../../../assets//Popular_Store_Cards_Data/cardStoreArrow.svg';
 import locationStoreIcon from '../../../assets/Popular_Store_Cards_Data/locationStoreIcon.svg';
 import API from '../../../api';
@@ -72,7 +68,6 @@ const Popualar_Store_Cards = props => {
                   <div className="storeImageMain">
                     <div className="storeImageGradient"></div>
                     <div className="storeImageDiv">
-                      {/* <img className="storeImage" src={cardStoreImageA} /> */}
                       <img src={mediaUrl + obj.stores[0].picture} />
                       {obj.views > 2 ? (
                         <>
@@ -99,7 +94,6 @@ const Popualar_Store_Cards = props => {
                   </div>
                   <div className="storeCardText">
                     <div className="storeIconDiv">
-                      {/* <img className="storeIcon" src={cardStoreIconA} /> */}
                       <img src={mediaUrl + obj.picture} />
                     </div>
                     <div className="storeCardTextDiv">

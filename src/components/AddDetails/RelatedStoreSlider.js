@@ -21,7 +21,6 @@ const Sliderlocation = props => {
 
   const responsive = {
     superLargeDesktop: {
-      // the naming can be any, depends on you.
       breakpoint: { max: 2560, min: 1024 },
       items: 3.3
     },
@@ -34,14 +33,6 @@ const Sliderlocation = props => {
       items: 1
     }
   };
-  // const CustomRightArrow = ({ onClick, ...rest }) => {
-  //   const {
-  //     onMove,
-  //     carouselState: { currentSlide, deviceType }
-  //   } = rest;
-
-  //   return <button onClick={() => onClick()} />;
-  // };
   return (
     <>
       <div className="container-fluid  mt-5">

@@ -1,8 +1,6 @@
 .Profile_Main_Box {
   width: 100%;
-  /* margin-bottom: 5% !important; */
 }
-
 .css-1rwt2y5-MuiButtonBase-root-MuiButton-root,
 .MuiInputBase-input,
 .MuiSvgIcon-root,
@@ -223,7 +221,6 @@ label {
 
 .form_Input {
   width: 100%;
-  /* margin-top: 2%; */
   border: none;
   background: #ffffff;
   box-shadow: 0px 2px 10px 8px rgba(249, 72, 146, 0.05);

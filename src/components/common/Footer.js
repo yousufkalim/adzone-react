@@ -14,8 +14,6 @@ import appleLogo from '../../assets/add/appleLogo.svg';
 import googleLogo from '../../assets/add/googleLogo.svg';
 import { useHistory } from 'react-router-dom';
 
-// import { Container } from 'react-bootstrap';
-
 const Item = styled(Paper)(({ theme }) => ({
   backgroundColor: theme.palette.mode === 'dark' ? '#1A2027' : '#fff',
   ...theme.typography.body2,

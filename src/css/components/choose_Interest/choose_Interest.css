@@ -148,11 +148,6 @@
     margin-top: -7%;
   }
 }
-@media screen and (max-width: 832px) {
-  /* .cartsSubDiv .MuiGrid-root {
-    display: block;
-  } */
-}
 @media screen and (max-width: 600px) {
   .mainDiv {
     height: 70vh;

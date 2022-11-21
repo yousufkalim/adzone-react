@@ -2,9 +2,7 @@ import React, { useState, useEffect } from 'react';
 import Navbar from '../components/Common/Navbars';
 import Vector from '../assets/Vectorarrow.svg';
 import StoreDetailCarousel from '../components/StoreDetails/StoreDetailCarousel';
-import { SalesCardData } from '../components/AddDetails/LocationCardData';
 import StoreSlider from '../components/AddDetails/RelatedStoreSlider';
-import { ClothStores } from '../components/AddDetails/RelatedStorData';
 import API from '../api';
 import { useHistory } from 'react-router-dom';
 
@@ -16,7 +14,7 @@ const Search_All = () => {
   useEffect(() => {
     if (localStorage.getItem('search')) {
       const search = localStorage.getItem('search');
-      API('post', `/users/search`, { keyword: search }).then((res) => {
+      API('post', `/users/search`, { keyword: search }).then(res => {
         setSales(res?.data.ads);
         setBrands(res?.data.brands);
       });
@@ -33,11 +31,11 @@ const Search_All = () => {
     <>
       <Navbar />
       <div style={{ paddingLeft: '9%' }}>
-        <div style={{ padding: '6% 3% 0 1.5%' }} className='headingSales'>
-          <p className='sales'>Sales</p>
-          <div className='seeAllVector' onClick={handleSales} style={{ cursor: 'pointer' }}>
-            <p className='seeAll'>See All</p>
-            <img className='arrow' src={Vector} />
+        <div style={{ padding: '6% 3% 0 1.5%' }} className="headingSales">
+          <p className="sales">Sales</p>
+          <div className="seeAllVector" onClick={handleSales} style={{ cursor: 'pointer' }}>
+            <p className="seeAll">See All</p>
+            <img className="arrow" src={Vector} />
           </div>
         </div>
         {sales.length ? (
@@ -46,28 +44,40 @@ const Search_All = () => {
           </>
         ) : (
           <>
-            <div style={{ display: 'flex', justifyContent: 'center', fontWeight: '600', fontSize: '20px' }}>
+            <div
+              style={{
+                display: 'flex',
+                justifyContent: 'center',
+                fontWeight: '600',
+                fontSize: '20px'
+              }}>
               <p>No data found</p>
             </div>
           </>
         )}
 
-        <div style={{ padding: '2% 3% 0 1.5%' }} className='headingSales'>
-          <p className='sales'>Stores</p>
-          <div className='seeAllVector ' onClick={handleStores}>
-            <p className='seeAll '>See All</p>
-            <img className='arrow' src={Vector} />
+        <div style={{ padding: '2% 3% 0 1.5%' }} className="headingSales">
+          <p className="sales">Stores</p>
+          <div className="seeAllVector " onClick={handleStores}>
+            <p className="seeAll ">See All</p>
+            <img className="arrow" src={Vector} />
           </div>
         </div>
         {brands.length ? (
           <>
-            <div className='searchAllSlider'>
+            <div className="searchAllSlider">
               <StoreSlider data={brands} />
             </div>
           </>
         ) : (
           <>
-            <div style={{ display: 'flex', justifyContent: 'center', fontWeight: '600', fontSize: '20px' }}>
+            <div
+              style={{
+                display: 'flex',
+                justifyContent: 'center',
+                fontWeight: '600',
+                fontSize: '20px'
+              }}>
               <p>No data found</p>
             </div>
           </>

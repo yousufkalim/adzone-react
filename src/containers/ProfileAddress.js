@@ -25,7 +25,6 @@ const Profile_Address = () => {
     setCity(value);
     const data = await Api('get', `/address/getAddress?text=${value}`);
     setAllAddresses(data.data?.results);
-    // setMYAddresses(data.data?.results);
   };
   const handleGetAddress2 = async () => {
     const userInfo = JSON.parse(localStorage.getItem('user'));
@@ -67,7 +66,6 @@ const Profile_Address = () => {
       <Navbar />
       <div className="row Profile_Main_Box">
         <div className="col-xl-3 col-lg-3 col-md-3 col-sm-3 col-3  Profile_SideBar_Coloum">
-          {/* -------Profile Side Bar------- */}
           <Profile_Slidebar />
         </div>
         <div className=" col-xl-9  col-lg-9 col-md-9 col-sm-9 col-9 Profile_Coloum">

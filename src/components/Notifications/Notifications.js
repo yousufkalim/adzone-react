@@ -4,15 +4,10 @@ import Button from '@mui/material/Button';
 import moment from 'moment';
 import { Typography } from '@mui/material';
 import JunaidJamshed from '../../assets/Notifications/JunaidJamshed.svg';
-// import Breakout from '../../assets/Notifications/Breakout.svg';
-// import JhonsonParks from '../../assets/Notifications/JhonsonParks.svg';
-// import Shoes from '../../assets/Notifications/Shoes.svg';
 import Shirt from '../../assets/Notifications/Shirt.svg';
-// import Clothes from '../../assets/Notifications/Clothes.svg';
 import API from '../../api';
 
 const Notifications = () => {
-  // const [seenUser, setSeenUser] = useState();
   const [today, setToday] = useState();
   const [past, setPast] = useState();
   useEffect(() => {
@@ -30,8 +25,6 @@ const Notifications = () => {
         item =>
           new Date(item.createdAt) >= todayStartDate && new Date(item.createdAt) <= todayEndDate
       );
-      // const futureNotifications = data?.filter(item => new Date(item.createdAt) >= todayEndDate);
-      // setSeenUser(res?.data.notifications);
       setToday(todayNotification);
       setPast(oldNotifications);
     });
@@ -90,10 +83,6 @@ const Notifications = () => {
                         </Typography>
                       </div>
                     </div>
-
-                    {/* <div className="Notifications_Review">
-                    <span>Review</span>
-                  </div> */}
                   </div>
                 </>
               );
@@ -111,7 +100,6 @@ const Notifications = () => {
           </div>
           {past?.length > 0 ? (
             past?.map(crntValue => {
-              // {past?.map(crntValue => {
               return (
                 <>
                   <div className="Notifications_Cards_Div">
@@ -126,9 +114,6 @@ const Notifications = () => {
                         </Typography>
                       </div>
                     </div>
-                    {/* <div className="Notifications_Review">
-                    <span>Review</span>
-                  </div> */}
                   </div>
                 </>
               );

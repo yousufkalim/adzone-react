@@ -6,18 +6,14 @@ import Typography from '@mui/material/Typography';
 import Button from '@mui/material/Button';
 import { ReactComponent as GoogleIcon } from '../assets/images/googleIcon.svg';
 import { ReactComponent as FacebookIcon } from '../assets/images/facebookIcon.svg';
-import Footersvg from '../assets/images/Waves.svg';
 import Logo from '../assets/images/Logo.svg';
-
 import { Link, useHistory } from 'react-router-dom';
 import { toast } from 'react-toastify';
 import API from '../api';
 import IconButton from '@mui/material/IconButton';
 import Visibility from '@mui/icons-material/Visibility';
 import VisibilityOff from '@mui/icons-material/VisibilityOff';
-
 import ReCAPTCHA from 'react-google-recaptcha';
-import { motion } from 'framer-motion';
 
 export default function Signup() {
   const history = useHistory();
@@ -63,12 +59,10 @@ export default function Signup() {
 
   const googleSignEvent = async () => {
     window.location.href = 'http://localhost:5000/api/auth/google-login-callback';
-    // await API('get', `/auth/google`).then(res => {});
   };
 
   return (
     <>
-      {/* <motion.div animate={{ opacity: [0, 1] }} transition={{ ease: "easeOut", duration: 1 }}> */}
       <Grid container spacing={0} className="mainGrid">
         <Grid xs={12} sm={12} md={4}>
           <img src={Loginleftimg} className="LoginLeftDiv" />
@@ -181,12 +175,9 @@ export default function Signup() {
                 <span className="footerSpanText"> Sign In</span>
               </Link>
             </p>
-            {/* <img src={Footersvg} className="footerSvg" /> */}
           </div>
-          {/* <img src={Logo}></img> */}
         </Grid>
       </Grid>
-      {/* </motion.div> */}
     </>
   );
 }
