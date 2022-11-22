@@ -46,6 +46,19 @@
 .cartsDiv {
   width: 100%;
   position: relative;
+  overflow-y: scroll;
+  overflow-x: hidden;
+  height: 500px;
+}
+.cartsDiv::-webkit-scrollbar {
+  width: 8px;
+}
+.cartsDiv::-webkit-scrollbar-track {
+  border-radius: 10px;
+}
+.cartsDiv::-webkit-scrollbar-thumb {
+  background: #e60965;
+  border-radius: 10px;
 }
 .cartsSubDiv {
   display: flex;
@@ -101,7 +114,7 @@
 }
 @media screen and (max-width: 1366px) {
   .carousel-button-group {
-    margin-top: 3%;
+    margin-top: -2%;
   }
 }
 @media screen and (max-width: 1200px) {
@@ -120,24 +133,19 @@
     overflow-y: scroll;
   }
   .carousel-button-group {
-    margin-top: -12%;
+    top: 41% !important;
   }
   .imageText {
     margin-top: -12%;
   }
   .imageTextDescription span {
-    font-size: 20px;
+    font-size: 14px;
   }
   .imageTextIcon {
     width: 10%;
   }
   .carousel-button-group {
     margin-top: -7%;
-  }
-}
-@media screen and (max-width: 832px) {
-  .cartsSubDiv .MuiGrid-root {
-    display: block;
   }
 }
 @media screen and (max-width: 600px) {
@@ -158,21 +166,25 @@
     font-size: 20px;
   }
   .carousel-button-group {
-    margin-top: -15%;
+    margin-top: -2% !important ;
+    top: 32% !important;
   }
   .imageTextDescription p {
     font-size: 10px;
     margin-top: 15%;
   }
   .imageTextIcon {
-    width: 14%;
+    width: 8%;
   }
-  .react-multi-carousel-track {
+  .checkIcon {
+    margin-top: -27%;
+    margin-left: 21%;
   }
 }
 @media screen and (max-width: 480px) {
   .carousel-button-group {
     margin-top: 4%;
+    top: 32% !important;
   }
 }
 @media screen and (max-width: 450px) {
@@ -184,10 +196,18 @@
     width: 12%;
   }
   .carousel-button-group {
-    margin-top: 22%;
+    margin-top: 7%;
   }
   .imageText {
-    margin-top: -15%;
+    margin-top: -13%;
+  }
+  .checkIcon {
+    margin-top: -27%;
+    margin-left: 19%;
+  }
+  .css-mm42gz-MuiButtonBase-root-MuiFab-root {
+    width: 48px !important;
+    height: 47px !important;
   }
 }
 @media screen and (max-width: 400px) {

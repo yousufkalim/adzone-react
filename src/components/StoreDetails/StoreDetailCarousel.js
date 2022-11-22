@@ -1,21 +1,20 @@
 import Carousel from 'react-multi-carousel';
 import 'react-multi-carousel/lib/styles.css';
-import SaleImg1 from '../../assets/images/salesimg1.svg';
 import hearticon from '../../assets/Hearticon.svg';
 import Vectorlocation from '../../assets/Vectorlocation.svg';
 import moment from 'moment';
 import { useHistory } from 'react-router-dom';
+import { mediaUrl } from '../../config';
 
 const StoreDetailCarousel = props => {
   const responsive = {
     superLargeDesktop: {
-      // the naming can be any, depends on you.
       breakpoint: { max: 2560, min: 1024 },
-      items: props.superLargeDesktopitems ? props.superLargeDesktopitems : 3.5
+      items: props.superLargeDesktopitems ? props.superLargeDesktopitems : 3.7
     },
     desktop: {
-      breakpoint: { max: 1024, min: 700 },
-      items: props.desktopitems ? props.desktopitems : 3
+      breakpoint: { max: 1224, min: 700 },
+      items: props.desktopitems ? props.desktopitems : 2
     },
     tablet: {
       breakpoint: { max: 700, min: 500 },
@@ -33,13 +32,10 @@ const StoreDetailCarousel = props => {
 
   return (
     <>
-      <div className="Loaction_Slider_Main_Div">
-        {/* {props.data?.ads?.map((id) => {
-          return <p className='saleHeading'>{id._id}</p>;
-        })} */}
+      <div className="Loaction_Slider_Main_Div2">
         {props.data?.length > 0 && (
           <>
-            {props.data?.map((obj, index) => {
+            {props.data?.map(obj => {
               return (
                 <>
                   {props.heading && <p className="saleHeading">{obj._id}</p>}
@@ -48,14 +44,12 @@ const StoreDetailCarousel = props => {
                     infinite={true}
                     arrows={true}
                     renderArrowNext={true}
-                    autoPlay={true}
+                    autoPlay={false}
                     className="py-3">
-                    {/* {obj?.data?.length > 0 && ( */}
-
                     {obj?.data?.map(data => {
                       return (
                         <div
-                          className="container"
+                          className="container Store_Slider_one"
                           style={{ width: '100%' }}
                           onClick={() => Navigtae(data._id)}>
                           <div className="storeCard" style={{ marginLeft: '5%' }}>
@@ -72,12 +66,15 @@ const StoreDetailCarousel = props => {
                               <img src={hearticon} class="card_Heart " alt="..." />
                               <img src={obj?.tag} class="trending_Card_Tags " />
 
-                              <img src={SaleImg1} class="card-img-top card_Image " alt="..." />
+                              <img
+                                class="card-img-top card_Image "
+                                src={mediaUrl + data?.picture}
+                              />
 
                               <div className="Loaction_slider_Image_Text">
                                 <p className="card-text UptoText_White">{data?.sale_description}</p>
                                 <p className="card-text Card_Date ">
-                                  {moment(data?.sale_date?.start_date).format('DD MMMM')} {'- '}
+                                  {moment(data?.sale_date?.start_date).format('DD')} {'- '}
                                   {moment(data?.sale_date?.end_date).format('DD MMMM')}
                                 </p>
                               </div>
@@ -98,8 +95,6 @@ const StoreDetailCarousel = props => {
                         </div>
                       );
                     })}
-
-                    {/* )} */}
                   </Carousel>
                 </>
               );

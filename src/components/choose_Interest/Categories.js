@@ -1,9 +1,6 @@
 import React, { useState } from 'react';
-
-// import { setState } from 'react';
 import Tick from '../../assets/chooseInterest/Tick.svg';
 import ProgressBar from 'react-bootstrap/ProgressBar';
-import CategoriesDataFile from './CategoriesDataFile';
 import picture from '../../assets/chooseInterest/Picture.svg';
 import shirtIcon from '../../assets/chooseInterest/shirtIcon.svg';
 
@@ -53,7 +50,7 @@ const Categories = props => {
           <div className="cartsSubDiv">
             <Grid container spacing={2}>
               {props.allCategories?.categories?.map((obj, index) => (
-                <Grid item sx={12} md={2.4} lg={2.4}>
+                <Grid item sx={4} xs={6} md={2.4} lg={2.4}>
                   <div className="column">
                     <div className="image-shadow"></div>
                     <div className="imageDiv">
@@ -82,7 +79,6 @@ const Categories = props => {
                         <span>&nbsp; {obj.name}</span>
                       </div>
                     </div>
-                    {/* {select && ( */}
                     <div className="checkIcon">
                       {props.categoryId.includes(obj._id) ? (
                         <>
@@ -92,7 +88,6 @@ const Categories = props => {
                         ''
                       )}
                     </div>
-                    {/* )} */}
                   </div>
                 </Grid>
               ))}

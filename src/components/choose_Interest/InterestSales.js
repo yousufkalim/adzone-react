@@ -1,11 +1,7 @@
-import React, { useState } from 'react';
-
-// import { setState } from 'react';
+import React from 'react';
 import Tick from '../../assets/chooseInterest/Tick.svg';
 import ProgressBar from 'react-bootstrap/ProgressBar';
-import InterestSalesDataFile from './InterestSalesDataFile';
 import picture6 from '../../assets/chooseInterest/Picture6.svg';
-
 import { styled } from '@mui/material/styles';
 import Paper from '@mui/material/Paper';
 import Grid from '@mui/material/Grid';
@@ -19,10 +15,6 @@ const Item = styled(Paper)(({ theme }) => ({
 }));
 
 const InterestSales = props => {
-  const [select, setSelect] = useState(false);
-  const selectHandler = () => {
-    setSelect(true);
-  };
   const val = 100;
   return (
     <div>
@@ -40,7 +32,7 @@ const InterestSales = props => {
         </div>
         <div className="headingDescription">
           <p>
-            from following options, So we can <br /> give you better experience{' '}
+            from following options, So we can <br /> give you better experience
           </p>
         </div>
         <div className="subDetail">
@@ -53,7 +45,7 @@ const InterestSales = props => {
           <div className="cartsSubDiv">
             <Grid container spacing={2}>
               {props.allSaleTypes?.sales?.map((obj, index) => (
-                <Grid item sx={12} md={2.4} lg={2.4}>
+                <Grid item xs={4} sx={6} md={2.4} lg={2.4}>
                   <div className="column">
                     <div className="image-shadow"></div>
                     <div className="imageDiv">

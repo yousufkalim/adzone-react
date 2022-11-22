@@ -6,19 +6,20 @@
   background-position: bottom;
   background-size: contain;
   width: 120%;
-  /* padding: 2%; */
-  /* width: 10vw; */
-  /* top: 0; */
-  /* position: absolute; */
-  /* bottom: 0; */
-  /* display: flex; */
-  /* align-items: baseline; */
+}
+.login_bg {
+  width: 100%;
+  height: 290px;
+  position: absolute;
+  bottom: 0%;
+  z-index: 5;
+  left: 0;
 }
 
 .closeIcon {
   display: flex;
   justify-content: flex-end;
-
+  color: black !important;
   padding: 2%;
 }
 
@@ -27,14 +28,6 @@
   object-fit: cover !important;
   width: 100%;
   height: 100%;
-}
-.loginMainDiv {
-  /* display: flex;
-  flex-direction: column;
-  justify-content: space-between; */
-  /* align-items: flex-end; */
-  /* height: 80% !important; */
-  /* background: green; */
 }
 
 .loginDiv {
@@ -62,7 +55,7 @@
   width: 60%;
   align-items: center;
   border-radius: 10px;
-  height: 50px;
+  height: 100%;
 }
 
 .facebookButton {
@@ -70,18 +63,13 @@
   justify-content: center !important;
   align-items: center !important;
   background: #e5e5e5 !important;
-  /* height: 45px !important; */
   border-radius: 10px !important;
   width: 12% !important;
   margin-left: 2% !important;
-  /* height: 55px !important; */
   box-shadow: none !important;
 }
 
 .facebookIcon {
-  /* width: 70%; */
-  /* display: flex; */
-  /* justify-content: center; */
   margin: 0 !important;
 }
 
@@ -162,7 +150,6 @@
   font-weight: 500;
   font-size: 16px;
   color: #000000;
-  /* padding-top: 5%; */
 }
 
 .SignupFooterText {
@@ -262,11 +249,11 @@
 }
 .linkDecoration {
   text-decoration-line: none;
+  color: #000000 !important;
+  position: relative;
 }
 .footerBottomDiv {
-  position: absolute;
-  bottom: 4%;
-  right: 37%;
+  margin-top: 5%;
 }
 .closeIcon_ {
   display: none;
@@ -282,14 +269,24 @@
 .googleIcon {
   width: 70% !important;
 }
+@media screen and (max-width: 1500px) {
+  .login_bg {
+    height: 270px;
+  }
+}
 @media screen and (max-width: 1366px) {
   .googleIcon {
     width: 85% !important;
+    height: 100%;
+  }
+  .login_bg {
+    height: 260px;
   }
 }
 @media screen and (min-width: 901px) and (max-width: 1201px) {
   .GL_icon {
     width: 20% !important;
+    height: 100%;
   }
   .googleButtonText {
     font-size: 15px;
@@ -307,8 +304,14 @@
   .loginFieldTitle {
     font-size: 16px;
   }
+  .login_bg {
+    height: 208px;
+  }
 }
-@media screen and (max-width: 968px) {
+@media screen and (max-width: 908px) {
+  .login_bg {
+    display: none;
+  }
   .loginTitle {
     font-size: 22px !important;
   }
@@ -353,7 +356,8 @@
     padding: 0 !important;
   }
   .GL_icon {
-    width: 19% !important;
+    width: 15% !important;
+    height: 100%;
   }
   .loginFieldTitle {
     font-size: 16px;
@@ -433,7 +437,7 @@
     width: 100%;
   }
   .facebookButton {
-    height: 33px !important;
+    height: 40px !important;
   }
   .loginFieldTitle {
     font-size: 14px;
@@ -448,7 +452,7 @@
     font-size: 13px !important;
   }
   .googleButton_ {
-    height: 32px;
+    height: 40px;
   }
   .resetPasswordDiv {
     margin: 8% 5% 10% 11%;

@@ -1,14 +1,9 @@
-/* Importing all CSS files */
-/* @import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap'); */
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap');
-/* @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&display=swap'); */
-/* @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap'); */
 @import url('./container/index.css');
 @import url('./components/Home/Header.css');
 @import url('./components/common/Navbars.css');
 @import url('./components/Home/Slider.css');
 @import url('../css/Add Details css/SlideMenu.css');
-
 @import url('./components/Home/Carts.css');
 @import url('./components/Home/PopularSales.css');
 @import url('./components/Home/PopularStore.css');
@@ -18,7 +13,6 @@
 @import url('../css/Add Details css/RelatesStores.css');
 @import url('../css/Add Details css/Trending_upto.css');
 @import url('../css/Add Details css/LocationSlider.css');
-@import url('../css/Add Details css/AddDetailsMedia_Quearies.css');
 @import url('./components/common/popular_Sales/Popular_Sales_Cards.css');
 @import url('./components/common/popular_Store/popular_Store_Cards.css');
 @import url('./components/summer_Sale/sale_Header.css');
@@ -33,13 +27,9 @@
 @import url('./components/salepage/salesPageHeader.css');
 @import url('./container/SearchAll.css');
 @import url('./container/Search404.css');
-/* @import url("./components/common/Profile/Profile_Slidebar.css"); */
 @import url('./container/ProfileAddress.css');
 @import url('./components/Popup.css');
-
 @import url('./components/TermsAndConditions/Terms.css');
-/* @import url("./components/notifications/Notifications.css"); */
-
 @import url('../css/Cards/Sale_Card.css');
 @import url('../css/TermAndConditions.css');
 @import url('../css/Profiles/Profile.css');
@@ -64,9 +54,3 @@ body {
 :root {
   --primary: 'green';
 }
-
-/* input:-webkit-autofill,
-input:-webkit-autofill:focus, 
-input:-webkit-autofill:active{
-    -webkit-box-shadow: 0px 2px 10px 8px rgba(249, 72, 146, 0.05) inset !important;
-} */

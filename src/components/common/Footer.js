@@ -12,7 +12,7 @@ import Grid from '@mui/material/Grid';
 import mobilePic from '../../assets/add/mobilePic.png';
 import appleLogo from '../../assets/add/appleLogo.svg';
 import googleLogo from '../../assets/add/googleLogo.svg';
-import { Container } from 'react-bootstrap';
+import { useHistory } from 'react-router-dom';
 
 const Item = styled(Paper)(({ theme }) => ({
   backgroundColor: theme.palette.mode === 'dark' ? '#1A2027' : '#fff',
@@ -23,6 +23,7 @@ const Item = styled(Paper)(({ theme }) => ({
 }));
 
 function Footer(props) {
+  const history = useHistory();
   return (
     <>
       {props.footerAdd && (
@@ -60,7 +61,7 @@ function Footer(props) {
           </div>
           <div className="footer_Grid">
             <Grid container spacing={2} className="footer_Container">
-              <Grid item xs={5}>
+              <Grid item xs={6} md={6}>
                 <div className="footer_Text_Adzone">
                   <div className="footer_Logo_Div">
                     <img className="footer_Logo" src={footer_Logo} />
@@ -75,16 +76,20 @@ function Footer(props) {
                     typesetting industry
                   </p>
                 </div>
-                <div className="logo_Image2">
-                  <div>
-                    <img src={appleLogo} className="applePic2" />
+                {history.location.pathname == '/' ? (
+                  ''
+                ) : (
+                  <div className="logo_Image2">
+                    <div>
+                      <img src={appleLogo} className="applePic2" />
+                    </div>
+                    <div>
+                      <img src={googleLogo} className="googlePic2" />
+                    </div>
                   </div>
-                  <div>
-                    <img src={googleLogo} className="googlePic2" />
-                  </div>
-                </div>
+                )}
               </Grid>
-              <Grid item xs={2}>
+              <Grid item xs={6} md={2}>
                 <div className="footer_Text_Focus">
                   <h2>Focus</h2>
                   <ul>
@@ -95,7 +100,7 @@ function Footer(props) {
                   </ul>
                 </div>
               </Grid>
-              <Grid item xs={2}>
+              <Grid item xs={6} md={2}>
                 <div className="footer_Text_Contact_Information">
                   <h2>Contact Information</h2>
                   <p>
@@ -104,12 +109,14 @@ function Footer(props) {
                   </p>
                 </div>
               </Grid>
-              <Grid item xs={2}>
+              <Grid item xs={6} md={2}>
                 <div className="footer_Text_Privacy_Policy">
                   <h2>Privacy policy</h2>
                   <ul>
                     <li>Cookies</li>
-                    <li>Terms and Service</li>
+                    <a href="/termsandconditions" style={{ textDecoration: 'none' }}>
+                      <li>Terms and Service</li>
+                    </a>
                   </ul>
                 </div>
               </Grid>
@@ -121,7 +128,7 @@ function Footer(props) {
               <div className="footer_Copyrights_Text_Div">
                 <div className="footer_Copyrights_Text">
                   <CopyrightIcon className="CopyrightIcon" />
-                  <p>
+                  <p className="footer_content" style={{ marginBottom: '0' }}>
                     2022 <span>Adzone</span>, Developed by&nbsp;
                     <a href="#">Falcon Consulting</a>. All rights reserved.
                   </p>

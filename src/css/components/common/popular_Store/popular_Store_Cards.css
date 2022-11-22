@@ -1,7 +1,3 @@
-.Popualar_Store_Cards_Main_Div {
-  width: 82%;
-  margin: auto;
-}
 .storeMain {
   margin-top: 5%;
 }
@@ -14,6 +10,8 @@
 }
 .storeImageMain {
   position: relative;
+  height: 226px;
+  width: 100%;
 }
 .storeImageGradient {
   position: absolute;
@@ -24,8 +22,13 @@
 }
 .storeImageDiv {
   width: 100%;
+  height: 100%;
   position: relative;
   background: linear-gradient(180deg, rgba(196, 196, 196, 0) 0%, rgba(0, 0, 0, 0.8) 100%);
+}
+.storeImageDiv > img {
+  width: 100% !important;
+  height: 100% !important;
 }
 .storeImage {
   width: 100%;
@@ -46,6 +49,7 @@
   top: 0;
   padding-right: 5%;
   padding-top: 5%;
+  z-index: 99;
 }
 .storeHeartIcon {
   width: 100%;
@@ -59,6 +63,15 @@
   box-shadow: 0px 3px 12px rgba(140, 138, 138, 0.15);
   border-radius: 0px 0px 20px 20px;
   text-align: left;
+}
+.storeIconDiv {
+  width: 50px !important;
+  height: 40px !important;
+}
+.storeIconDiv > img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
 }
 .storeIcon {
   width: 100%;
@@ -88,7 +101,10 @@
   margin-top: 38px;
 }
 .storMargin {
-  margin-bottom: 12% !important;
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 25% !important;
 }
 
 @media screen and (max-width: 900px) {
@@ -101,5 +117,10 @@
   }
   .storeCard_Text_Location_Text {
     font-size: 16px;
+  }
+  .storeImageMain {
+    position: relative;
+    height: 226px;
+    width: 350px;
   }
 }

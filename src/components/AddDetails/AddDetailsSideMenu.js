@@ -7,6 +7,7 @@ import API from '../../api';
 import Tag from '../../assets/Tag.svg';
 import moment from 'moment';
 import { useHistory } from 'react-router-dom';
+import { mediaUrl } from '../../config';
 
 export default function TemporaryDrawer(props) {
   const { setState, state } = props;
@@ -14,18 +15,6 @@ export default function TemporaryDrawer(props) {
   const Navigtae = _id => {
     history.push(`/adddetails/${_id}`);
   };
-  console.log('props.addt', props.addDetail);
-  // useEffect(() => {
-  //   getAddDetailById();
-  // }, []);
-
-  // const getAddDetailById = async () => {
-  //   await API('get', `/ads/${props?.objId}`).then((res) => {
-  //     console.log('wertyuiertyui', res);
-  //     setCategoryId(res?.data?.ad?.category?._id);
-  //     setAddDetail(res.data.ad);
-  //   });
-  // };
   const list = anchor => (
     <Box sx={{ marginTop: '1px' }} role="presentation">
       <div className="container-fluid  ">
@@ -40,7 +29,7 @@ export default function TemporaryDrawer(props) {
           />
         </div>
         <div className="row side_Menuimg">
-          <img src={Addetails[1].sidemenubannerr} alt="..." />
+          <img src={mediaUrl + props?.addDetail?.picture} className="trends_img" />
           <img src={Addetails[1].tag} className="trends_Menu" alt="..." />
           <img src={Addetails[1].DistanceImage} className="Side_Menu_Distance_Image" alt="..." />
           <img src={Addetails[1].heart} className="Side_menu_heart_HeartIcons" alt="..." />
@@ -63,11 +52,11 @@ export default function TemporaryDrawer(props) {
 
               <div className=" d-flex Celender_width">
                 <img className="img-fluid celender  " src={Addetails[1].summerIcon} alt="" />
-                <p className="Summer_Date">
-                  {`${moment(props?.addDetail?.sale_date?.end_date).format('DD-MMMM')} ${moment(
-                    props?.addDetail?.sale_date?.start_date
-                  ).format('DD-MMMM')} `}
-                </p>
+                <p className="Summer_Date">{`${moment(
+                  props?.addDetail?.sale_date?.start_date
+                ).format('DD')}- ${moment(props?.addDetail?.sale_date?.end_date).format(
+                  'DD MMMM'
+                )} `}</p>
               </div>
             </div>
           </div>
@@ -77,7 +66,7 @@ export default function TemporaryDrawer(props) {
           <div className="row  ">
             <div className="upTo_off_logo_box  box2 d-flex band">
               <div className="logo1 ">
-                <img src={Addetails[1].Jj} className="img-fluid  " alt="..." />
+                <img src={mediaUrl + props?.addDetail?.brand?.picture} />
               </div>
               <div className="Logo_bandName  border-danger w-100">
                 <p className="JunaidJamshaid ">{props.addDetail?.name}</p>

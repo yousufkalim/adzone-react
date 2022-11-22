@@ -1,6 +1,5 @@
 import React from 'react';
 import Grid from '@mui/material/Grid';
-import Loginleftimg from '../../assets/images/Loginleftside.svg';
 import CloseRoundedIcon from '@mui/icons-material/CloseRounded';
 import Typography from '@mui/material/Typography';
 import Button from '@mui/material/Button';
@@ -9,8 +8,6 @@ import IconButton from '@mui/material/IconButton';
 import Visibility from '@mui/icons-material/Visibility';
 import VisibilityOff from '@mui/icons-material/VisibilityOff';
 import { Link } from 'react-router-dom';
-
-// import CircleA from '../../assets/CircleA.svg';
 
 export default function Login() {
   const [values, setValues] = React.useState({

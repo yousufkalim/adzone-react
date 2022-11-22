@@ -4,7 +4,6 @@ import Modal from '@mui/material/Modal';
 import CloseRoundedIcon from '@mui/icons-material/CloseRounded';
 import Typography from '@mui/material/Typography';
 import Button from '@mui/material/Button';
-import CloseIcon from '../../assets/CloseIcon.svg';
 
 const style = {
   position: 'absolute',
@@ -23,10 +22,6 @@ const style = {
 
 export default function ForgotEmail(props) {
   const handleClose = () => props.setOpen(false);
-
-  const closeHandle = () => {
-    console.log('clik');
-  };
 
   return (
     <div>

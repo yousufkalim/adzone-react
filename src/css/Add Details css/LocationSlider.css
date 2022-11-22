@@ -1,21 +1,18 @@
 .dull_div {
   position: relative;
 }
-/* .react-multi-carousel-track {
-  margin: auto !important;
-} */
-
 .you_May {
   font-style: normal;
   font-weight: 600;
   font-size: 32px;
-  line-height: 48px;
+  line-height: 33px;
   display: flex;
   align-items: center;
   color: #16161e;
-  width: 82%;
+  width: 80%;
   margin: auto;
   padding-top: 2%;
+  padding-bottom: 1%;
   padding-left: 0 !important;
 }
 
@@ -81,11 +78,6 @@
   position: absolute;
   top: 6%;
 }
-
-/* .PIA_Card {
-  margin-top: -9%;
-} */
-
 .card {
   border-radius: 20px;
   box-shadow: 0px 3px 12px rgba(140, 138, 138, 0.15);
@@ -96,8 +88,13 @@
 
 .Loaction_slider_Image_Box {
   position: relative;
+  height: 220px;
 }
-
+.card_Image {
+  width: 100%;
+  height: 100%;
+  border-radius: 20px 20px 0px 0px;
+}
 .Loaction_slider_Image_Text {
   position: absolute;
   bottom: 13%;
@@ -129,13 +126,16 @@
 
 .Loaction_Slider_Main_Div {
   position: relative;
-  width: 93%;
+  width: 90%;
   margin-left: auto;
 }
 .Loaction_Slider_Main_Div2 {
   position: relative;
-  width: 100%;
+  width: 90%;
   margin-left: auto;
+}
+.Loaction_Slider_Main_Div3 {
+  width: 90%;
 }
 .add_adrs_div {
   margin-bottom: 15%;
@@ -147,7 +147,7 @@
 
 .opacity {
   position: absolute;
-  width: 9%;
+  width: 10%;
   height: 100%;
   z-index: 100;
   background: linear-gradient(
@@ -195,7 +195,7 @@
   position: absolute !important;
   top: 0 !important;
   right: 0;
-  width: 9%;
+  width: 11%;
   height: 100%;
   z-index: 100;
   background: linear-gradient(
@@ -214,7 +214,11 @@
   );
   transform: rotate(-180deg);
 }
-
+@media screen and (min-width: 900px) and (max-width: 1200px) {
+  .Loaction_slider_Image_Box {
+    height: 170px;
+  }
+}
 @media screen and (max-width: 500px) {
   .opacity2 {
     display: none;
@@ -223,11 +227,6 @@
   .opacity {
     display: none;
   }
-
-  /* .PIA_Card {
-    margin-top: -4% !important;
-  } */
-
   .Location_sliderMoving_div {
     position: relative;
     width: 75% !important;
@@ -242,13 +241,8 @@
 
     left: 50%;
   }
-
-  .j {
-    font-style: normal;
-    font-weight: 500;
-    font-size: 14px !important;
-    line-height: 30px;
-    color: #16161e;
+  .Loaction_Slider_Main_Div2 {
+    margin: auto;
   }
 
   .JunaidJamshaid_Card_Text {
@@ -260,14 +254,6 @@
 @media screen and (max-width: 1281px) {
 }
 
-.j {
-  font-style: normal;
-  font-weight: 500;
-  font-size: 12px;
-  line-height: 30px;
-  color: #16161e;
-}
-
 .JunaidJamshaid_Card_Text {
   margin-top: -1%;
   font-size: 20px;
@@ -275,14 +261,6 @@
 }
 
 @media screen and (max-width: 1281px) {
-  .j {
-    font-style: normal;
-    font-weight: 500;
-    font-size: 11px;
-    line-height: 30px;
-    color: #16161e;
-  }
-
   .JunaidJamshaid_Card_Text {
     margin-top: -1%;
     font-size: 14px;
@@ -290,14 +268,6 @@
 }
 
 @media screen and (max-width: 1028px) {
-  .j {
-    font-style: normal;
-    font-weight: 500;
-    font-size: 11px;
-    line-height: 30px;
-    color: #16161e;
-  }
-
   .JunaidJamshaid_Card_Text {
     margin-top: -1%;
     font-size: 12px;

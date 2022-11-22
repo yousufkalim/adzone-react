@@ -1,9 +1,7 @@
 import Popualar_Sales_Cards from '../Common/Popular_Sales/Popular_Sales_Cards';
-import { Popular_Sales_Home_Data } from '../Common/Popular_Sales/Popular_Sales_Cards_Data';
 
 function PopularSales(props) {
   const user = JSON.parse(localStorage.getItem('user'));
-  console.log('userinttt', user);
   return (
     <div className="popular_Sales_Main">
       {user ? (
@@ -21,7 +19,6 @@ function PopularSales(props) {
         <br />
         Lorem Ipsum has been the industry's standard dummy text.
       </p>
-      {console.log('------->', props.interestAdds)}
       {user ? (
         <>
           <Popualar_Sales_Cards

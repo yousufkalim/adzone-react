@@ -1,3 +1,7 @@
+.store_main_div {
+  width: 80%;
+  margin: auto;
+}
 .storeInformationLeftGrid {
   background: #fafafa;
   border-radius: 0px 0px 15px 15px;
@@ -69,23 +73,37 @@
   margin: 0;
   font-weight: 500;
   font-size: 28px;
-  margin: 1% 0 0% 3%;
+  margin: 1% 0 0% 26px;
   color: #16161e;
 }
 .storeDetailLogo {
-  width: 36%;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+}
+.seeMore_btn {
+  font-size: 20px;
+  line-height: 30px;
+  color: #e60965;
+  cursor: pointer;
+}
+.google_map_main {
+  width: 80%;
+  margin: auto;
 }
 
 @media screen and (max-width: 568px) {
   .storeDetailLogo {
-    width: 30%;
+    width: 120px;
+    height: 120px;
   }
   .saleHeading {
     font-size: 20px;
     margin: 1% 0 0% 9%;
   }
   .Loaction_Slider_Main_Div {
-    width: 100%;
+    width: 80%;
+    margin: auto;
   }
   .salesHeading {
     font-size: 25px;
@@ -108,7 +126,8 @@
 }
 @media screen and (min-width: 569px) and (max-width: 900px) {
   .storeDetailLogo {
-    width: 18%;
+    width: 150px;
+    height: 150px;
   }
   .saleHeading {
     font-size: 20px;

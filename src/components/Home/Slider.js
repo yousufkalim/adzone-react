@@ -5,8 +5,6 @@ import junaidJamshed from '../../assets/headerImages/junaidJamshed.svg';
 import AquaImg from '../../assets/headerImages/AquaImg.svg';
 import ChampImg from '../../assets/headerImages/ChampImg.svg';
 import HmImg from '../../assets/headerImages/HmImg.svg';
-//Importing LocationData file
-import LocationData from './LocationCardData.js';
 
 const subdata = [
   {
@@ -74,25 +72,13 @@ const Slider = props => {
               // renderArrowNext={true}
               // autoPlay={true}
               className="sliderCarousal">
-              {/* {props?.allBrands?.map((obj, index) => ( */}
-              {subdata.map((obj, index) => (
+              {subdata.map(obj => (
                 <div className="main_Slider">
                   <div className="slider_Data">
-                    {/* {console.log(obj?.picture, 'obj?.picture', process.env.REACT_APP_SERVER_URL_MEDIA)} */}
-                    <img
-                      className="slider_Data_Image"
-                      // src={
-                      //   `${process.env.REACT_APP_SERVER_URL_MEDIA}${obj?.picture}`
-                      //     ? `${process.env.REACT_APP_SERVER_URL_MEDIA}${obj?.picture}`
-                      //     : junaidJamshed
-                      // }
-                      src={obj.SrcImg}
-                      alt="/"
-                    />
+                    <img className="slider_Data_Image" src={obj.SrcImg} alt="/" />
                     &nbsp;
                     <div className="slider_Data_Brand_Name">
                       <span>{obj.title}</span>
-                      {/* <span>{obj?.name}</span> */}
                     </div>
                   </div>
                 </div>

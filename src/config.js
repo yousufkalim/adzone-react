@@ -1,5 +1,5 @@
 let baseUrl = 'http://localhost:5000/api';
-let mediaUrl = 'http://localhost:5000';
+let mediaUrl = 'http://localhost:5000/';
 
 if (window.location.host === 'adzone-dev.falconweb.app') {
   baseUrl = 'https://adzone-api-dev.falconweb.app/api';

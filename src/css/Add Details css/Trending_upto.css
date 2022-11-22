@@ -1,13 +1,22 @@
 .Banner_Main_Image {
   position: relative;
-
   width: 100%;
   height: 100%;
 }
-
+.removePadding {
+  padding: 0 !important;
+}
+.add_Details_row {
+  display: flex;
+  justify-content: space-between;
+}
 .banner_Image {
   object-fit: cover;
   border-radius: 15px;
+}
+.add_Details_page {
+  width: 80%;
+  margin: auto;
 }
 
 .tag_Img {
@@ -47,6 +56,11 @@
 
 .upto_off_logo {
   margin-left: -1%;
+  width: 60px;
+  height: 60px;
+}
+.upto_off_logo > img {
+  border-radius: 50%;
 }
 
 .vectorArroww {
@@ -104,6 +118,9 @@
 
 .vector_Arrow_pink {
   margin-left: -4%;
+}
+.vectorAR {
+  cursor: pointer;
 }
 @media screen and (max-width: 1200px) {
   .upto_50 {

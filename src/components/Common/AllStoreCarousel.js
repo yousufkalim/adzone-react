@@ -1,22 +1,19 @@
-import React, { useEffect, useState } from 'react';
+import React from 'react';
 import hearticon from '../../assets/Hearticon.svg';
-import pinkarrow from '../../assets/pinkarrow.svg';
+import AllStoreCardArrow from '../../assets/pinkarrow.svg';
 import locationgrey from '../../assets/locationgrey.svg';
-import band1 from '../../assets/Profilejj.svg';
-import Storeimg1 from '../../assets/cardstoreimg1.svg';
 import trendingtag from '../../assets/trendingTAG.svg';
-
+import { mediaUrl } from '../../config';
 import Carousel from 'react-multi-carousel';
 import 'react-multi-carousel/lib/styles.css';
 import Drawer from '@mui/material/Drawer';
 
-const Sliderlocation = (props) => {
-  let [reviews, setReviews] = useState([]);
+const Sliderlocation = props => {
   const ref = React.useRef();
 
   const [state, setState] = React.useState({});
 
-  const toggleDrawer = (anchor, open) => (event) => {
+  const toggleDrawer = (anchor, open) => event => {
     if (event.type === 'keydown' && (event.key === 'Tab' || event.key === 'Shift')) {
       return;
     }
@@ -26,39 +23,35 @@ const Sliderlocation = (props) => {
 
   const responsive = {
     superLargeDesktop: {
-      // the naming can be any, depends on you.
       breakpoint: { max: 2560, min: 1024 },
-      items: 3.3,
+      items: props.superLargeDesktopitems ? props.superLargeDesktopitems : 3.5
     },
     desktop: {
       breakpoint: { max: 1024, min: 700 },
-      items: 2,
+      items: props.desktopitems ? props.desktopitems : 3
     },
     tablet: {
-      breakpoint: { max: 700, min: 0 },
-      items: 1,
+      breakpoint: { max: 700, min: 500 },
+      items: props.tabletitems ? props.tabletitems : 2
     },
+    mobile: {
+      breakpoint: { max: 500, min: 0 },
+      items: props.mobileitems ? props.mobileitems : 1
+    }
   };
-  const CustomRightArrow = ({ onClick, ...rest }) => {
-    const {
-      onMove,
-      carouselState: { currentSlide, deviceType },
-    } = rest;
 
-    return <button onClick={() => onClick()} />;
-  };
   return (
     <>
-      <div className='container-fluid  mt-5 allStore'>
-        <div className='row'>
-          {props?.data?.map((obj) => {
+      <div className="container-fluid  mt-5 allStore">
+        <div className="row">
+          {props?.data?.map(obj => {
             return (
-              <div className='col'>
-                <p className='you_May' style={{ paddingLeft: '2%', textTransform: 'capitalize' }}>
+              <div className="col">
+                <p className="you_May" style={{ paddingLeft: '2%', textTransform: 'capitalize' }}>
                   {obj._id}
                 </p>
                 <div>
-                  <div className='Loaction_Slider_Main_Div  '>
+                  <div className="Loaction_Slider_Main_Div">
                     <Carousel
                       partialVisible={false}
                       responsive={responsive}
@@ -66,75 +59,83 @@ const Sliderlocation = (props) => {
                       arrows={true}
                       renderArrowNext={true}
                       // autoPlay={true}
-                      className='py-3'
-                    >
-                      {obj?.data?.map((item) => {
+                      className="cursl_menu">
+                      {obj?.data?.map(item => {
                         return (
-                          <div className='container   Store_Slider_one  border-danger  '>
+                          <div
+                            className="container Store_Slider_one border-danger"
+                            style={{ paddingLeft: '0' }}>
                             <div
-                              className=' StoreCard_Card '
+                              className="StoreCard_Card "
                               onClick={() => {
                                 props.setState(true);
-                              }}
-                            >
-                              <div style={{ position: 'relative' }}>
+                              }}>
+                              <div className="Loaction_slider_Image_Box">
                                 <div
                                   style={{
                                     position: 'absolute',
                                     width: '100%',
                                     height: '100%',
-                                    background: ' linear-gradient(180deg, rgba(196, 196, 196, 0) 0%, rgba(0, 0, 0, 0.8) 100%)',
-                                  }}
-                                ></div>
+                                    background:
+                                      ' linear-gradient(180deg, rgba(196, 196, 196, 0) 0%, rgba(0, 0, 0, 0.8) 100%)'
+                                  }}></div>
 
-                                <img src={hearticon} class='cardHeartStore' alt='...' />
-                                {item.views > 2 && <img src={trendingtag} class='trending_Card_Tag' />}
-
-                                <img src={Storeimg1} class='card-img-top' alt='...' />
+                                <img src={hearticon} class="cardHeartStore" alt="..." />
+                                {item.views > 2 && (
+                                  <img src={trendingtag} class="trending_Card_Tag" />
+                                )}
+                                <img
+                                  src={mediaUrl + item?.stores?.picture}
+                                  class="card_Image"
+                                  alt="..."
+                                />
                               </div>
 
                               <div
-                                class='card-body '
+                                class="card-body "
                                 style={{
                                   marginTop: '2%',
                                   display: 'flex',
                                   alignItems: 'center',
-                                  justifyContent: 'space-between',
-                                }}
-                              >
-                                <div className='d-flex '>
-                                  <img src={band1} style={{ width: '90%' }} alt='...' />
+                                  justifyContent: 'space-between'
+                                }}>
+                                <div className="storeIconDiv">
+                                  <img
+                                    src={mediaUrl + obj.picture}
+                                    style={{ width: '90%' }}
+                                    alt=""
+                                  />
                                 </div>
                                 <div
                                   style={{
                                     width: '85%',
-                                    textAlign: 'left',
-                                  }}
-                                >
-                                  <h5 className='band_Name'>{item.name}</h5>
-                                  <div className='alignDescription' style={{ display: 'flex', justifyContent: 'space-between' }}>
+                                    textAlign: 'left'
+                                  }}>
+                                  <h5 className="band_Name">{item.name}</h5>
+                                  <div
+                                    className="alignDescription"
+                                    style={{ display: 'flex', justifyContent: 'space-between' }}>
                                     <div
                                       style={{
                                         display: 'flex',
                                         alignItems: 'center',
-                                        width: '100%',
-                                      }}
-                                    >
+                                        width: '100%'
+                                      }}>
                                       <img style={{ marginTop: '-2%' }} src={locationgrey} />
 
-                                      <p class='card-text g1Market'>
+                                      <p class="card-text g1Market">
                                         {item.stores.location.area}, {item.stores.location.city}
                                       </p>
                                     </div>
-                                    <div className='d-flex justify-content-between'>
+                                    <div className="d-flex justify-content-between">
                                       <img
-                                        src={pinkarrow}
+                                        src={AllStoreCardArrow}
                                         style={{
                                           width: '100%',
                                           marginTop: '0',
-                                          display: 'flex',
+                                          display: 'flex'
                                         }}
-                                        alt='...'
+                                        alt="..."
                                       />
                                     </div>
                                   </div>
@@ -145,7 +146,7 @@ const Sliderlocation = (props) => {
                         );
                       })}
                     </Carousel>
-                    <div className='opacity3'></div>
+                    <div className="opacity3"></div>
                   </div>
                 </div>
               </div>
@@ -154,7 +155,7 @@ const Sliderlocation = (props) => {
         </div>
       </div>
 
-      <div className='mt-5'></div>
+      <div className="mt-5"></div>
       <Drawer anchor={'K'} open={state['K']} onClose={toggleDrawer('K', false)}></Drawer>
     </>
   );

@@ -1,12 +1,10 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import Box from '@mui/material/Box';
-import Button from '@mui/material/Button';
 import Modal from '@mui/material/Modal';
 import Menu from '@mui/material/Menu';
 import MenuItem from '@mui/material/MenuItem';
 import ListItemIcon from '@mui/material/ListItemIcon';
 import Divider from '@mui/material/Divider';
-import IconButton from '@mui/material/IconButton';
 import Typography from '@mui/material/Typography';
 import { Navbar, NavDropdown, Nav, Form, FormControl } from 'react-bootstrap';
 import { Link } from 'react-router-dom';
@@ -17,31 +15,17 @@ import RightArrow from '../../assets/RightArrow.svg';
 import Logo from '../../assets/navbar/Logo.svg';
 import Line1 from '../../assets/navbar/Line1.svg';
 import pakistanflag from '../../assets//navbar/pakistanflag.svg';
-
-//Header Slider Images
-import cafe from '../../assets/headerImages/cafe.svg';
-import electronics from '../../assets/headerImages/electronics.svg';
-import football from '../../assets/headerImages/football.svg';
-import game from '../../assets/headerImages/game.svg';
-import hotels from '../../assets/headerImages/hotels.svg';
-import menclothes from '../../assets/headerImages/menclothes.svg';
-import womenclothes from '../../assets/headerImages/womenclothes.svg';
-import phone from '../../assets/headerImages/phone.svg';
-import restaurants from '../../assets/headerImages/restaurants.svg';
-import saloon from '../../assets/headerImages/saloon.svg';
 import currentLocation from '../../assets/navbar/currentLocation.svg';
 import TextField from '@mui/material/TextField';
+import { mediaUrl } from '../../config';
 
 //Importing Icons
-import LocationOffIcon from '@mui/icons-material/LocationOff';
 import LocatIcon from '../../assets/LocatIcon.svg';
 import SearchIcon from '@mui/icons-material/Search';
 import KeyboardArrowDownIcon from '@mui/icons-material/KeyboardArrowDown';
-import LoginPage from '../../containers/Login';
 
 //Importing Avatar
 import Avatar from '@mui/material/Avatar';
-import Stack from '@mui/material/Stack';
 import { ReactComponent as Favorite } from '../../assets/navbar/favorite.svg';
 import { ReactComponent as Notification } from '../../assets/navbar/notification.svg';
 import { ReactComponent as Terms } from '../../assets/navbar/terms.svg';
@@ -49,6 +33,7 @@ import { ReactComponent as Privacy } from '../../assets/navbar/privacy.svg';
 import { ReactComponent as SignOut } from '../../assets/navbar/signout.svg';
 import { ReactComponent as Stores } from '../../assets/navbar/stores.svg';
 import { ReactComponent as Sales } from '../../assets/navbar/sales.svg';
+import API from '../../api';
 
 import { UpdateStore } from '../../StoreContext';
 
@@ -65,16 +50,22 @@ const style = {
   p: 4
 };
 
-function Navbars() {
+function Navbars(props) {
   const user = JSON.parse(localStorage.getItem('user'));
   const history = useHistory();
 
+  const [lat, setLat] = useState();
+  const [lon, setLon] = useState();
   const [open, setOpen] = React.useState(false);
   const [openFavorite, setOpenFavorite] = React.useState(false);
-
   const [selected, setSelected] = React.useState('');
+  const [updateData, setUpdateData] = useState({
+    name: user?.name,
+    phone_number: user?.phone_number,
+    image: user?.photo
+  });
+  const [updateImage, setUpdateImage] = useState(false);
 
-  const updateStore = UpdateStore();
   const handleOpen = () => setOpen(true);
   const handleClose = () => setOpen(false);
   const [openLogin, setOpenLogin] = useState(false);
@@ -106,6 +97,7 @@ function Navbars() {
 
   const handleLogout = () => {
     localStorage.removeItem('token');
+    localStorage.removeItem('flag');
     localStorage.removeItem('user');
     history.push('/');
     window.location.reload();
@@ -128,12 +120,53 @@ function Navbars() {
   const handlePrivacyPolicy = () => {
     history.push('/privacy');
   };
+
+  useEffect(() => {
+    getLocationUser();
+    navigator.geolocation.getCurrentPosition(postion => {
+      setLat(postion.coords.latitude);
+      setLon(postion.coords.longitude);
+    });
+  }, []);
+
+  const get_lAt_lang = async () => {
+    await API('get', `/address/getArea?lat=${lat}&lng=${lon}`).then(res => {
+      const data = res.data?.address;
+      setSearchData(data);
+
+      updateUserData(lat, lon, data?.city, data?.area);
+    });
+  };
+  const updateUserData = async (lat, lng, city, area) => {
+    const currentLocation = {
+      lat,
+      lng,
+      city,
+      area
+    };
+    const user = JSON.parse(localStorage.getItem('user'));
+    const newObj = {
+      first_name: user.first_name,
+      last_name: user.last_name,
+      phone_number: user.phone_number,
+      current_location: currentLocation
+    };
+
+    const getLocations = await API('put', `/users/${user._id}`, newObj);
+
+    getLocationUser();
+  };
+
+  const getLocationUser = async () => {
+    const user = JSON.parse(localStorage.getItem('user'));
+    const getLocations = await API('get', `/users/${user._id}`);
+    const data = getLocations?.data?.user?.current_location;
+    setSearchData(data);
+  };
+
   return (
     <>
       <>
-        {/* {openLogin ? (
-        <LoginPage openLogin={openLogin} setOpenLogin={setOpenLogin} />
-      ) : ( */}
         <div>
           <Modal
             open={open}
@@ -148,9 +181,14 @@ function Navbars() {
                   </Typography>
                 </div>
                 <div className="navbarModalTextField">
-                  <TextField className="" id="standard-basic" label="Set your location" />
-                  <div>
-                    <img src={currentLocation} />
+                  <TextField
+                    className=""
+                    value={searchData?.area}
+                    id="standard-basic"
+                    // label="Set your location"
+                  />
+                  <div style={{ cursor: 'pointer' }}>
+                    <img onClick={get_lAt_lang} src={currentLocation} />
                   </div>
                 </div>
               </div>
@@ -170,13 +208,19 @@ function Navbars() {
               <Nav.Link className="navigation_Link">
                 <div className="navigation">
                   <img src={LocatIcon} alt="" className="locationIcon" />
-                  {/* <LocatIcon className="locationIcon" /> */}
                   <Typography className="navigationClass">
-                    <div className="navigationText">
-                      <div className="navigationText1">No Access</div>
+                    <div className="navigationText" onClick={handleOpen}>
+                      <div className="navigationText1">
+                        {' '}
+                        {searchData ? 'Your Location' : 'No Access'}
+                      </div>
                       <div className="navigationText2">
-                        <a href="#" onClick={handleOpen}>
-                          Set Location
+                        <a className="getLocat" href="#">
+                          {searchData
+                            ? searchData?.area.length > 12
+                              ? searchData?.area.substring(0, 10) + '..'
+                              : searchData?.area
+                            : 'Set Location'}
                         </a>
                       </div>
                     </div>
@@ -222,17 +266,25 @@ function Navbars() {
               </div>
               <Nav.Link className="navigation_Link">
                 <div className="avatar">
-                  <IconButton
-                    direction="row"
-                    spacing={2}
-                    onClick={handleClick}
-                    size="small"
-                    sx={{ ml: 2 }}
-                    aria-controls={open ? 'account-menu' : undefined}
-                    aria-haspopup="true"
-                    aria-expanded={open ? 'true' : undefined}>
-                    <Avatar alt="Remy Sharp" />
-                  </IconButton>
+                  {updateData?.image ? (
+                    <>
+                      <img
+                        src={
+                          updateImage
+                            ? URL.createObjectURL(updateData?.image)
+                            : `${mediaUrl}${user.photo}`
+                        }
+                        style={{
+                          width: '44px',
+                          borderRadius: '50%',
+                          height: '44px'
+                        }}
+                        onClick={handleClick}
+                      />
+                    </>
+                  ) : (
+                    <Avatar onClick={handleClick} alt="Remy Sharp" />
+                  )}
                   &nbsp;
                   <Typography>
                     <div className="avatar_Text">
@@ -240,7 +292,7 @@ function Navbars() {
                       {user ? (
                         <>
                           <div className="avatar_Text2">
-                            <a href="#">{user ? user.name : 'Register'}</a>
+                            <a href="#">{user ? user.first_name : 'Register'}</a>
                           </div>
                         </>
                       ) : (
@@ -257,59 +309,23 @@ function Navbars() {
                   </Typography>
                 </div>
               </Nav.Link>
-              <Nav className="navbar_Slider flex-column">
+              <Nav
+                className={`${
+                  history.location.pathname === '/' ? 'navbar_Slider flex-column' : ''
+                } `}>
+                {/* <Nav className="navbar_Slider flex-column"> */}
                 <ul>
                   <div className="list_Items_Navbar">
-                    <Link to="/">
-                      <li>
-                        <img src={womenclothes} /> &nbsp; Women Clothes
-                      </li>
-                    </Link>
-                    <Link to="/">
-                      <li>
-                        <img src={menclothes} /> &nbsp; Men Clothes
-                      </li>
-                    </Link>
-                    <Link to="/">
-                      <li>
-                        <img src={football} /> &nbsp; Sports
-                      </li>
-                    </Link>
-                    <Link to="/">
-                      <li>
-                        <img src={cafe} /> &nbsp; Cafe
-                      </li>
-                    </Link>
-                    <Link to="/">
-                      <li>
-                        <img src={restaurants} /> &nbsp; Restaurants
-                      </li>
-                    </Link>
-                    <Link to="/">
-                      <li>
-                        <img src={hotels} /> &nbsp; Hotel & Resorts
-                      </li>
-                    </Link>
-                    <Link to="/">
-                      <li>
-                        <img src={phone} /> &nbsp; Mobiles & Laptops
-                      </li>
-                    </Link>
-                    <Link to="/">
-                      <li>
-                        <img src={game} /> &nbsp; Women Clothes
-                      </li>
-                    </Link>
-                    <Link to="/">
-                      <li>
-                        <img src={electronics} /> &nbsp; Electronics
-                      </li>
-                    </Link>
-                    <Link to="/">
-                      <li>
-                        <img src={saloon} /> &nbsp; Saloon & Spa
-                      </li>
-                    </Link>
+                    {props?.allCategories?.categories?.map(item => {
+                      return (
+                        <Link to="/">
+                          <li>
+                            <img className="cat_img" src={mediaUrl + item?.photo} /> &nbsp;
+                            {item.name}
+                          </li>
+                        </Link>
+                      );
+                    })}
                   </div>
                 </ul>
               </Nav>
@@ -319,28 +335,11 @@ function Navbars() {
       </>
       {user ? (
         <>
-          {/* <Box sx={{ display: 'flex', alignItems: 'center', textAlign: 'center' }}>
-       <Typography sx={{ minWidth: 100 }}>Contact</Typography>
-       <Typography sx={{ minWidth: 100 }}>Profile</Typography>
-       <Tooltip title='Account settings'>
-         <IconButton
-           onClick={handleClick}
-           size='small'
-           sx={{ ml: 2 }}
-           aria-controls={open ? 'account-menu' : undefined}
-           aria-haspopup='true'
-           aria-expanded={open ? 'true' : undefined}
-         >
-           <Avatar sx={{ width: 32, height: 32 }}>M</Avatar>
-         </IconButton>
-       </Tooltip>
-     </Box> */}
           <Menu
             anchorEl={anchorEl}
             id="account-menu"
             open={openMenu}
             onClose={handleCloseMenu}
-            // onClick={handleCloseMenu}
             PaperProps={{
               elevation: 0,
               sx: {
@@ -374,10 +373,29 @@ function Navbars() {
             transformOrigin={{ horizontal: 'right', vertical: 'top' }}
             anchorOrigin={{ horizontal: 'right', vertical: 'bottom' }}>
             <MenuItem onClick={handleProfile}>
-              <Avatar />
+              {updateData?.image ? (
+                <>
+                  <img
+                    src={
+                      updateImage
+                        ? URL.createObjectURL(updateData?.image)
+                        : `${mediaUrl}${user.photo}`
+                    }
+                    style={{
+                      width: '44px',
+                      borderRadius: '50%',
+                      height: '44px'
+                    }}
+                    onClick={handleClick}
+                  />
+                </>
+              ) : (
+                <Avatar alt="Remy Sharp" />
+              )}
+              &nbsp;
               <div className="PR_user">
                 <p style={{ margin: '0', fontSize: '16px', color: '#E60965', fontWeight: '600' }}>
-                  {user ? user.name : 'No user'}
+                  {user ? user.first_name + ' ' + user.last_name : 'No user'}
                 </p>
                 <p
                   style={{ margin: '0', fontSize: '14px', color: '#828282', paddingBottom: '5px' }}>
@@ -392,7 +410,9 @@ function Navbars() {
                 <Favorite />
               </ListItemIcon>
               Favorite
-              <span className="rightArrow" style={{ marginLeft: 'auto', marginRight: '10px' }}>
+              <span
+                className="rightArrow"
+                style={{ marginLeft: 'auto', marginRight: '10px', float: 'right' }}>
                 <img src={RightArrow} alt="" />
               </span>
             </MenuItem>

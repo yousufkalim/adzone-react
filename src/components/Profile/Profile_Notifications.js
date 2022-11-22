@@ -45,8 +45,8 @@ const Profile_Notifications = () => {
           </div>
 
           <div className=" col-xl-9 col-lg-9 col-md-9 col-sm-9 col-9 Profile_Coloum">
-            <div className="container-fluid">
-              <div className="row">
+            <div className="left">
+              <div className="right">
                 <div className="heading">
                   <div className="content">
                     <p className="Notifications_Title">Notifications</p>

@@ -3,7 +3,6 @@ import SalesPageHeader from '../components/Common/PageHeader';
 import Appbar from '../components/Common/Navbars';
 import Footer from '../components/Common/Footer';
 import StoreDetailCarousel from '../components/StoreDetails/StoreDetailCarousel';
-// import { SalesCardData } from '../components/AddDetails/LocationCardData';
 import API from '../api';
 
 export default function Sales() {
@@ -16,7 +15,6 @@ export default function Sales() {
   const getAddsBySaleTyoe = async () => {
     await API('post', `/ads/groupbySaleType`).then(res => {
       setAddBySaleType(res.data.ads);
-      // setBrandsByCategoryId(res.data.brands);
     });
   };
   return (

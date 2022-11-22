@@ -26,7 +26,7 @@ const Profile_Edit = () => {
                 </div>
                 <div className="col-12 col-ms-6 col-md-6 col-xl-6 col-lg-6 ">
                   <div className="User_Image_div ">
-                    <div className="Profile_img_box  ">
+                    <div className="Profile_img_box">
                       <AccountCircleOutlinedIcon className="User_Pic " />
                       <img className="UserEdit_icon " src={Edit} />
                       <p className="Remove_Title mt-1">Remove</p>
@@ -37,7 +37,6 @@ const Profile_Edit = () => {
             </div>
             <hr style={{ width: '95%' }} />
             <div className="container Input_width">
-              {/* <form> */}
               <div class="form-row d-flex justify-content-between mt-4">
                 <div class="form-group Form_Group col-md-6">
                   <label className="Input_Label " for="inputEmail4">
@@ -67,8 +66,6 @@ const Profile_Edit = () => {
                   <input className="form_Input  " placeholder="Phone" />
                 </div>
               </div>
-
-              {/* </form> */}
             </div>
             <hr style={{ width: '95%', marginTop: '5%' }} />
             <div className="Linked_Account_Div">

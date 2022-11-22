@@ -1,12 +1,8 @@
 import React from 'react';
-import { Container } from 'react-bootstrap';
 import { useHistory } from 'react-router-dom';
-
-//Importing Images
 import sales from '../../assets/cartimages/sales.svg';
 import trending from '../../assets/cartimages/trending.svg';
 import Stores from '../../assets/cartimages/Stores.svg';
-
 import Box from '@mui/material/Box';
 import Grid from '@mui/material/Grid';
 import Paper from '@mui/material/Paper';
@@ -37,7 +33,7 @@ function Carts() {
               <div className="cartSale">
                 <div className="saleTextMain">
                   <p className="saleText">Sales</p>
-                  <p1 className="sale_Text_Desc">Enjoy up to 70% off and more</p1>
+                  <p className="sale_Text_Desc">Enjoy up to 70% off and more</p>
                 </div>
                 <div className="cartsImage">
                   <img style={{ objectFit: 'cover', height: '100%' }} src={sales} />
@@ -50,10 +46,7 @@ function Carts() {
               <div className="cartTrending">
                 <div className="trendingTextMain">
                   <p className="trendingText">Trending</p>
-                  <p1 className="trending_Text_Desc">
-                    Explore the Ads and Stores <br />
-                    of users choice
-                  </p1>
+                  <p className="trending_Text_Desc">Explore the Ads and Stores of users choice</p>
                 </div>
                 <div className="cartsImage">
                   <img src={trending} style={{ height: '100%' }} />
@@ -67,10 +60,10 @@ function Carts() {
                 <div className="cartStore">
                   <div className="storeTextMain">
                     <p className="storeText">Stores</p>
-                    <p1 className="store_Text_Desc">
+                    <p className="store_Text_Desc">
                       Explore discount sales <br />
                       before next visit!
-                    </p1>
+                    </p>
                   </div>
                   <div className="cartsImage">
                     <img src={Stores} style={{ height: '100%' }} />

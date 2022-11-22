@@ -29,13 +29,14 @@
   font-weight: 400;
   margin-top: 2%;
   opacity: 0.8;
+  font-size: 16px !important;
 }
 .footer_Logo_Div {
   display: flex;
   align-items: center;
 }
 .footer_Text_Focus h2 {
-  font-weight: 500;
+  font-weight: 700;
   font-size: 20px;
   color: #ffffff;
   margin-bottom: 15px;
@@ -53,11 +54,10 @@
   opacity: 0.8;
 }
 .footer_Text_Contact_Information h2 {
-  font-weight: 500;
+  font-weight: 700;
   font-size: 20px;
   color: #ffffff;
   margin-bottom: 15px;
-  white-space: nowrap;
 }
 .footer_Text_Contact_Information p {
   list-style: none;
@@ -67,7 +67,7 @@
   opacity: 0.8;
 }
 .footer_Text_Privacy_Policy h2 {
-  font-weight: 500;
+  font-weight: 700;
   font-size: 20px;
   color: #ffffff;
   margin-left: 1rem;
@@ -89,7 +89,6 @@
 }
 .footer_Copyrights {
   background-color: #e60965;
-  height: 10vh;
 }
 .footer_Copyrights_Divider {
   border: 1px solid #ffffff;
@@ -109,9 +108,11 @@
 }
 .footer_Copyrights_Text_Div {
   display: flex;
+  align-items: center;
   justify-content: space-between;
-  padding: 6%;
-  margin-top: -4%;
+  margin: auto;
+  width: 80%;
+  padding: 20px 0;
 }
 .footer_Copyrights_Icons {
   color: #fafafa;
@@ -120,17 +121,26 @@
   justify-content: space-between !important;
 }
 @media screen and (min-width: 1400px) and (max-width: 1650px) {
-  .app_Add_Heading {
-    font-size: 35px;
-  }
   .app_Add_Desc {
     font-size: 18px;
+  }
+  .footer_Text_Contact_Information h2,
+  .footer_Text_Privacy_Policy h2,
+  .footer_Text_Focus h2 {
+    font-size: 16px;
+    margin-bottom: 9px;
   }
 }
 @media screen and (min-width: 1201px) and (max-width: 1400px) {
   .footer_Grid {
     top: 30%;
     padding: 0 0% 0 7%;
+  }
+  .footer_Text_Contact_Information h2,
+  .footer_Text_Privacy_Policy h2,
+  .footer_Text_Focus h2 {
+    font-size: 16px;
+    margin-bottom: 9px;
   }
 }
 @media screen and (min-width: 901px) and (max-width: 1200px) {
@@ -156,9 +166,6 @@
     width: 100%;
     height: 50vh;
   }
-  .footer_Grid {
-    margin-top: 2%;
-  }
   .footer_Text_Adzone {
     font-size: 12px;
   }
@@ -172,20 +179,34 @@
     font-size: 16px;
   }
   .footer_Text_Focus li {
-    font-size: 13px;
+    font-size: 16px;
     margin-left: -2rem;
   }
   .footer_Text_Contact_Information h2 {
     font-size: 16px;
   }
   .footer_Text_Contact_Information p {
-    font-size: 13px;
+    font-size: 16px;
   }
   .footer_Text_Privacy_Policy h2 {
     font-size: 16px;
+    margin-left: 0;
+  }
+  .footer_Text_Privacy_Policy ul {
+    padding-left: 0 !important;
   }
   .footer_Text_Privacy_Policy li {
-    font-size: 13px;
+    font-size: 16px;
+    padding-left: 0 !important;
+  }
+  .footer_Image {
+    display: none;
+  }
+  .footer_Grid {
+    position: inherit;
+    margin-top: 0;
+    background-color: #e60965;
+    padding: 4% 10% 4% 10%;
   }
 }
 @media screen and (max-width: 730px) {
@@ -207,28 +228,30 @@
     font-size: 18px;
   }
   .footer_Text_Focus h2 {
-    font-size: 12px;
+    font-size: 15px;
     margin-top: 0%;
   }
   .footer_Text_Focus li {
-    font-size: 10px;
+    font-size: 14px;
     margin-left: -2rem;
   }
   .footer_Text_Contact_Information h2 {
-    font-size: 12px;
+    font-size: 15px;
     margin-top: 0%;
-    margin-left: 5%;
+    margin-left: 0%;
+    margin-bottom: 5px;
   }
   .footer_Text_Contact_Information p {
-    font-size: 10px;
-    margin-left: 5%;
+    font-size: 14px;
+    margin-left: 0%;
   }
   .footer_Text_Privacy_Policy h2 {
-    font-size: 12px;
+    font-size: 15px;
     margin-top: 0%;
+    margin-bottom: 5px;
   }
   .footer_Text_Privacy_Policy li {
-    font-size: 10px;
+    font-size: 14px;
   }
   .footer_Copyrights_Text {
     font-size: 12px;
@@ -241,55 +264,53 @@
   }
 }
 @media screen and (max-width: 600px) {
-  .footer_Image {
-    width: 100%;
-    height: 37vh;
-  }
-  .footer_Grid {
-    margin-top: 0;
-  }
   .footer_Text_Adzone {
-    font-size: 8px;
+    font-size: 12px;
   }
   .footer_Logo {
-    width: 6%;
+    width: 8%;
     margin-top: -3%;
   }
   .footer_Text_Adzone h1 {
     font-size: 14px;
   }
   .footer_Text_Focus h2 {
-    font-size: 10px;
+    font-size: 13px;
+    margin-bottom: 5px;
   }
   .footer_Text_Focus li {
-    font-size: 8px;
+    font-size: 12px;
     margin-left: -2rem;
   }
+  .footer_Text_Adzone p {
+    font-size: 13px !important;
+  }
   .footer_Text_Contact_Information h2 {
-    margin-left: 15%;
-    font-size: 10px;
+    margin-left: 0%;
+    font-size: 13px;
+    margin-bottom: 5px;
   }
   .footer_Text_Contact_Information p {
-    font-size: 8px;
-    margin-left: 15%;
+    font-size: 12px;
+    margin-left: 0%;
   }
   .footer_Text_Privacy_Policy h2 {
-    font-size: 10px;
+    font-size: 13px;
+    margin-bottom: 5px;
   }
   .footer_Text_Privacy_Policy li {
-    font-size: 8px;
+    font-size: 12px;
   }
   .footer_Copyrights_Text {
     font-size: 10px;
+    align-items: center;
   }
   .footer_Copyrights_Text p {
     margin-top: 1%;
   }
-  .footer_Copyrights {
-    height: 6vh;
-  }
   .footer_Copyrights_Icons {
-    margin-top: 1%;
+    margin-top: 0%;
+    width: 20%;
   }
   .facebookIcon {
     font-size: 16px !important;
@@ -304,74 +325,13 @@
     font-size: 14px !important;
     margin-top: 1%;
   }
-}
-
-@media screen and (max-width: 450px) {
-  .footer_Image {
-    width: 100%;
-    height: 30vh;
-  }
-  .footer_Grid {
-    margin-top: 0;
-  }
-  .footer_Text_Adzone {
-    font-size: 6px;
-  }
-  .footer_Logo {
-    width: 4%;
-  }
-  .footer_Text_Adzone {
-    margin-top: 5%;
-    margin-left: 5%;
-  }
-  .footer_Text_Adzone h1 {
-    font-size: 12px;
-  }
-  .footer_Text_Focus h2 {
-    font-size: 8px;
-    margin-top: 15%;
-  }
-  .footer_Text_Focus li {
-    font-size: 6px;
-    margin-left: -2rem;
-  }
-  .footer_Text_Contact_Information h2 {
-    font-size: 8px;
-    margin-top: 10%;
-  }
-  .footer_Text_Contact_Information p {
-    font-size: 6px;
-  }
-  .footer_Text_Privacy_Policy h2 {
-    font-size: 8px;
-    margin-top: 15%;
-    margin-left: 1rem;
-  }
-  .footer_Text_Privacy_Policy li {
-    font-size: 6px;
-    margin-left: -1rem;
-  }
-  .footer_Copyrights_Text {
-    font-size: 7px;
+  .footer_Copyrights_Text_Div {
+    padding: 10px 0;
   }
   .footer_Copyrights {
-    height: 6vh;
+    height: inherit;
   }
-  .footer_Copyrights_Icons {
-    width: 12%;
-    margin-top: 1%;
-    margin-left: 10%;
-  }
-  .facebookIcon {
-    font-size: 10px !important;
-  }
-  .twitterIcon {
-    font-size: 10px !important;
-  }
-  .instagramIcon {
-    font-size: 10px !important;
-  }
-  .CopyrightIcon {
-    font-size: 10px !important;
+  .footer_content {
+    font-size: 7px;
   }
 }

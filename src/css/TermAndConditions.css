@@ -1,5 +1,3 @@
-/* @import url('../assets/backgroundlogo.svg'); */
-
 .Main_div_Privacy {
   padding: 1% 10%;
   background-image: url('../assets/TermsLogo.svg');
@@ -11,9 +9,6 @@
   background-position: top;
   margin-bottom: 14%;
 }
-/* .react-multi-carousel-item {
-  width: 891px !important;
-} */
 .TermsAndConditions {
   font-weight: bolder;
   font-size: 48px;
@@ -68,7 +63,7 @@
     font-size: 16px;
   }
   .navbar_ {
-    padding: 1% 3% 1% 4%;
+    padding: 1% 0;
   }
 }
 @media screen and (min-width: 661px) and (max-width: 1040px) {
@@ -81,5 +76,25 @@
   }
   .Privacy_headind {
     font-size: 18px;
+  }
+}
+@media screen and (max-width: 1661px) {
+  .TermsAndConditions,
+  .salesHeading {
+    font-size: 30px !important;
+  }
+  .Privacy_Text {
+    font-size: 20px;
+  }
+  .Privacy_headind {
+    font-size: 22px;
+  }
+  .User_Name {
+    font-size: 35px !important;
+    line-height: 50px !important;
+  }
+  .UptoText_White {
+    font-size: 22px;
+    line-height: 30px;
   }
 }

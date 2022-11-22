@@ -1,6 +1,5 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import Navbar from '../components/Common/Navbars';
-// import Profile_Slidebar from '../components/Common/Profile/Profile_Slidebar';
 import Addetails from '../components/AddDetails/add_Details_Data';
 import ColorLocation from '../assets/images/ColoredIconLocation.svg';
 import Location from '../assets/images/location.svg';
@@ -14,28 +13,32 @@ const Profile_Address = () => {
   const [location, setlocation] = useState({ lat: 50.2276, lng: 2.2137 });
 
   const [allAddresses, setAllAddresses] = useState([]);
+  const [myAddresses, setMyAddresses] = useState([]);
+  const [city, setCity] = useState('');
   const [address, setAddress] = useState({
     label: '',
     lat: '',
     lng: ''
   });
   // Getting all Addresses
-  const handleGetAddress = async ({ target }) => {
-    const { data } = await Api('get', `/api/places?name=${target.value}`);
-    setAllAddresses(data.places);
+  const handleGetAddress = async value => {
+    setCity(value);
+    const data = await Api('get', `/address/getAddress?text=${value}`);
+    setAllAddresses(data.data?.results);
+  };
+  const handleGetAddress2 = async () => {
+    const userInfo = JSON.parse(localStorage.getItem('user'));
+    const data = await Api('get', `/users/${userInfo?._id}`);
+    setMyAddresses(data.data?.user?.locations);
   };
   // Handling Address Change
-  const handleAddressChange = async ({ target }) => {
-    if (target.textContent) {
-      const index = allAddresses.findIndex(a => a.formatted_address === target.textContent);
-      setAddress({
-        label: allAddresses[index].formatted_address,
-        lat: allAddresses[index].geometry?.location?.lat,
-        lng: allAddresses[index].geometry?.location?.lng
-      });
+  const handleAddressChange = async value => {
+    if (value) {
+      const selectedAddress = allAddresses.find(a => a.area === value);
+      setAddress(selectedAddress);
     } else {
       setAddress({
-        label: '',
+        area: '',
         lat: '',
         lng: ''
       });
@@ -51,20 +54,18 @@ const Profile_Address = () => {
         lat: address.lat,
         lng: address.lng
       });
-      // getFilteredVendors({
-      //   lat: address.lat,
-      //   lng: address.lng,
-      // });
-
       localStorage.setItem('address', JSON.stringify([address.lat, address.lng]));
     }
   };
+
+  useEffect(() => {
+    handleGetAddress2();
+  }, []);
   return (
     <>
       <Navbar />
       <div className="row Profile_Main_Box">
         <div className="col-xl-3 col-lg-3 col-md-3 col-sm-3 col-3  Profile_SideBar_Coloum">
-          {/* -------Profile Side Bar------- */}
           <Profile_Slidebar />
         </div>
         <div className=" col-xl-9  col-lg-9 col-md-9 col-sm-9 col-9 Profile_Coloum">
@@ -79,10 +80,16 @@ const Profile_Address = () => {
                 </div>
                 <div className="Buttonbox">
                   <BasicModal
+                    address={address}
+                    setAddress={setAddress}
+                    setAllAddresses={setAllAddresses}
+                    city={city}
+                    setCity={setCity}
                     allAddresses={allAddresses}
                     handleSubmit={handleSubmit}
                     handleGetAddress={handleGetAddress}
                     handleAddressChange={handleAddressChange}
+                    handleGetAddress2={handleGetAddress2}
                   />
                 </div>
               </div>
@@ -103,30 +110,21 @@ const Profile_Address = () => {
 
                   <div className="otherMaps">
                     <p className="otherAddresses">Other Addresses</p>
-
-                    <ol>
-                      <li className="greyMap">
-                        <div className="number">
-                          <span>1</span>
-                        </div>
-                        <img src={Location} className="map_img" />
-                        <p className="Side_Menu_PIA_text">
-                          {Addetails[1].PIARoadJoharTownLahore}
-                          <p className="Lahore">Lahore</p>
-                        </p>
-                      </li>
-
-                      <li className="greyMap">
-                        <div className="number">
-                          <span>2</span>
-                        </div>
-                        <img src={Location} className="map_img" />
-                        <p className="Side_Menu_PIA_text">
-                          {Addetails[1].PIARoadJoharTownLahore}
-                          <p className="Lahore">Lahore</p>
-                        </p>
-                      </li>
-                    </ol>
+                    {myAddresses.length > 0 &&
+                      myAddresses?.map((item, index) => (
+                        <ol>
+                          <li className="greyMap">
+                            <div className="number">
+                              <span>{index + 1}</span>
+                            </div>
+                            <img src={Location} className="map_img" />
+                            <p className="Side_Menu_PIA_text">
+                              {item?.area}
+                              <p className="Lahore">{item?.city}</p>
+                            </p>
+                          </li>
+                        </ol>
+                      ))}
                   </div>
                 </div>
                 <div className="mapBox">

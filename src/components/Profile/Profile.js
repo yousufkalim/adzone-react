@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import Stack from '@mui/material/Stack';
 import AccountCircleOutlinedIcon from '@mui/icons-material/AccountCircleOutlined';
 import Button from '@mui/material/Button';
@@ -9,28 +9,26 @@ import moment from 'moment';
 import API from '../../api';
 import { toast } from 'react-toastify';
 import { useHistory } from 'react-router-dom';
+import { mediaUrl } from '../../config';
 
 import Profile_Slidebar from '../Common/Profile_Slide_Bar';
 const USerProfile = () => {
   const user = JSON.parse(localStorage.getItem('user'));
   const history = useHistory();
 
-  const [showButton, setShowButton] = React.useState(false);
-  const [updateData, setUpdateData] = React.useState({
-    name: user.name,
+  const [showButton, setShowButton] = useState(false);
+  const [updateData, setUpdateData] = useState({
+    fname: user.first_name,
+    lname: user.last_name,
     phone_number: user.phone_number,
-    image: user.image
+    image: user.photo
   });
+
+  const [updateImage, setUpdateImage] = useState(false);
 
   const handleChange = (name, value) => {
     setUpdateData({ ...updateData, [name]: value });
   };
-
-  // const handleImageSelect = (event) => {
-  //   const image = event.target.les[0];
-  //   setUpdateData(image);
-  // };
-
   const deleteUser = async () => {
     API('delete', `/users/${user._id}`).then(res => {
       toast.success('User deleted successfully');
@@ -40,7 +38,8 @@ const USerProfile = () => {
   };
   const updateUserData = async () => {
     var formdata = new FormData();
-    formdata.append('name', updateData.name);
+    formdata.append('first_name', updateData.fname);
+    formdata.append('last_name', updateData.lname);
     formdata.append('phone_number', updateData.phone_number);
     formdata.append('image', updateData.image);
 
@@ -51,32 +50,37 @@ const USerProfile = () => {
     });
   };
 
+  const removeImgEvent = event => {
+    event.target.value = null;
+    setUpdateImage(true);
+    setUpdateData({ ...updateData, image: null });
+  };
+
   return (
     <>
-      {/* -------------Profile Component--------------- */}
       <div className="container-fluid">
         <div className="row Profile_Main_Box">
           <div className="col-xl-3 col-lg-3 col-md-3 col-sm-3 col-3  Profile_SideBar_Coloum">
-            {/* -------Profile Side Bar------- */}
             <Profile_Slidebar />
           </div>
 
           <div className=" col-xl-9  col-lg-9 col-md-9 col-sm-9 col-9 Profile_Coloum">
-            <div className="ProfileBox container  mt-5 ">
+            <div className="ProfileBox container mt-5">
               <div className="row">
-                <div className="col-12 col-ms-6 col-md-6 col-xl-6 col-lg-6   ">
-                  {/*-----------User Section--------------  */}
+                <div className="col-12 col-ms-6 col-md-6 col-xl-6 col-lg-6">
                   <div className="User">
-                    <p className="User_Name">{user ? user.name : 'John Doe'}</p>
+                    <p className="User_Name">
+                      {user ? user.first_name + ' ' + user.last_name : 'John Doe'}
+                    </p>
                     <p className="Member">
-                      Member Since:{' '}
+                      Member Since:
                       {`${moment(user ? user.createdAt : 'No date found').format('YYYY')}`}
                     </p>
                   </div>
                 </div>
                 <div className="col-12 col-ms-6 col-md-6 col-xl-6 col-lg-6 ">
-                  <div className="User_Image_div ">
-                    <div className="Profile_img_box  ">
+                  <div className="User_Image_div">
+                    <div className="Profile_img_box">
                       <label>
                         <input
                           style={{
@@ -87,29 +91,39 @@ const USerProfile = () => {
                           placeholder="Ref."
                           accept="image/*"
                           name="image"
-                          onChange={e => handleChange(e.target.name, e.target.files[0])}
+                          onChange={e => {
+                            setUpdateImage(true);
+                            handleChange(e.target.name, e.target.files[0]);
+                          }}
                           onClick={event => {
-                            event.target.value = null;
                             setShowButton(true);
                           }}
                         />
-                        {user.photo ? (
+                        {updateData?.image ? (
                           <>
                             <img
-                              src={`${process.env.REACT_APP_SERVER_URL_MEDIA}${user.photo}`}
+                              className="prfl_img"
+                              src={
+                                updateImage
+                                  ? URL.createObjectURL(updateData?.image)
+                                  : `${mediaUrl}${user.photo}`
+                              }
                               style={{
                                 width: '200px',
                                 borderRadius: '50%',
                                 height: '200px'
-                              }}></img>
+                              }}
+                            />
                           </>
                         ) : (
-                          <AccountCircleOutlinedIcon className="User_Pic " type="file" />
+                          <AccountCircleOutlinedIcon className="User_Pic" type="file" />
                         )}
 
-                        <img className="UserEdit_icon " src={Edit} type="file" />
+                        <img className="UserEdit_icon" src={Edit} type="file" />
                       </label>
-                      <p className="Remove_Title mt-1">Remove</p>
+                      <p className="Remove_Title mt-1" onClick={removeImgEvent}>
+                        Remove
+                      </p>
                     </div>
                   </div>
                 </div>
@@ -120,15 +134,15 @@ const USerProfile = () => {
               {/* ----------<form>-------------- */}
 
               <div class="form-row d-flex justify-content-between mt-4">
-                <div class="form-group Form_Group  col-md-6">
+                <div class="form-group Form_Group col-md-6">
                   <label className="Input_Label " for="inputEmail4">
                     First Name
                   </label>
                   <input
-                    className="form_Input  "
+                    className="form_Input"
                     // value={update.name}
-                    value={updateData.name}
-                    name="name"
+                    value={updateData?.fname}
+                    name="fname"
                     onClick={() => setShowButton(true)}
                     onChange={e => handleChange(e.target.name, e.target.value)}
                   />
@@ -139,10 +153,12 @@ const USerProfile = () => {
                     Last Name
                   </label>
                   <input
+                    name="lname"
+                    value={updateData.lname}
                     className="form_Input  "
                     defaultValue={user ? user.name : 'No user found'}
                     onClick={() => setShowButton(true)}
-                    disabled
+                    onChange={e => handleChange(e.target.name, e.target.value)}
                   />
                 </div>
               </div>
@@ -163,7 +179,7 @@ const USerProfile = () => {
                     Phone number
                   </label>
                   <input
-                    className="form_Input  "
+                    className="form_Input"
                     placeholder="Phone"
                     onClick={() => setShowButton(true)}
                     name="phone_number"
@@ -172,13 +188,8 @@ const USerProfile = () => {
                   />
                 </div>
               </div>
-
-              {/* </form> */}
             </div>
-            {/* -----------------HZ Line--------------- */}
             <hr style={{ width: '95%' }} />
-
-            {/*  */}
             <div className="Linked_Account_Div">
               <div className="Linked_Account_Div_P_Text ">
                 <p className=" container Linked_Account_Title">Linked Account</p>

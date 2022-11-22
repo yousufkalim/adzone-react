@@ -1,6 +1,3 @@
-/* ____________________________________ */
-/* store card. */
-/* ------------------------------------- */
 .band_Name {
   font-style: normal;
   font-weight: 500;
@@ -96,12 +93,17 @@
     width: 92px;
     height: 384px;
   }
+  .Loaction_Slider_Main_Div3 {
+    width: 80% !important;
+    margin: auto;
+  }
 
   .opacity {
     position: absolute;
     width: 92px;
 
     height: 379px;
+    display: none;
   }
 
   .StoreCard_Card {

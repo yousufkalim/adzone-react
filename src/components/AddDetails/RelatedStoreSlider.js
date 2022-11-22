@@ -1,6 +1,4 @@
-// RelatedStoreSlider
-import React, { useEffect, useState } from 'react';
-
+import React from 'react';
 import Carousel from 'react-multi-carousel';
 import 'react-multi-carousel/lib/styles.css';
 import Drawer from '@mui/material/Drawer';
@@ -11,9 +9,6 @@ import pinkarrow from '../../assets/pinkarrow.svg';
 import locationgrey from '../../assets/locationgrey.svg';
 
 const Sliderlocation = props => {
-  let [reviews, setReviews] = useState([]);
-  const ref = React.useRef();
-
   const [state, setState] = React.useState({});
 
   const toggleDrawer = (anchor, open) => event => {
@@ -26,7 +21,6 @@ const Sliderlocation = props => {
 
   const responsive = {
     superLargeDesktop: {
-      // the naming can be any, depends on you.
       breakpoint: { max: 2560, min: 1024 },
       items: 3.3
     },
@@ -39,19 +33,10 @@ const Sliderlocation = props => {
       items: 1
     }
   };
-  const CustomRightArrow = ({ onClick, ...rest }) => {
-    const {
-      onMove,
-      carouselState: { currentSlide, deviceType }
-    } = rest;
-
-    return <button onClick={() => onClick()} />;
-  };
   return (
     <>
       <div className="container-fluid  mt-5">
         <div className="row">
-          {/* <div className='col-1'></div> */}
           <div className="col">
             <p className="you_May">{props.heading}</p>
           </div>
@@ -69,7 +54,7 @@ const Sliderlocation = props => {
               // autoPlay={true}
               className="py-3   Store_Carousel ">
               {props.data.map((obj, index) => (
-                <div className="container   Store_Slider_one  border-danger  ">
+                <div className="container Store_Slider_one border-danger">
                   <div
                     className=" StoreCard_Card "
                     onClick={() => {

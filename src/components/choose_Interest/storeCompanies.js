@@ -1,11 +1,7 @@
 import React, { useState } from 'react';
-
-// import { setState } from 'react';
 import Tick from '../../assets/chooseInterest/Tick.svg';
 import ProgressBar from 'react-bootstrap/ProgressBar';
-import StoreCompaniesDataFile from './StoreCompaniesDataFile';
 import picture2 from '../../assets/chooseInterest/Picture2.svg';
-
 import { styled } from '@mui/material/styles';
 import Paper from '@mui/material/Paper';
 import Grid from '@mui/material/Grid';
@@ -52,11 +48,10 @@ const StoreCompanies = props => {
           <div className="cartsSubDiv">
             <Grid container spacing={2}>
               {props.allBrands?.brands?.map((obj, index) => (
-                <Grid item sx={12} md={2.4} lg={2.4}>
+                <Grid item xs={4} sx={6} md={2.4} lg={2.4}>
                   <div className="column">
                     <div className="image-shadow"></div>
                     <div className="imageDiv">
-                      {console.log(props.brandId, 'props.brandId')}
                       <img
                         className="divImage"
                         src={picture2}
