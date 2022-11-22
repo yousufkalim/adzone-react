@@ -241,13 +241,8 @@
 
     left: 50%;
   }
-
-  .j {
-    font-style: normal;
-    font-weight: 500;
-    font-size: 14px !important;
-    line-height: 30px;
-    color: #16161e;
+  .Loaction_Slider_Main_Div2 {
+    margin: auto;
   }
 
   .JunaidJamshaid_Card_Text {
@@ -259,14 +254,6 @@
 @media screen and (max-width: 1281px) {
 }
 
-.j {
-  font-style: normal;
-  font-weight: 500;
-  font-size: 12px;
-  line-height: 30px;
-  color: #16161e;
-}
-
 .JunaidJamshaid_Card_Text {
   margin-top: -1%;
   font-size: 20px;
@@ -274,14 +261,6 @@
 }
 
 @media screen and (max-width: 1281px) {
-  .j {
-    font-style: normal;
-    font-weight: 500;
-    font-size: 11px;
-    line-height: 30px;
-    color: #16161e;
-  }
-
   .JunaidJamshaid_Card_Text {
     margin-top: -1%;
     font-size: 14px;
@@ -289,14 +268,6 @@
 }
 
 @media screen and (max-width: 1028px) {
-  .j {
-    font-style: normal;
-    font-weight: 500;
-    font-size: 11px;
-    line-height: 30px;
-    color: #16161e;
-  }
-
   .JunaidJamshaid_Card_Text {
     margin-top: -1%;
     font-size: 12px;

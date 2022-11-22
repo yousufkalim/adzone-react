@@ -39,23 +39,29 @@
   .popular_Sales_Line {
     width: 11%;
   }
+  .popular_Sales_Heading,
+  .popular_Store_Heading {
+    font-size: 30px !important;
+    line-height: 8px !important;
+  }
 }
 @media screen and (max-width: 900px) {
   .popular_Sales_Line {
     width: 20%;
   }
-  .popular_Sales_Main {
-    padding-top: 40px;
-  }
   .popular_Sales_Heading,
   .popular_Store_Heading {
-    font-size: 30px !important;
+    font-size: 20px !important;
     line-height: 14px !important;
+  }
+
+  .popular_Sales_Main {
+    padding-top: 40px;
   }
 }
 @media screen and (max-width: 600px) {
   .popular_Sales_Heading {
-    font-size: 28px;
+    font-size: 20px !important;
   }
   .popular_Sales_Desc {
     font-size: 14px;

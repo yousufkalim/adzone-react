@@ -102,7 +102,8 @@
     margin: 1% 0 0% 9%;
   }
   .Loaction_Slider_Main_Div {
-    width: 100%;
+    width: 80%;
+    margin: auto;
   }
   .salesHeading {
     font-size: 25px;

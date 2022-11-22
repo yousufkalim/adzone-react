@@ -250,6 +250,7 @@
 .linkDecoration {
   text-decoration-line: none;
   color: #000000 !important;
+  position: relative;
 }
 .footerBottomDiv {
   margin-top: 5%;

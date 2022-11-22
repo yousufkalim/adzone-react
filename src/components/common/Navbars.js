@@ -309,15 +309,18 @@ function Navbars(props) {
                   </Typography>
                 </div>
               </Nav.Link>
-              <Nav className="navbar_Slider flex-column">
+              <Nav
+                className={`${
+                  history.location.pathname === '/' ? 'navbar_Slider flex-column' : ''
+                } `}>
+                {/* <Nav className="navbar_Slider flex-column"> */}
                 <ul>
                   <div className="list_Items_Navbar">
                     {props?.allCategories?.categories?.map(item => {
                       return (
                         <Link to="/">
                           <li>
-                            {' '}
-                            <img className="cat_img" src={mediaUrl + item?.photo} /> &nbsp;{' '}
+                            <img className="cat_img" src={mediaUrl + item?.photo} /> &nbsp;
                             {item.name}
                           </li>
                         </Link>
