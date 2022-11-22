@@ -4,7 +4,6 @@ import Paper from '@mui/material/Paper';
 import Grid from '@mui/material/Grid';
 import LoadMore from '../LoadMore';
 import storeTrendingTag from '../../../assets/Popular_Store_Cards_Data/storeTrendingTag.svg';
-import cardStoreImageA from '../../../assets/Popular_Store_Cards_Data/cardStoreImageA.svg';
 import FillHeart from '../../../assets/Popular_Store_Cards_Data/fillHeartIcon.svg';
 import heartIcon from '../../../assets/Popular_Sales_Cards_Data/Heart.svg';
 import cardStoreArrow from '../../../assets//Popular_Store_Cards_Data/cardStoreArrow.svg';

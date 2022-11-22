@@ -37,7 +37,7 @@ const Sliderlocation = props => {
         </div>
       </div>
       <div className="add_adrs_div">
-        <div className="Loaction_Slider_Main_Div2 ">
+        <div className="Loaction_Slider_Main_Div3">
           <div className="opacity"></div>
           {props?.data?.length > 0 && (
             <Carousel

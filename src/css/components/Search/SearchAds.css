@@ -6,7 +6,7 @@
   font-weight: 600;
   font-size: 32px;
 }
-.cardsPaddingCssz {
+.popular_search_card {
   padding: 0% 5%;
 }
 @media screen and (max-width: 600px) {

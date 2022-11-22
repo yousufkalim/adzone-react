@@ -9,7 +9,7 @@ const Popular_sale_card = props => {
         <div className="row ">
           <div className="col ">
             <div className="loctioncardsediting ">
-              {Popularcard.map((obj, index) => {
+              {Popularcard.map(obj => {
                 return (
                   <>
                     <div>
@@ -30,22 +30,20 @@ const Popular_sale_card = props => {
                             background:
                               ' linear-gradient(180deg, rgba(196, 196, 196, 0) 0%, rgba(0, 0, 0, 0.8) 100%)'
                           }}></div>
-                        <div className="Card_Image_Text" style={{}}>
-                          <p className="card-text UptoText_White">{obj.upto}</p>
+                        <div className="Card_Image_Text">
+                          <p className="card-text UptoText_White">{obj.uptoText}</p>
                           <p className="card-text Card_Date ">{`${moment(
                             props?.addDetail?.sale_date?.start_date
                           ).format('DD')}- ${moment(props?.addDetail?.sale_date?.end_date).format(
                             'DD MMMM'
                           )} `}</p>
                         </div>
-
-                        <div className="card-body j ">
+                        <div className="card-body">
                           <p className="card-text JunaidJamshaid_Card_Text ">
                             {obj.JJunaidJamshaid}
                           </p>
                           <div className="d-flex PIA_Card ">
                             <img src={obj.vectorlocation} alt="..." />
-
                             <p className="card-text Pia_Text_with_JunaidJamshaid_Card_Text">
                               {obj.pia}
                             </p>

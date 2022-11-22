@@ -14,6 +14,7 @@ import IconButton from '@mui/material/IconButton';
 import Visibility from '@mui/icons-material/Visibility';
 import VisibilityOff from '@mui/icons-material/VisibilityOff';
 import ReCAPTCHA from 'react-google-recaptcha';
+import SignLeftBg from '../assets/SignLeftBg.png';
 
 export default function Signup() {
   const history = useHistory();
@@ -65,7 +66,10 @@ export default function Signup() {
     <>
       <Grid container spacing={0} className="mainGrid">
         <Grid xs={12} sm={12} md={4}>
-          <img src={Loginleftimg} className="LoginLeftDiv" />
+          <div style={{ position: 'relative', height: '100%' }}>
+            <img src={Loginleftimg} className="LoginLeftDiv" />
+            <img src={SignLeftBg} alt="" className="login_bg" />
+          </div>
         </Grid>
         <Grid xs={23} sm={12} md={8} className="loginRightDiv">
           <Link to="/">

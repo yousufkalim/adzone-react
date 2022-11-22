@@ -133,7 +133,7 @@
     overflow-y: scroll;
   }
   .carousel-button-group {
-    margin-top: -12%;
+    top: 41% !important;
   }
   .imageText {
     margin-top: -12%;
@@ -167,6 +167,7 @@
   }
   .carousel-button-group {
     margin-top: -2% !important ;
+    top: 32% !important;
   }
   .imageTextDescription p {
     font-size: 10px;
@@ -183,6 +184,7 @@
 @media screen and (max-width: 480px) {
   .carousel-button-group {
     margin-top: 4%;
+    top: 32% !important;
   }
 }
 @media screen and (max-width: 450px) {

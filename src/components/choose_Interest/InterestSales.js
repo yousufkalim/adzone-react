@@ -32,12 +32,12 @@ const InterestSales = props => {
         </div>
         <div className="headingDescription">
           <p>
-            from following options, So we can <br /> give you better experience{' '}
+            from following options, So we can <br /> give you better experience
           </p>
         </div>
         <div className="subDetail">
           <div className="sub-detail-category">
-            <p>Sales1</p>
+            <p>Sales</p>
           </div>
         </div>
 

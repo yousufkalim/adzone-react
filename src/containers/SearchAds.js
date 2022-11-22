@@ -19,7 +19,7 @@ const SearchAds = () => {
       <Appbar />
       <SearchAdsHeader />
       {searchData ? (
-        <div className="cardsPaddingCssz">
+        <div className="popular_search_card">
           <Popular_Sales_Cards data={searchData} />
         </div>
       ) : (

@@ -55,7 +55,6 @@ const USerProfile = () => {
     setUpdateImage(true);
     setUpdateData({ ...updateData, image: null });
   };
-  const googleSignEvent = () => {};
 
   return (
     <>
@@ -208,9 +207,7 @@ const USerProfile = () => {
                       textAlign: 'center',
                       width: '80%'
                     }}>
-                    <p className="googleButtonText_" onClick={() => googleSignEvent()}>
-                      Sign in with Google
-                    </p>
+                    <p className="googleButtonText_">Sign in with Google</p>
                   </div>
                 </div>
                 <Stack spacing={2} direction="row">

@@ -17,6 +17,7 @@ import { useHistory } from 'react-router-dom';
 import IconButton from '@mui/material/IconButton';
 import Visibility from '@mui/icons-material/Visibility';
 import VisibilityOff from '@mui/icons-material/VisibilityOff';
+import LoginLeftBg from '../assets/LoginLeftBg.png';
 
 export default function Login() {
   const history = useHistory();
@@ -58,6 +59,10 @@ export default function Login() {
 
   const handleClickShowPassword = () => {
     setShowPassword(!showPassword);
+    // setValues({
+    //   ...values,
+    //   showPassword: !values.showPassword
+    // });
   };
 
   const handleMouseDownPassword = event => {
@@ -66,9 +71,11 @@ export default function Login() {
 
   const googleSignEvent = async () => {
     window.location.href = 'http://localhost:5000/api/auth/google-login-callback';
+    // await API('get', `/auth/google`).then(res => {});
   };
   const facebookEvent = async () => {
     window.location.href = 'http://localhost:5000/api/auth/facebook-login-callback';
+    // await API('get', `/auth/google`).then(res => {});
   };
 
   return (
@@ -81,7 +88,10 @@ export default function Login() {
                 <CloseRoundedIcon />
               </div>
             </Link>
-            <img src={Loginleftimg} className="LoginLeftDiv" />
+            <div style={{ position: 'relative', height: '100%' }}>
+              <img src={Loginleftimg} className="LoginLeftDiv" />
+              <img src={LoginLeftBg} alt="" className="login_bg" />
+            </div>
           </Grid>
           <Grid xs={12} sm={12} md={8.2} className="loginRightDiv">
             <Link to="/" className="linkDecoration">
@@ -93,7 +103,10 @@ export default function Login() {
               <div className="loginDiv" style={{ positon: 'relative' }}>
                 <Typography className="loginTitle">Sign in to AdZone!</Typography>
                 <div style={{ display: 'flex', marginTop: '3%' }}>
-                  <div className="googleButton_" onClick={() => googleSignEvent()}>
+                  <div
+                    className="googleButton_"
+                    //  onClick={handleOpenConfirmationModal}
+                    onClick={() => googleSignEvent()}>
                     <div className="GL_icon" style={{ padding: '1%', width: '14%' }}>
                       <GoogleIcon className="googleIcon" />
                     </div>
@@ -160,14 +173,14 @@ export default function Login() {
                   </Button>
                 </div>
                 <img src={Logo} className="footerSvg" />
-              </div>
-              <div className="footerBottomDiv">
-                <p className="footerText">
-                  Dont have an account?
-                  <Link to="/signup" className="linkDecoration">
-                    <span className="footerSpanText"> Sign Up</span>
-                  </Link>
-                </p>
+                <div className="footerBottomDiv">
+                  <p className="footerText">
+                    Dont have an account?
+                    <Link to="/signup" className="linkDecoration">
+                      <span className="footerSpanText"> Sign Up</span>
+                    </Link>
+                  </p>
+                </div>
               </div>
             </div>
           </Grid>

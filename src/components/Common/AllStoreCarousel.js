@@ -1,8 +1,7 @@
-import React, { useEffect, useState } from 'react';
+import React from 'react';
 import hearticon from '../../assets/Hearticon.svg';
-import pinkarrow from '../../assets/pinkarrow.svg';
+import AllStoreCardArrow from '../../assets/pinkarrow.svg';
 import locationgrey from '../../assets/locationgrey.svg';
-import Storeimg1 from '../../assets/cardstoreimg1.svg';
 import trendingtag from '../../assets/trendingTAG.svg';
 import { mediaUrl } from '../../config';
 import Carousel from 'react-multi-carousel';
@@ -10,7 +9,6 @@ import 'react-multi-carousel/lib/styles.css';
 import Drawer from '@mui/material/Drawer';
 
 const Sliderlocation = props => {
-  let [reviews, setReviews] = useState([]);
   const ref = React.useRef();
 
   const [state, setState] = React.useState({});
@@ -131,7 +129,7 @@ const Sliderlocation = props => {
                                     </div>
                                     <div className="d-flex justify-content-between">
                                       <img
-                                        src={pinkarrow}
+                                        src={AllStoreCardArrow}
                                         style={{
                                           width: '100%',
                                           marginTop: '0',
