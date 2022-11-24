@@ -173,9 +173,18 @@
 }
 
 .Side_Menu_Distance_Image {
-  width: 16%;
-  margin-top: -9%;
-  margin-left: 4%;
+  position: absolute;
+  width: 150px;
+  height: 40px;
+  bottom: 20px;
+  left: 20px;
+  background: linear-gradient(90deg, #313030 8.4%, #ff8fbe 100%), rgba(248, 248, 248, 0.92);
+  box-shadow: 0px 5.19048px 5.19048px rgba(0, 0, 0, 0.25);
+  border-radius: 25.9524px;
+  color: #fff;
+  border: none;
+  font-size: 12px;
+  font-weight: 600;
 }
 .Summer_Date {
   color: #828282 !important;
@@ -265,9 +274,7 @@
   }
 
   .Side_Menu_Distance_Image {
-    width: 23%;
-    margin-top: -9%;
-    margin-left: 4%;
+    width: 140px;
   }
 
   .summer_Menu {
@@ -351,6 +358,10 @@
   .Cancel_Div {
     padding: 12px 0;
     height: 43px;
+  }
+  .Side_Menu_Distance_Image {
+    width: 140px;
+    bottom: 5;
   }
 }
 @media screen and (max-width: 450px) {

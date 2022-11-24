@@ -22,6 +22,8 @@ function PopularSales(props) {
       {user ? (
         <>
           <Popualar_Sales_Cards
+            setDistance={props.setDistance}
+            distance={props.distance}
             data={
               user?.interest?.brands.length === 0 && user?.interest?.categories.length === 0
                 ? props.getTrendingAds
@@ -34,6 +36,8 @@ function PopularSales(props) {
       ) : (
         <>
           <Popualar_Sales_Cards
+            setDistance={props.setDistance}
+            distance={props.distance}
             data={props.getTrendingAds}
             setState={props.setState}
             getAddDetailById={props.getAddDetailById}

@@ -27,6 +27,8 @@ const Popualar_Sales_Cards = props => {
   const [state, setState] = React.useState({});
   const [loadMore, setLoadMore] = useState(false);
   const [ads, setAds] = useState([]);
+  const [lat, setLat] = useState();
+  const [long, setLong] = useState();
 
   const [user, setUser] = useState(JSON.parse(localStorage.getItem('user')));
 
@@ -64,6 +66,30 @@ const Popualar_Sales_Cards = props => {
     });
   };
 
+  useEffect(() => {
+    navigator.geolocation.getCurrentPosition(postion => {
+      setLat(postion.coords.latitude);
+      setLong(postion.coords.longitude);
+    });
+  }, []);
+
+  const newLocation = async _id => {
+    await API('get', `/stores/getOneStore?lat=${lat}&lng=${long}&brand=${_id}`)
+      .then(res => {
+        console.log(res, 'gerResponse');
+        props.setDistance(res?.data?.resp);
+        console.log(res?.data?.resp, 'res?.data?.resp');
+      })
+      .catch(err => {
+        console.log(err);
+      });
+  };
+
+  const handleDistance = item => {
+    console.log('brand id is', item?.brand?._id);
+    newLocation(item?.brand?._id);
+  };
+
   return (
     <div
       className={`Popualar_Sales_Cards_Main_Div ${
@@ -77,7 +103,10 @@ const Popualar_Sales_Cards = props => {
               sx={12}
               md={3}
               lg={2.4}
-              onClick={e => props.getAddDetailById(obj)}
+              onClick={e => {
+                handleDistance(obj);
+                props.getAddDetailById(obj);
+              }}
               className="gridddd">
               <div className="salesMain">
                 <div className="cardImageMain">
