@@ -27,7 +27,8 @@ function Ad_details(_id) {
     await API('get', `/ads/${id}`)
       .then(res => {
         setCategoryId(res?.data?.ad?.category?._id);
-        setAddDetail(res.data.ad);
+        setAddDetail(res?.data?.ad);
+        console.log('----->', res?.data?.ad);
       })
       .catch(err => {
         console.log('shayed yaha error hu', err);

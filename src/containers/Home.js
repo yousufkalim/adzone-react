@@ -21,10 +21,17 @@ export default function Home(props) {
   const [categoryId, setCategoryId] = React.useState();
   const [interestAdds, setInterestAdds] = React.useState();
   const [interestBrands, setInterestBrands] = React.useState([]);
+  const [distance, setDistance] = React.useState('');
 
   const [allCategories, setAllCategories] = React.useState();
   const [flag, setFlag] = React.useState(false);
   const user = JSON.parse(localStorage.getItem('user'));
+
+  // console.log(distance, 'distancedistance22');
+
+  // localStorage.setItem(distance, distance);
+
+  // const user22 = JSON.parse(localStorage.getItem('distance'));
 
   useEffect(() => {
     setOpen(true);
@@ -95,6 +102,8 @@ export default function Home(props) {
         <Header allBrands={allBrands} allCategories={allCategories} />
         <Carts />
         <PopularSales
+          setDistance={setDistance}
+          distance={distance}
           getTrendingAds={getTrendingAds}
           getAddDetailById={getAddDetailById}
           setState={setState}
@@ -103,6 +112,8 @@ export default function Home(props) {
         <PopularStore allBrands={allBrands} interestBrands={interestBrands} />
         <Footer footerAdd />
         <AddetailsSideMenu
+          setDistance={setDistance}
+          distance={distance}
           setState={setState}
           state={state}
           addDetail={addDetail}

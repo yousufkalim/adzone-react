@@ -1,10 +1,37 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import Perbar from './add_Details_Data';
 import Tag from '../../assets/Tag.svg';
 import moment from 'moment';
 import { mediaUrl } from '../../config';
+import API from '../../api';
 
 function TrendingUpToOff(props) {
+  const [distance, setDistance] = useState('');
+
+  useEffect(() => {
+    navigator.geolocation.getCurrentPosition(postion => {
+      if (props?.addDetail?.brand?._id) {
+        newLocation(postion.coords.latitude, postion.coords.longitude);
+      }
+    });
+  }, [props?.addDetail?.brand]);
+
+  const newLocation = async (lat, long) => {
+    const _id = props?.addDetail?.brand?._id;
+    await API('get', `/stores/getOneStore?lat=${lat}&lng=${long}&brand=${_id}`)
+      .then(res => {
+        setDistance(res?.data?.resp?.distance);
+      })
+      .catch(err => {
+        console.log(err);
+      });
+  };
+
+  // const handleDistance = item => {
+  //   console.log('brand id is', item?.brand?._id);
+  //   newLocation(item?.brand?._id);
+  // };
+
   return (
     <>
       <div className="container-fluid mt-3 add_Details_page">
@@ -40,7 +67,7 @@ function TrendingUpToOff(props) {
               </div>
               <div className="calender">
                 <img src={Perbar[1].Vectorfull} className="img-fluid vectorArroww " alt="..." />
-                <p className="Summer_Date2">{Perbar[1].two_km}</p>
+                <p className="Summer_Date2">{Math.floor(distance)} km away</p>
               </div>
             </div>
             <div className="upTo_off_logo_box  d-flex band">

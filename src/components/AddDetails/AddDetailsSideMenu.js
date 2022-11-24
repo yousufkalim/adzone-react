@@ -1,20 +1,51 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import Box from '@mui/material/Box';
 import Drawer from '@mui/material/Drawer';
 import Addetails from '../../components/AddDetails/add_Details_Data';
 import Cancel_Icon from '../../assets/CancelIcon.svg';
+import DistanceIcon from '../../assets/DistanceIcon.png';
 import API from '../../api';
 import Tag from '../../assets/Tag.svg';
 import moment from 'moment';
 import { useHistory } from 'react-router-dom';
 import { mediaUrl } from '../../config';
+import { useParams } from 'react-router-dom';
 
 export default function TemporaryDrawer(props) {
   const { setState, state } = props;
+  // const [lat, setLat] = useState();
+  // const [long, setLong] = useState();
+  // const [distance, setDistance] = useState('');
+  // console.log(distance, 'distance55555');
   const history = useHistory();
-  const Navigtae = _id => {
+  const Navigate = _id => {
     history.push(`/adddetails/${_id}`);
   };
+  const { id } = useParams();
+  // useEffect(() => {
+  //   navigator.geolocation.getCurrentPosition(postion => {
+  //     setLat(postion.coords.latitude);
+  //     setLong(postion.coords.longitude);
+  //   });
+  // }, []);
+
+  // const newLocation = async _id => {
+  //   await API('get', `/stores/getOneStore?lat=${lat}&lng=${long}&brand=${_id}`)
+  //     .then(res => {
+  //       console.log(res, 'gerResponse');
+  //       setDistance(res?.data?.resp);
+  //       console.log(res?.data?.resp, 'res?.data?.resp');
+  //     })
+  //     .catch(err => {
+  //       console.log(err);
+  //     });
+  // };
+
+  // const handleDistance = item => {
+  //   console.log('brand id is', item?.brand?._id);
+  //   newLocation(item?.brand?._id);
+  // };
+
   const list = anchor => (
     <Box sx={{ marginTop: '1px' }} role="presentation">
       <div className="container-fluid  ">
@@ -31,7 +62,10 @@ export default function TemporaryDrawer(props) {
         <div className="row side_Menuimg">
           <img src={mediaUrl + props?.addDetail?.picture} className="trends_img" />
           <img src={Addetails[1].tag} className="trends_Menu" alt="..." />
-          <img src={Addetails[1].DistanceImage} className="Side_Menu_Distance_Image" alt="..." />
+          {/* <img src={Addetails[1].DistanceImage} className="Side_Menu_Distance_Image" alt="..." /> */}
+          <button className="Side_Menu_Distance_Image">
+            <img src={DistanceIcon} alt="" /> &nbsp;{Math.floor(props.distance.distance)} km away
+          </button>
           <img src={Addetails[1].heart} className="Side_menu_heart_HeartIcons" alt="..." />
         </div>
       </div>
@@ -98,7 +132,10 @@ export default function TemporaryDrawer(props) {
             src={Addetails[1].VEctorarrow}
             className="img-fluid vectorAR"
             alt="..."
-            onClick={() => Navigtae(props.addDetail._id)}
+            onClick={() => {
+              // handleDistance(id);
+              Navigate(props.addDetail._id);
+            }}
           />
         </div>
       </div>
