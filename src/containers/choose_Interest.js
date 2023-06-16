@@ -40,7 +40,7 @@ function Choose_Interest(props) {
   }, []);
 
   useEffect(() => {
-    if (categoryIds.length > 0) {
+    if (categoryIds?.length > 0) {
       getAllBrands();
     }
   }, [categoryIds]);

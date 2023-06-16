@@ -26,7 +26,7 @@ const StoreDetailCarousel = props => {
     }
   };
   const history = useHistory();
-  const Navigtae = _id => {
+  const Navigate = _id => {
     history.push(`/adddetails/${_id}`);
   };
 
@@ -51,7 +51,7 @@ const StoreDetailCarousel = props => {
                         <div
                           className="container Store_Slider_one"
                           style={{ width: '100%' }}
-                          onClick={() => Navigtae(data._id)}>
+                          onClick={() => Navigate(data._id)}>
                           <div className="storeCard" style={{ marginLeft: '5%' }}>
                             <div className="Loaction_slider_Image_Box">
                               <div

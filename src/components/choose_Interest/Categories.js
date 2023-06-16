@@ -80,7 +80,7 @@ const Categories = props => {
                       </div>
                     </div>
                     <div className="checkIcon">
-                      {props.categoryId.includes(obj._id) ? (
+                      {props?.categoryId?.includes(obj?._id) ? (
                         <>
                           <img src={Tick} />
                         </>

@@ -96,14 +96,14 @@ function TrendingUpToOff(props) {
                 <img src={Perbar[1].Locationicons} className="img-fluid " alt="..." />
                 {}
                 <p className="Side_Menu_PIA_text">
-                  {props?.addDetail?.brand?.stores[0].location.area}{' '}
+                  {props?.addDetail?.brand?.stores[0]?.location?.area}{' '}
                   <p className="Lahore" style={{ fontWeight: '600' }}>
                     {' '}
-                    {props?.addDetail?.brand?.stores[0].location.city}
+                    {props?.addDetail?.brand?.stores[0]?.location?.city}
                   </p>
                 </p>
               </div>
-              <img src={Perbar[1].VEctorarrow} className="img-fluid vectorAR  " alt="..." />
+              <img src={Perbar[1]?.VEctorarrow} className="img-fluid vectorAR  " alt="..." />
             </div>
           </div>
         </div>

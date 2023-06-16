@@ -3,13 +3,13 @@ import Grid from '@mui/material/Grid';
 import CloseRoundedIcon from '@mui/icons-material/CloseRounded';
 import Typography from '@mui/material/Typography';
 import Button from '@mui/material/Button';
-import ChangePassword from '../../assets/images/changepassword.svg';
+import ChangePasswordImg from '../../assets/images/changepassword.svg';
 import IconButton from '@mui/material/IconButton';
 import Visibility from '@mui/icons-material/Visibility';
 import VisibilityOff from '@mui/icons-material/VisibilityOff';
 import { Link } from 'react-router-dom';
 
-export default function Login() {
+export default function ChangePassword() {
   const [values, setValues] = React.useState({
     password: '',
     showPassword: false
@@ -33,7 +33,7 @@ export default function Login() {
               <CloseRoundedIcon />
             </div>
           </Link>
-          <img src={ChangePassword} className="LoginLeftDiv" />
+          <img src={ChangePasswordImg} className="LoginLeftDiv" />
         </Grid>
         <Grid xs={12} sm={12} md={8.2} className="loginRightDiv">
           <Link to="/" className="linkDecoration">

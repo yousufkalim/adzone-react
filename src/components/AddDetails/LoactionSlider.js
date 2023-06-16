@@ -76,7 +76,7 @@ const Sliderlocation = props => {
                         <img src={Vectorlocation} alt="..." />
 
                         <p className="card-text Pia_Text_with_JunaidJamshaid_Card_Text">
-                          {obj.brand.stores[0].location.area}
+                          {obj?.brand?.stores[0]?.location?.area}
                         </p>
                       </div>
                     </div>
