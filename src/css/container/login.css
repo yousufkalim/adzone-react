@@ -213,7 +213,15 @@
   width: 70%;
   margin-bottom: 10px;
 }
-
+.OtpInputBox {
+  width: 100% !important;
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+}
+.OtpInputBox input {
+  width: 15% !important;
+}
 .modalCodeInput {
   background: #ffffff;
   border: 1px solid #16161e;

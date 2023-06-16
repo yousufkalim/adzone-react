@@ -25,7 +25,7 @@ function PopularStore(props) {
                 data={
                   user?.interest?.brands.length === 0 && user?.interest?.categories.length === 0
                     ? props.allBrands
-                    : [...props.interestBrands]
+                    : [...props.allBrands]
                 }
               />
             </>

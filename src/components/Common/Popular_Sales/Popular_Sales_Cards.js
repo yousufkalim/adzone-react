@@ -112,7 +112,7 @@ const Popualar_Sales_Cards = props => {
                 <div className="cardImageMain">
                   <div className="cardImageGradient"></div>
                   <div className="cardImageDiv">
-                    <img src={mediaUrl + obj.picture} />
+                    <img src={mediaUrl + obj?.picture} alt="ads" />
                   </div>
                   <div className="cardImageIcons">
                     {obj?.views > 3 ? (

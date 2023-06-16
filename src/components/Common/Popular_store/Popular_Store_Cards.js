@@ -37,8 +37,9 @@ const Popualar_Store_Cards = props => {
   }, [loadMore, props?.data]);
 
   const history = useHistory();
-  const Navigtae = _id => {
+  const Navigate = _id => {
     history.push(`/storedetail/${_id}`);
+    window.location.reload();
   };
   const addToFavorite = _id => {
     API('put', `/users/Addtofavourite/${user._id}`, { favid: _id }).then(res => {
@@ -62,12 +63,12 @@ const Popualar_Store_Cards = props => {
         <Grid container spacing={2} className="Popualar_Stores_Cards_Div">
           {ads.map((obj, index) => {
             return (
-              <Grid item sx={12} md={4} lg={4} onClick={() => Navigtae(obj._id)}>
+              <Grid item sx={12} md={4} lg={4} onClick={() => Navigate(obj?._id)}>
                 <div className="storeMain">
                   <div className="storeImageMain">
                     <div className="storeImageGradient"></div>
                     <div className="storeImageDiv">
-                      <img src={mediaUrl + obj.stores[0].picture} />
+                      <img src={mediaUrl + obj?.stores[0]?.picture} />
                       {obj.views > 2 ? (
                         <>
                           <div className="storeTagDiv">
@@ -101,7 +102,7 @@ const Popualar_Store_Cards = props => {
                         <img src={locationStoreIcon} />
                         &nbsp;
                         <div className="storeCard_Text_Location_Text">
-                          {obj.stores[0].location.area} {obj.stores[0].location.city}
+                          {obj?.stores[0]?.location?.area} {obj?.stores[0]?.location?.city}
                         </div>
                       </div>
                     </div>

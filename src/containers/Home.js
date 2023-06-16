@@ -49,7 +49,7 @@ export default function Home(props) {
 
   const getALlBrands = async () => {
     await API('get', `/brands`).then(res => {
-      setAllBrands(res?.data.brands);
+      setAllBrands(res?.data?.brands);
     });
   };
   const getAllTrendingAdds = async () => {
@@ -64,8 +64,8 @@ export default function Home(props) {
     });
   };
   const getFavoritesInterestsBrands = async () => {
-    await API('get', `/users/brandsforyou/${user._id}`).then(res => {
-      setInterestBrands(res.data.brands);
+    await API('get', `/users/brandsforyou/${user?._id}`).then(res => {
+      setInterestBrands(res?.data?.brands);
     });
   };
   const getAllCategories = async () => {

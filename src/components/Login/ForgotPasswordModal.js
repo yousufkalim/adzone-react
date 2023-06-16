@@ -4,6 +4,8 @@ import Modal from '@mui/material/Modal';
 import CloseRoundedIcon from '@mui/icons-material/CloseRounded';
 import Typography from '@mui/material/Typography';
 import Button from '@mui/material/Button';
+import api from '../../api';
+import { toast } from 'react-toastify';
 
 const style = {
   position: 'absolute',
@@ -22,7 +24,21 @@ const style = {
 
 export default function ForgotEmail(props) {
   const handleClose = () => props.setOpen(false);
-
+  const [resetEmail, setResetEmail] = React.useState('');
+  const handleForgetPassword = () => {
+    api('put', `/auth/forgot/${resetEmail}`)
+      .then(res => {
+        toast.success('Verification Email Sent!');
+        console.log('res', res);
+        props.setUserInfo(res);
+        props.setOpen(false);
+        props.setOpenConfirmationCode(true);
+      })
+      .catch(err => {
+        console.log('err', err);
+        toast.error('Email Verification Eroor');
+      });
+  };
   return (
     <div>
       <Modal
@@ -64,8 +80,18 @@ export default function ForgotEmail(props) {
               alignItems: 'center',
               margin: '25px 0'
             }}>
-            <input type="text" className="modalInput" placeholder="Enter your Email" />
-            <Button variant="contained" className="sendInstructionButton">
+            <input
+              type="email"
+              required
+              className="modalInput"
+              placeholder="Enter your Email"
+              value={resetEmail}
+              onChange={e => setResetEmail(e.target.value)}
+            />
+            <Button
+              onClick={handleForgetPassword}
+              variant="contained"
+              className="sendInstructionButton">
               Send Reset Instructions
             </Button>
           </div>

@@ -22,6 +22,7 @@ import LoginLeftBg from '../assets/LoginLeftBg.png';
 export default function Login() {
   const history = useHistory();
   const [showPassword, setShowPassword] = React.useState(false);
+  const [userInfo, setUserInfo] = React.useState({});
   const [open, setOpen] = React.useState(false);
   const [openConfirmationCode, setOpenConfirmationCode] = React.useState(false);
   const [values, setValues] = React.useState({
@@ -186,9 +187,15 @@ export default function Login() {
           </Grid>
         </Grid>
       </motion.div>
-      <ForgotPasswordModal open={open} setOpen={setOpen} />
+      <ForgotPasswordModal
+        open={open}
+        setOpen={setOpen}
+        setOpenConfirmationCode={setOpenConfirmationCode}
+        setUserInfo={setUserInfo}
+      />
       <ConfirmationCodeModal
         open={openConfirmationCode}
+        userInfo={userInfo}
         setOpenConfirmationCode={setOpenConfirmationCode}
       />
     </>

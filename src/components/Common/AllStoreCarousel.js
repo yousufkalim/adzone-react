@@ -43,7 +43,7 @@ const Sliderlocation = props => {
   return (
     <>
       <div className="container-fluid  mt-5 allStore">
-        <div className="row">
+        <div>
           {props?.data?.map(obj => {
             return (
               <div className="col">
@@ -124,7 +124,8 @@ const Sliderlocation = props => {
                                       <img style={{ marginTop: '-2%' }} src={locationgrey} />
 
                                       <p class="card-text g1Market">
-                                        {item.stores.location.area}, {item.stores.location.city}
+                                        {item?.stores?.location?.area},{' '}
+                                        {item?.stores?.location?.city}
                                       </p>
                                     </div>
                                     <div className="d-flex justify-content-between">
