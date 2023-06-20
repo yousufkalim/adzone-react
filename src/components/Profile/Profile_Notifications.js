@@ -12,27 +12,28 @@ const Profile_Notifications = () => {
     phone: user.notification_setting.phone,
     sale: user.notification_setting.sale
   });
-  const [allNotification, setAllNotifications] = React.useState({
-    brand: true,
-    email: true,
-    phone: true,
-    sale: true
-  });
+  // const [allNotification, setAllNotifications] = React.useState({
+  //   brand: true,
+  //   email: true,
+  //   phone: true,
+  //   sale: true
+  // });
 
-  React.useEffect(() => {
-    API('put', `/users/updateNotificationSetting/${user._id}`, { notification }).then(res => {
-      localStorage.setItem('user', JSON.stringify(res.data.user));
-    });
-  }, [notification]);
+  // React.useEffect(() => {
+  //   API('put', `/users/updateNotificationSetting/${user._id}`, { notification }).then(res => {
+  //     localStorage.setItem('user', JSON.stringify(res.data.user));
+  //   });
+  // }, [notification]);
 
   const handleChange = (name, value) => {
     setNotifications({ ...notification, [name]: value });
-    setAllNotifications({ ...allNotification, [name]: value });
+    // setAllNotifications({ ...allNotification, [name]: value });
   };
 
   const handleNotification = () => {
-    API('put', `/users/updateNotificationSetting/${user._id}`, { allNotification }).then(res => {
+    API('put', `/users/updateNotificationSetting/${user?._id}`, { notification }).then(res => {
       localStorage.setItem('user', JSON.stringify(res.data.user));
+      toast.success('success');
     });
   };
 
@@ -55,7 +56,7 @@ const Profile_Notifications = () => {
                     </p>
                   </div>
                   <div className="Buttonbox">
-                    <button onClick={handleNotification}>TURN ON ALL</button>
+                    <button onClick={handleNotification}>Save Changes</button>
                   </div>
                 </div>
                 <hr style={{ width: '90%', marginLeft: '2%' }} />

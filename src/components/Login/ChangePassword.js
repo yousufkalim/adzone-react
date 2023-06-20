@@ -1,4 +1,4 @@
-import React from 'react';
+import * as React from 'react';
 import Grid from '@mui/material/Grid';
 import CloseRoundedIcon from '@mui/icons-material/CloseRounded';
 import Typography from '@mui/material/Typography';
@@ -7,9 +7,14 @@ import ChangePasswordImg from '../../assets/images/changepassword.svg';
 import IconButton from '@mui/material/IconButton';
 import Visibility from '@mui/icons-material/Visibility';
 import VisibilityOff from '@mui/icons-material/VisibilityOff';
+import api from '../../api';
 import { Link } from 'react-router-dom';
+import { toast } from 'react-toastify';
+// import { useHistory } from 'react-router-dom';
 
-export default function ChangePassword() {
+export default function ChangePassword(props) {
+  // const history = useHistory();
+
   const [values, setValues] = React.useState({
     password: '',
     showPassword: false
@@ -24,9 +29,41 @@ export default function ChangePassword() {
   const handleMouseDownPassword = event => {
     event.preventDefault();
   };
+
+  console.log('userInfo', props?.userInfo?.data?.user?._id);
+  const userId = props?.userInfo?.data?.user?._id;
+  console.log('UserId', userId);
+
+  const [newPassword, setNewPassword] = React.useState();
+  const [confirmPassword, setConfirmPassword] = React.useState();
+
+  const handleVerifyResetPassword = () => {
+    if (
+      newPassword?.code?.length === userId?.length &&
+      confirmPassword?.code?.length === userId?.length
+    ) {
+      api('put', `/auth/password/${userId}`, {
+        newPassword: newPassword,
+        confirmPassword: confirmPassword
+      })
+        .then(res => {
+          toast.success('password Verified');
+          console.log('res', res);
+          // props.setOpenConfirmationCode(false);
+          // history.push('/login');
+        })
+        .catch(err => {
+          console.log('err', err);
+          toast.error('password Verification Error');
+        });
+    } else {
+      toast.error('invalid password');
+    }
+  };
+
   return (
     <>
-      <Grid container spacing={0} className="mainGrid">
+      <Grid container spacing={0} className="mainGrid mainLoginGrid">
         <Grid xs={12} sm={12} md={3.8} style={{ objectFit: 'cover' }}>
           <Link to="/" className="linkDecoration">
             <div className="closeIcon_">
@@ -52,7 +89,12 @@ export default function ChangePassword() {
             <div style={{ marginTop: '2%', marginBottom: '10%' }}>
               <p className="loginFieldTitle">New Password</p>
               <div style={{ position: 'relative' }}>
-                <input type="password" className="inputField" placeholder="Enter new password" />
+                <input
+                  onChange={e => setNewPassword(e.target.value)}
+                  type="password"
+                  className="inputField"
+                  placeholder="Enter new password"
+                />
                 <IconButton
                   style={{ position: 'absolute', right: '12%', top: '10%' }}
                   aria-label="toggle password visibility"
@@ -65,7 +107,12 @@ export default function ChangePassword() {
 
               <p className="loginFieldTitle">Confrim Password</p>
               <div style={{ position: 'relative' }}>
-                <input type="password" className="inputField" placeholder="Confirm new password" />
+                <input
+                  onChange={e => setConfirmPassword(e.target.value)}
+                  type="password"
+                  className="inputField"
+                  placeholder="Confirm new password"
+                />
                 <IconButton
                   style={{ position: 'absolute', right: '12%', top: '10%' }}
                   aria-label="toggle password visibility"
@@ -75,7 +122,10 @@ export default function ChangePassword() {
                   {values.showPassword ? <Visibility /> : <VisibilityOff />}
                 </IconButton>
               </div>
-              <Button variant="contained" className="LoginButton">
+              <Button
+                variant="contained"
+                className="LoginButton"
+                onClick={handleVerifyResetPassword}>
                 Change Password
               </Button>
             </div>

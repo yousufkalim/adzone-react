@@ -1,13 +1,13 @@
 import * as React from 'react';
 import Box from '@mui/material/Box';
 import Modal from '@mui/material/Modal';
-import CloseRoundedIcon from '@mui/icons-material/CloseRounded';
+// import CloseRoundedIcon from '@mui/icons-material/CloseRounded';
 import Typography from '@mui/material/Typography';
 import Button from '@mui/material/Button';
 import ReactCodeInput from 'react-code-input';
 import api from '../../api';
 import { toast } from 'react-toastify';
-// import { useHistory } from 'react-router-dom';
+import { useHistory } from 'react-router-dom';
 
 const style = {
   position: 'absolute',
@@ -25,7 +25,7 @@ const style = {
 };
 
 export default function ConfirmationCode(props) {
-  // const history = useHistory();
+  const history = useHistory();
 
   const handleClose = () => props.setOpenConfirmationCode(false);
   console.log('userInfo', props?.userInfo?.data?.user?._id);
@@ -43,7 +43,7 @@ export default function ConfirmationCode(props) {
           toast.success('OTP Verified');
           console.log('res', res);
           props.setOpenConfirmationCode(false);
-          // history.push()
+          history.push('/change-password');
         })
         .catch(err => {
           console.log('err', err);

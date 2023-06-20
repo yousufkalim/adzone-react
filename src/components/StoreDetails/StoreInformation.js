@@ -61,7 +61,7 @@ function StoreInformation(props) {
               </div>
             </div>
           </Grid>
-          <Grid xs={12} sm={12} md={9} lg={9}>
+          <Grid xs={12} sm={12} md={9} lg={9} className="storeInformationRightGrid">
             <StoreDetailCarousel data={props.groupAdds} heading />
           </Grid>
         </Grid>

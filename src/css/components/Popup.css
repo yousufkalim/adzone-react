@@ -95,7 +95,20 @@
     font-size: 15px;
   }
 }
+
+@media screen and (max-width: 768px) {
+  .form-control {
+    width: 90%;
+  }
+  .css-i4bv87-MuiSvgIcon-root {
+    margin-top: -3px !important;
+  }
+}
+
 @media screen and (max-width: 550px) {
+  .form-control {
+    width: 68%;
+  }
   .popupBox {
     width: 70% !important;
   }

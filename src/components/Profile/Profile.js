@@ -111,6 +111,7 @@ const USerProfile = () => {
                               style={{
                                 width: '200px',
                                 borderRadius: '50%',
+                                objectFit: 'cover',
                                 height: '200px'
                               }}
                             />

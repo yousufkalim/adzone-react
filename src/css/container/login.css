@@ -221,6 +221,7 @@
 }
 .OtpInputBox input {
   width: 15% !important;
+  text-align: center !important;
 }
 .modalCodeInput {
   background: #ffffff;
@@ -334,6 +335,15 @@
   }
 }
 @media screen and (max-width: 768px) {
+  .modalInput {
+    width: 100%;
+  }
+  .mainLoginGrid {
+    display: none !important;
+  }
+  .resetPasswordDiv {
+    display: none;
+  }
   .closeIcon {
     display: none;
   }
@@ -345,6 +355,9 @@
   }
   .SignupDiv {
     margin: 2% 12% 10% 19%;
+  }
+  .LoginleftLogo {
+    display: none;
   }
   .LoginLeftDiv {
     height: 100%;

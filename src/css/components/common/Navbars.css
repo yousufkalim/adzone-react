@@ -285,3 +285,15 @@ a[aria-expanded='true']::before {
   background-color: white;
   padding: 10px;
 }
+
+@media screen and (max-width: 768px) {
+  .userEmail_Menu {
+    font-size: 11px !important;
+  }
+  .PR_user {
+    padding-left: 0px;
+  }
+  .avatar_Text {
+    margin-left: 10%;
+  }
+}

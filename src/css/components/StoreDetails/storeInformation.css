@@ -87,6 +87,9 @@
   color: #e60965;
   cursor: pointer;
 }
+.seeMore_btn:hover {
+  color: #09b6e6 !important;
+}
 .google_map_main {
   width: 80%;
   margin: auto;
@@ -179,5 +182,49 @@
   .locationTitle,
   .you_May {
     font-size: 25px !important;
+  }
+}
+
+@media only screen and (max-width: 1366px) {
+  .storeInformationLeftGrid {
+    flex-basis: 30% !important;
+    max-width: 30% !important;
+  }
+  .storeInformationRightGrid {
+    flex-basis: 70% !important;
+    max-width: 70% !important;
+  }
+  .AboutUsDetails {
+    font-size: 16px;
+  }
+  .storeAboutUs {
+    font-size: 22px !important;
+  }
+  .saleData {
+    font-size: 20px;
+  }
+  .saleType {
+    font-size: 18px;
+  }
+  .storeTitle {
+    font-size: 26px;
+  }
+  .storeDomain {
+    font-size: 18px;
+  }
+  .saleHeading {
+    font-size: 24px;
+  }
+  .JunaidJamshaid_Card_Text {
+    font-size: 18px;
+  }
+  .Pia_Text_with_JunaidJamshaid_Card_Text {
+    font-size: 14px;
+  }
+  .Card_Date {
+    font-size: 15px;
+  }
+  .seeMore_btn {
+    font-size: 17px;
   }
 }

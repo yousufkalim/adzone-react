@@ -15,7 +15,9 @@
   padding-bottom: 1%;
   padding-left: 0 !important;
 }
-
+.react-multi-carousel-item {
+  /* width: 273px !important; */
+}
 .py-3 .react-multiple-carousel__arrow {
   background: #ffffff;
   box-shadow: 0px 3px 12px rgba(140, 138, 138, 0.15);
@@ -131,8 +133,8 @@
 }
 .Loaction_Slider_Main_Div2 {
   position: relative;
-  width: 90%;
-  margin-left: auto;
+  width: 100%;
+  margin-left: 5%;
 }
 .Loaction_Slider_Main_Div3 {
   width: 90%;

@@ -66,7 +66,7 @@ export default function Signup() {
     <>
       <Grid container spacing={0} className="mainGrid">
         <Grid xs={12} sm={12} md={4}>
-          <div style={{ position: 'relative', height: '100%' }}>
+          <div className="LoginleftLogo" style={{ position: 'relative', height: '100%' }}>
             <img src={Loginleftimg} className="LoginLeftDiv" />
             <img src={SignLeftBg} alt="" className="login_bg" />
           </div>

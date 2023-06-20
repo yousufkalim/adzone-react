@@ -149,7 +149,7 @@ const Popualar_Sales_Cards = props => {
                           </h2>
                         </div>
                         <div className="distance">
-                          <img src={obj?.distance} />
+                          <img src={obj?.distance} alt="sdfgg" />
                         </div>
                       </div>
                     </div>

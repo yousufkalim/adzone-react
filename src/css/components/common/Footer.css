@@ -143,7 +143,22 @@
     margin-bottom: 9px;
   }
 }
+@media screen and (max-width: 1400px) {
+  .footer_Copyrights_Text {
+    width: 80% !important;
+    gap: 8px !important;
+  }
+}
 @media screen and (min-width: 901px) and (max-width: 1200px) {
+  .footer_Text_Privacy_Policy li {
+    font-size: 14px;
+  }
+  .footer_Text_Contact_Information p {
+    font-size: 14px;
+  }
+  .footer_Text_Focus li {
+    font-size: 14px;
+  }
   .footer_Grid {
     top: 30%;
     padding: 0 0% 0 7%;

@@ -124,3 +124,11 @@
     width: 350px;
   }
 }
+
+@media screen and (max-width: 500px) {
+  .storeImageMain {
+    position: relative;
+    height: 226px;
+    width: 310px;
+  }
+}

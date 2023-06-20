@@ -8,6 +8,7 @@ import { ReactComponent as GoogleIcon } from '../assets/images/googleIcon.svg';
 import { ReactComponent as FacebookIcon } from '../assets/images/facebookIcon.svg';
 import Logo from '../assets/images/Logo.svg';
 import ConfirmationCodeModal from '../components/Login/confirmationCodeModal';
+import ChhangePassword from '../components/Login/ChangePassword';
 import ForgotPasswordModal from '../components/Login/ForgotPasswordModal';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
@@ -82,14 +83,14 @@ export default function Login() {
   return (
     <>
       <motion.div animate={{ y: [-1000, 0] }} transition={{ ease: 'easeOut', duration: 1 }}>
-        <Grid container spacing={0} className="mainGrid">
+        <Grid container spacing={0} className="mainGrid ">
           <Grid xs={12} sm={12} md={3.8} style={{ objectFit: 'cover' }}>
             <Link to="/" className="linkDecoration">
               <div className="closeIcon_">
                 <CloseRoundedIcon />
               </div>
             </Link>
-            <div style={{ position: 'relative', height: '100%' }}>
+            <div className="LoginleftLogo" style={{ position: 'relative', height: '100%' }}>
               <img src={Loginleftimg} className="LoginLeftDiv" />
               <img src={LoginLeftBg} alt="" className="login_bg" />
             </div>
@@ -198,6 +199,7 @@ export default function Login() {
         userInfo={userInfo}
         setOpenConfirmationCode={setOpenConfirmationCode}
       />
+      <ChhangePassword userInfo={userInfo} />
     </>
   );
 }
