@@ -135,7 +135,13 @@ export default function Login() {
                   <div className="empty"></div>
                 </div>
 
-                <div style={{ marginTop: '5%', marginBottom: '10%' }}>
+                <div
+                  style={{
+                    marginTop: '5%',
+                    marginBottom: '10%',
+                    position: 'relative',
+                    zIndex: '5'
+                  }}>
                   <p className="loginFieldTitle">Email</p>
                   <input
                     type="text"

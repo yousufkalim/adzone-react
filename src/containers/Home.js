@@ -40,7 +40,7 @@ export default function Home(props) {
     getAllCategories();
     getAllStores();
     getFavoritesInterestsAds();
-    getFavoritesInterestsBrands();
+    // getFavoritesInterestsBrands();
   }, []);
 
   useEffect(() => {
@@ -63,11 +63,11 @@ export default function Home(props) {
       setInterestAdds(res.data);
     });
   };
-  const getFavoritesInterestsBrands = async () => {
-    await API('get', `/users/brandsforyou/${user?._id}`).then(res => {
-      setInterestBrands(res?.data?.brands);
-    });
-  };
+  // const getFavoritesInterestsBrands = async () => {
+  //   await API('get', `/users/brandsforyou/${user?._id}`).then(res => {
+  //     setInterestBrands(res?.data?.brands);
+  //   });
+  // };
   const getAllCategories = async () => {
     await API('get', `/categories`).then(res => {
       setAllCategories(res.data);

@@ -292,7 +292,11 @@ a[aria-expanded='true']::before {
   background-color: white;
   padding: 10px;
 }
-
+.userEmail_Menu {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
 @media screen and (max-width: 768px) {
   .userEmail_Menu {
     font-size: 11px !important;

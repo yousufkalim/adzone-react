@@ -64,7 +64,7 @@
   align-items: center !important;
   background: #e5e5e5 !important;
   border-radius: 10px !important;
-  width: 12% !important;
+  width: 28% !important;
   margin-left: 2% !important;
   box-shadow: none !important;
 }
@@ -339,6 +339,9 @@
   display: none !important;
 } */
 @media screen and (max-width: 768px) {
+  .forgetEmailModel .css-1a6kvw {
+    width: 92% !important;
+  }
   .modalInput {
     width: 100%;
   }
@@ -388,6 +391,7 @@
     font-size: 16px;
   }
   .LoginButton {
+    width: 90%;
     height: 39px !important;
     font-size: 15px !important;
   }
