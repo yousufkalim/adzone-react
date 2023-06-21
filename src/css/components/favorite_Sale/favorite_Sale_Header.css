@@ -60,6 +60,21 @@
     left: 50% !important;
   }
 }
+
+@media screen and (max-width: 950px) {
+  .css-7zfzsu-MuiPaper-root-MuiMenu-paper-MuiPaper-root-MuiPopover-paper {
+    width: 40vw !important;
+    top: 30% !important;
+    left: 48% !important;
+  }
+  .css-6hp17o-MuiList-root-MuiMenu-list {
+    height: 300px !important;
+    overflow-y: scroll !important;
+  }
+  .css-6hp17o-MuiList-root-MuiMenu-list::-webkit-scrollbar {
+    display: none !important;
+  }
+}
 @media screen and (max-width: 600px) {
   .favorite_Header_Heading {
     font-size: 20px;
@@ -70,5 +85,16 @@
   .css-7zfzsu-MuiPaper-root-MuiMenu-paper-MuiPaper-root-MuiPopover-paper {
     width: 70% !important;
     left: 20% !important;
+  }
+  .css-7zfzsu-MuiPaper-root-MuiMenu-paper-MuiPaper-root-MuiPopover-paper {
+    width: 55% !important;
+    left: 32% !important;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .css-7zfzsu-MuiPaper-root-MuiMenu-paper-MuiPaper-root-MuiPopover-paper {
+    width: 80% !important;
+    left: 11% !important;
   }
 }

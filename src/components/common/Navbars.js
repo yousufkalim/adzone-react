@@ -241,7 +241,7 @@ function Navbars(props) {
                       </NavDropdown.Item>
                       <NavDropdown.Item onClick={e => setSelected('Sales')}>Sales</NavDropdown.Item>
                     </NavDropdown>
-                    <img src={Line1} />
+                    <img style={{ height: '35px' }} src={Line1} />
                     <FormControl
                       className="navbar_Search_Bar_Field"
                       type="search"

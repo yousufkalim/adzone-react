@@ -185,6 +185,13 @@ a[aria-expanded='true']::before {
   }
 }
 @media screen and (max-width: 1380px) {
+  .searchIcon {
+    top: 25% !important;
+  }
+  .navbarFormControlDiv {
+    height: 40px !important;
+  }
+
   .navbar_ {
     padding: 1% 0;
   }

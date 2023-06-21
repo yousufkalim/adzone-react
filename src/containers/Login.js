@@ -199,7 +199,7 @@ export default function Login() {
         userInfo={userInfo}
         setOpenConfirmationCode={setOpenConfirmationCode}
       />
-      <ChhangePassword userInfo={userInfo} />
+      {/* <ChhangePassword userInfo={userInfo} /> */}
     </>
   );
 }

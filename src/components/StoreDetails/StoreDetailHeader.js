@@ -1,5 +1,6 @@
 import React from 'react';
 import { mediaUrl } from '../../config';
+
 function StoreDetailHeader(props) {
   return (
     <>

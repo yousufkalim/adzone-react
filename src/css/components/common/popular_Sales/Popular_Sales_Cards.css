@@ -58,7 +58,14 @@
   width: 100%;
 }
 .distance {
-  width: 50%;
+  width: 30%;
+  height: 30px;
+}
+.distance img {
+  border-radius: 20px;
+  width: 100%;
+  height: 30px;
+  object-fit: cover;
 }
 .distanceDiv {
   display: flex;
@@ -118,7 +125,13 @@
     line-height: 1;
   }
 }
+
 @media screen and (min-width: 901px) and (max-width: 1451px) {
+  .cartSale,
+  .cartStore,
+  .cartTrending {
+    height: 128px !important;
+  }
   .discountTextDiv h1 {
     font-size: 16px !important;
     line-height: 11px;
@@ -191,15 +204,6 @@
     height: 250px;
   }
 }
-
-@media screen and (max-width: 500px) {
-  .cartSale,
-  .cartStore,
-  .cartTrending {
-    height: 22vh !important;
-  }
-}
-
 @media screen and (max-width: 400px) {
   p {
     margin-bottom: 0rem;

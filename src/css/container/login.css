@@ -334,13 +334,17 @@
     margin-top: 20px !important;
   }
 }
+
+/* .mainLoginGrid {
+  display: none !important;
+} */
 @media screen and (max-width: 768px) {
   .modalInput {
     width: 100%;
   }
-  .mainLoginGrid {
+  /* .mainLoginGrid {
     display: none !important;
-  }
+  } */
   .resetPasswordDiv {
     display: none;
   }

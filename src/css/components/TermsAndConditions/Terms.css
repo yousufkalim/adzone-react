@@ -13,6 +13,7 @@
   margin-bottom: 2rem !important;
 }
 .trms_h4 {
+  font-weight: 600 !important;
   font-size: 28px !important;
 }
 @media screen and (max-width: 600px) {
@@ -32,5 +33,11 @@
   }
   .trms_h4 {
     font-size: 20px !important;
+  }
+}
+
+@media screen and (max-width: 1366px) {
+  .trms_h4 {
+    font-size: 22px !important;
   }
 }
