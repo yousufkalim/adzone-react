@@ -3,9 +3,11 @@
   width: 80%;
   margin: auto;
 }
+
 .cartsImage {
   height: 100px;
 }
+
 .cartSale {
   padding: 2% 5%;
   background-color: #ff9900;
@@ -15,22 +17,26 @@
   justify-content: space-between;
   font-family: 'Poppins' !important;
 }
+
 .saleTextMain {
   line-height: 14px;
   text-align: left;
 }
+
 .saleText {
   font-weight: 700;
   font-size: 24px !important;
   color: #ffffff;
   padding-bottom: 0px;
 }
+
 .sale_Text_Desc {
   font-weight: 400;
   font-size: 16px !important;
   line-height: 20px;
   color: #ffffff;
 }
+
 .cartTrending {
   padding: 2% 5%;
   background-color: #00a3ff;
@@ -40,22 +46,26 @@
   justify-content: space-between;
   font-family: 'Poppins' !important;
 }
+
 .trendingTextMain {
   line-height: 14px;
   text-align: left;
 }
+
 .trendingText {
   font-weight: 700;
   font-size: 24px !important;
   color: #ffffff;
   padding-bottom: 0px;
 }
+
 .trending_Text_Desc {
   font-weight: 400;
   font-size: 16px !important;
   line-height: 20px;
   color: #ffffff;
 }
+
 .cartStore {
   padding: 2% 5%;
   background-color: #ffa1c9;
@@ -65,42 +75,76 @@
   justify-content: space-between;
   font-family: 'Poppins' !important;
 }
+
 .storeTextMain {
   line-height: 14px;
   text-align: left;
 }
+
 .storeText {
   font-weight: 700;
   font-size: 24px !important;
   color: #ffffff;
   padding-bottom: 0px;
 }
+
 .store_Text_Desc {
   font-weight: 400;
   font-size: 16px !important;
   line-height: 20px;
   color: #ffffff;
 }
+
+@media screen and (max-width: 786px) {
+  .saleText {
+    font-size: 20px !important;
+  }
+
+  .sale_Text_Desc {
+    font-size: 12px !important;
+  }
+
+  .trendingText {
+    font-size: 20px !important;
+  }
+
+  .trending_Text_Desc {
+    font-size: 14px !important;
+  }
+
+  .storeText {
+    font-size: 20px !important;
+  }
+
+  .store_Text_Desc {
+    font-size: 14px !important;
+  }
+}
+
 @media screen and (max-width: 500px) {
   .Popualar_Stores_Cards_Div {
     display: flex;
     justify-content: center;
   }
+
   .cartsImage {
     height: 68px;
   }
+
   .saleText,
   .trendingText,
   .storeText {
-    font-size: 20px;
+    font-size: 20px !important;
     margin-bottom: 9px !important;
   }
+
   .cartTrending,
   .cartSale,
   .cartStore {
     padding: 12px;
     border-radius: 10px;
   }
+
   .trending_Text_Desc,
   .sale_Text_Desc,
   .store_Text_Desc {

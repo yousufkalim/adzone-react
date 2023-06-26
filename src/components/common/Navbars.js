@@ -372,7 +372,7 @@ function Navbars(props) {
             }}
             transformOrigin={{ horizontal: 'right', vertical: 'top' }}
             anchorOrigin={{ horizontal: 'right', vertical: 'bottom' }}>
-            <MenuItem onClick={handleProfile}>
+            <MenuItem className="menuItemData" onClick={handleProfile}>
               {updateData?.image ? (
                 <>
                   <img

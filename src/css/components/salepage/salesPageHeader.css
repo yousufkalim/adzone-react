@@ -5,12 +5,14 @@
   align-items: center;
   padding-top: 2%;
 }
+
 .salesHeading {
   text-align: center;
   padding-bottom: 1%;
-  font-size: 48px !important;
+  font-size: 44px !important;
   font-weight: 600;
 }
+
 .saleDescription {
   font-weight: 400;
   font-size: 18px;
@@ -19,11 +21,53 @@
   width: 50%;
   padding-top: 1%;
 }
+
+@media screen and (max-width: 1366px) {
+  .salesHeading {
+    font-size: 30px !important;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .salesHeading {
+    font-size: 24px !important;
+  }
+}
+
 @media screen and (max-width: 600px) {
   .salesMainDiv {
     padding-left: 0 !important;
   }
+
   .saleDescription {
+    font-size: 14px;
+    padding-bottom: 5%;
+    width: 90%;
+  }
+
+  .salesHeading {
+    font-size: 23px !important;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .salesHeading {
+    font-size: 20px !important;
+  }
+
+  .TermsAndConditions {
+    font-size: 14px !important;
+  }
+
+  .Privacy_Text {
+    font-size: 15px;
+  }
+
+  .Privacy_headind {
+    font-size: 17px;
+  }
+
+  .Privacy_Sub_headind {
     font-size: 14px;
   }
 }

@@ -3,9 +3,11 @@
   width: 100%;
   margin: auto;
 }
+
 .carousel_Slider_Sub_Div {
   margin-top: 1%;
 }
+
 .left_Gradiant {
   position: absolute;
   background: linear-gradient(268.91deg, #ffffff 40.24%, rgba(255, 255, 255, 0) 94.35%);
@@ -15,6 +17,7 @@
   width: 15%;
   height: 7vh;
 }
+
 .right_Gradiant {
   position: absolute;
   background: linear-gradient(268.91deg, #ffffff 60.24%, rgba(255, 255, 255, 0) 94.35%);
@@ -23,6 +26,7 @@
   width: 11%;
   height: 7vh;
 }
+
 .slider_Data {
   display: flex;
   align-items: center;
@@ -34,63 +38,78 @@
   font-size: 16px;
   padding: 5px 0;
 }
+
 .sliderCarousal .react-multiple-carousel__arrow {
   background: none;
   box-shadow: none;
 }
+
 .sliderCarousal .react-multiple-carousel__arrow--left {
   display: block;
 }
+
 .sliderCarousal .react-multiple-carousel__arrow:hover {
   background: none;
 }
+
 .sliderCarousal .react-multiple-carousel__arrow::before {
   color: #e60965;
 }
+
 .main_Slider {
   margin-left: 15px !important;
 }
+
 @media screen and (min-width: 1201px) and (max-width: 1600px) {
   .slider_Data {
     font-size: 14px;
   }
 }
+
 @media screen and (max-width: 1150px) {
   .slider_Data_Image {
     width: 15%;
   }
+
   .slider_Data_Brand_Name {
     font-size: 13px;
   }
 }
+
 @media screen and (max-width: 991px) {
   .slider_Data_Brand_Name {
     font-size: 11px;
   }
 }
+
 @media screen and (max-width: 800px) {
   .slider_Data_Brand_Name {
     font-size: 9px;
   }
 }
+
 @media screen and (max-width: 800px) {
   .slider_Data_Brand_Name {
     font-size: 8px;
   }
 }
+
 @media screen and (max-width: 650px) {
   .slider_Data_Brand_Name {
-    font-size: 10px;
+    font-size: 9px;
   }
+
   .main_Slider {
     margin-left: 0px !important;
   }
 }
+
 @media screen and (max-width: 420px) {
   .left_Gradiant {
     width: 25%;
     height: 5vh;
   }
+
   .right_Gradiant {
     width: 25%;
     height: 5vh;

@@ -3,17 +3,21 @@
   width: 100%;
   height: 100%;
 }
+
 .removePadding {
   padding: 0 !important;
 }
+
 .add_Details_row {
   display: flex;
   justify-content: space-between;
 }
+
 .banner_Image {
   object-fit: cover;
   border-radius: 15px;
 }
+
 .add_Details_page {
   width: 80%;
   margin: auto;
@@ -24,6 +28,7 @@
   left: 0;
   top: 4%;
 }
+
 .blk_friday {
   display: flex;
   align-items: center;
@@ -34,9 +39,11 @@
   font-size: 16px;
   width: 25%;
 }
+
 .blk_friday_p {
   padding-left: 10px;
 }
+
 .upto_50 {
   font-weight: 700;
   font-size: 40px;
@@ -59,6 +66,7 @@
   width: 60px;
   height: 60px;
 }
+
 .upto_off_logo > img {
   border-radius: 50%;
 }
@@ -119,21 +127,24 @@
 .vector_Arrow_pink {
   margin-left: -4%;
 }
+
 .vectorAR {
   cursor: pointer;
 }
+
 @media screen and (max-width: 1200px) {
   .upto_50 {
     font-size: 30px;
     line-height: 42px;
   }
 }
+
 @media screen and (max-width: 992px) {
   .Banner_Main_Image {
     position: relative !important;
     left: 7% !important;
     width: 83% !important;
-    height: 100% !important;
+    height: 17rem;
   }
 
   .summer_tag_Sale {
@@ -170,15 +181,19 @@
   .upto_off_logo {
     margin-left: 8%;
   }
+
   .vectorAR {
     width: 30px !important;
   }
+
   .clothingText {
     font-size: 16px;
   }
+
   .Summer_Date2 {
     font-size: 12px;
   }
+
   .BandTitle {
     font-size: 18px;
   }
@@ -188,10 +203,17 @@
   .tag_Img {
     width: 26%;
   }
+
   .blk_friday {
     font-size: 14px;
     width: 50% !important;
     margin-left: 19px;
     margin-top: 19px;
+  }
+}
+
+@media screen and (max-width: 786px) {
+  .lorem_Text_in_Summer_sale {
+    font-size: 13px;
   }
 }

@@ -1,21 +1,25 @@
 .Profile_Main_Box {
   width: 100%;
 }
+
 .css-1rwt2y5-MuiButtonBase-root-MuiButton-root,
 .MuiInputBase-input,
 .MuiSvgIcon-root,
 .css-1w1rijm-MuiButtonBase-root-MuiButton-root:hover {
   font-family: 'Poppins' !important;
 }
+
 .Linked_Account_Div {
   width: 80%;
   margin: auto;
   padding-top: 10px;
   padding-bottom: 5px;
 }
+
 .Linked_Account_Div_P_Text {
   margin-bottom: 2%;
 }
+
 .Account {
   font-style: normal;
   font-weight: 600;
@@ -131,12 +135,14 @@ label {
   border-radius: 10px;
   height: 50px;
 }
+
 .googleButtonText_ {
   color: #fff;
   font-weight: 600;
   margin: 0 !important;
   font-size: 16px;
 }
+
 .Delete {
   font-weight: 600;
   font-size: 18px;
@@ -144,12 +150,14 @@ label {
   margin-right: 8%;
   margin-bottom: -25px !important;
 }
+
 .profile_changes_div {
   width: 80%;
   margin: auto;
   text-align: right;
   margin-top: 7%;
 }
+
 .Save_btn {
   color: white;
   background: rgb(230, 9, 101);
@@ -231,6 +239,7 @@ label {
   font-weight: 500 !important;
   color: #16161e;
 }
+
 .form_Input::placeholder {
   font-size: 20px !important;
   font-weight: 500 !important;
@@ -267,6 +276,7 @@ label {
   line-height: 33px;
   color: #16161e;
 }
+
 .Sign_In_Facebook {
   align-items: center !important;
   padding-left: 20px !important;
@@ -275,13 +285,16 @@ label {
 .Hidden {
   margin-top: -10% !important;
 }
+
 .form-row {
   width: 80%;
   margin: auto;
 }
+
 .phoneDiv {
   margin-top: 4%;
 }
+
 .Profile_Notification_Phone_Number_div {
   display: flex;
   justify-content: space-between;
@@ -289,23 +302,29 @@ label {
   margin: auto;
   padding-right: 3.6%;
 }
+
 .location_div > div > div {
   border-radius: 20px !important;
 }
+
 .Input_Label {
   font-weight: 500 !important;
   font-size: 22px !important;
 }
+
 .location_div {
   height: 578px !important;
 }
+
 .Input_width {
   width: 95% !important;
   margin: auto;
 }
+
 .store_image {
   height: 337px !important;
 }
+
 @media screen and (min-width: 771px) and (max-width: 2582px) {
   .Visible {
     visibility: hidden;
@@ -315,10 +334,17 @@ label {
     visibility: hidden;
   }
 }
+
 @media screen and (min-width: 769px) and (max-width: 1200px) {
+  .User_Name {
+    font-size: 30px !important;
+    white-space: pre;
+  }
+
   .Connected_btn {
     font-size: 15px !important;
   }
+
   .Delete_div,
   .Linked_Account_Text1,
   .Linked_Account_Div,
@@ -326,49 +352,91 @@ label {
   .ProfileBox {
     width: 100%;
   }
+
   .Profile_Text {
     font-size: 24px;
     line-height: 8px;
   }
+
   .Icondesc {
     font-size: 16px;
   }
+
   .address {
     font-size: 20px;
     margin: 0 !important;
   }
+
   .mapBox {
     margin-left: 0% !important;
     width: 80% !important;
     height: 65vh !important;
   }
+
   .Profile_Notification_Phone_Number_div {
     flex-direction: column;
     margin-top: 1rem !important;
     width: 100% !important;
   }
+
   .Notifications_Title {
     font-size: 20px !important;
   }
+
   .Notifications_Sub_Title {
     font-size: 16px !important;
   }
+
   .phoneDiv {
     width: 90%;
     margin: 3% auto;
   }
+
   .Notification_List_heading {
     font-size: 18px !important;
   }
+
+  .form_Input {
+    font-size: 18px !important;
+  }
 }
+
+@media screen and (max-width: 900px) {
+  .Input_Label {
+    font-size: 16px !important;
+  }
+
+  .Chanage_Password_P {
+    font-size: 16px !important;
+  }
+}
+
 @media screen and (max-width: 768px) {
+  .addressDesc {
+    font-size: 13px;
+  }
+
+  .Linked_Account_Title {
+    font-size: 18px;
+  }
+
+  .Linked_Account_Sub_Title {
+    font-size: 14px;
+  }
+
+  .Profile_SideBar_Coloum {
+    width: 16% !important;
+  }
+
   .googleIcon {
     margin-left: 6%;
     height: 100% !important;
   }
+
   .User {
     margin-top: 0;
   }
+
   .prfl_img {
     width: 150px !important;
     height: 150px !important;
@@ -383,9 +451,11 @@ label {
     width: auto;
     margin: 0;
   }
+
   label {
     font-size: 14px !important;
   }
+
   .Hidden {
     display: none;
   }
@@ -409,34 +479,45 @@ label {
     margin: 0% !important;
     margin-top: 3% !important;
   }
+
   .User_Name {
-    font-size: 20px;
+    font-size: 30px !important;
     line-height: 39px;
     margin: 0;
     text-align: center;
+    white-space: pre;
   }
+
   .Member {
     text-align: center;
     font-size: 16px;
+    padding-top: 3%;
   }
+
   .ProfileBox {
     text-align: left;
     width: 100%;
+    margin-left: 11%;
     padding: 0 !important;
   }
+
   .User_Image_div {
     align-items: center !important;
   }
+
   .Linked_Account_Div {
     width: 90%;
   }
+
   .Connected_btn {
     width: 100% !important;
     font-size: 12px !important;
   }
+
   .Delete_div {
     width: 90%;
   }
+
   .Linked_Account_Title_Delete {
     font-size: 16px;
     line-height: 23px;
@@ -444,49 +525,55 @@ label {
     padding-bottom: 0 !important;
     padding-top: 3px !important;
   }
+
   #sidebar .sidebar-header p {
     padding: 0 !important;
   }
+
   .Linked_Account_Text1 {
     width: 90%;
     margin: auto !important;
     padding: 0 !important;
   }
+
   .Linked_Account_Sub_Title {
     padding: 0 !important;
   }
+
   .Delete {
     font-size: 16px;
   }
+
   .address,
   .currentLocation,
   .otherAddresses,
   .Notifications_Title {
-    font-size: 18px !important;
+    font-size: 16px !important;
     padding-top: 10px;
   }
+
   .phoneDiv {
     margin-top: 0;
     width: 90%;
     margin: 3% auto;
   }
-  .currentLocation,
-  .otherAddresses {
-    font-size: 18px !important;
-  }
+
   .Buttonbox button {
     height: 38px;
-    font-size: 12px;
+    font-size: 10px;
     padding: 0px 7px;
   }
+
   .map_img {
     width: 4rem !important;
   }
+
   .mapBox {
     margin-left: 0 !important;
     width: 100% !important;
     width: 80%;
   }
+
   .Profile_Notification_Phone_Number_div {
     flex-direction: column;
     margin-top: 1rem !important;
@@ -497,54 +584,80 @@ label {
     width: 90% !important;
     margin: 0 auto !important;
   }
+
   .location_div {
     margin-bottom: 20px !important;
     height: 55vh !important;
   }
+
   .store_image {
-    height: 16vh !important;
+    height: 30vh !important;
   }
+
   .storeTitle {
     font-size: 20px !important;
+    padding-top: 10%;
   }
+
   .storeAboutUs {
     font-size: 20px !important;
   }
+
   .Input_Label {
     font-size: 16px !important;
   }
+
+  .form_Input {
+    font-size: 14px !important;
+  }
+
+  .Profile_SideBar_Coloum {
+    width: 11% !important;
+  }
+
+  .form_Input::placeholder {
+    font-size: 16px !important;
+  }
 }
+
 @media screen and (max-width: 600px) {
   .Input_width {
     width: 90% !important;
     padding: 0 !important;
   }
+
   .Google_Facebook_text {
     font-size: 10px !important;
   }
+
   .Input_Label {
     margin-top: 5% !important;
     font-size: 16px !important;
   }
+
   .Linked_Account_Sub_Title {
     width: 100% !important;
     font-size: 14px;
     margin: 0;
     padding: 0;
   }
+
   .Linked_Account_Delete {
     font-size: 18px;
     margin: 0;
     width: 100% !important;
   }
+
   .Linked_Account_Title {
     margin: 0;
     font-size: 18px;
     padding: 0 !important;
   }
+
   .form-row {
     margin-top: 0 !important;
   }
+
   .Linked_Account_Text1 {
     margin: auto;
     font-size: 14px;
@@ -562,20 +675,146 @@ label {
     padding: 0 !important;
     font-size: 12px;
   }
+
   .Save_btn {
     font-size: 0.7rem !important;
   }
+
   .Profile_Coloum {
     padding-left: 0 !important;
     padding-right: 0 !important;
   }
-  .Noti_p {
-    font-size: 22px !important;
-  }
+
   .Noti_span {
-    font-size: 16px !important;
+    font-size: 13px !important;
   }
+
   .locationTitle {
     font-size: 25px !important;
+  }
+
+  .Notifications_Button.MuiButton {
+    font-size: 11px !important;
+  }
+
+  .User_Name {
+    font-size: 22px !important;
+    line-height: 39px;
+    margin: 0;
+    text-align: center;
+    white-space: pre;
+  }
+
+  .Profile_SideBar_Coloum {
+    width: 18% !important;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .profile_setting_menu {
+    padding-right: 0 !important;
+    padding-left: 0 !important;
+    margin-right: 0 !important;
+    margin-left: 0 !important;
+  }
+
+  .User_Name {
+    font-size: 20px !important;
+  }
+
+  .Profile_Text1 {
+    font-size: 14px !important;
+  }
+
+  .form_Input {
+    font-size: 11px !important;
+  }
+
+  .Input_Label {
+    margin-top: 2% !important;
+    font-size: 14px !important;
+  }
+
+  .User_Pic {
+    width: 80% !important;
+  }
+
+  .Profile_SideBar_Coloum {
+    width: 18% !important;
+  }
+
+  .UserEdit_icon {
+    bottom: 38%;
+    right: 23%;
+  }
+
+  .form_Input::placeholder {
+    font-size: 14px !important;
+  }
+
+  .Linked_Account_Title {
+    font-size: 15px;
+  }
+
+  .Linked_Account_Sub_Title {
+    font-size: 12px;
+  }
+
+  .Sign_In_Facebook {
+    width: 87% !important;
+    margin-top: 2% !important;
+  }
+
+  .Connected_btn {
+    font-size: 10px !important;
+  }
+
+  .Linked_Account_Text1 {
+    font-size: 12px;
+    padding-top: 5% !important;
+  }
+
+  .Linked_Account_Title_Delete {
+    font-size: 14px;
+  }
+
+  .Delete {
+    font-size: 14px;
+    margin-bottom: -6px !important;
+  }
+
+  .Save_btn {
+    height: 39px !important;
+    padding: 0 14px !important;
+  }
+
+  .address,
+  .currentLocation,
+  .otherAddresses,
+  .Notifications_Title {
+    font-size: 14px !important;
+    padding-top: 12px;
+  }
+
+  .addressDesc {
+    font-size: 12px;
+  }
+
+  .Remove_Title {
+    margin-right: 14%;
+  }
+
+  .map_img {
+    width: 3rem !important;
+    padding-top: 6%;
+  }
+
+  .map p {
+    padding-top: 7%;
+  }
+
+  .edit_icons_set {
+    bottom: 38%;
+    right: 14%;
   }
 }

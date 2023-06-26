@@ -7,37 +7,50 @@
   width: 80%;
   margin: auto;
 }
+
 .termsDescription {
   font-size: 18px;
   color: #a0a0a0;
   margin-bottom: 2rem !important;
 }
+
 .trms_h4 {
   font-weight: 600 !important;
   font-size: 28px !important;
-}
-@media screen and (max-width: 600px) {
-  .salesHeading {
-    font-size: 22px !important;
-  }
-  .trms_h4 {
-    font-size: 18px !important;
-  }
-  .termsDescription {
-    font-size: 14px;
-  }
-}
-@media screen and (max-width: 900px) {
-  .salesHeading {
-    font-size: 25px !important;
-  }
-  .trms_h4 {
-    font-size: 20px !important;
-  }
 }
 
 @media screen and (max-width: 1366px) {
   .trms_h4 {
     font-size: 22px !important;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .trms_h4 {
+    font-size: 18px !important;
+  }
+
+  .termsDescription {
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .trms_h4 {
+    font-size: 18px !important;
+  }
+
+  .termsDescription {
+    font-size: 14px;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .trms_h4 {
+    font-size: 15px !important;
+  }
+
+  .termsDescription {
+    font-size: 12px;
   }
 }

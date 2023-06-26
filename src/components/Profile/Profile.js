@@ -61,7 +61,7 @@ const USerProfile = () => {
 
   return (
     <>
-      <div className="container-fluid">
+      <div className="container-fluid profile_setting_menu">
         <div className="row Profile_Main_Box">
           <div className="col-xl-3 col-lg-3 col-md-3 col-sm-3 col-3  Profile_SideBar_Coloum">
             <Profile_Slidebar />

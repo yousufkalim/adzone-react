@@ -2,15 +2,18 @@
   width: 80%;
   margin: auto;
 }
+
 .storeInformationLeftGrid {
   background: #fafafa;
   border-radius: 0px 0px 15px 15px;
 }
+
 .storeCard {
   border-radius: 20px;
   box-shadow: 0px 3px 12px rgba(140, 138, 138, 0.15);
   border: none;
 }
+
 .storeLogo {
   display: flex;
   justify-content: center;
@@ -18,10 +21,12 @@
   position: relative;
   bottom: 3%;
 }
+
 .storeInformationDiv {
   padding: 2% 5%;
   min-height: 500px;
 }
+
 .storeTitle {
   font-weight: 600;
   font-size: 30px;
@@ -29,6 +34,7 @@
   margin: 0;
   padding: 2% 0 0 4%;
 }
+
 .storeDomain {
   margin: 0;
   font-weight: 500;
@@ -36,32 +42,38 @@
   color: #828282;
   margin-left: 10px;
 }
+
 .storeData {
   display: flex;
   align-items: center;
   margin-bottom: 20px !important;
 }
+
 .saleData {
   margin: 0 0 0 15px;
   font-weight: 500;
   font-size: 24px;
   color: #16161e;
 }
+
 .saleType {
   font-weight: 400;
   font-size: 20px;
   color: #828282;
   margin: 0 0 0 5px;
 }
+
 .aboutUsSection {
   margin-top: 12%;
 }
+
 .AboutUsDetails {
   font-weight: 400;
   font-size: 20px;
   line-height: 30px;
   color: #828282;
 }
+
 .storeAboutUs {
   font-weight: 600 !important;
   font-size: 28px !important;
@@ -69,6 +81,7 @@
   padding-bottom: 10px;
   color: #16161e;
 }
+
 .saleHeading {
   margin: 0;
   font-weight: 500;
@@ -76,20 +89,24 @@
   margin: 1% 0 0% 26px;
   color: #16161e;
 }
+
 .storeDetailLogo {
   width: 160px;
   height: 160px;
   border-radius: 50%;
 }
+
 .seeMore_btn {
   font-size: 20px;
   line-height: 30px;
   color: #e60965;
   cursor: pointer;
 }
+
 .seeMore_btn:hover {
   color: #09b6e6 !important;
 }
+
 .google_map_main {
   width: 80%;
   margin: auto;
@@ -100,85 +117,107 @@
     width: 120px;
     height: 120px;
   }
+
   .saleHeading {
     font-size: 20px;
     margin: 1% 0 0% 9%;
   }
+
   .Loaction_Slider_Main_Div {
-    width: 80%;
-    margin: auto;
+    width: 78%;
+    margin: 5% 11%;
   }
+
   .salesHeading {
     font-size: 25px;
     padding-top: 20px;
   }
+
   .you_May {
     font-size: 21px;
     line-height: 18px;
   }
+
   .AboutUsDetails {
     font-size: 16px;
     line-height: 28px;
   }
+
   .storeData {
     margin-bottom: 10px !important;
   }
+
   .saleData {
     font-size: 18px;
   }
 }
+
 @media screen and (min-width: 569px) and (max-width: 900px) {
   .storeDetailLogo {
     width: 150px;
     height: 150px;
   }
+
   .saleHeading {
     font-size: 20px;
   }
+
   .AboutUsDetails {
     font-size: 18px;
     line-height: 28px;
   }
+
   .locationTitle,
   .you_May {
     font-size: 25px !important;
   }
 }
+
 @media screen and (min-width: 901px) and (max-width: 1200px) {
   .storeTitle {
     font-size: 20px;
   }
+
   .storeDomain {
     font-size: 16px;
   }
+
   .saleData,
   .saleType {
     font-size: 16px;
   }
+
   .storeAboutUs {
     font-size: 20px !important;
     line-height: 30px !important;
   }
+
   .AboutUsDetails {
     font-size: 14px;
     line-height: 22px;
   }
+
   .saleHeading {
     font-size: 18px;
   }
+
   .JunaidJamshaid_Card_Text {
     font-size: 16px !important;
   }
+
   .Pia_Text_with_JunaidJamshaid_Card_Text {
     font-size: 12px;
   }
+
   .UptoText_White {
     font-size: 16px;
     line-height: 15px;
   }
+
   .Card_Date {
     font-size: 12px;
   }
+
   .locationTitle,
   .you_May {
     font-size: 25px !important;
@@ -190,41 +229,130 @@
     flex-basis: 30% !important;
     max-width: 30% !important;
   }
+
   .storeInformationRightGrid {
     flex-basis: 70% !important;
     max-width: 70% !important;
   }
+
   .AboutUsDetails {
     font-size: 16px;
   }
+
   .storeAboutUs {
     font-size: 22px !important;
   }
+
   .saleData {
     font-size: 20px;
   }
+
   .saleType {
     font-size: 18px;
   }
+
   .storeTitle {
     font-size: 26px;
   }
+
   .storeDomain {
     font-size: 18px;
   }
+
   .saleHeading {
     font-size: 24px;
   }
+
   .JunaidJamshaid_Card_Text {
     font-size: 18px;
   }
+
   .Pia_Text_with_JunaidJamshaid_Card_Text {
     font-size: 14px;
   }
+
   .Card_Date {
     font-size: 15px;
   }
+
   .seeMore_btn {
     font-size: 17px;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .storeInformationLeftGrid {
+    flex-basis: 60% !important;
+    max-width: 60% !important;
+    margin-left: 20%;
+  }
+
+  .store_image {
+    height: 39vh !important;
+  }
+
+  .storeDomain {
+    font-size: 16px;
+  }
+
+  .saleData {
+    font-size: 16px;
+  }
+
+  .saleType {
+    font-size: 16px;
+  }
+
+  .AboutUsDetails {
+    font-size: 14px;
+  }
+
+  .seeMore_btn {
+    font-size: 15px;
+  }
+}
+
+@media only screen and (max-width: 500px) {
+  .storeInformationLeftGrid {
+    flex-basis: 70% !important;
+    max-width: 70% !important;
+    margin-left: 15%;
+  }
+
+  .storeDomain {
+    font-size: 14px;
+  }
+
+  .saleData {
+    font-size: 14px;
+  }
+
+  .saleType {
+    font-size: 16px;
+  }
+
+  .AboutUsDetails {
+    font-size: 14px;
+  }
+
+  .seeMore_btn {
+    font-size: 15px;
+  }
+
+  .saleHeading {
+    font-size: 20px;
+    padding-top: 5%;
+  }
+}
+
+@media only screen and (max-width: 350px) {
+  .storeInformationLeftGrid {
+    flex-basis: 80% !important;
+    max-width: 80% !important;
+    margin-left: 10%;
+  }
+
+  .popular_Sales_Description {
+    font-size: 13px;
   }
 }
