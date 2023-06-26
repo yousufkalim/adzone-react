@@ -104,6 +104,8 @@
 
 .footer_Copyrights {
   background-color: #e60965;
+  position: relative;
+  z-index: 105;
 }
 
 .footer_Copyrights_Divider {

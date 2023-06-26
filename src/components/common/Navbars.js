@@ -58,7 +58,7 @@ function Navbars(props) {
   const [lon, setLon] = useState();
   const [open, setOpen] = React.useState(false);
   const [openFavorite, setOpenFavorite] = React.useState(false);
-  const [selected, setSelected] = React.useState('');
+  const [selected, setSelected] = React.useState('All');
   const [updateData, setUpdateData] = useState({
     name: user?.name,
     phone_number: user?.phone_number,

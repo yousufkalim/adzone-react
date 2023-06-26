@@ -17,8 +17,12 @@ const Search_All = () => {
       API('post', `/users/search`, { keyword: search })
         .then(res => {
           console.log('resss', res);
-          setSales(res?.data.ads);
-          setBrands(res?.data.brands);
+          if (res?.data?.ads?.length > 0 || res?.data?.brands?.length > 0) {
+            setSales(res?.data?.ads);
+            setBrands(res?.data?.brands);
+          } else {
+            history.push('/search-404');
+          }
         })
         .catch(err => console.log('errrr', err));
     }
