@@ -7,6 +7,7 @@
 .location_Icons {
   width: 11px;
 }
+
 .allStore {
   padding-left: 0;
   margin: 0 !important;
@@ -93,6 +94,7 @@
     width: 92px;
     height: 384px;
   }
+
   .Loaction_Slider_Main_Div3 {
     width: 80% !important;
     margin: auto;
@@ -107,7 +109,7 @@
   }
 
   .StoreCard_Card {
-    margin-left: -1%;
+    margin-left: 1%;
     width: 85% !important;
   }
 }
@@ -129,9 +131,6 @@
     width: 100% !important;
     margin-left: 1% !important;
   }
-}
-
-@media screen and (max-width: 1071px) {
 }
 
 @media screen and (max-width: 1081px) {

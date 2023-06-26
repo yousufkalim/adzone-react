@@ -3,14 +3,21 @@ import Appbar from '../components/Common/Navbars';
 import SearchAdsHeader from '../components/Search/SearchAdsHeader';
 import Popular_Sales_Cards from '../components/Common/Popular_Sales/Popular_Sales_Cards';
 import API from '../api';
+import { useHistory } from 'react-router-dom';
 
 const SearchAds = () => {
+  const history = useHistory();
+
   const [searchData, setSearchData] = useState([]);
   useEffect(() => {
     if (localStorage.getItem('search')) {
       const search = localStorage.getItem('search');
       API('post', `/users/search`, { keyword: search }).then(res => {
-        setSearchData(res?.data);
+        if (res?.data?.length > 0) {
+          setSearchData(res?.data);
+        } else {
+          history.push('/search-404');
+        }
       });
     }
   }, [localStorage.getItem('search')]);

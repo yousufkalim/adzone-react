@@ -145,7 +145,7 @@ ul.CTAs a {
   margin-top: -10% !important;
 }
 
-@media screen and (max-device-width: 2582px) and (min-device-width: 770px) {
+@media screen and (max-device-width: 2582px) and (min-device-width: 771px) {
   .Visible {
     visibility: hidden;
   }

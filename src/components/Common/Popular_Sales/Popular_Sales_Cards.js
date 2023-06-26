@@ -93,7 +93,7 @@ const Popualar_Sales_Cards = props => {
   return (
     <div
       className={`Popualar_Sales_Cards_Main_Div ${
-        history.location.pathname.includes('/favoritesales') && 'storMargin'
+        history?.location?.pathname.includes('/favoritesales') && 'storMargin'
       }`}>
       <Grid container spacing={2} className="Popualar_Sales_Cards_Div">
         {ads?.map(obj => {
@@ -104,8 +104,8 @@ const Popualar_Sales_Cards = props => {
               md={3}
               lg={2.4}
               onClick={e => {
-                handleDistance(obj);
-                props.getAddDetailById(obj);
+                // handleDistance(obj);
+                props?.getAddDetailById(obj);
               }}
               className="gridddd">
               <div className="salesMain">
@@ -127,12 +127,12 @@ const Popualar_Sales_Cards = props => {
                     <div className="cardHeartIconDiv">
                       <img
                         className="cardHeartIcon"
-                        src={user?.favourites?.ads?.includes(obj._id) ? FillHeart : heartIcon}
+                        src={user?.favourites?.ads?.includes(obj?._id) ? FillHeart : heartIcon}
                         onClick={e => {
                           e.stopPropagation();
-                          user?.favourites?.ads?.includes(obj._id)
-                            ? removeFromFavorite(obj._id)
-                            : addToFavorite(obj._id);
+                          user?.favourites?.ads?.includes(obj?._id)
+                            ? removeFromFavorite(obj?._id)
+                            : addToFavorite(obj?._id);
                         }}
                       />
                     </div>
@@ -148,9 +148,9 @@ const Popualar_Sales_Cards = props => {
                             ).format('DD MMMM')} `}
                           </h2>
                         </div>
-                        <div className="distance">
-                          <img src={obj?.distance} />
-                        </div>
+                        {/* <div className="distance">
+                          <img src={obj?.distance} alt="distance" />
+                        </div> */}
                       </div>
                     </div>
                   </div>

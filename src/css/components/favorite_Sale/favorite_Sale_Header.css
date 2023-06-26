@@ -2,20 +2,24 @@
 .css-yo4kh7-MuiTypography-root {
   font-family: 'Poppins' !important;
 }
+
 .css-7zfzsu-MuiPaper-root-MuiMenu-paper-MuiPaper-root-MuiPopover-paper .MuiAvatar-root {
   width: 50px !important;
   height: 50px !important;
   margin-right: 15px !important;
 }
+
 .favorite_Header_Main {
   text-align: center;
   padding-top: 4%;
 }
+
 .favorite_Header_Heading {
   color: #16161e;
   font-weight: 600;
   font-size: 40px;
 }
+
 .favorite_Header_Line {
   display: inline-block;
   color: #e60965;
@@ -24,51 +28,86 @@
   padding: 0.2%;
   opacity: 1 !important;
 }
+
 .favorite_Header_Description {
   font-weight: 400;
   font-size: 18px;
   color: #828282;
   margin-bottom: 3%;
 }
+
 @media screen and (min-width: 1366px) and (max-width: 1566px) {
   .css-7zfzsu-MuiPaper-root-MuiMenu-paper-MuiPaper-root-MuiPopover-paper {
     width: 24% !important;
     left: 930px !important;
   }
 }
+
 @media screen and (min-width: 1166px) and (max-width: 1366px) {
   .css-7zfzsu-MuiPaper-root-MuiMenu-paper-MuiPaper-root-MuiPopover-paper {
     width: 26% !important;
     left: 800px !important;
   }
 }
+
 @media screen and (min-width: 900px) and (max-width: 1166px) {
   .favorite_Header_Line {
     width: 11%;
   }
+
   .css-7zfzsu-MuiPaper-root-MuiMenu-paper-MuiPaper-root-MuiPopover-paper {
-    width: 30vw !important;
-    left: 60% !important;
+    width: 33vw !important;
+    left: 58% !important;
   }
 }
+
 @media screen and (min-width: 600px) and (max-width: 900px) {
   .favorite_Header_Line {
     width: 20%;
   }
+
   .css-7zfzsu-MuiPaper-root-MuiMenu-paper-MuiPaper-root-MuiPopover-paper {
     width: 40vw !important;
     left: 50% !important;
   }
 }
+
+@media screen and (max-width: 950px) {
+  .css-7zfzsu-MuiPaper-root-MuiMenu-paper-MuiPaper-root-MuiPopover-paper {
+    width: 40vw !important;
+    top: 30% !important;
+    left: 48% !important;
+  }
+
+  .css-6hp17o-MuiList-root-MuiMenu-list {
+    height: 300px !important;
+    overflow-y: scroll !important;
+  }
+
+  .css-6hp17o-MuiList-root-MuiMenu-list::-webkit-scrollbar {
+    display: none !important;
+  }
+}
+
 @media screen and (max-width: 600px) {
   .favorite_Header_Heading {
     font-size: 20px;
   }
+
   .favorite_Header_Description {
     font-size: 14px;
   }
+
   .css-7zfzsu-MuiPaper-root-MuiMenu-paper-MuiPaper-root-MuiPopover-paper {
-    width: 70% !important;
-    left: 20% !important;
+    width: 60% !important;
+    left: 32% !important;
+    top: 27% !important;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .css-7zfzsu-MuiPaper-root-MuiMenu-paper-MuiPaper-root-MuiPopover-paper {
+    width: 82% !important;
+    left: 11% !important;
   }
 }

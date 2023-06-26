@@ -14,9 +14,11 @@
 .address_heading {
   margin: 0 !important;
 }
+
 .MuiAutocomplete-inputRoot {
   border-radius: 10px !important;
 }
+
 label {
   display: flex;
   align-items: center;
@@ -40,12 +42,31 @@ label {
   margin: 0 !important;
 }
 
+@media screen and (max-width: 900px) {
+  .Notifications_Title {
+    font-size: 17px;
+  }
+
+  .Notifications_Sub_Title {
+    font-size: 15px;
+  }
+
+  .Notification_List_heading {
+    font-size: 15px !important;
+  }
+
+  .Notification_List_Sub_heading {
+    font-size: 16px !important;
+  }
+}
+
 @media screen and (max-width: 600px) {
   .Buttonbox {
     width: 100%;
     display: flex;
     justify-content: flex-start;
   }
+
   label {
     width: fit-content;
     margin: 0 !important;
@@ -72,7 +93,7 @@ label {
   .Notification_List_Sub_heading {
     font-style: normal;
     font-weight: 400;
-    font-size: 14px;
+    font-size: 13px !important;
     color: #828282;
   }
 
@@ -84,7 +105,19 @@ label {
 
   .Notifications_Sub_Title {
     font-weight: 500;
-    font-size: 16px;
+    font-size: 13px;
     color: #828282;
+  }
+
+  .container,
+  .container-fluid,
+  .container-lg,
+  .container-md,
+  .container-sm,
+  .container-xl,
+  .container-xxl {
+    width: 100%;
+    padding-left: 0;
+    margin-right: 0;
   }
 }

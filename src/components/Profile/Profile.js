@@ -23,7 +23,7 @@ const USerProfile = () => {
     phone_number: user.phone_number,
     image: user.photo
   });
-
+  console.log('updateData.image', updateData);
   const [updateImage, setUpdateImage] = useState(false);
 
   const handleChange = (name, value) => {
@@ -44,6 +44,7 @@ const USerProfile = () => {
     formdata.append('image', updateData.image);
 
     API('put', `/users/${user._id}`, formdata).then(res => {
+      console.log('res', res?.data?.user);
       localStorage.setItem('user', JSON.stringify(res.data.user));
       window.location.reload();
       // setAllCategories(res.data);
@@ -53,12 +54,14 @@ const USerProfile = () => {
   const removeImgEvent = event => {
     event.target.value = null;
     setUpdateImage(true);
-    setUpdateData({ ...updateData, image: null });
+
+    setUpdateData({ ...updateData, image: '' });
+    setShowButton(true);
   };
 
   return (
     <>
-      <div className="container-fluid">
+      <div className="container-fluid profile_setting_menu">
         <div className="row Profile_Main_Box">
           <div className="col-xl-3 col-lg-3 col-md-3 col-sm-3 col-3  Profile_SideBar_Coloum">
             <Profile_Slidebar />
@@ -111,6 +114,7 @@ const USerProfile = () => {
                               style={{
                                 width: '200px',
                                 borderRadius: '50%',
+                                objectFit: 'cover',
                                 height: '200px'
                               }}
                             />

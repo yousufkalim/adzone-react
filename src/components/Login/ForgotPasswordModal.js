@@ -12,7 +12,7 @@ const style = {
   top: '50%',
   left: '50%',
   transform: 'translate(-50%, -50%)',
-  width: 450,
+  width: 470,
   bgcolor: 'background.paper',
   boxShadow: 24,
   padding: '5px 20px 5px 20px',
@@ -42,6 +42,7 @@ export default function ForgotEmail(props) {
   return (
     <div>
       <Modal
+        className="forgetEmailModel"
         open={props.open}
         onClose={handleClose}
         aria-labelledby="keep-mounted-modal-title"

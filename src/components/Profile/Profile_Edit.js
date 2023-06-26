@@ -28,7 +28,7 @@ const Profile_Edit = () => {
                   <div className="User_Image_div ">
                     <div className="Profile_img_box">
                       <AccountCircleOutlinedIcon className="User_Pic " />
-                      <img className="UserEdit_icon " src={Edit} />
+                      <img className="UserEdit_icon edit_icons_set" src={Edit} />
                       <p className="Remove_Title mt-1">Remove</p>
                     </div>
                   </div>

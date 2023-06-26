@@ -1,9 +1,11 @@
 .navbarModalTextField .MuiOutlinedInput-notchedOutline {
   border: none;
 }
+
 .css-1u3bzj6-MuiFormControl-root-MuiTextField-root {
   width: 100% !important;
 }
+
 .navbarModalTextField {
   display: flex;
   align-items: center;
@@ -15,11 +17,13 @@
   border: none;
   padding: 1%;
 }
+
 .navbarModal span {
   font-weight: 600;
   font-size: 22px;
   color: #16161e;
 }
+
 .navbar_ {
   display: flex;
   align-items: center;
@@ -28,42 +32,51 @@
   width: 80%;
   margin: auto;
 }
+
 .navbarMainDiv {
   border-bottom: 1px solid #cccccc;
 }
+
 .navbarSubDiv {
   display: flex;
   align-items: center;
   justify-content: space-between;
   width: 100%;
 }
+
 .navbar_Logo {
   display: flex;
   align-items: center;
 }
+
 .logo_Text {
   color: #e60965;
   font-size: 20px;
   font-weight: 700;
   padding: 10%;
 }
+
 .locationIcon {
   color: #828282;
   cursor: pointer;
 }
+
 .navigation {
   display: flex;
   align-items: center;
 }
+
 .navigationText {
   padding-left: 9px;
   padding-right: 20px;
 }
+
 .navigationText1 {
   font-size: 11px;
   color: #828282;
   font-family: 'Poppins' !important;
 }
+
 .navigationText2 a {
   font-size: 14px;
   font-weight: 600;
@@ -71,9 +84,11 @@
   white-space: nowrap;
   font-family: 'Poppins' !important;
 }
+
 .navbar-collapse {
   margin-left: 20px;
 }
+
 .navbar_Search_Bar {
   display: flex;
   align-items: center;
@@ -83,11 +98,13 @@
   border-radius: 10px;
   padding: 0.3%;
 }
+
 .navbarSearchBarForm {
   display: flex;
   align-items: center;
   width: 100%;
 }
+
 .navbarFormControlDiv {
   display: flex;
   align-items: center;
@@ -98,22 +115,27 @@
 .dropdown-toggle {
   color: #828282;
 }
+
 .dropdown-toggle:focus {
   color: #e60965;
 }
+
 .navbar_Search_Bar_Field {
   outline: none !important;
   border: none !important;
   background: none !important;
 }
+
 .navbar_Search_Bar_Field:focus {
   outline: none !important;
   box-shadow: none !important;
 }
+
 a[aria-expanded='false']::before,
 a[aria-expanded='true']::before {
   content: '' !important;
 }
+
 .searchIcon {
   color: #828282;
   position: absolute;
@@ -121,10 +143,11 @@ a[aria-expanded='true']::before {
   top: 33%;
   cursor: pointer;
 }
+
 .flag_Link {
   margin-left: 35px;
-  margin-left: auto;
 }
+
 .flag {
   display: flex;
   align-items: center;
@@ -133,32 +156,39 @@ a[aria-expanded='true']::before {
   border: 2px solid #f1f1f1;
   border-radius: 10px;
 }
+
 .pakistan_Flag_Arrow {
   color: #828282;
   cursor: pointer;
 }
+
 .avatar {
   display: flex;
   align-items: center;
   justify-content: space-between;
 }
+
 .avatar_Text1 {
   color: #16161e;
   font-size: 12px;
   font-family: 'Poppins' !important;
 }
+
 .avatar_Text2 {
   font-size: 14px;
   font-weight: 600;
   font-family: 'Poppins' !important;
 }
+
 .avatar_Text2 a {
   color: #16161e;
   text-decoration: none;
 }
+
 .navbar_Slider {
   display: none;
 }
+
 .NavMenuItems {
   font-weight: 500 !important;
   font-size: 16px !important;
@@ -167,77 +197,107 @@ a[aria-expanded='true']::before {
   display: block !important;
   padding: 9px !important;
 }
+
 .NavMenuItems::-webkit-scrollbar {
   width: 0;
 }
+
 .PR_user {
   padding-left: 10px;
 }
+
 .PR_user::-webkit-scrollbar {
   width: 0px;
 }
+
+@media screen and (max-width: 1900px) {
+  .css-7zfzsu-MuiPaper-root-MuiMenu-paper-MuiPaper-root-MuiPopover-paper {
+    width: 20% !important;
+    margin-top: 24px;
+  }
+}
+
 @media screen and (min-width: 1000px) and (max-width: 1200px) {
   .navbar_ {
     padding: 1% 0 !important;
   }
+
   .form-control {
     font-size: 13px !important;
   }
 }
+
 @media screen and (max-width: 1380px) {
+  .searchIcon {
+    top: 25% !important;
+  }
+
+  .navbarFormControlDiv {
+    height: 40px !important;
+  }
+
   .navbar_ {
     padding: 1% 0;
   }
+
   .navbar_Search_Bar {
     width: 54%;
     margin-right: 10px;
   }
-  .salesHeading {
-    font-size: 35px !important;
-  }
+
   .slider_Data {
     font-size: 10px !important;
   }
 }
+
 @media screen and (max-width: 1280px) {
   .navbar_Search_Bar {
     width: 50%;
     margin-right: 10px;
   }
 }
+
 @media screen and (max-width: 1230px) {
   .navbar_Main_Logo {
     width: 13%;
   }
+
   .navigation {
     width: 100%;
   }
+
   .navbar_Search_Bar {
     width: 100%;
   }
+
   .flag {
     width: 20%;
   }
 }
+
 @media screen and (max-width: 1100px) {
   .navbar_ {
     padding: 1% 0;
   }
 }
+
 @media screen and (max-width: 991px) {
   .navigation_Link {
     display: block;
   }
+
   .flag_Link,
   .navigation {
     display: none;
   }
+
   .avatar {
     display: flex;
     align-items: center;
     justify-content: start;
     padding: 2% 0;
   }
+
   .css-7zfzsu-MuiPaper-root-MuiMenu-paper-MuiPaper-root-MuiPopover-paper {
     width: 30% !important;
     left: 500px !important;
@@ -249,9 +309,11 @@ a[aria-expanded='true']::before {
     overflow: hidden;
     overflow-y: scroll;
   }
+
   .list_Items_Navbar {
     padding: 0%;
   }
+
   .list_Items_Navbar a {
     text-decoration: none;
     list-style: none;
@@ -260,21 +322,26 @@ a[aria-expanded='true']::before {
     font-size: 16px;
     line-height: 50px;
   }
+
   .navbar_Search_Bar {
     width: 100%;
     margin-top: 2%;
   }
+
   .navbar_Slider::-webkit-scrollbar {
     width: 5px;
   }
+
   .navbar_Slider::-webkit-scrollbar-track {
     border-radius: 10px;
   }
+
   .navbar_Slider::-webkit-scrollbar-thumb {
     background: #e60965;
     border-radius: 10px;
   }
 }
+
 .pop {
   position: absolute;
   left: 50%;
@@ -284,4 +351,22 @@ a[aria-expanded='true']::before {
   z-index: 99999;
   background-color: white;
   padding: 10px;
+}
+.userEmail_Menu {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+@media screen and (max-width: 768px) {
+  .userEmail_Menu {
+    font-size: 11px !important;
+  }
+
+  .PR_user {
+    padding-left: 0px;
+  }
+
+  .avatar_Text {
+    margin-left: 10%;
+  }
 }

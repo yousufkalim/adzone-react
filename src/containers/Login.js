@@ -8,6 +8,7 @@ import { ReactComponent as GoogleIcon } from '../assets/images/googleIcon.svg';
 import { ReactComponent as FacebookIcon } from '../assets/images/facebookIcon.svg';
 import Logo from '../assets/images/Logo.svg';
 import ConfirmationCodeModal from '../components/Login/confirmationCodeModal';
+import ChhangePassword from '../components/Login/ChangePassword';
 import ForgotPasswordModal from '../components/Login/ForgotPasswordModal';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
@@ -72,24 +73,24 @@ export default function Login() {
 
   const googleSignEvent = async () => {
     window.location.href = 'http://localhost:5000/api/auth/google-login-callback';
-    // await API('get', `/auth/google`).then(res => {});
+    await API('get', `/auth/login-google`).then(res => {});
   };
   const facebookEvent = async () => {
     window.location.href = 'http://localhost:5000/api/auth/facebook-login-callback';
-    // await API('get', `/auth/google`).then(res => {});
+    await API('get', `/auth/login-facebook`).then(res => {});
   };
 
   return (
     <>
       <motion.div animate={{ y: [-1000, 0] }} transition={{ ease: 'easeOut', duration: 1 }}>
-        <Grid container spacing={0} className="mainGrid">
+        <Grid container spacing={0} className="mainGrid ">
           <Grid xs={12} sm={12} md={3.8} style={{ objectFit: 'cover' }}>
             <Link to="/" className="linkDecoration">
               <div className="closeIcon_">
                 <CloseRoundedIcon />
               </div>
             </Link>
-            <div style={{ position: 'relative', height: '100%' }}>
+            <div className="LoginleftLogo" style={{ position: 'relative', height: '100%' }}>
               <img src={Loginleftimg} className="LoginLeftDiv" />
               <img src={LoginLeftBg} alt="" className="login_bg" />
             </div>
@@ -107,7 +108,7 @@ export default function Login() {
                   <div
                     className="googleButton_"
                     //  onClick={handleOpenConfirmationModal}
-                    onClick={() => googleSignEvent()}>
+                    onClick={googleSignEvent}>
                     <div className="GL_icon" style={{ padding: '1%', width: '14%' }}>
                       <GoogleIcon className="googleIcon" />
                     </div>
@@ -116,13 +117,11 @@ export default function Login() {
                         textAlign: 'center',
                         width: '80%'
                       }}>
-                      <p className="googleButtonText" onClick={() => googleSignEvent()}>
-                        Sign in with Google
-                      </p>
+                      <p className="googleButtonText">Sign in with Google</p>
                     </div>
                   </div>
                   <Button
-                    onClick={() => facebookEvent()}
+                    onClick={facebookEvent}
                     variant="contained"
                     startIcon={<FacebookIcon className="facebookIcon" />}
                     className="facebookButton"
@@ -134,7 +133,13 @@ export default function Login() {
                   <div className="empty"></div>
                 </div>
 
-                <div style={{ marginTop: '5%', marginBottom: '10%' }}>
+                <div
+                  style={{
+                    marginTop: '5%',
+                    marginBottom: '10%',
+                    position: 'relative',
+                    zIndex: '5'
+                  }}>
                   <p className="loginFieldTitle">Email</p>
                   <input
                     type="text"
@@ -198,6 +203,7 @@ export default function Login() {
         userInfo={userInfo}
         setOpenConfirmationCode={setOpenConfirmationCode}
       />
+      {/* <ChhangePassword userInfo={userInfo} /> */}
     </>
   );
 }

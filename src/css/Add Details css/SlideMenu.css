@@ -8,10 +8,12 @@
   color: #828282;
   margin-bottom: 0 !important;
 }
+
 .Second_Section_Of_Side_Menu {
   width: 96%;
   margin: auto;
 }
+
 .upTo_off_logo_box {
   align-items: center !important;
   padding: 7px 0 6px 10px;
@@ -45,6 +47,7 @@
 .summer_Box {
   margin-top: 5%;
 }
+
 .summer_center {
   display: flex;
   align-items: center;
@@ -55,24 +58,29 @@
   padding: 1% 1% 1% 2%;
   font-size: 16px;
 }
+
 .trends_Menu {
   width: 20%;
   position: absolute !important;
   top: 5%;
 }
+
 .trends_img {
   width: 100%;
   height: 100%;
   border-radius: 10px;
 }
+
 .celender {
   width: 25px;
   height: 25px !important;
 }
+
 .summer_Menu {
   width: 20%;
   margin-left: 2%;
 }
+
 .Celender_width {
   display: flex !important;
   align-items: center !important;
@@ -85,17 +93,21 @@
   color: #e60965;
   font-style: normal;
 }
+
 .Logo_bandName {
   margin-left: 15px !important;
 }
+
 .logo1 {
   width: 80px;
   height: 80px;
 }
+
 .logo1 > img {
   width: 100%;
   height: 100%;
   border-radius: 50%;
+  object-fit: cover;
 }
 
 .JunaidJamshaid {
@@ -104,7 +116,7 @@
   font-size: 20px;
   line-height: 30px;
   color: #828282;
-  padding: 0 !important ;
+  padding: 0 !important;
   margin: 0 !important;
 
   /* margin-left: 2%;
@@ -186,6 +198,7 @@
   font-size: 12px;
   font-weight: 600;
 }
+
 .Summer_Date {
   color: #828282 !important;
   font-weight: 600 !important;
@@ -194,6 +207,7 @@
   margin-left: 10px !important;
   line-height: 27px;
 }
+
 .Summer_Date2 {
   color: #828282 !important;
   font-weight: 600 !important;
@@ -202,13 +216,16 @@
   margin-left: 10px !important;
   line-height: 27px;
 }
+
 .Upto_and_Date {
   padding-top: 17px;
 }
+
 @media screen and (min-width: 1440px) and (max-width: 1600px) {
   .summer_center {
     width: 21%;
   }
+
   .Side_Menu_PIA_text {
     font-size: 18px;
   }
@@ -220,28 +237,34 @@
     font-size: 14px;
     line-height: 25px;
   }
+
   .blk_friday {
     width: 28% !important;
   }
+
   .side_Menuimg {
     position: relative;
     width: 100% !important;
     top: 7%;
     left: 2%;
   }
+
   .summer_center {
     width: 40%;
   }
+
   .upto_Text {
     font-size: 18px;
     margin-bottom: 0 !important;
     line-height: 42px;
   }
+
   .Summer_Date {
     margin-bottom: 0 !important;
     margin-left: 10px;
     font-size: 15px;
   }
+
   .Side_Menu_PIA_text {
     font-size: 16px;
     line-height: 23px;
@@ -252,9 +275,11 @@
   .Upto_and_Date {
     flex-direction: column;
   }
+
   .Celender_width {
     width: 100% !important;
   }
+
   .trends_Menu {
     width: 30%;
   }
@@ -281,91 +306,122 @@
     width: 28%;
     margin-left: 2%;
   }
+
   .summer_center {
     width: inherit;
   }
+
   .upto_Text {
     font-size: 18px;
     margin-bottom: 0 !important;
     line-height: 32px;
   }
+
   .JunaidJamshaid {
     font-size: 18px;
   }
+
   .Side_Menu_PIA_text {
-    font-size: 16px;
+    font-size: 14px;
   }
+
   .Summer_Date {
     margin-bottom: 0 !important;
     margin-left: 10px;
     font-size: 15px;
   }
+
   .celender {
     width: 10%;
     margin-left: 3%;
   }
+
   .Celender_width {
     display: flex !important;
     align-items: center !important;
     padding: 15px 0 20px 0;
   }
 }
+
 @media screen and (max-width: 600px) {
   .location_Box {
     width: 60px;
   }
+
   .Side_Menu_lorem_text {
     font-size: 16px;
     line-height: 24px;
   }
+
   .Upto_and_Date {
     flex-direction: column;
     padding-top: 0;
   }
+
   .celender {
     width: 10%;
     margin-left: 3%;
   }
+
   .Celender_width {
     display: flex !important;
     align-items: center !important;
     padding: 7px 0 20px 0;
   }
+
   .Summer_Date {
     margin-bottom: 0 !important;
     margin-left: 10px;
     font-size: 15px;
   }
+
   .css-1160xiw-MuiPaper-root-MuiDrawer-paper {
     width: 90%;
   }
+
   .summer_center {
     width: inherit;
     font-size: 14px;
   }
+
   .upto_Text {
     font-size: 18px;
     margin-bottom: 0 !important;
   }
+
   .JunaidJamshaid {
     font-size: 18px;
   }
+
   .Side_Menu_PIA_text {
     font-size: 14px;
     width: 100% !important;
     margin-left: 10px;
   }
+
   .Cancel_Div {
     padding: 12px 0;
     height: 43px;
   }
+
   .Side_Menu_Distance_Image {
     width: 140px;
     bottom: 5;
   }
 }
+
 @media screen and (max-width: 450px) {
   .celender {
     margin-top: -1%;
+  }
+
+  .logo1 {
+    width: 66px;
+    height: 46px;
+  }
+
+  .Side_Menu_lorem_text {
+    font-size: 13px;
+    padding-bottom: 2%;
   }
 }

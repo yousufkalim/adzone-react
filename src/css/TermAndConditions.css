@@ -1,5 +1,5 @@
 .Main_div_Privacy {
-  padding: 1% 10%;
+  padding: 4% 10%;
   background-image: url('../assets/TermsLogo.svg');
   background-size: cover;
   height: auto;
@@ -9,6 +9,7 @@
   background-position: top;
   margin-bottom: 14%;
 }
+
 .TermsAndConditions {
   font-weight: bolder;
   font-size: 48px;
@@ -46,55 +47,67 @@
   color: #828282;
   font-size: 1.5rem;
 }
-@media screen and (max-width: 660px) {
-  .Privacy_Text {
-    width: 95%;
-    font-size: 16px;
-  }
+
+@media screen and (max-width: 1440px) {
   .TermsAndConditions {
-    font-size: 20px;
-    padding-top: 18px;
-    margin: 0 !important;
+    font-size: 26px;
   }
+
+  .Privacy_Text {
+    font-size: 17px;
+  }
+
   .Privacy_headind {
-    font-size: 18px;
+    font-size: 20px;
   }
+
   .Privacy_Sub_headind {
     font-size: 16px;
   }
+}
+
+@media screen and (max-width: 991px) {
+  .Privacy_Sub_headind {
+    font-size: 15px;
+  }
+}
+
+@media screen and (max-width: 786px) {
+  .TermsAndConditions {
+    font-size: 18px !important;
+  }
+
+  .Privacy_Text {
+    width: 94% !important;
+    font-size: 13px;
+  }
+
+  .Privacy_headind {
+    font-size: 15px;
+  }
+
+  .Privacy_Sub_headind {
+    font-size: 13px;
+  }
+}
+
+@media screen and (max-width: 660px) {
+  .Privacy_Text {
+    width: 95%;
+    font-size: 12px;
+  }
+
+  .TermsAndConditions {
+    font-size: 18px;
+    padding-top: 18px;
+    margin: 0 !important;
+  }
+
+  .Privacy_headind {
+    font-size: 14px;
+  }
+
   .navbar_ {
     padding: 1% 0;
-  }
-}
-@media screen and (min-width: 661px) and (max-width: 1040px) {
-  .Privacy_Text {
-    width: 90%;
-    font-size: 16px;
-  }
-  .TermsAndConditions {
-    font-size: 25px;
-  }
-  .Privacy_headind {
-    font-size: 18px;
-  }
-}
-@media screen and (max-width: 1661px) {
-  .TermsAndConditions,
-  .salesHeading {
-    font-size: 30px !important;
-  }
-  .Privacy_Text {
-    font-size: 20px;
-  }
-  .Privacy_headind {
-    font-size: 22px;
-  }
-  .User_Name {
-    font-size: 35px !important;
-    line-height: 50px !important;
-  }
-  .UptoText_White {
-    font-size: 22px;
-    line-height: 30px;
   }
 }

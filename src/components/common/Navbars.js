@@ -58,7 +58,7 @@ function Navbars(props) {
   const [lon, setLon] = useState();
   const [open, setOpen] = React.useState(false);
   const [openFavorite, setOpenFavorite] = React.useState(false);
-  const [selected, setSelected] = React.useState('');
+  const [selected, setSelected] = React.useState('All');
   const [updateData, setUpdateData] = useState({
     name: user?.name,
     phone_number: user?.phone_number,
@@ -131,10 +131,10 @@ function Navbars(props) {
 
   const get_lAt_lang = async () => {
     await API('get', `/address/getArea?lat=${lat}&lng=${lon}`).then(res => {
-      const data = res.data?.address;
+      const data = res?.data?.address;
       setSearchData(data);
 
-      updateUserData(lat, lon, data?.city, data?.area);
+      updateUserData(data?.lat, data?.lon, data?.city, data?.area);
     });
   };
   const updateUserData = async (lat, lng, city, area) => {
@@ -152,7 +152,7 @@ function Navbars(props) {
       current_location: currentLocation
     };
 
-    const getLocations = await API('put', `/users/${user._id}`, newObj);
+    const getLocations = await API('put', `/users/${user?._id}`, newObj);
 
     getLocationUser();
   };
@@ -188,7 +188,7 @@ function Navbars(props) {
                     // label="Set your location"
                   />
                   <div style={{ cursor: 'pointer' }}>
-                    <img onClick={get_lAt_lang} src={currentLocation} />
+                    <img onClick={get_lAt_lang} src={currentLocation} alt="dfsdfs" />
                   </div>
                 </div>
               </div>
@@ -241,7 +241,7 @@ function Navbars(props) {
                       </NavDropdown.Item>
                       <NavDropdown.Item onClick={e => setSelected('Sales')}>Sales</NavDropdown.Item>
                     </NavDropdown>
-                    <img src={Line1} />
+                    <img style={{ height: '35px' }} src={Line1} />
                     <FormControl
                       className="navbar_Search_Bar_Field"
                       type="search"
@@ -265,7 +265,7 @@ function Navbars(props) {
                 </div>
               </div>
               <Nav.Link className="navigation_Link">
-                <div className="avatar">
+                <div className="avatar" onClick={handleClick}>
                   {updateData?.image ? (
                     <>
                       <img
@@ -277,9 +277,9 @@ function Navbars(props) {
                         style={{
                           width: '44px',
                           borderRadius: '50%',
+                          objectFit: 'cover',
                           height: '44px'
                         }}
-                        onClick={handleClick}
                       />
                     </>
                   ) : (
@@ -372,7 +372,7 @@ function Navbars(props) {
             }}
             transformOrigin={{ horizontal: 'right', vertical: 'top' }}
             anchorOrigin={{ horizontal: 'right', vertical: 'bottom' }}>
-            <MenuItem onClick={handleProfile}>
+            <MenuItem className="menuItemData" onClick={handleProfile}>
               {updateData?.image ? (
                 <>
                   <img
@@ -384,7 +384,8 @@ function Navbars(props) {
                     style={{
                       width: '44px',
                       borderRadius: '50%',
-                      height: '44px'
+                      height: '44px',
+                      objectFit: 'cover'
                     }}
                     onClick={handleClick}
                   />
@@ -398,6 +399,7 @@ function Navbars(props) {
                   {user ? user.first_name + ' ' + user.last_name : 'No user'}
                 </p>
                 <p
+                  className="userEmail_Menu"
                   style={{ margin: '0', fontSize: '14px', color: '#828282', paddingBottom: '5px' }}>
                   {user ? user.email : 'No email found'}
                 </p>

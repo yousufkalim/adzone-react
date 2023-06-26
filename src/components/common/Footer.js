@@ -42,11 +42,11 @@ function Footer(props) {
                 </p>
                 <div className="logo_Image">
                   <div className="applePic">
-                    <img src={appleLogo} />
+                    <img src={appleLogo} className="apple_img_footer" />
                   </div>
                   &nbsp;&nbsp;
                   <div className="googlePic">
-                    <img src={googleLogo} />
+                    <img src={googleLogo} className="apple_img_footer" />
                   </div>
                 </div>
               </div>

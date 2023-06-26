@@ -21,7 +21,6 @@ const api = async (method = 'get', uri, body) => {
           // window.location = "/login";
         } else {
           console.log('API Error --------> ', err?.response?.data);
-
           toast.error(
             err?.response?.data?.message?.msg
               ? err?.response?.data?.message?.msg
