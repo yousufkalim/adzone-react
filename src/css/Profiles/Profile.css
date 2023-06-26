@@ -306,7 +306,7 @@ label {
 .store_image {
   height: 337px !important;
 }
-@media screen and (min-width: 768px) and (max-width: 2582px) {
+@media screen and (min-width: 771px) and (max-width: 2582px) {
   .Visible {
     visibility: hidden;
   }

@@ -11,13 +11,16 @@ const Search_All = () => {
   const [brands, setBrands] = useState([]);
   const history = useHistory();
 
+  const search = localStorage.getItem('search');
   useEffect(() => {
     if (localStorage.getItem('search')) {
-      const search = localStorage.getItem('search');
-      API('post', `/users/search`, { keyword: search }).then(res => {
-        setSales(res?.data.ads);
-        setBrands(res?.data.brands);
-      });
+      API('post', `/users/search`, { keyword: search })
+        .then(res => {
+          console.log('resss', res);
+          setSales(res?.data.ads);
+          setBrands(res?.data.brands);
+        })
+        .catch(err => console.log('errrr', err));
     }
   }, [localStorage.getItem('search')]);
 

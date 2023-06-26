@@ -73,22 +73,22 @@ const Popualar_Sales_Cards = props => {
     });
   }, []);
 
-  // const newLocation = async _id => {
-  //   await API('get', `/stores/getOneStore?lat=${lat}&lng=${long}&brand=${_id}`)
-  //     .then(res => {
-  //       console.log(res, 'gerResponse');
-  //       props.setDistance(res?.data?.resp);
-  //       console.log(res?.data?.resp, 'res?.data?.resp');
-  //     })
-  //     .catch(err => {
-  //       console.log(err);
-  //     });
-  // };
+  const newLocation = async _id => {
+    await API('get', `/stores/getOneStore?lat=${lat}&lng=${long}&brand=${_id}`)
+      .then(res => {
+        console.log(res, 'gerResponse');
+        props.setDistance(res?.data?.resp);
+        console.log(res?.data?.resp, 'res?.data?.resp');
+      })
+      .catch(err => {
+        console.log(err);
+      });
+  };
 
-  // const handleDistance = item => {
-  //   console.log('brand id is', item?.brand?._id);
-  //   newLocation(item?.brand?._id);
-  // };
+  const handleDistance = item => {
+    console.log('brand id is', item?.brand?._id);
+    newLocation(item?.brand?._id);
+  };
 
   return (
     <div

@@ -11,26 +11,28 @@ function TrendingUpToOff(props) {
   useEffect(() => {
     navigator.geolocation.getCurrentPosition(postion => {
       if (props?.addDetail?.brand?._id) {
-        // newLocation(postion.coords.latitude, postion.coords.longitude);
+        newLocation(postion.coords.latitude, postion.coords.longitude);
       }
     });
   }, [props?.addDetail?.brand]);
 
-  // const newLocation = async (lat, long) => {
-  //   const _id = props?.addDetail?.brand?._id;
-  //   await API('get', `/stores/getOneStore?lat=${lat}&lng=${long}&brand=${_id}`)
-  //     .then(res => {
-  //       setDistance(res?.data?.resp?.distance);
-  //     })
-  //     .catch(err => {
-  //       console.log(err);
-  //     });
-  // };
+  const newLocation = (lat, long) => {
+    const _id = props?.addDetail?.brand?._id;
+    console.log('Store api');
 
-  // const handleDistance = item => {
-  //   console.log('brand id is', item?.brand?._id);
-  //   newLocation(item?.brand?._id);
-  // };
+    API('get', `/stores/getOneStore?lat=${lat}&lng=${long}&brand=${_id}`)
+      .then(res => {
+        setDistance(res?.data?.resp?.distance);
+      })
+      .catch(err => {
+        console.log('New Error', err);
+      });
+  };
+
+  const handleDistance = item => {
+    console.log('brand id is', item?.brand?._id);
+    newLocation(item?.brand?._id);
+  };
 
   return (
     <>

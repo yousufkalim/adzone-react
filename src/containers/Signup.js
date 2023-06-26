@@ -61,6 +61,9 @@ export default function Signup() {
   const googleSignEvent = async () => {
     window.location.href = 'http://localhost:5000/api/auth/google-login-callback';
   };
+  const facebookEvent = async () => {
+    window.location.href = 'http://localhost:5000/api/auth/facebook-login-callback';
+  };
 
   return (
     <>
@@ -82,7 +85,8 @@ export default function Signup() {
             <div style={{ display: 'flex', marginTop: '2%' }}>
               <div
                 // onClick={handleOpenConfirmationModal}
-                className="googleButton_">
+                className="googleButton_"
+                onClick={() => googleSignEvent()}>
                 <div className="GL_icon" style={{ padding: '1%', width: '14%' }}>
                   <GoogleIcon className="googleIcon" />
                 </div>
@@ -91,15 +95,14 @@ export default function Signup() {
                     textAlign: 'center',
                     width: '80%'
                   }}>
-                  <p className="googleButtonText" onClick={() => googleSignEvent()}>
-                    Sign up with Google
-                  </p>
+                  <p className="googleButtonText">Sign up with Google</p>
                 </div>
               </div>
               <Button
                 variant="contained"
                 startIcon={<FacebookIcon className="facebookIcon" />}
                 className="facebookButton"
+                onClick={facebookEvent}
               />
             </div>
             <div style={{ display: 'flex' }}>

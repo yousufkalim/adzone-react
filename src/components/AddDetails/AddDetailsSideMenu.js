@@ -13,38 +13,38 @@ import { useParams } from 'react-router-dom';
 
 export default function TemporaryDrawer(props) {
   const { setState, state } = props;
-  // const [lat, setLat] = useState();
-  // const [long, setLong] = useState();
-  // const [distance, setDistance] = useState('');
-  // console.log(distance, 'distance55555');
+  const [lat, setLat] = useState();
+  const [long, setLong] = useState();
+  const [distance, setDistance] = useState('');
+  console.log(distance, 'distance55555');
   const history = useHistory();
   const Navigate = _id => {
     history.push(`/adddetails/${_id}`);
   };
   const { id } = useParams();
-  // useEffect(() => {
-  //   navigator.geolocation.getCurrentPosition(postion => {
-  //     setLat(postion.coords.latitude);
-  //     setLong(postion.coords.longitude);
-  //   });
-  // }, []);
+  useEffect(() => {
+    navigator.geolocation.getCurrentPosition(postion => {
+      setLat(postion.coords.latitude);
+      setLong(postion.coords.longitude);
+    });
+  }, []);
 
-  // const newLocation = async _id => {
-  //   await API('get', `/stores/getOneStore?lat=${lat}&lng=${long}&brand=${_id}`)
-  //     .then(res => {
-  //       console.log(res, 'gerResponse');
-  //       setDistance(res?.data?.resp);
-  //       console.log(res?.data?.resp, 'res?.data?.resp');
-  //     })
-  //     .catch(err => {
-  //       console.log(err);
-  //     });
-  // };
+  const newLocation = async _id => {
+    await API('get', `/stores/getOneStore?lat=${lat}&lng=${long}&brand=${_id}`)
+      .then(res => {
+        console.log(res, 'gerResponse');
+        setDistance(res?.data?.resp);
+        console.log(res?.data?.resp, 'res?.data?.resp');
+      })
+      .catch(err => {
+        console.log(err);
+      });
+  };
 
-  // const handleDistance = item => {
-  //   console.log('brand id is', item?.brand?._id);
-  //   newLocation(item?.brand?._id);
-  // };
+  const handleDistance = item => {
+    console.log('brand id is', item?.brand?._id);
+    newLocation(item?.brand?._id);
+  };
 
   const list = anchor => (
     <Box sx={{ marginTop: '1px' }} role="presentation">
