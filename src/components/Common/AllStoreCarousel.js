@@ -44,7 +44,7 @@ const Sliderlocation = props => {
   const history = useHistory();
   const Navigate = _id => {
     history.push(`/storedetail/${_id}`);
-    window.location.reload();
+    // window.location.reload();
   };
 
   return (

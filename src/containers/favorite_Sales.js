@@ -32,7 +32,7 @@ function Favorite_Sales(props) {
       <Appbar />
       <Favorite_Sale_Header />
       <div className="cardsPaddingCss">
-        <Popular_Sales_Cards getAddDetailById={Navigate} data={favoriteSales} />
+        <Popular_Sales_Cards handleNavigate={Navigate} data={favoriteSales} />
       </div>
       <Footer />
     </div>

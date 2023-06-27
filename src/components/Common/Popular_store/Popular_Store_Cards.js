@@ -39,7 +39,7 @@ const Popualar_Store_Cards = props => {
   const history = useHistory();
   const Navigate = _id => {
     history.push(`/storedetail/${_id}`);
-    window.location.reload();
+    // window.location.reload();
   };
   const addToFavorite = _id => {
     API('put', `/users/Addtofavourite/${user._id}`, { favid: _id }).then(res => {
