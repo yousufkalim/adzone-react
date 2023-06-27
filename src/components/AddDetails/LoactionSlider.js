@@ -5,9 +5,16 @@ import hearticon from '../../assets/Hearticon.svg';
 import Vectorlocation from '../../assets/Vectorlocation.svg';
 import moment from 'moment';
 import { mediaUrl } from '../../config';
+import { useHistory } from 'react-router-dom';
 
 const Sliderlocation = props => {
   const ref = React.useRef();
+
+  const history = useHistory();
+  const Navigate = _id => {
+    history.push(`/adddetails/${_id}`);
+    window.location.reload();
+  };
 
   const responsive = {
     superLargeDesktop: {
@@ -27,6 +34,7 @@ const Sliderlocation = props => {
       items: 1
     }
   };
+
   return (
     <>
       <div className="container-fluid mt-5 p-0">
@@ -48,7 +56,9 @@ const Sliderlocation = props => {
               // autoPlay={true}
               className="py-3">
               {props?.data?.map(obj => (
-                <div className="container Location_sliderMoving_div  ">
+                <div
+                  className="container Location_sliderMoving_div  "
+                  onClick={() => Navigate(obj?._id)}>
                   <div className="card ">
                     <div className="Loaction_slider_Image_Box">
                       <div

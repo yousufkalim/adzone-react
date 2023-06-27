@@ -5,6 +5,7 @@ import junaidJamshed from '../../assets/headerImages/junaidJamshed.svg';
 import AquaImg from '../../assets/headerImages/AquaImg.svg';
 import ChampImg from '../../assets/headerImages/ChampImg.svg';
 import HmImg from '../../assets/headerImages/HmImg.svg';
+import { useRef } from 'react';
 
 const subdata = [
   {
@@ -57,6 +58,8 @@ const Slider = props => {
       items: 3
     }
   };
+  const carouselRef = useRef(null);
+
   return (
     <>
       <div className="carousel_Slider">
@@ -70,7 +73,10 @@ const Slider = props => {
               infinite={true}
               // arrows={true}
               // renderArrowNext={true}
-              // autoPlay={true}
+              autoPlay={true}
+              autoPlaySpeed={1000}
+              customTransition="transform 500ms ease-in-out"
+              ref={carouselRef}
               className="sliderCarousal">
               {subdata.map(obj => (
                 <div className="main_Slider">

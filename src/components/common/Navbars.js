@@ -91,6 +91,13 @@ function Navbars(props) {
       history.push('/searchstores');
     }
   };
+  const enterSearchkey = e => {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      Search();
+    }
+  };
+
   const handleClickLogo = async () => {
     history.push('/');
   };
@@ -251,6 +258,7 @@ function Navbars(props) {
                       onChange={e => {
                         setSearch(e.target.value);
                       }}
+                      onKeyDown={enterSearchkey}
                     />
                     <SearchIcon className="searchIcon nav1" onClick={Search} />
                   </div>

@@ -131,6 +131,9 @@
 .vectorAR {
   cursor: pointer;
 }
+.vector_hide {
+  display: none !important;
+}
 
 @media screen and (max-width: 1200px) {
   .upto_50 {

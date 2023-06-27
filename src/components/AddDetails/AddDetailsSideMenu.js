@@ -130,7 +130,7 @@ export default function TemporaryDrawer(props) {
           </div>
           <img
             src={Addetails[1].VEctorarrow}
-            className="img-fluid vectorAR"
+            className="img-fluid vectorAR "
             alt="..."
             onClick={() => {
               // handleDistance(id);

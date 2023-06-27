@@ -146,6 +146,7 @@ a[aria-expanded='true']::before {
 
 .flag_Link {
   margin-left: 35px;
+  display: none !important;
 }
 
 .flag {

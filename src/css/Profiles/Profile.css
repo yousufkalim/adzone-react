@@ -14,6 +14,10 @@
   margin: auto;
   padding-top: 10px;
   padding-bottom: 5px;
+  display: none !important ;
+}
+.Linked_Account_Line {
+  display: none !important;
 }
 
 .Linked_Account_Div_P_Text {

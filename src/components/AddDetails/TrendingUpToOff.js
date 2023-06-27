@@ -105,7 +105,11 @@ function TrendingUpToOff(props) {
                   </p>
                 </p>
               </div>
-              <img src={Perbar[1]?.VEctorarrow} className="img-fluid vectorAR  " alt="..." />
+              <img
+                src={Perbar[1]?.VEctorarrow}
+                className="img-fluid vectorAR vector_hide "
+                alt="..."
+              />
             </div>
           </div>
         </div>

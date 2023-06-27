@@ -105,7 +105,7 @@ const Popualar_Sales_Cards = props => {
               lg={2.4}
               onClick={e => {
                 // handleDistance(obj);
-                props?.getAddDetailById(obj);
+                props?.getAddDetailById(obj._id);
               }}
               className="gridddd">
               <div className="salesMain">

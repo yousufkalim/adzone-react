@@ -193,7 +193,7 @@ const USerProfile = () => {
                 </div>
               </div>
             </div>
-            <hr style={{ width: '95%' }} />
+            <hr className="Linked_Account_Line" style={{ width: '95%' }} />
             <div className="Linked_Account_Div">
               <div className="Linked_Account_Div_P_Text ">
                 <p className=" container Linked_Account_Title">Linked Account</p>

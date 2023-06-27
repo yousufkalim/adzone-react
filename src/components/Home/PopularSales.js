@@ -9,16 +9,28 @@ function PopularSales(props) {
           <h1 className="popular_Sales_Heading">Sales For You</h1>
         </>
       ) : (
+        <>{/* <h1 className="popular_Sales_Heading">Popular Sales</h1> */}</>
+      )}
+      {user ? (
         <>
-          <h1 className="popular_Sales_Heading">Popular Sales</h1>
+          <hr className="popular_Sales_Line" />
+          <p className="popular_Sales_Description">
+            Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+            <br />
+            Lorem Ipsum has been the industry's standard dummy text.
+          </p>
+        </>
+      ) : (
+        <>
+          {/* <hr className="popular_Sales_Line" />
+          <p className="popular_Sales_Description">
+            Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+            <br />
+            Lorem Ipsum has been the industry's standard dummy text.
+          </p> */}
         </>
       )}
-      <hr className="popular_Sales_Line" />
-      <p className="popular_Sales_Description">
-        Lorem Ipsum is simply dummy text of the printing and typesetting industry.
-        <br />
-        Lorem Ipsum has been the industry's standard dummy text.
-      </p>
+
       {user ? (
         <>
           <Popualar_Sales_Cards
@@ -35,13 +47,13 @@ function PopularSales(props) {
         </>
       ) : (
         <>
-          <Popualar_Sales_Cards
+          {/* <Popualar_Sales_Cards
             setDistance={props.setDistance}
             distance={props.distance}
             data={props.getTrendingAds}
             setState={props.setState}
             getAddDetailById={props.getAddDetailById}
-          />
+          /> */}
         </>
       )}
     </div>

@@ -7,6 +7,7 @@ import { mediaUrl } from '../../config';
 import Carousel from 'react-multi-carousel';
 import 'react-multi-carousel/lib/styles.css';
 import Drawer from '@mui/material/Drawer';
+import { useHistory } from 'react-router-dom';
 
 const Sliderlocation = props => {
   const ref = React.useRef();
@@ -40,6 +41,12 @@ const Sliderlocation = props => {
     }
   };
 
+  const history = useHistory();
+  const Navigate = _id => {
+    history.push(`/storedetail/${_id}`);
+    window.location.reload();
+  };
+
   return (
     <>
       <div className="container-fluid  mt-5 allStore">
@@ -63,6 +70,7 @@ const Sliderlocation = props => {
                       {obj?.data?.map(item => {
                         return (
                           <div
+                            onClick={() => Navigate(item?._id)}
                             className="container Store_Slider_one border-danger"
                             style={{ paddingLeft: '0' }}>
                             <div
