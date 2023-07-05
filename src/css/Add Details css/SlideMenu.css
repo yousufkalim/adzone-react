@@ -16,7 +16,7 @@
 
 .upTo_off_logo_box {
   align-items: center !important;
-  padding: 7px 0 6px 10px;
+  padding: 7px 0 6px 1px;
 }
 
 .css-1160xiw-MuiPaper-root-MuiDrawer-paper {
@@ -123,20 +123,21 @@
   margin-top: 1%; */
 }
 
-.clothing {
+/* .clothing {
   font-weight: 500;
   font-size: 18px;
   line-height: 27px;
   color: #828282;
   margin-left: 1%;
   margin-top: -4%;
-}
+} */
 
+/* 
 .clothing_Div {
   margin-left: 10%;
   margin-top: -4%;
   width: 75%;
-}
+} */
 
 .Side_Menu_lorem_text {
   font-style: normal;
@@ -179,10 +180,10 @@
   margin-left: 10px;
 }
 
-.Side_Menu_Clothing_Icon {
+/* .Side_Menu_Clothing_Icon {
   margin-left: 12%;
   margin-top: -6%;
-}
+} */
 
 .Side_Menu_Distance_Image {
   position: absolute;

@@ -315,7 +315,7 @@
   }
 }
 
-@media screen and (min-width: 901px) and (max-width: 1201px) {
+@media screen and (min-width: 900px) and (max-width: 1201px) {
   .GL_icon {
     width: 20% !important;
     height: 100%;
@@ -375,6 +375,7 @@
   .forgetEmailModel .css-1a6kvw {
     width: 92% !important;
   }
+
   .modalInput {
     width: 100%;
   }
