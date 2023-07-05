@@ -66,7 +66,11 @@ function Choose_Interest(props) {
     return (
       <div
         className="carousel-button-group"
-        style={{ position: 'absolute', right: '5%', top: '23%' }}>
+        style={{
+          position: 'absolute',
+          right: '5%',
+          top: '23%'
+        }}>
         {currentSlide === 4 ? (
           <>
             <Fab

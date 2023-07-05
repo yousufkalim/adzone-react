@@ -4,12 +4,14 @@
   margin: auto;
   padding-top: 70px;
 }
+
 .popular_Sales_Heading {
   color: #16161e;
   font-weight: 600;
   font-size: 40px;
   line-height: 25px !important;
 }
+
 .popular_Sales_Line {
   display: inline-block;
   color: #e60965;
@@ -18,37 +20,45 @@
   padding: 0.2%;
   opacity: 1;
 }
+
 .popular_Sales_Description {
   font-size: 18px;
   font-weight: 400;
   color: #828282;
   margin-bottom: 4%;
 }
+
 .load_More_Sales_Icon {
   color: #e60965;
   cursor: pointer;
 }
+
 .load_More_Sales {
   font-weight: 500;
   font-size: 20px;
 }
+
 .load_More_Sales a {
   color: #e60965;
 }
+
 @media screen and (max-width: 1366px) {
   .popular_Sales_Line {
     width: 11%;
   }
+
   .popular_Sales_Heading,
   .popular_Store_Heading {
     font-size: 30px !important;
     line-height: 8px !important;
   }
 }
+
 @media screen and (max-width: 900px) {
   .popular_Sales_Line {
     width: 20%;
   }
+
   .popular_Sales_Heading,
   .popular_Store_Heading {
     font-size: 20px !important;
@@ -59,16 +69,20 @@
     padding-top: 40px;
   }
 }
+
 @media screen and (max-width: 600px) {
   .popular_Sales_Heading {
     font-size: 20px !important;
   }
+
   .popular_Sales_Desc {
     font-size: 14px;
   }
+
   .popular_Sales_Main {
     padding-top: 35px;
   }
+
   .popular_Sales_Description {
     font-size: 16px;
   }

@@ -14,14 +14,19 @@
   margin: auto;
   padding-top: 10px;
   padding-bottom: 5px;
-  display: none !important ;
+  display: none !important;
 }
+
 .Linked_Account_Line {
   display: none !important;
 }
 
 .Linked_Account_Div_P_Text {
   margin-bottom: 2%;
+}
+
+.Linked_Account_Div_P_Text p {
+  margin-bottom: 0.5%;
 }
 
 .Account {
@@ -50,8 +55,7 @@
   font-weight: 400;
   font-size: 20px;
   color: #5e5c5f;
-  margin-top: -7% !important;
-  line-height: 50px !important;
+  line-height: 0px !important;
 }
 
 .col-6 {
@@ -65,7 +69,6 @@
   display: flex;
   flex-direction: column;
   align-items: end !important;
-  margin-left: -5%;
 }
 
 .User_Pic {
@@ -117,7 +120,7 @@ label {
   font-style: normal;
   font-weight: 400;
   font-size: 18px;
-  margin-top: -1%;
+  margin-top: 0%;
   color: #828282;
   width: 80%;
 }
@@ -152,7 +155,7 @@ label {
   font-size: 18px;
   color: #e60965;
   margin-right: 8%;
-  margin-bottom: -25px !important;
+  margin-top: 25px;
 }
 
 .profile_changes_div {
@@ -187,10 +190,6 @@ label {
   font-size: 18px !important;
 }
 
-.Hidden {
-  margin-top: -10% !important;
-}
-
 .col-6 {
   display: flex;
   justify-content: center;
@@ -205,7 +204,7 @@ label {
 .UserEdit_icon {
   position: absolute;
   bottom: 32%;
-  right: 8%;
+  right: 0%;
   cursor: pointer;
 }
 
@@ -268,7 +267,6 @@ label {
   font-style: normal;
   font-weight: 400;
   font-size: 18px;
-  margin-top: -1%;
   color: #828282;
 }
 
@@ -286,9 +284,9 @@ label {
   padding-left: 20px !important;
 }
 
-.Hidden {
+/* .Hidden {
   margin-top: -10% !important;
-}
+} */
 
 .form-row {
   width: 80%;
@@ -428,10 +426,6 @@ label {
     font-size: 14px;
   }
 
-  .Profile_SideBar_Coloum {
-    width: 16% !important;
-  }
-
   .googleIcon {
     margin-left: 6%;
     height: 100% !important;
@@ -501,12 +495,12 @@ label {
   .ProfileBox {
     text-align: left;
     width: 100%;
-    margin-left: 11%;
+    margin-left: 4%;
     padding: 0 !important;
   }
 
   .User_Image_div {
-    align-items: center !important;
+    margin-right: 40%;
   }
 
   .Linked_Account_Div {
@@ -715,6 +709,12 @@ label {
 }
 
 @media screen and (max-width: 400px) {
+  .User_Image_div {
+    margin-right: 29%;
+    margin-top: 5;
+    margin-top: 6%;
+  }
+
   .profile_setting_menu {
     padding-right: 0 !important;
     padding-left: 0 !important;
@@ -748,8 +748,8 @@ label {
   }
 
   .UserEdit_icon {
-    bottom: 38%;
-    right: 23%;
+    bottom: 27%;
+    right: 0%;
   }
 
   .form_Input::placeholder {
@@ -784,7 +784,7 @@ label {
 
   .Delete {
     font-size: 14px;
-    margin-bottom: -6px !important;
+    /* margin-bottom: -6px !important; */
   }
 
   .Save_btn {

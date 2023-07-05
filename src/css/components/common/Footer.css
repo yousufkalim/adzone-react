@@ -57,9 +57,12 @@
   color: #fafafa;
   font-weight: 400;
   font-size: 18px;
-  margin-left: -2rem;
   cursor: pointer;
   opacity: 0.8;
+}
+
+.footer_Text_Focus ul {
+  padding-left: 0rem !important;
 }
 
 .footer_Text_Contact_Information h2 {
@@ -183,7 +186,7 @@
   }
 
   .footer_Text_Contact_Information p {
-    font-size: 15px !important;
+    font-size: 15px;
   }
 
   .footer_Text_Privacy_Policy li {
@@ -262,7 +265,6 @@
 
   .footer_Text_Focus li {
     font-size: 16px;
-    margin-left: -2rem;
   }
 
   .footer_Text_Contact_Information h2 {
@@ -329,7 +331,6 @@
 
   .footer_Text_Focus li {
     font-size: 14px;
-    margin-left: -2rem;
   }
 
   .footer_Text_Contact_Information h2 {
@@ -374,7 +375,7 @@
 
   .footer_Logo {
     width: 8%;
-    margin-top: -3%;
+    margin-bottom: 3%;
   }
 
   .footer_Text_Adzone h1 {
@@ -388,7 +389,6 @@
 
   .footer_Text_Focus li {
     font-size: 12px;
-    margin-left: -2rem;
   }
 
   .footer_Text_Adzone p {
