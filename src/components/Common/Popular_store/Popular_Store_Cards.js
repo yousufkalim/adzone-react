@@ -1,3 +1,5 @@
+/* eslint-disable no-unused-vars */
+/* eslint-disable jsx-a11y/alt-text */
 import React, { useState, useEffect } from 'react';
 import { styled } from '@mui/material/styles';
 import Paper from '@mui/material/Paper';
@@ -39,7 +41,7 @@ const Popualar_Store_Cards = props => {
   const history = useHistory();
   const Navigate = _id => {
     history.push(`/storedetail/${_id}`);
-    // window.location.reload();
+    window.location.reload();
   };
   const addToFavorite = _id => {
     API('put', `/users/Addtofavourite/${user._id}`, { favid: _id }).then(res => {

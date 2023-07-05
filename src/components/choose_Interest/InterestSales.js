@@ -70,7 +70,7 @@ const InterestSales = props => {
                         <span>{obj.name}</span>
                       </div>
                     </div>
-                    <div className="checkIcon">
+                    <div className="checkIcon checkIcon_interest">
                       {props.saleId?.includes(obj._id) ? (
                         <>
                           <img src={Tick} />

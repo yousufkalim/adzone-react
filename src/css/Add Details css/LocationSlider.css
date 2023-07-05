@@ -92,6 +92,7 @@
   border: none;
   width: 100%;
   height: 32%;
+  cursor: pointer;
 }
 
 .Loaction_slider_Image_Box {

@@ -74,7 +74,7 @@ const StoreCompanies = props => {
                         <span>{obj.name}</span>
                       </div>
                     </div>
-                    <div className="checkIcon">
+                    <div className="checkIcon checkIcon_store">
                       {props.brandId?.includes(obj._id) ? (
                         <>
                           <img src={Tick} />

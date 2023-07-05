@@ -162,6 +162,18 @@
     height: 43px !important;
   }
 
+  .checkIcon_categories {
+    margin-top: -45%;
+    margin-left: 4%;
+  }
+  .checkIcon_interest {
+    margin-top: -28%;
+    margin-left: 4%;
+  }
+  .checkIcon_store {
+    margin-top: -28%;
+    margin-left: 2%;
+  }
   .mainDiv {
     height: 70vh;
     overflow-y: scroll;
@@ -239,10 +251,10 @@
     width: 6%;
   }
 
-  .checkIcon {
+  /* .checkIcon {
     margin-top: -27%;
     margin-left: 21%;
-  }
+  } */
 }
 
 @media screen and (max-width: 480px) {
@@ -266,10 +278,10 @@
     margin-top: -13%;
   }
 
-  .checkIcon {
+  /* .checkIcon {
     margin-top: -27%;
     margin-left: 19%;
-  }
+  } */
 
   .css-mm42gz-MuiButtonBase-root-MuiFab-root {
     width: 48px !important;
