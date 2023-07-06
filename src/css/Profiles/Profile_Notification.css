@@ -56,7 +56,7 @@ label {
   }
 
   .Profile_SideBar_Coloum {
-    width: 16% !important;
+    width: 22% !important;
   }
 
   .Form_Input_Password ::placeholder {
@@ -70,7 +70,7 @@ label {
 
   .Icondesc {
     font-size: 18px;
-    padding-left: 6% !important;
+    /* padding-left: 6% !important; */
   }
 
   .Notifications_Title {

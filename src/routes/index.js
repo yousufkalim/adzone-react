@@ -30,6 +30,7 @@ import ProfileNotifications from '../containers/ProfileNotifications.js';
 import { toast } from 'react-toastify';
 import { baseUrl } from '../config.js';
 import axios from 'axios';
+import TrendingCard from '../components/TrendingCard/TrendingCard.js';
 
 const queryParams = new URLSearchParams(window.location.search);
 const SignupByGoogle = queryParams.get('SignupByGoogle');
@@ -113,6 +114,8 @@ const Index = () => {
       <Route exact path="/" component={Home} />
       <Route exact path="/adddetails/:id" component={Ad_details} />
       <Route exact path="/summersales" component={summer_Sale} />
+      <Route exact path="/trendingCard" component={TrendingCard} />
+
       <Route exact path="/favoritesales" component={favorite_Sales} />
       <Route exact path="/favoritestores" component={favorite_Stores} />
       <Route exact path="/searchads" component={SearchAds} />

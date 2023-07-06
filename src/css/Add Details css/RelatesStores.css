@@ -41,8 +41,8 @@
 /* ------------------------------------------ */
 
 .Store_Carousel {
-  width: 92% !important;
-  margin-left: 8% !important;
+  width: 100% !important;
+  /* margin-left: 8% !important; */
 }
 
 @media screen and (max-device-width: 832px) and (min-device-width: 300px) {

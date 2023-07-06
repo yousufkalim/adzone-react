@@ -21,6 +21,9 @@
   width: 50%;
   padding-top: 1%;
 }
+.salesMainDiv {
+  margin-left: 5%;
+}
 
 @media screen and (max-width: 1366px) {
   .salesHeading {

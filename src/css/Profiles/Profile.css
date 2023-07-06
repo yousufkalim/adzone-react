@@ -740,7 +740,9 @@ label {
   }
 
   .User_Pic {
+    margin-left: 20px !important;
     width: 80% !important;
+    height: 100% !important;
   }
 
   .Profile_SideBar_Coloum {

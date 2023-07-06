@@ -54,7 +54,9 @@ const Sliderlocation = props => {
           {props?.data?.map(obj => {
             return (
               <div className="col">
-                <p className="you_May" style={{ paddingLeft: '2%', textTransform: 'capitalize' }}>
+                <p
+                  className="you_May you_May_Store"
+                  style={{ paddingLeft: '2%', textTransform: 'capitalize' }}>
                   {obj._id}
                 </p>
                 <div>

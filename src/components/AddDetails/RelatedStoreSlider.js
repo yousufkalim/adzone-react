@@ -37,8 +37,8 @@ const Sliderlocation = props => {
     <>
       <div className="container-fluid  mt-5 store_setting_850">
         <div className="row">
-          <div className="col">
-            <p className="you_May">{props.heading}</p>
+          <div className="col col_search_store">
+            <p className="you_May ">{props.heading}</p>
           </div>
         </div>
       </div>

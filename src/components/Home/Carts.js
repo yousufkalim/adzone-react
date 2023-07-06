@@ -24,6 +24,9 @@ function Carts() {
   const handleStores = () => {
     history.push('/stores');
   };
+  const handleTrending = () => {
+    history.push('/trendingCard');
+  };
   return (
     <div className="carts_Main_Div">
       <Box sx={{ flexGrow: 1 }}>
@@ -43,7 +46,7 @@ function Carts() {
           </Grid>
           <Grid item xs={12} md={4} sm={12}>
             <Item style={{ boxShadow: 'none' }}>
-              <div className="cartTrending">
+              <div className="cartTrending" onClick={handleTrending}>
                 <div className="trendingTextMain">
                   <p className="trendingText">Trending</p>
                   <p className="trending_Text_Desc">Explore the Ads and Stores of users choice</p>

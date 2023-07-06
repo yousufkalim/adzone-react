@@ -104,7 +104,7 @@ const Popualar_Sales_Cards = props => {
               md={3}
               lg={2.4}
               onClick={e => {
-                // handleDistance(obj);
+                handleDistance(obj);
                 if (props?.handleNavigate) {
                   props?.handleNavigate(obj._id);
                 }
@@ -153,9 +153,9 @@ const Popualar_Sales_Cards = props => {
                             ).format('DD MMMM')} `}
                           </h2>
                         </div>
-                        {/* <div className="distance">
+                        <div className="distance">
                           <img src={obj?.distance} alt="distance" />
-                        </div> */}
+                        </div>
                       </div>
                     </div>
                   </div>

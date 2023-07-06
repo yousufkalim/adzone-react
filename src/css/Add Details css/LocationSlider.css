@@ -11,12 +11,20 @@
   align-items: center;
   color: #16161e;
   width: 80%;
-  /* margin: auto; */
-  /* padding-top: 2%;
-  padding-bottom: 1%; */
+  margin: auto;
+  padding-top: 2%;
+  padding-bottom: 1%;
   padding-left: 0 !important;
   margin-bottom: 4%;
   margin-top: 2%;
+}
+.you_May_Store {
+  margin: 0% !important;
+  padding-top: 2% !important;
+  padding-bottom: 3%;
+}
+.col_search_store {
+  display: none !important;
 }
 
 .react-multi-carousel-item {
@@ -143,8 +151,8 @@
 
 .Loaction_Slider_Main_Div2 {
   position: relative;
-  width: 100%;
-  margin-left: 5%;
+  width: 90%;
+  /* margin-left: 5%; */
 }
 
 .Loaction_Slider_Main_Div3 {
