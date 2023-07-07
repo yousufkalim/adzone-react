@@ -375,6 +375,10 @@
 }
 
 @media screen and (max-width: 768px) {
+  .css-1oof7is-MuiGrid-root {
+    display: none !important;
+  }
+
   .forgetEmailModel .css-1a6kvw {
     width: 92% !important;
   }
@@ -383,9 +387,9 @@
     width: 100%;
   }
 
-  .resetPasswordDiv {
+  /* .resetPasswordDiv {
     display: none;
-  }
+  } */
 
   .closeIcon {
     display: none;

@@ -1,0 +1,17 @@
+.trending_main_div {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.trending_sub_div {
+  width: 80%;
+  margin-bottom: 15%;
+}
+
+@media only screen and (max-width: 1200px) {
+  .trending_sub_div {
+    margin-bottom: 20%;
+  }
+}

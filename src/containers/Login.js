@@ -84,7 +84,7 @@ export default function Login() {
     <>
       <motion.div animate={{ y: [-1000, 0] }} transition={{ ease: 'easeOut', duration: 1 }}>
         <Grid container spacing={0} className="mainGrid ">
-          <Grid xs={12} sm={12} md={3.8} style={{ objectFit: 'cover' }}>
+          <Grid classname="img_hide_mob" xs={12} sm={12} md={3.8} style={{ objectFit: 'cover' }}>
             <Link to="/" className="linkDecoration">
               <div className="closeIcon_">
                 <CloseRoundedIcon />

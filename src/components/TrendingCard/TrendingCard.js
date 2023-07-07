@@ -76,9 +76,9 @@ function TrendingCard(props) {
           return <div className="cardsPaddingCss storMargin">{obj?.name}</div>;
         })}
       </div> */}
-      <div>
-        <div>
-          <Grid container spacing={2} className="Popualar_Sales_Cards_Div3">
+      <div className="trending_main_div">
+        <div className="trending_sub_div">
+          <Grid container spacing={2} className="Popualar_Sales_Cards_Div">
             {getTrendingAdss?.map(obj => {
               return (
                 <Grid

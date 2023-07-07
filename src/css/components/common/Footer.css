@@ -221,15 +221,16 @@
   }
 
   .footer_Text_Contact_Information h2 {
-    font-size: 16px !important;
+    font-size: 14px !important;
+    white-space: pre;
   }
 
   .footer_Text_Privacy_Policy h2 {
-    font-size: 16px !important;
+    font-size: 14px !important;
   }
 
   .footer_Text_Focus h2 {
-    font-size: 16px !important;
+    font-size: 14px !important;
   }
 
   .footer_Main {
@@ -466,17 +467,20 @@
   .footer_content {
     font-size: 7px;
   }
+
+  .footer_Text_Focus {
+    margin-left: 14%;
+  }
 }
 
 @media screen and (max-width: 500px) {
+  .footer_Text_Focus {
+    margin-top: 38%;
+  }
+
   .footer_Logo {
     width: 30%;
     margin-top: 0%;
-  }
-
-  .footer_Text_Focus {
-    margin-top: 38%;
-    margin-left: 14%;
   }
 
   .footer_Text_Adzone p {
