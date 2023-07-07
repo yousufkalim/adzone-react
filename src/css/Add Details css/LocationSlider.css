@@ -18,17 +18,15 @@
   margin-bottom: 4%;
   margin-top: 2%;
 }
+
 .you_May_Store {
   margin: 0% !important;
   padding-top: 2% !important;
   padding-bottom: 3%;
 }
+
 .col_search_store {
   display: none !important;
-}
-
-.react-multi-carousel-item {
-  /* width: 273px !important; */
 }
 
 .py-3 .react-multiple-carousel__arrow {
@@ -146,13 +144,11 @@
 .Loaction_Slider_Main_Div {
   position: relative;
   width: 90%;
-  /* margin-left: auto; */
 }
 
 .Loaction_Slider_Main_Div2 {
   position: relative;
   width: 90%;
-  /* margin-left: 5%; */
 }
 
 .Loaction_Slider_Main_Div3 {
@@ -265,10 +261,6 @@
     width: 100%;
 
     left: 50%;
-  }
-
-  .Loaction_Slider_Main_Div2 {
-    margin: auto;
   }
 
   .JunaidJamshaid_Card_Text {

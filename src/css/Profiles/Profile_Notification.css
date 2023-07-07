@@ -70,7 +70,6 @@ label {
 
   .Icondesc {
     font-size: 18px;
-    /* padding-left: 6% !important; */
   }
 
   .Notifications_Title {
@@ -123,10 +122,6 @@ label {
     width: fit-content;
     margin: 0 !important;
   }
-
-  /* .First_Name1 {
-    margin-left: -20% !important;
-  } */
 
   .Switch {
     margin-left: 5% !important;

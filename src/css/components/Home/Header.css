@@ -144,9 +144,6 @@
 }
 
 @media screen and (max-width: 1120px) {
-  /* .multiple_Girl_Div {
-    right: 15%;
-  } */
   .background_Text h4 {
     color: #ffffff;
     font-size: 22px;
@@ -173,10 +170,6 @@
 }
 
 @media screen and (max-width: 1080px) {
-  /* .header_Sub_Div {
-    width: 48%;
-  } */
-
   .header_Nav {
     width: 22%;
   }
@@ -184,10 +177,6 @@
   .background_Text h1 {
     font-size: 40px;
   }
-
-  /* .multiple_Girl_Div {
-    right: 5%;
-  } */
 }
 
 @media screen and (max-width: 991px) {

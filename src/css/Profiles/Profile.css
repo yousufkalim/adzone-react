@@ -127,7 +127,6 @@ label {
 
 .Google_Facebook_text {
   color: white;
-  /* margin-left: 28% !important; */
   text-align: center;
   font-weight: 600 !important;
   display: flex;
@@ -284,10 +283,6 @@ label {
   padding-left: 20px !important;
 }
 
-/* .Hidden {
-  margin-top: -10% !important;
-} */
-
 .form-row {
   width: 80%;
   margin: auto;
@@ -436,8 +431,8 @@ label {
   }
 
   .prfl_img {
-    width: 150px !important;
-    height: 150px !important;
+    width: 110px !important;
+    height: 110px !important;
   }
 
   .form-row {
@@ -786,7 +781,6 @@ label {
 
   .Delete {
     font-size: 14px;
-    /* margin-bottom: -6px !important; */
   }
 
   .Save_btn {

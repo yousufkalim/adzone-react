@@ -467,14 +467,18 @@
     font-size: 7px;
   }
 }
+
 @media screen and (max-width: 500px) {
   .footer_Logo {
     width: 30%;
-    margin-top: -3%;
+    margin-top: 0%;
   }
+
   .footer_Text_Focus {
     margin-top: 38%;
+    margin-left: 14%;
   }
+
   .footer_Text_Adzone p {
     margin-top: 7%;
   }

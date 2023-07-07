@@ -2,11 +2,13 @@
   text-align: center;
   padding-top: 4%;
 }
+
 .favorite_Store_Header_Heading {
   color: #16161e;
   font-weight: 700;
   font-size: 40px;
 }
+
 .favorite_Store_Header_Line {
   display: inline-block;
   color: #e60965;
@@ -15,36 +17,51 @@
   padding: 0.2%;
   opacity: 1 !important;
 }
+
 .favorite_Store_Description {
   font-size: 18px;
   font-weight: 400;
   color: #828282;
   margin-bottom: 3%;
 }
+
 @media screen and (max-width: 1366px) {
   .favorite_Store_Header_Line {
     width: 11%;
   }
+
+  .favorite_Store_Header_Heading {
+    font-size: 34px;
+  }
 }
+
 @media screen and (max-width: 900px) {
   .favorite_Store_Header_Line {
     width: 20%;
   }
+
   .favorite_Store_Header_Main {
     width: 79%;
     margin: auto;
   }
+
   .favorite_Store_Header_Heading,
   .favorite_Header_Main {
-    font-size: 30px;
+    font-size: 26px;
+  }
+
+  .favorite_Store_Description {
+    font-size: 16px;
   }
 }
+
 @media screen and (max-width: 600px) {
   .favorite_Store_Header_Heading {
     font-size: 20px;
     line-height: 0;
     padding-top: 5%;
   }
+
   .favorite_Store_Description {
     font-size: 14px;
   }

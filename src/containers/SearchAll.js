@@ -38,7 +38,7 @@ const Search_All = () => {
     <>
       <Navbar />
       <div style={{ paddingLeft: '9%' }}>
-        <div style={{ padding: '6% 3% 0 1.5%' }} className="headingSales">
+        <div style={{ padding: '6% 3% 17px 1.5%' }} className="headingSales">
           <p className="sales">Sales</p>
           <div className="seeAllVector" onClick={handleSales} style={{ cursor: 'pointer' }}>
             <p className="seeAll">See All</p>

@@ -304,6 +304,12 @@
   }
 }
 
+@media screen and (max-width: 1024px) {
+  .LoginLeftDiv {
+    width: 120%;
+  }
+}
+
 @media screen and (max-width: 1366px) {
   .googleIcon {
     width: 85% !important;
@@ -368,9 +374,6 @@
   }
 }
 
-/* .mainLoginGrid {
-  display: none !important;
-} */
 @media screen and (max-width: 768px) {
   .forgetEmailModel .css-1a6kvw {
     width: 92% !important;
@@ -380,9 +383,6 @@
     width: 100%;
   }
 
-  /* .mainLoginGrid {
-    display: none !important;
-  } */
   .resetPasswordDiv {
     display: none;
   }

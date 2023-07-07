@@ -33,7 +33,7 @@ const Profile_Notifications = () => {
   const handleNotification = () => {
     API('put', `/users/updateNotificationSetting/${user?._id}`, { notification }).then(res => {
       localStorage.setItem('user', JSON.stringify(res.data.user));
-      toast.success('success');
+      toast.success('successfully changed');
     });
   };
 

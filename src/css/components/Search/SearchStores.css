@@ -1,11 +1,12 @@
 .Search_Store_Heading {
-  padding: 5% 10.5%;
-  margin-bottom: -6%;
+  padding: 4% 10% 0% 10%;
 }
+
 .Search_Store_Heading h1 {
   font-weight: 600;
   font-size: 32px;
 }
+
 .cardsPaddingCss {
   padding: 0% 7%;
 }

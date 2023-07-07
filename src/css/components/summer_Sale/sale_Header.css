@@ -2,11 +2,13 @@
   text-align: center;
   padding-top: 4%;
 }
+
 .sales_Header_Heading {
   color: #16161e;
   font-weight: 700;
   font-size: 40px;
 }
+
 .sales_Header_Line {
   display: inline-block;
   color: #e60965;
@@ -22,32 +24,51 @@
   color: #828282;
   margin-bottom: 3%;
 }
+
 .load_More_Header_Icon {
   color: #e60965;
   cursor: pointer;
 }
+
 .load_More_Header a {
   color: #e60965;
 }
+
 .cat_img {
   width: 30px;
   height: 30px;
 }
+
 @media screen and (max-width: 1366px) {
   .sales_Header_Line {
     width: 11%;
   }
+
+  .sales_Header_Heading {
+    font-size: 26px;
+  }
 }
+
 @media screen and (max-width: 900px) {
   .sales_Header_Line {
     width: 20%;
   }
+
+  .sales_Header_Heading {
+    font-size: 22px;
+  }
+
+  .sales_Header_Desc {
+    font-size: 15px;
+  }
 }
+
 @media screen and (max-width: 600px) {
   .sales_Header_Heading {
-    font-size: 28px;
+    font-size: 20px;
   }
+
   .sales_Header_Desc {
-    font-size: 14px;
+    font-size: 12px;
   }
 }

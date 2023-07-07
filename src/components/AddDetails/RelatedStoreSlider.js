@@ -43,7 +43,7 @@ const Sliderlocation = props => {
         </div>
       </div>
       <div>
-        <div className="Loaction_Slider_Main_Div  ">
+        <div className="Loaction_Slider_Main_Div">
           {props?.data?.length > 0 && (
             <Carousel
               partialVisible={false}
@@ -52,7 +52,7 @@ const Sliderlocation = props => {
               arrows={true}
               renderArrowNext={true}
               // autoPlay={true}
-              className="py-3   Store_Carousel ">
+              className="py-3   Store_Carousel">
               {props.data.map((obj, index) => (
                 <div className="container Store_Slider_one border-danger">
                   <div

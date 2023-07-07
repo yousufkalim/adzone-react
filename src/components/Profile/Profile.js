@@ -113,10 +113,10 @@ const USerProfile = () => {
                                   : `${mediaUrl}${user.photo}`
                               }
                               style={{
-                                width: '200px',
+                                width: '189px',
                                 borderRadius: '50%',
                                 objectFit: 'cover',
-                                height: '200px'
+                                height: '189px'
                               }}
                             />
                           </>

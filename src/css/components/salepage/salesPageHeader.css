@@ -37,6 +37,12 @@
   }
 }
 
+@media screen and (max-width: 768px) {
+  .saleDescription {
+    width: 80%;
+  }
+}
+
 @media screen and (max-width: 600px) {
   .salesMainDiv {
     padding-left: 0 !important;
