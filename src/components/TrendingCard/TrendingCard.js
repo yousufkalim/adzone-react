@@ -1,10 +1,12 @@
+/* eslint-disable react/jsx-pascal-case */
+/* eslint-disable no-unused-vars */
+/* eslint-disable jsx-a11y/alt-text */
 // Init
 import React, { useEffect, useState } from 'react';
 
 // Importing Components
 import Appbar from '../Common/Navbars';
 import Footer from '..//Common/Footer';
-import PopularSalesCards from '../Common/Popular_Sales/Popular_Sales_Cards';
 
 import trendingTag from '../../assets/Popular_Sales_Cards_Data/trendingTag.svg';
 import heartIcon from '../../assets/Popular_Sales_Cards_Data/Heart.svg';
@@ -13,6 +15,7 @@ import FillHeart from '../../assets/Popular_Store_Cards_Data/fillHeartIcon.svg';
 
 import Trending_Header from '../TrendingCard/TrendingHeader';
 import { mediaUrl } from '../../config';
+import { useHistory } from 'react-router-dom';
 
 import API from '../../api';
 import { Grid } from '@mui/material';
@@ -23,20 +26,30 @@ function TrendingCard(props) {
   const [getTrendingAdss, setGetTrendingAdss] = React.useState();
 
   const [lat, setLat] = useState();
+  const [state, setState] = React.useState({});
+  const [distance, setDistance] = useState('');
   const [long, setLong] = useState();
   const [user, setUser] = useState(JSON.parse(localStorage.getItem('user')));
 
-  console.log('getTrendingAdss', getTrendingAdss);
+  // console.log('getTrendingAdss', getTrendingAdss);
 
   const getAllTrendingAddss = async () => {
     await API('get', `/ads`).then(res => {
-      console.log('Api_Data', res.data.ad);
+      // console.log('Api_Data', res.data.ad);
       setGetTrendingAdss(res?.data?.ad);
     });
   };
   useEffect(() => {
     getAllTrendingAddss();
   }, []);
+
+  const toggleDrawer = (anchor, open) => event => {
+    if (event.type === 'keydown' && (event.key === 'Tab' || event.key === 'Shift')) {
+      return;
+    }
+
+    setState({ ...state, [anchor]: open });
+  };
 
   const addToFavorite = _id => {
     API('put', `/users/Addtofavourite/${user._id}`, { favid: _id }).then(res => {
@@ -52,19 +65,23 @@ function TrendingCard(props) {
   };
 
   const newLocation = async _id => {
-    await API('get', `/stores/getOneStore?lat=${lat}&lng=${long}&brand=${_id}`)
-      .then(res => {
-        console.log(res, 'gerResponse');
-        props.setDistance(res?.data?.resp);
-        console.log(res?.data?.resp, 'res?.data?.resp');
-      })
-      .catch(err => {
-        console.log(err);
-      });
+    await API('get', `/stores/getOneStore?lat=${lat}&lng=${long}&brand=${_id}`).then(res => {
+      // console.log(res, 'gerResponse');
+      setDistance(res?.data?.resp);
+      // console.log(res?.data?.resp, 'res?.data?.resp');
+    });
+    // .catch(err => {
+    //   console.log(err);
+    // });
   };
+  const history = useHistory();
+
   const handleDistance = item => {
-    console.log('brand id is', item?.brand?._id);
+    // console.log('brand id is', item?.brand?._id);
     newLocation(item?.brand?._id);
+  };
+  const Navigate = _id => {
+    history.push(`/adddetails/${_id}`);
   };
 
   return (
@@ -94,6 +111,7 @@ function TrendingCard(props) {
                     if (props?.getAddDetailById) {
                       props?.getAddDetailById(obj);
                     }
+                    Navigate(obj?._id);
                   }}
                   className="gridddd">
                   <div className="salesMain">

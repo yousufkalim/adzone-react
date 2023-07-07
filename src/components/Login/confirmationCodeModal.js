@@ -93,18 +93,6 @@ export default function ConfirmationCode(props) {
                   setFormState(s => ({ ...s, code: e }));
                 }}
               />
-              {/* <div
-                style={{ display: 'flex', justifyContent: 'space-around', width: '50%' }}
-                className="codeSubDiv">
-                <input type="text" className="modalCodeInput" placeholder="0" maxLength={1} />
-                <input type="text" className="modalCodeInput" placeholder="0" maxLength={1} />
-                <input type="text" className="modalCodeInput" placeholder="0" maxLength={1} />
-              </div>
-              <div style={{ display: 'flex', justifyContent: 'space-around', width: '50%' }}>
-                <input type="text" className="modalCodeInput" placeholder="0" maxLength={1} />
-                <input type="text" className="modalCodeInput" placeholder="0" maxLength={1} />
-                <input type="text" className="modalCodeInput" placeholder="0" maxLength={1} />
-              </div> */}
             </div>
             <div style={{ display: 'flex', justifyContent: 'space-around', width: '80%' }}>
               <Button variant="outlined" className="DoitLaterButton" onClick={handleClose}>

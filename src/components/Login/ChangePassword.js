@@ -14,6 +14,8 @@ import { toast } from 'react-toastify';
 
 export default function ChangePassword(props) {
   // const history = useHistory();
+  const [showPassword, setShowPassword] = React.useState(false);
+  const [showConfirmPassword, setShowConfirmPassword] = React.useState(false);
 
   const [values, setValues] = React.useState({
     password: '',
@@ -21,10 +23,15 @@ export default function ChangePassword(props) {
   });
 
   const handleClickShowPassword = () => {
-    setValues({
-      ...values,
-      showPassword: !values.showPassword
-    });
+    setShowPassword(!showPassword);
+
+    // setValues({
+    //   ...values,
+    //   showPassword: !values.showPassword
+    // });
+  };
+  const handleClickShowConfirmPassword = () => {
+    setShowConfirmPassword(!showConfirmPassword);
   };
   const handleMouseDownPassword = event => {
     event.preventDefault();
@@ -91,7 +98,7 @@ export default function ChangePassword(props) {
               <div style={{ position: 'relative' }}>
                 <input
                   onChange={e => setNewPassword(e.target.value)}
-                  type="password"
+                  type={showPassword ? 'text' : 'password'}
                   className="inputField"
                   placeholder="Enter new password"
                 />
@@ -101,7 +108,7 @@ export default function ChangePassword(props) {
                   onClick={handleClickShowPassword}
                   onMouseDown={handleMouseDownPassword}
                   edge="end">
-                  {values.showPassword ? <Visibility /> : <VisibilityOff />}
+                  {showPassword ? <Visibility /> : <VisibilityOff />}
                 </IconButton>
               </div>
 
@@ -109,17 +116,17 @@ export default function ChangePassword(props) {
               <div style={{ position: 'relative' }}>
                 <input
                   onChange={e => setConfirmPassword(e.target.value)}
-                  type="password"
+                  type={showConfirmPassword ? 'text' : 'password'}
                   className="inputField"
                   placeholder="Confirm new password"
                 />
                 <IconButton
                   style={{ position: 'absolute', right: '12%', top: '10%' }}
                   aria-label="toggle password visibility"
-                  onClick={handleClickShowPassword}
+                  onClick={handleClickShowConfirmPassword}
                   onMouseDown={handleMouseDownPassword}
                   edge="end">
-                  {values.showPassword ? <Visibility /> : <VisibilityOff />}
+                  {showConfirmPassword ? <Visibility /> : <VisibilityOff />}
                 </IconButton>
               </div>
               <Button
