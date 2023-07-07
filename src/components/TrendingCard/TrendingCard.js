@@ -1,20 +1,168 @@
 // Init
-import React from 'react';
+import React, { useEffect, useState } from 'react';
+
 // Importing Components
 import Appbar from '../Common/Navbars';
 import Footer from '..//Common/Footer';
 import PopularSalesCards from '../Common/Popular_Sales/Popular_Sales_Cards';
+
+import trendingTag from '../../assets/Popular_Sales_Cards_Data/trendingTag.svg';
+import heartIcon from '../../assets/Popular_Sales_Cards_Data/Heart.svg';
+import locationIconCard from '../../assets/Popular_Sales_Cards_Data/locationIconCard.svg';
+import FillHeart from '../../assets/Popular_Store_Cards_Data/fillHeartIcon.svg';
+
 import Trending_Header from '../TrendingCard/TrendingHeader';
-import { Summer_Sale_Data } from '../Common/Popular_Sales/Popular_Sales_Cards_Data';
+import { mediaUrl } from '../../config';
+
+import API from '../../api';
+import { Grid } from '@mui/material';
+import moment from 'moment';
+
 // Home Component
-function TrendingCard() {
+function TrendingCard(props) {
+  const [getTrendingAdss, setGetTrendingAdss] = React.useState();
+
+  const [lat, setLat] = useState();
+  const [long, setLong] = useState();
+  const [user, setUser] = useState(JSON.parse(localStorage.getItem('user')));
+
+  console.log('getTrendingAdss', getTrendingAdss);
+
+  const getAllTrendingAddss = async () => {
+    await API('get', `/ads`).then(res => {
+      console.log('Api_Data', res.data.ad);
+      setGetTrendingAdss(res?.data?.ad);
+    });
+  };
+  useEffect(() => {
+    getAllTrendingAddss();
+  }, []);
+
+  const addToFavorite = _id => {
+    API('put', `/users/Addtofavourite/${user._id}`, { favid: _id }).then(res => {
+      localStorage.setItem('user', JSON.stringify(res.data.user));
+      setUser(res.data.user);
+    });
+  };
+  const removeFromFavorite = _id => {
+    API('put', `/users/RemoveFavourites/${user._id}`, { favid: _id }).then(res => {
+      localStorage.setItem('user', JSON.stringify(res.data.user));
+      setUser(res.data.user);
+    });
+  };
+
+  const newLocation = async _id => {
+    await API('get', `/stores/getOneStore?lat=${lat}&lng=${long}&brand=${_id}`)
+      .then(res => {
+        console.log(res, 'gerResponse');
+        props.setDistance(res?.data?.resp);
+        console.log(res?.data?.resp, 'res?.data?.resp');
+      })
+      .catch(err => {
+        console.log(err);
+      });
+  };
+  const handleDistance = item => {
+    console.log('brand id is', item?.brand?._id);
+    newLocation(item?.brand?._id);
+  };
+
   return (
     <div>
       <Appbar />
       <Trending_Header />
-      <div className="cardsPaddingCss storMargin">
-        <PopularSalesCards data={Summer_Sale_Data} />
+      {/* <div>
+        {getTrendingAdss?.map(obj => {
+          return <div className="cardsPaddingCss storMargin">{obj?.name}</div>;
+        })}
+      </div> */}
+      <div>
+        <div>
+          <Grid container spacing={2} className="Popualar_Sales_Cards_Div3">
+            {getTrendingAdss?.map(obj => {
+              return (
+                <Grid
+                  item
+                  sx={12}
+                  md={3}
+                  lg={2.4}
+                  onClick={e => {
+                    handleDistance(obj);
+                    if (props?.handleNavigate) {
+                      props?.handleNavigate(obj._id);
+                    }
+                    if (props?.getAddDetailById) {
+                      props?.getAddDetailById(obj);
+                    }
+                  }}
+                  className="gridddd">
+                  <div className="salesMain">
+                    <div className="cardImageMain">
+                      <div className="cardImageGradient"></div>
+                      <div className="cardImageDiv">
+                        <img src={mediaUrl + obj?.picture} alt="ads" />
+                      </div>
+                      <div className="cardImageIcons">
+                        {obj?.views > 3 ? (
+                          <>
+                            <div className="cardTagDiv">
+                              <img className="cardTag" src={trendingTag} />
+                            </div>
+                          </>
+                        ) : (
+                          <></>
+                        )}
+                        <div className="cardHeartIconDiv">
+                          <img
+                            className="cardHeartIcon"
+                            src={user?.favourites?.ads?.includes(obj?._id) ? FillHeart : heartIcon}
+                            onClick={e => {
+                              e.stopPropagation();
+                              user?.favourites?.ads?.includes(obj?._id)
+                                ? removeFromFavorite(obj?._id)
+                                : addToFavorite(obj?._id);
+                            }}
+                          />
+                        </div>
+                      </div>
+                      <div className="discountText">
+                        <div className="discountTextDiv">
+                          <h1>{obj?.sale_description}</h1>
+                          <div className="distanceDiv">
+                            <div className="date">
+                              <h2>
+                                {`${moment(obj?.sale_date?.start_date).format('DD')}- ${moment(
+                                  obj?.sale_date?.end_date
+                                ).format('DD MMMM')} `}
+                              </h2>
+                            </div>
+                            <div className="distance">
+                              <img src={obj?.distance} alt="distance" />
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div className="cardText">
+                      <div className="cardTextDiv">
+                        <h1>{obj?.brand?.name}</h1>
+                        <div className="card_Text_Location_Icon">
+                          <img src={locationIconCard} />
+                          &nbsp;
+                          <div className="card_Text_Location_Text">
+                            {obj?.brand?.stores?.[0]?.location?.area ?? 'XYZ'}
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </Grid>
+              );
+            })}
+          </Grid>
+        </div>
       </div>
+
       <Footer />
     </div>
   );

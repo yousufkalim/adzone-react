@@ -24,7 +24,7 @@ function Carts() {
   const handleStores = () => {
     history.push('/stores');
   };
-  const handleTrending = () => {
+  const handleTrending = props => {
     history.push('/trendingCard');
   };
   return (

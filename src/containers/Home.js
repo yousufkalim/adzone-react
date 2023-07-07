@@ -54,7 +54,7 @@ export default function Home(props) {
   };
   const getAllTrendingAdds = async () => {
     await API('get', `/ads`).then(res => {
-      setGetTrendingAds(res.data);
+      setGetTrendingAds({ ads: res?.data?.ad });
     });
   };
 
