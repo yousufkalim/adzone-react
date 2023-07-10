@@ -31,11 +31,22 @@ const USerProfile = () => {
     setUpdateData({ ...updateData, [name]: value });
   };
   const deleteUser = async () => {
-    API('delete', `/users/${user._id}`).then(res => {
-      toast.success('User deleted successfully');
-      localStorage.removeItem('user');
-      history.push('/');
-    });
+    // API('delete', `/users/${user._id}`).then(res => {
+    //   toast.success('User deleted successfully');
+    //   localStorage.removeItem('user');
+    //   history.push('/');
+    // });
+    // Display an alert before deleting the user
+    const confirmDelete = window.confirm('Are you sure you want to delete your account?');
+
+    if (confirmDelete) {
+      // User confirmed the deletion
+      API('delete', `/users/${user._id}`).then(res => {
+        toast.success('User deleted successfully');
+        localStorage.removeItem('user');
+        history.push('/');
+      });
+    }
   };
   const updateUserData = async () => {
     var formdata = new FormData();
