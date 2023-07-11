@@ -36,6 +36,15 @@
   border: none;
   cursor: pointer;
 }
+.relatedStoreSearch {
+  width: 30% !important;
+  padding-right: 5% !important;
+}
+.relatedStoreSearch_img {
+  width: 100% !important;
+  height: 50px !important;
+  border-radius: 50% !important;
+}
 
 /* ------------------------------------------ */
 

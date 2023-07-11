@@ -3,6 +3,8 @@ import Carousel from 'react-multi-carousel';
 import 'react-multi-carousel/lib/styles.css';
 import hearticon from '../../assets/Hearticon.svg';
 import Vectorlocation from '../../assets/Vectorlocation.svg';
+import picture from '../../assets/chooseInterest/Picture.svg';
+
 import moment from 'moment';
 import { mediaUrl } from '../../config';
 import { useHistory } from 'react-router-dom';
@@ -71,7 +73,11 @@ const Sliderlocation = props => {
                         }}></div>
                       <img src={hearticon} class="card_Heart " alt="..." />
                       <img src={obj.tag} class="trending_Card_Tags " />
-                      <img class="card-img-top card_Image" src={mediaUrl + obj?.picture} />
+                      <img
+                        class="card-img-top card_Image"
+                        // src={mediaUrl + obj?.picture}
+                        src={obj?.picture ? mediaUrl + obj?.picture : picture}
+                      />
                       <div className="Loaction_slider_Image_Text">
                         <p className="card-text UptoText_White">{obj.sale_description}</p>
                         <p className="card-text Card_Date ">{`${moment(

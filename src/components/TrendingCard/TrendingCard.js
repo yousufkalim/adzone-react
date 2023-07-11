@@ -12,6 +12,7 @@ import trendingTag from '../../assets/Popular_Sales_Cards_Data/trendingTag.svg';
 import heartIcon from '../../assets/Popular_Sales_Cards_Data/Heart.svg';
 import locationIconCard from '../../assets/Popular_Sales_Cards_Data/locationIconCard.svg';
 import FillHeart from '../../assets/Popular_Store_Cards_Data/fillHeartIcon.svg';
+import picture from '../../assets/chooseInterest/Picture.svg';
 
 import Trending_Header from '../TrendingCard/TrendingHeader';
 import { mediaUrl } from '../../config';
@@ -65,7 +66,7 @@ function TrendingCard(props) {
   };
 
   const newLocation = async _id => {
-    await API('get', `/stores/nearByStores?lat=${lat}&lng=${long}&brand=${_id}`).then(res => {
+    await API('get', `/stores/getOneStore?lat=${lat}&lng=${long}&brand=${_id}`).then(res => {
       // console.log(res, 'gerResponse');
       setDistance(res?.data?.resp);
       // console.log(res?.data?.resp, 'res?.data?.resp');
@@ -118,7 +119,11 @@ function TrendingCard(props) {
                     <div className="cardImageMain">
                       <div className="cardImageGradient"></div>
                       <div className="cardImageDiv">
-                        <img src={mediaUrl + obj?.picture} alt="ads" />
+                        <img
+                          // src={mediaUrl + obj?.picture}
+                          src={obj?.picture ? mediaUrl + obj?.picture : picture}
+                          alt="ads"
+                        />
                       </div>
                       <div className="cardImageIcons">
                         {obj?.views > 3 ? (

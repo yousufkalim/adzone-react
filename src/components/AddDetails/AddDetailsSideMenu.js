@@ -17,6 +17,7 @@ export default function TemporaryDrawer(props) {
   const [long, setLong] = useState();
   const [distance, setDistance] = useState('');
   // console.log(distance, 'distance55555');
+
   const history = useHistory();
   const Navigate = _id => {
     history.push(`/adddetails/${_id}`);

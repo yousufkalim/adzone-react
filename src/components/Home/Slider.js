@@ -74,7 +74,7 @@ const Slider = props => {
               // arrows={true}
               // renderArrowNext={true}
               autoPlay={true}
-              autoPlaySpeed={1500}
+              autoPlaySpeed={1800}
               customTransition="transform 500ms ease-in-out"
               ref={carouselRef}
               className="sliderCarousal">

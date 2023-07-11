@@ -7,6 +7,8 @@ import trendingTag from '../../../assets/Popular_Sales_Cards_Data/trendingTag.sv
 import heartIcon from '../../../assets/Popular_Sales_Cards_Data/Heart.svg';
 import locationIconCard from '../../../assets/Popular_Sales_Cards_Data/locationIconCard.svg';
 import FillHeart from '../../../assets/Popular_Store_Cards_Data/fillHeartIcon.svg';
+import picture from '../../../assets/chooseInterest/Picture.svg';
+
 import Drawer from '@mui/material/Drawer';
 import { useHistory } from 'react-router-dom';
 import { mediaUrl } from '../../../config';
@@ -33,6 +35,8 @@ const Popualar_Sales_Cards = props => {
   const [user, setUser] = useState(JSON.parse(localStorage.getItem('user')));
 
   const history = useHistory();
+  console.log('mediaUrl--', mediaUrl + ads[0]?.picture);
+  console.log('mediaUrl-- ads', ads);
 
   useEffect(() => {
     if (props?.data?.ads?.length) {
@@ -117,7 +121,11 @@ const Popualar_Sales_Cards = props => {
                 <div className="cardImageMain">
                   <div className="cardImageGradient"></div>
                   <div className="cardImageDiv">
-                    <img src={mediaUrl + obj?.picture} alt="ads" />
+                    <img
+                      // src={mediaUrl + obj?.picture}
+                      src={obj?.picture ? mediaUrl + obj?.picture : picture}
+                      alt="ads"
+                    />
                   </div>
                   <div className="cardImageIcons">
                     {obj?.views > 3 ? (

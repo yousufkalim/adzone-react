@@ -10,6 +10,8 @@ import FillHeart from '../../../assets/Popular_Store_Cards_Data/fillHeartIcon.sv
 import heartIcon from '../../../assets/Popular_Sales_Cards_Data/Heart.svg';
 import cardStoreArrow from '../../../assets//Popular_Store_Cards_Data/cardStoreArrow.svg';
 import locationStoreIcon from '../../../assets/Popular_Store_Cards_Data/locationStoreIcon.svg';
+import picture from '../../../assets/chooseInterest/Picture.svg';
+
 import API from '../../../api';
 import { useHistory } from 'react-router-dom';
 import { mediaUrl } from '../../../config';
@@ -70,7 +72,10 @@ const Popualar_Store_Cards = props => {
                   <div className="storeImageMain">
                     <div className="storeImageGradient"></div>
                     <div className="storeImageDiv">
-                      <img src={mediaUrl + obj?.stores[0]?.picture} />
+                      <img
+                        //  src={mediaUrl + obj?.stores[0]?.picture}
+                        src={obj?.picture ? mediaUrl + obj?.picture : picture}
+                      />
                       {obj.views > 2 ? (
                         <>
                           <div className="storeTagDiv">

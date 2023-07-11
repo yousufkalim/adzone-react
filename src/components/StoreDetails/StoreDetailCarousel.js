@@ -1,7 +1,10 @@
+/* eslint-disable jsx-a11y/alt-text */
 import Carousel from 'react-multi-carousel';
 import 'react-multi-carousel/lib/styles.css';
 import hearticon from '../../assets/Hearticon.svg';
 import Vectorlocation from '../../assets/Vectorlocation.svg';
+import picture from '../../assets/chooseInterest/Picture.svg';
+
 import moment from 'moment';
 import { useHistory } from 'react-router-dom';
 import { mediaUrl } from '../../config';
@@ -68,7 +71,8 @@ const StoreDetailCarousel = props => {
 
                               <img
                                 class="card-img-top card_Image "
-                                src={mediaUrl + data?.picture}
+                                // src={mediaUrl + data?.picture}
+                                src={data?.picture ? mediaUrl + data?.picture : picture}
                               />
 
                               <div className="Loaction_slider_Image_Text">

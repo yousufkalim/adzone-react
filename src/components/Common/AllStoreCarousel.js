@@ -3,6 +3,8 @@ import hearticon from '../../assets/Hearticon.svg';
 import AllStoreCardArrow from '../../assets/pinkarrow.svg';
 import locationgrey from '../../assets/locationgrey.svg';
 import trendingtag from '../../assets/trendingTAG.svg';
+import picture from '../../assets/chooseInterest/Picture.svg';
+
 import { mediaUrl } from '../../config';
 import Carousel from 'react-multi-carousel';
 import 'react-multi-carousel/lib/styles.css';
@@ -95,7 +97,12 @@ const Sliderlocation = props => {
                                   <img src={trendingtag} class="trending_Card_Tag" />
                                 )}
                                 <img
-                                  src={mediaUrl + item?.stores?.picture}
+                                  // src={mediaUrl + item?.stores?.picture}
+                                  src={
+                                    item?.stores?.picture
+                                      ? mediaUrl + item?.stores?.picture
+                                      : picture
+                                  }
                                   class="card_Image"
                                   alt="..."
                                 />

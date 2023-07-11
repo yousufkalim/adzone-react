@@ -5,6 +5,7 @@ import picture2 from '../../assets/chooseInterest/Picture2.svg';
 import { styled } from '@mui/material/styles';
 import Paper from '@mui/material/Paper';
 import Grid from '@mui/material/Grid';
+import { mediaUrl } from '../../config';
 
 const Item = styled(Paper)(({ theme }) => ({
   backgroundColor: theme.palette.mode === 'dark' ? '#1A2027' : '#fff',
@@ -54,7 +55,8 @@ const StoreCompanies = props => {
                     <div className="imageDiv">
                       <img
                         className="divImage"
-                        src={picture2}
+                        // src={picture2}
+                        src={obj?.picture2 ? mediaUrl + obj?.picture2 : picture2}
                         alt=""
                         onClick={() => {
                           props.brandId?.includes(obj._id)

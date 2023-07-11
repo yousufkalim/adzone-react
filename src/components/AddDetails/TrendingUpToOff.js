@@ -7,7 +7,8 @@ import API from '../../api';
 
 function TrendingUpToOff(props) {
   const [distance, setDistance] = useState('');
-
+  console.log('getOneStore distance', distance);
+  const roundedDistance = Math.round(distance * 2) / 2;
   useEffect(() => {
     navigator.geolocation.getCurrentPosition(postion => {
       if (props?.addDetail?.brand?._id) {
@@ -20,12 +21,13 @@ function TrendingUpToOff(props) {
     const _id = props?.addDetail?.brand?._id;
     console.log('Store api');
 
-    API('get', `/stores/nearByStores?lat=${lat}&lng=${long}&brand=${_id}`)
+    API('get', `/stores/getOneStore?lat=${lat}&lng=${long}&brand=${_id}`)
       .then(res => {
+        console.log('getOneStore res', res);
         setDistance(res?.data?.resp?.distance);
       })
       .catch(err => {
-        console.log('New Error', err);
+        console.log('getOneStore Error', err);
       });
   };
 
@@ -69,7 +71,7 @@ function TrendingUpToOff(props) {
               </div>
               <div className="calender">
                 <img src={Perbar[1].Vectorfull} className="img-fluid vectorArroww " alt="..." />
-                <p className="Summer_Date2">{Math.floor(distance)} km away</p>
+                <p className="Summer_Date2">{roundedDistance} km away</p>
               </div>
             </div>
             <div className="upTo_off_logo_box  d-flex band">

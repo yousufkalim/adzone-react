@@ -1,5 +1,8 @@
 import React from 'react';
 import PopularStores from './Popularstorecarddata';
+import picture from '../../assets/chooseInterest/Picture.svg';
+import { mediaUrl } from '../../config';
+
 function Popular_store_card() {
   return (
     <>
@@ -20,7 +23,12 @@ function Popular_store_card() {
                       }}>
                       <div>
                         <img src={obj.heart} class="cardheart" alt="..." />
-                        <img src={obj.storeimage} class="card-img-top" alt="..." />
+                        <img
+                          // src={obj.storeimage}
+                          src={obj?.storeimage ? mediaUrl + obj?.storeimage : picture}
+                          class="card-img-top"
+                          alt="..."
+                        />
                       </div>
 
                       <div
