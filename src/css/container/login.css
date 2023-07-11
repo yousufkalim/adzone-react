@@ -289,6 +289,20 @@
 .googleIcon {
   width: 70% !important;
 }
+.again_otp_div {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+}
+.again_otp_p {
+  font-weight: 500;
+  font-size: 22px;
+  color: #828282;
+  padding-left: 5px;
+  margin-bottom: 11px;
+  padding-top: 5%;
+}
 
 @media screen and (max-width: 1500px) {
   .login_bg {

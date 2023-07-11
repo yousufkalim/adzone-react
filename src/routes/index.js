@@ -126,7 +126,7 @@ const Index = () => {
       <Route exact path="/stores" component={Stores} />
       <Route exact path="/login" component={Login} />
       <Route exact path="/signup" component={Signup} />
-      <Route exact path="/change-password" component={ChangePassword} />
+      <Route exact path="/change-password/:email" component={ChangePassword} />
       <Route exact path="/search-all" component={SearchAll} />
       <Route exact path="/search-404" component={Search404} />
       <Route exact path="/profileaddress" component={ProfileAdress} />
