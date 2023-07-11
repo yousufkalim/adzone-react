@@ -20,7 +20,7 @@ function TrendingUpToOff(props) {
     const _id = props?.addDetail?.brand?._id;
     console.log('Store api');
 
-    API('get', `/stores/getOneStore?lat=${lat}&lng=${long}&brand=${_id}`)
+    API('get', `/stores/nearByStores?lat=${lat}&lng=${long}&brand=${_id}`)
       .then(res => {
         setDistance(res?.data?.resp?.distance);
       })

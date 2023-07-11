@@ -65,7 +65,7 @@ function TrendingCard(props) {
   };
 
   const newLocation = async _id => {
-    await API('get', `/stores/getOneStore?lat=${lat}&lng=${long}&brand=${_id}`).then(res => {
+    await API('get', `/stores/nearByStores?lat=${lat}&lng=${long}&brand=${_id}`).then(res => {
       // console.log(res, 'gerResponse');
       setDistance(res?.data?.resp);
       // console.log(res?.data?.resp, 'res?.data?.resp');
