@@ -10,10 +10,21 @@ import VisibilityOff from '@mui/icons-material/VisibilityOff';
 import api from '../../api';
 import { Link } from 'react-router-dom';
 import { toast } from 'react-toastify';
-// import { useHistory } from 'react-router-dom';
+import { useLocation, useParams } from 'react-router-dom/cjs/react-router-dom.min';
+import { useHistory } from 'react-router-dom';
 
 export default function ChangePassword(props) {
-  // const history = useHistory();
+  const location = useLocation();
+  const Saveotp = location.state?.otp;
+  console.log('otp', Saveotp);
+
+  const params = useParams();
+
+  const { email } = params;
+
+  const history = useHistory();
+  const [showPassword, setShowPassword] = React.useState(false);
+  const [showConfirmPassword, setShowConfirmPassword] = React.useState(false);
 
   const [values, setValues] = React.useState({
     password: '',
@@ -21,28 +32,32 @@ export default function ChangePassword(props) {
   });
 
   const handleClickShowPassword = () => {
-    setValues({
-      ...values,
-      showPassword: !values.showPassword
-    });
+    setShowPassword(!showPassword);
+    setShowConfirmPassword(false);
+    // setValues({
+    //   ...values,
+    //   showPassword: !values.showPassword
+    // });
+  };
+  const handleClickShowConfirmPassword = () => {
+    setShowConfirmPassword(!showConfirmPassword);
+    setShowPassword(false);
   };
   const handleMouseDownPassword = event => {
     event.preventDefault();
   };
 
-  console.log('userInfo', props?.userInfo?.data?.user?._id);
-  const userId = props?.userInfo?.data?.user?._id;
+  // console.log('userInfo', props?.userInfo?.data?.user?._id);
+  const userId = email;
   console.log('UserId', userId);
 
   const [newPassword, setNewPassword] = React.useState();
   const [confirmPassword, setConfirmPassword] = React.useState();
 
   const handleVerifyResetPassword = () => {
-    if (
-      newPassword?.code?.length === userId?.length &&
-      confirmPassword?.code?.length === userId?.length
-    ) {
-      api('put', `/auth/password/${userId}`, {
+    if (newPassword === confirmPassword) {
+      api('put', `/auth/changePasswordForgot/${userId}`, {
+        otp: Saveotp,
         newPassword: newPassword,
         confirmPassword: confirmPassword
       })
@@ -50,10 +65,10 @@ export default function ChangePassword(props) {
           toast.success('password Verified');
           console.log('res', res);
           // props.setOpenConfirmationCode(false);
-          // history.push('/login');
+          history.push('/login');
         })
         .catch(err => {
-          console.log('err', err);
+          // console.log('err', err);
           toast.error('password Verification Error');
         });
     } else {
@@ -91,7 +106,7 @@ export default function ChangePassword(props) {
               <div style={{ position: 'relative' }}>
                 <input
                   onChange={e => setNewPassword(e.target.value)}
-                  type="password"
+                  type={showPassword ? 'text' : 'password'}
                   className="inputField"
                   placeholder="Enter new password"
                 />
@@ -101,7 +116,7 @@ export default function ChangePassword(props) {
                   onClick={handleClickShowPassword}
                   onMouseDown={handleMouseDownPassword}
                   edge="end">
-                  {values.showPassword ? <Visibility /> : <VisibilityOff />}
+                  {showPassword ? <Visibility /> : <VisibilityOff />}
                 </IconButton>
               </div>
 
@@ -109,17 +124,17 @@ export default function ChangePassword(props) {
               <div style={{ position: 'relative' }}>
                 <input
                   onChange={e => setConfirmPassword(e.target.value)}
-                  type="password"
+                  type={showConfirmPassword ? 'text' : 'password'}
                   className="inputField"
                   placeholder="Confirm new password"
                 />
                 <IconButton
                   style={{ position: 'absolute', right: '12%', top: '10%' }}
                   aria-label="toggle password visibility"
-                  onClick={handleClickShowPassword}
+                  onClick={handleClickShowConfirmPassword}
                   onMouseDown={handleMouseDownPassword}
                   edge="end">
-                  {values.showPassword ? <Visibility /> : <VisibilityOff />}
+                  {showConfirmPassword ? <Visibility /> : <VisibilityOff />}
                 </IconButton>
               </div>
               <Button

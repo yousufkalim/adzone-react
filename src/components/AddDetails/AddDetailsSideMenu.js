@@ -16,7 +16,8 @@ export default function TemporaryDrawer(props) {
   const [lat, setLat] = useState();
   const [long, setLong] = useState();
   const [distance, setDistance] = useState('');
-  console.log(distance, 'distance55555');
+  // console.log(distance, 'distance55555');
+
   const history = useHistory();
   const Navigate = _id => {
     history.push(`/adddetails/${_id}`);
@@ -130,7 +131,7 @@ export default function TemporaryDrawer(props) {
           </div>
           <img
             src={Addetails[1].VEctorarrow}
-            className="img-fluid vectorAR"
+            className="img-fluid vectorAR "
             alt="..."
             onClick={() => {
               // handleDistance(id);

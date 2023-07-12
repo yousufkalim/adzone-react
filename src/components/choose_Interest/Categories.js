@@ -7,6 +7,7 @@ import shirtIcon from '../../assets/chooseInterest/shirtIcon.svg';
 import { styled } from '@mui/material/styles';
 import Paper from '@mui/material/Paper';
 import Grid from '@mui/material/Grid';
+import { mediaUrl } from '../../config';
 
 const Item = styled(Paper)(({ theme }) => ({
   backgroundColor: theme.palette.mode === 'dark' ? '#1A2027' : '#fff',
@@ -56,7 +57,8 @@ const Categories = props => {
                     <div className="imageDiv">
                       <img
                         className="divImage"
-                        src={picture}
+                        src={obj?.picture ? mediaUrl + obj?.picture : picture}
+                        // src={picture}
                         alt=""
                         onClick={() => {
                           props.categoryId.includes(obj._id)
@@ -79,7 +81,7 @@ const Categories = props => {
                         <span>&nbsp; {obj.name}</span>
                       </div>
                     </div>
-                    <div className="checkIcon">
+                    <div className="checkIcon checkIcon_categories">
                       {props?.categoryId?.includes(obj?._id) ? (
                         <>
                           <img src={Tick} />

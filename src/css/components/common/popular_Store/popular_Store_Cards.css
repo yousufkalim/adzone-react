@@ -1,18 +1,20 @@
 .storeMain {
   margin-top: 5%;
 }
+
 .storeMain:hover {
   cursor: pointer;
   transform: scale(1);
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
-  border-radius: 20px;
   transition: 0.2s;
 }
+
 .storeImageMain {
   position: relative;
   height: 226px;
   width: 100%;
 }
+
 .storeImageGradient {
   position: absolute;
   height: 100%;
@@ -20,28 +22,34 @@
   background: linear-gradient(180deg, rgba(255, 255, 255, 0) 5.35%, rgba(0, 0, 0, 0.5) 100%);
   z-index: 21;
 }
+
 .storeImageDiv {
   width: 100%;
   height: 100%;
   position: relative;
   background: linear-gradient(180deg, rgba(196, 196, 196, 0) 0%, rgba(0, 0, 0, 0.8) 100%);
 }
+
 .storeImageDiv > img {
   width: 100% !important;
   height: 100% !important;
 }
+
 .storeImage {
   width: 100%;
   background: linear-gradient(180deg, rgba(196, 196, 196, 0) 0%, rgba(0, 0, 0, 0.8) 100%);
 }
+
 .storeTagDiv {
   width: 25%;
   position: absolute;
   top: 0;
 }
+
 .storeTag {
   width: 100%;
 }
+
 .storeHeartIconDiv {
   width: 17%;
   position: absolute;
@@ -51,9 +59,11 @@
   padding-top: 5%;
   z-index: 99;
 }
+
 .storeHeartIcon {
   width: 100%;
 }
+
 .storeCardText {
   display: flex;
   align-items: center;
@@ -64,42 +74,50 @@
   border-radius: 0px 0px 20px 20px;
   text-align: left;
 }
+
 .storeIconDiv {
   width: 50px !important;
   height: 40px !important;
 }
+
 .storeIconDiv > img {
   width: 100%;
   height: 100%;
   border-radius: 50%;
 }
+
 .storeIcon {
   width: 100%;
 }
+
 .storeCardTextDiv {
-  width: 90%;
+  width: 65%;
   margin-left: 2%;
   margin-left: 13px;
 }
+
 .storeCardTextDiv > h1 {
   font-size: 24px;
   font-weight: 600;
   color: #16161e;
 }
+
 .storeCard_Text_Location_Icon {
   display: flex;
   align-items: center;
 }
+
 .storeCard_Text_Location_Text {
   color: #828282;
   font-size: 18px;
   font-weight: 500;
 }
+
 .storeArrowImg {
   width: 100%;
-  margin-left: -20%;
   margin-top: 38px;
 }
+
 .storMargin {
   width: 80%;
   margin-left: auto;
@@ -112,12 +130,15 @@
     display: flex;
     justify-content: center;
   }
+
   .storeCardTextDiv > h1 {
     font-size: 20px;
   }
+
   .storeCard_Text_Location_Text {
     font-size: 16px;
   }
+
   .storeImageMain {
     position: relative;
     height: 226px;

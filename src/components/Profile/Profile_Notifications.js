@@ -12,28 +12,28 @@ const Profile_Notifications = () => {
     phone: user.notification_setting.phone,
     sale: user.notification_setting.sale
   });
-  // const [allNotification, setAllNotifications] = React.useState({
-  //   brand: true,
-  //   email: true,
-  //   phone: true,
-  //   sale: true
-  // });
+  const [allNotification, setAllNotifications] = React.useState({
+    brand: true,
+    email: true,
+    phone: true,
+    sale: true
+  });
 
-  // React.useEffect(() => {
-  //   API('put', `/users/updateNotificationSetting/${user._id}`, { notification }).then(res => {
-  //     localStorage.setItem('user', JSON.stringify(res.data.user));
-  //   });
-  // }, [notification]);
+  React.useEffect(() => {
+    API('put', `/users/updateNotificationSetting/${user._id}`, { notification }).then(res => {
+      localStorage.setItem('user', JSON.stringify(res.data.user));
+    });
+  }, [notification]);
 
   const handleChange = (name, value) => {
     setNotifications({ ...notification, [name]: value });
-    // setAllNotifications({ ...allNotification, [name]: value });
+    setAllNotifications({ ...allNotification, [name]: value });
   };
 
   const handleNotification = () => {
     API('put', `/users/updateNotificationSetting/${user?._id}`, { notification }).then(res => {
       localStorage.setItem('user', JSON.stringify(res.data.user));
-      toast.success('success');
+      toast.success('successfully changed');
     });
   };
 
@@ -61,7 +61,7 @@ const Profile_Notifications = () => {
                 </div>
                 <hr style={{ width: '90%', marginLeft: '2%' }} />
                 <div className="phoneDiv">
-                  <div className="Profile_Notification_Phone_Number_div">
+                  {/* <div className="Profile_Notification_Phone_Number_div">
                     <div>
                       <p className="Notification_List_heading">Phone Number</p>
                       <p className="Notification_List_Sub_heading">
@@ -74,7 +74,7 @@ const Profile_Notifications = () => {
                       onClick={handleChange}
                       name="phone"
                     />
-                  </div>
+                  </div> */}
 
                   <div className="Profile_Notification_Phone_Number_div">
                     <div>

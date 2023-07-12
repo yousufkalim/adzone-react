@@ -1,3 +1,5 @@
+/* eslint-disable jsx-a11y/anchor-is-valid */
+/* eslint-disable jsx-a11y/alt-text */
 import React, { useState, useEffect } from 'react';
 import Box from '@mui/material/Box';
 import Modal from '@mui/material/Modal';
@@ -34,6 +36,7 @@ import { ReactComponent as SignOut } from '../../assets/navbar/signout.svg';
 import { ReactComponent as Stores } from '../../assets/navbar/stores.svg';
 import { ReactComponent as Sales } from '../../assets/navbar/sales.svg';
 import API from '../../api';
+import { toast, ToastContainer } from 'react-toastify';
 
 import { UpdateStore } from '../../StoreContext';
 
@@ -82,15 +85,26 @@ function Navbars(props) {
   };
 
   const Search = async () => {
-    localStorage.setItem('search', search);
-    if (selected === 'All') {
-      history.push('/search-all');
-    } else if (selected === 'Sales') {
-      history.push('/searchads');
-    } else if (selected === 'Brands') {
-      history.push('/searchstores');
+    if (search?.length) {
+      localStorage.setItem('search', search);
+      if (selected === 'All') {
+        history.push('/search-all');
+      } else if (selected === 'Sales') {
+        history.push('/searchads');
+      } else if (selected === 'Brands') {
+        history.push('/searchstores');
+      }
+    } else {
+      toast.error('Please enter something'); // Show toast error message
     }
   };
+  const enterSearchkey = e => {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      Search();
+    }
+  };
+
   const handleClickLogo = async () => {
     history.push('/');
   };
@@ -251,6 +265,7 @@ function Navbars(props) {
                       onChange={e => {
                         setSearch(e.target.value);
                       }}
+                      onKeyDown={enterSearchkey}
                     />
                     <SearchIcon className="searchIcon nav1" onClick={Search} />
                   </div>

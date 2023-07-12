@@ -51,18 +51,17 @@
   color: #e60965;
   font-style: normal;
   margin: 0 !important;
-  padding: 12px 0px;
+  padding: 0px 0px;
+  padding-bottom: 7px;
 }
 
 .calender {
   display: flex;
-  margin-top: -5px;
   align-items: center;
   padding: 7px 0;
 }
 
 .upto_off_logo {
-  margin-left: -1%;
   width: 60px;
   height: 60px;
 }
@@ -92,16 +91,6 @@
   margin-bottom: 0 !important;
 }
 
-.clothing_Div {
-  margin-left: 12%;
-  margin-top: -5%;
-}
-
-.triangle_Icon {
-  margin-left: 2%;
-  margin-top: -3%;
-}
-
 .lorem_Text_in_Summer_sale {
   font-style: normal;
   font-weight: 400;
@@ -124,12 +113,12 @@
   margin-top: 4%;
 }
 
-.vector_Arrow_pink {
-  margin-left: -4%;
-}
-
 .vectorAR {
   cursor: pointer;
+}
+
+.vector_hide {
+  display: none !important;
 }
 
 @media screen and (max-width: 1200px) {
@@ -160,11 +149,6 @@
 
   .calender {
     margin-left: 4%;
-  }
-
-  .clothing_Div {
-    margin-left: 17%;
-    margin-top: -3%;
   }
 
   .lorem_Text_in_Summer_sale {

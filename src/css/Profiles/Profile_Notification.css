@@ -42,6 +42,57 @@ label {
   margin: 0 !important;
 }
 
+@media screen and (max-width: 1366px) {
+  .Change_Password {
+    font-size: 24px;
+  }
+
+  .Chanage_Password_P {
+    font-size: 16px;
+  }
+
+  .Input_Label {
+    font-size: 16px !important;
+  }
+
+  .Profile_SideBar_Coloum {
+    width: 22% !important;
+  }
+
+  .Form_Input_Password ::placeholder {
+    font-size: 14px;
+  }
+
+  .Save_btn_in_Password {
+    padding: 6px 52px !important;
+    font-size: 16px !important;
+  }
+
+  .Icondesc {
+    font-size: 18px;
+  }
+
+  .Notifications_Title {
+    font-size: 22px;
+  }
+
+  .Notifications_Sub_Title {
+    font-size: 14px;
+  }
+
+  .Notification_List_heading {
+    font-size: 16px;
+  }
+
+  .Notification_List_Sub_heading {
+    font-size: 16px;
+  }
+
+  .Buttonbox button {
+    font-size: 12px;
+  }
+}
+
 @media screen and (max-width: 900px) {
   .Notifications_Title {
     font-size: 17px;
@@ -70,10 +121,6 @@ label {
   label {
     width: fit-content;
     margin: 0 !important;
-  }
-
-  .First_Name1 {
-    margin-left: -20% !important;
   }
 
   .Switch {
@@ -117,7 +164,7 @@ label {
   .container-xl,
   .container-xxl {
     width: 100%;
-    padding-left: 0;
+    padding-left: 2px !important;
     margin-right: 0;
   }
 }

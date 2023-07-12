@@ -129,7 +129,7 @@ function Footer(props) {
                 <div className="footer_Copyrights_Text">
                   <CopyrightIcon className="CopyrightIcon" />
                   <p className="footer_content" style={{ marginBottom: '0' }}>
-                    2022 <span>Adzone</span>, Developed by&nbsp;
+                    {new Date().getFullYear()} <span>Adzone</span>, Developed by&nbsp;
                     <a href="#">Falcon Consulting</a>. All rights reserved.
                   </p>
                 </div>

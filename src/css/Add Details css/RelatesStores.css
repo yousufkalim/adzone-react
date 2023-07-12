@@ -9,7 +9,7 @@
 }
 
 .allStore {
-  padding-left: 0;
+  padding-left: 10%;
   margin: 0 !important;
 }
 
@@ -25,7 +25,6 @@
   font-size: 16px;
   color: #828282;
   margin-left: 2%;
-  margin-top: -2%;
 }
 
 .StoreCard_Card {
@@ -35,13 +34,22 @@
   border-radius: 20px;
   box-shadow: 0px 3px 12px rgba(140, 138, 138, 0.15);
   border: none;
+  cursor: pointer;
+}
+.relatedStoreSearch {
+  width: 30% !important;
+  padding-right: 5% !important;
+}
+.relatedStoreSearch_img {
+  width: 100% !important;
+  height: 50px !important;
+  border-radius: 50% !important;
 }
 
 /* ------------------------------------------ */
 
 .Store_Carousel {
-  width: 92% !important;
-  margin-left: 8% !important;
+  width: 100% !important;
 }
 
 @media screen and (max-device-width: 832px) and (min-device-width: 300px) {
@@ -109,15 +117,13 @@
   }
 
   .StoreCard_Card {
-    margin-left: 1%;
-    width: 85% !important;
+    margin-left: 0%;
   }
 }
 
 @media screen and (max-width: 700px) {
   .Store_Carousel {
     width: 100% !important;
-    margin-left: -3% !important;
   }
 
   .StoreCard_Card {

@@ -39,8 +39,7 @@
 .Notifications_Line {
   color: #c0c0c0;
   padding: 2%;
-  margin-left: -4%;
-  margin-right: -4%;
+  margin-top: 1%;
 }
 
 .Notifications_Cards_Div {
@@ -88,13 +87,6 @@
 
 .Notifications_Review {
   margin-right: 4%;
-}
-
-.Notifications_Review span {
-  font-weight: 600;
-  font-size: 18px;
-  color: #e60965;
-  padding-right: -20%;
 }
 
 .grand_p {

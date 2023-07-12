@@ -3,10 +3,13 @@ import hearticon from '../../assets/Hearticon.svg';
 import AllStoreCardArrow from '../../assets/pinkarrow.svg';
 import locationgrey from '../../assets/locationgrey.svg';
 import trendingtag from '../../assets/trendingTAG.svg';
+import picture from '../../assets/chooseInterest/Picture.svg';
+
 import { mediaUrl } from '../../config';
 import Carousel from 'react-multi-carousel';
 import 'react-multi-carousel/lib/styles.css';
 import Drawer from '@mui/material/Drawer';
+import { useHistory } from 'react-router-dom';
 
 const Sliderlocation = props => {
   const ref = React.useRef();
@@ -40,6 +43,12 @@ const Sliderlocation = props => {
     }
   };
 
+  const history = useHistory();
+  const Navigate = _id => {
+    history.push(`/storedetail/${_id}`);
+    // window.location.reload();
+  };
+
   return (
     <>
       <div className="container-fluid  mt-5 allStore">
@@ -47,7 +56,9 @@ const Sliderlocation = props => {
           {props?.data?.map(obj => {
             return (
               <div className="col">
-                <p className="you_May" style={{ paddingLeft: '2%', textTransform: 'capitalize' }}>
+                <p
+                  className="you_May you_May_Store"
+                  style={{ paddingLeft: '2%', textTransform: 'capitalize' }}>
                   {obj._id}
                 </p>
                 <div>
@@ -63,6 +74,7 @@ const Sliderlocation = props => {
                       {obj?.data?.map(item => {
                         return (
                           <div
+                            onClick={() => Navigate(item?._id)}
                             className="container Store_Slider_one border-danger"
                             style={{ paddingLeft: '0' }}>
                             <div
@@ -85,7 +97,12 @@ const Sliderlocation = props => {
                                   <img src={trendingtag} class="trending_Card_Tag" />
                                 )}
                                 <img
-                                  src={mediaUrl + item?.stores?.picture}
+                                  // src={mediaUrl + item?.stores?.picture}
+                                  src={
+                                    item?.stores?.picture
+                                      ? mediaUrl + item?.stores?.picture
+                                      : picture
+                                  }
                                   class="card_Image"
                                   alt="..."
                                 />

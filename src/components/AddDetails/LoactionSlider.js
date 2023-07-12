@@ -3,11 +3,20 @@ import Carousel from 'react-multi-carousel';
 import 'react-multi-carousel/lib/styles.css';
 import hearticon from '../../assets/Hearticon.svg';
 import Vectorlocation from '../../assets/Vectorlocation.svg';
+import picture from '../../assets/chooseInterest/Picture.svg';
+
 import moment from 'moment';
 import { mediaUrl } from '../../config';
+import { useHistory } from 'react-router-dom';
 
 const Sliderlocation = props => {
   const ref = React.useRef();
+
+  const history = useHistory();
+  const Navigate = _id => {
+    history.push(`/adddetails/${_id}`);
+    window.location.reload();
+  };
 
   const responsive = {
     superLargeDesktop: {
@@ -27,6 +36,7 @@ const Sliderlocation = props => {
       items: 1
     }
   };
+
   return (
     <>
       <div className="container-fluid mt-5 p-0">
@@ -48,7 +58,9 @@ const Sliderlocation = props => {
               // autoPlay={true}
               className="py-3">
               {props?.data?.map(obj => (
-                <div className="container Location_sliderMoving_div  ">
+                <div
+                  className="container Location_sliderMoving_div  "
+                  onClick={() => Navigate(obj?._id)}>
                   <div className="card ">
                     <div className="Loaction_slider_Image_Box">
                       <div
@@ -61,7 +73,11 @@ const Sliderlocation = props => {
                         }}></div>
                       <img src={hearticon} class="card_Heart " alt="..." />
                       <img src={obj.tag} class="trending_Card_Tags " />
-                      <img class="card-img-top card_Image" src={mediaUrl + obj?.picture} />
+                      <img
+                        class="card-img-top card_Image"
+                        // src={mediaUrl + obj?.picture}
+                        src={obj?.picture ? mediaUrl + obj?.picture : picture}
+                      />
                       <div className="Loaction_slider_Image_Text">
                         <p className="card-text UptoText_White">{obj.sale_description}</p>
                         <p className="card-text Card_Date ">{`${moment(

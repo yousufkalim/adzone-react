@@ -1,63 +1,78 @@
-.headingSales{
-    width: 100%;
-    display: flex;
-    justify-content: space-between;
-    align-items:center;
-}
-.sales{
-    color: #16161E;
-    font-weight: 700;
-    font-size: 30px;
-    margin: 0;
-}
-.seeAllVector{
-    width: 20%;
-    height: 30%;
-    display: flex;
-    align-items: center;
-    
-}
-.seeAll{
-    font-weight: 600;
-    font-size: 20px;
-    color: #E60965;
-    margin: 0;
-    width: auto;
-    padding-right: 15px;
+.headingSales {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
-.seeAllVector img{
-    height: 13px;
+.sales {
+  color: #16161e;
+  font-weight: 700;
+  font-size: 30px;
+  margin: 0;
 }
 
-.searchAllSlider{
-    margin: -5% 0 0 -8%;
+.seeAllVector {
+  width: 20%;
+  height: 30%;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
 }
 
-@media screen and (max-width: 1024px){
-    .headingSales{
-        height: 10vh;
-    }
-    }
-@media screen and (max-width: 850px){
-    .headingSales{
-        height: 10vh;
-    }
-    .searchAllSlider{
-    margin: -8.5% 0 0 -8%;
-    }
- 
+.seeAll {
+  font-weight: 600;
+  font-size: 20px;
+  color: #e60965;
+  margin: 0;
+  width: auto;
+  padding-right: 15px;
 }
 
-@media screen and (max-width: 600px){
-    .headingSales{
-        height: 11vh;
-    }
-    .searchAllSlider{
-        margin: -14% 0 0 -8%;
-        }
+.seeAllVector img {
+  height: 13px;
 }
 
+.searchAllSlider {
+  margin-top: 0%;
+}
 
+@media screen and (max-width: 1024px) {
+  .headingSales {
+    height: 10vh;
+  }
+}
 
+@media screen and (max-width: 850px) {
+  .headingSales {
+    height: 10vh;
+  }
 
+  .store_setting_850 {
+    margin-top: 0% !important;
+  }
+
+  .seeAll {
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .headingSales {
+    height: 11vh;
+  }
+
+  .seeAll {
+    white-space: pre;
+  }
+
+  .headingSales {
+    width: 92%;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .headingSales {
+    width: 82%;
+  }
+}

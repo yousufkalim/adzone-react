@@ -289,6 +289,20 @@
 .googleIcon {
   width: 70% !important;
 }
+.again_otp_div {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+}
+.again_otp_p {
+  font-weight: 500;
+  font-size: 22px;
+  color: #828282;
+  padding-left: 5px;
+  margin-bottom: 11px;
+  padding-top: 5%;
+}
 
 @media screen and (max-width: 1500px) {
   .login_bg {
@@ -304,6 +318,12 @@
   }
 }
 
+@media screen and (max-width: 1024px) {
+  .LoginLeftDiv {
+    width: 120%;
+  }
+}
+
 @media screen and (max-width: 1366px) {
   .googleIcon {
     width: 85% !important;
@@ -315,7 +335,7 @@
   }
 }
 
-@media screen and (min-width: 901px) and (max-width: 1201px) {
+@media screen and (min-width: 900px) and (max-width: 1201px) {
   .GL_icon {
     width: 20% !important;
     height: 100%;
@@ -368,23 +388,22 @@
   }
 }
 
-/* .mainLoginGrid {
-  display: none !important;
-} */
 @media screen and (max-width: 768px) {
+  .css-1oof7is-MuiGrid-root {
+    display: none !important;
+  }
+
   .forgetEmailModel .css-1a6kvw {
     width: 92% !important;
   }
+
   .modalInput {
     width: 100%;
   }
 
-  /* .mainLoginGrid {
-    display: none !important;
-  } */
-  .resetPasswordDiv {
+  /* .resetPasswordDiv {
     display: none;
-  }
+  } */
 
   .closeIcon {
     display: none;

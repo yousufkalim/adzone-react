@@ -9,7 +9,19 @@ import { toast } from 'react-toastify';
 import Profile_Slidebar from '../Common/Profile_Slide_Bar';
 const Profile_Password = () => {
   const user = JSON.parse(localStorage.getItem('user'));
+  const [values, setValues] = React.useState({
+    oldPassword: '',
+    newPassword: '',
+    confirmPassword: '',
+    showConfirmPassword: false,
+    shownewpassword: false,
+    showoldpassword: false
+  });
+  const [showOldPassword, setShowOldPassword] = React.useState(false);
+  const [showNewPassword, setShowNewPassword] = React.useState(false);
+  const [showConfirmPassword, setShowConfirmPassword] = React.useState(false);
 
+  // console.log('valuesvalues', values);
   const handleChangePassword = () => {
     API('put', `/auth/password/${user._id}`, {
       oldPassword: values.oldPassword,
@@ -19,45 +31,55 @@ const Profile_Password = () => {
       setValues({
         oldPassword: '',
         newPassword: '',
-        confirmPassword: '',
-        showConfirmPassword: false,
-        shownewpassword: false,
-        showoldpassword: false
+        confirmPassword: ''
+        // showConfirmPassword: false,
+        // shownewpassword: false,
+        // showoldpassword: false
       });
       toast.success('Password changed sucessfully');
     });
   };
-  const [values, setValues] = React.useState({
-    oldPassword: '',
-    newPassword: '',
-    confirmPassword: '',
-    showConfirmPassword: false,
-    shownewpassword: false,
-    showoldpassword: false
-  });
 
-  const handleClickShowPassword = value => {
-    if (value == 'confirmPassword') {
-      setValues({
-        showConfirmPassword: !values?.showConfirmPassword,
-        shownewpassword: false,
-        showoldpassword: false
-      });
-    }
-    if (value == 'oldPassword') {
-      setValues({
-        showConfirmPassword: false,
-        shownewpassword: false,
-        showoldpassword: !values?.showoldpassword
-      });
-    }
-    if (value == 'newPassword') {
-      setValues({
-        showConfirmPassword: false,
-        shownewpassword: !values?.shownewpassword,
-        showoldpassword: false
-      });
-    }
+  // const handleClickShowConfirmPassword = value => {
+
+  //   if (value === 'confirmPassword') {
+  //     setValues({
+  //       // showConfirmPassword: !values?.showConfirmPassword,
+  //       // shownewpassword: false,
+  //       // showoldpassword: false
+
+  //           });
+  //   }
+  //   if (value === 'oldPassword') {
+  //     setValues({
+  //       // showConfirmPassword: false,
+  //       // shownewpassword: false,
+  //       // showoldpassword: !values?.showoldpassword
+  //     });
+  //   }
+  //   if (value === 'newPassword') {
+  //     setValues({
+  //       // showConfirmPassword: false,
+  //       // shownewpassword: !values?.shownewpassword,
+  //       // showoldpassword: false
+  //     });
+  //   }
+  // };
+
+  const handleClickShowOldPassword = () => {
+    setShowOldPassword(!showOldPassword);
+    setShowNewPassword(false);
+    setShowConfirmPassword(false);
+  };
+  const handleClickShowNewPassword = () => {
+    setShowOldPassword(false);
+    setShowNewPassword(!showNewPassword);
+    setShowConfirmPassword(false);
+  };
+  const handleClickShowConfirmPassword = () => {
+    setShowOldPassword(false);
+    setShowNewPassword(false);
+    setShowConfirmPassword(!showConfirmPassword);
   };
 
   const handlePasswordChange = prop => event => {
@@ -87,12 +109,12 @@ const Profile_Password = () => {
                       <Input
                         className="form_Input  Form_Input_Password"
                         placeholder="Old Password"
-                        type={values.showoldpassword ? 'text' : 'password'}
+                        type={showOldPassword ? 'text' : 'password'}
                         onChange={handlePasswordChange('oldPassword')}
                         value={values.oldPassword}
                         endAdornment={
-                          <IconButton onClick={() => handleClickShowPassword('oldPassword')}>
-                            {values.showoldpassword ? <Visibility /> : <VisibilityOff />}
+                          <IconButton onClick={() => handleClickShowOldPassword('oldPassword')}>
+                            {showOldPassword ? <Visibility /> : <VisibilityOff />}
                           </IconButton>
                         }
                       />
@@ -105,13 +127,13 @@ const Profile_Password = () => {
                     <div className="Password_input_Div">
                       <Input
                         className="form_Input  Form_Input_Password"
-                        type={values.shownewpassword ? 'text' : 'password'}
+                        type={showNewPassword ? 'text' : 'password'}
                         placeholder="New Password"
                         onChange={handlePasswordChange('newPassword')}
                         value={values.newPassword}
                         endAdornment={
-                          <IconButton onClick={() => handleClickShowPassword('newPassword')}>
-                            {values.shownewpassword ? <Visibility /> : <VisibilityOff />}
+                          <IconButton onClick={() => handleClickShowNewPassword('newPassword')}>
+                            {showNewPassword ? <Visibility /> : <VisibilityOff />}
                           </IconButton>
                         }
                       />
@@ -124,13 +146,14 @@ const Profile_Password = () => {
                     <div className="Password_input_Div">
                       <Input
                         className="form_Input  Form_Input_Password"
-                        type={values.showConfirmPassword ? 'text' : 'password'}
+                        type={showConfirmPassword ? 'text' : 'password'}
                         onChange={handlePasswordChange('confirmPassword')}
                         placeholder="Confirm Password"
                         value={values.confirmPassword}
                         endAdornment={
-                          <IconButton onClick={() => handleClickShowPassword('confirmPassword')}>
-                            {values.showConfirmPassword ? <Visibility /> : <VisibilityOff />}
+                          <IconButton
+                            onClick={() => handleClickShowConfirmPassword('confirmPassword')}>
+                            {showConfirmPassword ? <Visibility /> : <VisibilityOff />}
                           </IconButton>
                         }
                       />

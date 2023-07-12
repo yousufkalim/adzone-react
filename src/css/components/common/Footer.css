@@ -57,9 +57,12 @@
   color: #fafafa;
   font-weight: 400;
   font-size: 18px;
-  margin-left: -2rem;
   cursor: pointer;
   opacity: 0.8;
+}
+
+.footer_Text_Focus ul {
+  padding-left: 0rem !important;
 }
 
 .footer_Text_Contact_Information h2 {
@@ -183,7 +186,7 @@
   }
 
   .footer_Text_Contact_Information p {
-    font-size: 15px !important;
+    font-size: 15px;
   }
 
   .footer_Text_Privacy_Policy li {
@@ -218,15 +221,16 @@
   }
 
   .footer_Text_Contact_Information h2 {
-    font-size: 16px !important;
+    font-size: 14px !important;
+    white-space: pre;
   }
 
   .footer_Text_Privacy_Policy h2 {
-    font-size: 16px !important;
+    font-size: 14px !important;
   }
 
   .footer_Text_Focus h2 {
-    font-size: 16px !important;
+    font-size: 14px !important;
   }
 
   .footer_Main {
@@ -262,7 +266,6 @@
 
   .footer_Text_Focus li {
     font-size: 16px;
-    margin-left: -2rem;
   }
 
   .footer_Text_Contact_Information h2 {
@@ -329,7 +332,6 @@
 
   .footer_Text_Focus li {
     font-size: 14px;
-    margin-left: -2rem;
   }
 
   .footer_Text_Contact_Information h2 {
@@ -374,7 +376,7 @@
 
   .footer_Logo {
     width: 8%;
-    margin-top: -3%;
+    margin-bottom: 3%;
   }
 
   .footer_Text_Adzone h1 {
@@ -388,7 +390,6 @@
 
   .footer_Text_Focus li {
     font-size: 12px;
-    margin-left: -2rem;
   }
 
   .footer_Text_Adzone p {
@@ -465,5 +466,24 @@
 
   .footer_content {
     font-size: 7px;
+  }
+
+  .footer_Text_Focus {
+    margin-left: 14%;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .footer_Text_Focus {
+    margin-top: 38%;
+  }
+
+  .footer_Logo {
+    width: 30%;
+    margin-top: 0%;
+  }
+
+  .footer_Text_Adzone p {
+    margin-top: 7%;
   }
 }

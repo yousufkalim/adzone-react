@@ -57,7 +57,7 @@
   position: relative;
   overflow-y: scroll;
   overflow-x: hidden;
-  height: 500px;
+  height: 315px;
 }
 
 .cartsDiv::-webkit-scrollbar {
@@ -86,10 +86,12 @@
 
 .imageDiv {
   width: 100%;
+  height: 30%;
 }
 
 .divImage {
   width: 100%;
+  position: relative;
 }
 
 .imageText {
@@ -138,7 +140,7 @@
 
 @media screen and (max-width: 1366px) {
   .carousel-button-group {
-    margin-top: -2%;
+    margin-top: 0%;
   }
 }
 
@@ -155,44 +157,80 @@
 }
 
 @media screen and (max-width: 900px) {
-  .mainDiv {
-    height: 70vh;
-    overflow-y: scroll;
+  .css-mm42gz-MuiButtonBase-root-MuiFab-root {
+    width: 43px !important;
+    height: 43px !important;
   }
 
-  .carousel-button-group {
-    top: 41% !important;
+  .checkIcon_categories {
+    margin-top: -45%;
+    margin-left: 4%;
   }
 
-  .imageText {
-    margin-top: -12%;
+  .checkIcon_interest {
+    margin-top: -28%;
+    margin-left: 4%;
   }
 
-  .imageTextDescription span {
-    font-size: 14px;
+  .checkIcon_store {
+    margin-top: -28%;
+    margin-left: 2%;
   }
 
-  .imageTextIcon {
-    width: 10%;
-  }
-
-  .carousel-button-group {
-    margin-top: -7%;
-  }
-}
-
-@media screen and (max-width: 600px) {
   .mainDiv {
     height: 70vh;
     overflow-y: scroll;
   }
 
   .description p {
-    font-size: 18px !important;
+    font-size: 18px;
+  }
+
+  .pageNumber {
+    font-size: 18px;
+  }
+
+  .subDetail p {
+    font-size: 22px;
+  }
+
+  .headingDescription p {
+    font-size: 16px;
+  }
+
+  .carousel-button-group {
+    top: 36% !important;
+  }
+
+  .imageText {
+    margin-top: -6%;
+  }
+
+  .imageTextDescription span {
+    font-size: 10px;
+  }
+
+  .imageTextIcon {
+    width: 4%;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .imageText {
+    margin-top: -9%;
+  }
+
+  .mainDiv {
+    height: 70vh;
+    overflow-y: scroll;
+  }
+
+  .description p {
+    font-size: 14px !important;
   }
 
   .pageNumber p {
-    font-size: 22px !important;
+    font-size: 16px !important;
   }
 
   .headingDescription p {
@@ -204,8 +242,7 @@
   }
 
   .carousel-button-group {
-    margin-top: -2% !important;
-    top: 32% !important;
+    top: 34% !important;
   }
 
   .imageTextDescription p {
@@ -214,12 +251,7 @@
   }
 
   .imageTextIcon {
-    width: 8%;
-  }
-
-  .checkIcon {
-    margin-top: -27%;
-    margin-left: 21%;
+    width: 6%;
   }
 }
 
@@ -236,21 +268,12 @@
     margin-top: 20%;
   }
 
-  .imageTextIcon {
-    width: 12%;
-  }
-
   .carousel-button-group {
-    margin-top: 7%;
+    margin-top: 3%;
   }
 
   .imageText {
     margin-top: -13%;
-  }
-
-  .checkIcon {
-    margin-top: -27%;
-    margin-left: 19%;
   }
 
   .css-mm42gz-MuiButtonBase-root-MuiFab-root {
@@ -266,11 +289,24 @@
   }
 
   .description p {
-    font-size: 16px;
+    font-size: 13px;
+    line-height: 20px;
+    padding-bottom: 2%;
+  }
+
+  .css-mm42gz-MuiButtonBase-root-MuiFab-root {
+    width: 35px !important;
+    height: 34px !important;
   }
 
   .headingDescription p {
-    font-size: 16px;
+    font-size: 14px;
+    padding-top: 7%;
+    padding-bottom: 7%;
+  }
+
+  .carousel-button-group {
+    margin-top: 18%;
   }
 
   .subDetail p {
@@ -279,5 +315,9 @@
 
   .pageNumber {
     font-size: 18px;
+  }
+
+  .subDetail {
+    margin-bottom: 5%;
   }
 }

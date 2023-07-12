@@ -8,6 +8,9 @@ import band4 from '../../assets/bondstreet.svg';
 import pinkarrow from '../../assets/pinkarrow.svg';
 import locationgrey from '../../assets/locationgrey.svg';
 
+import { mediaUrl } from '../../config';
+import { useHistory } from 'react-router-dom';
+
 const Sliderlocation = props => {
   const [state, setState] = React.useState({});
 
@@ -17,6 +20,11 @@ const Sliderlocation = props => {
     }
 
     setState({ ...state, [anchor]: open });
+  };
+
+  const history = useHistory();
+  const Navigate = _id => {
+    history.push(`/storedetail/${_id}`);
   };
 
   const responsive = {
@@ -35,15 +43,15 @@ const Sliderlocation = props => {
   };
   return (
     <>
-      <div className="container-fluid  mt-5">
+      <div className="container-fluid  mt-5 store_setting_850">
         <div className="row">
-          <div className="col">
-            <p className="you_May">{props.heading}</p>
+          <div className="col col_search_store">
+            <p className="you_May ">{props.heading}</p>
           </div>
         </div>
       </div>
       <div>
-        <div className="Loaction_Slider_Main_Div  ">
+        <div className="Loaction_Slider_Main_Div">
           {props?.data?.length > 0 && (
             <Carousel
               partialVisible={false}
@@ -52,14 +60,10 @@ const Sliderlocation = props => {
               arrows={true}
               renderArrowNext={true}
               // autoPlay={true}
-              className="py-3   Store_Carousel ">
+              className="py-3   Store_Carousel">
               {props.data.map((obj, index) => (
                 <div className="container Store_Slider_one border-danger">
-                  <div
-                    className=" StoreCard_Card "
-                    onClick={() => {
-                      props.setState(true);
-                    }}>
+                  <div className=" StoreCard_Card " onClick={() => Navigate(obj._id)}>
                     <div style={{ position: 'relative' }}>
                       <div
                         style={{
@@ -73,7 +77,12 @@ const Sliderlocation = props => {
                       <img src={hearticon} class="cardHeartStore" alt="..." />
                       <img src={obj.tag} class="trending_Card_Tag" />
 
-                      <img src={Storeimg1} class="card-img-top" alt="..." />
+                      <img
+                        // src={Storeimg1}
+                        src={obj?.picture ? mediaUrl + obj?.picture : Storeimg1}
+                        class="card-img-top"
+                        alt="..."
+                      />
                     </div>
 
                     <div
@@ -84,8 +93,14 @@ const Sliderlocation = props => {
                         alignItems: 'center',
                         justifyContent: 'space-between'
                       }}>
-                      <div className="d-flex ">
-                        <img src={band4} style={{ width: '90%' }} alt="..." />
+                      <div className="d-flex  relatedStoreSearch">
+                        <img
+                          className="relatedStoreSearch_img"
+                          // src={band4}
+                          src={obj?.picture ? mediaUrl + obj?.picture : band4}
+                          style={{ width: '90%' }}
+                          alt="..."
+                        />
                       </div>
                       <div style={{ width: '85%', textAlign: 'left' }}>
                         <h5 className="band_Name">{obj.name}</h5>

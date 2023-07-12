@@ -13,7 +13,8 @@ const SearchAds = () => {
     if (localStorage.getItem('search')) {
       const search = localStorage.getItem('search');
       API('post', `/users/search`, { keyword: search }).then(res => {
-        if (res?.data?.length > 0) {
+        if (res?.data?.ads?.length > 0) {
+          console.log('Res-------------', res);
           setSearchData(res?.data);
         } else {
           history.push('/search-404');
@@ -21,6 +22,8 @@ const SearchAds = () => {
       });
     }
   }, [localStorage.getItem('search')]);
+
+  console.log('Searched data ', searchData);
   return (
     <div>
       <Appbar />

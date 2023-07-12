@@ -1,3 +1,4 @@
+/* eslint-disable jsx-a11y/alt-text */
 import React, { useState } from 'react';
 import Stack from '@mui/material/Stack';
 import AccountCircleOutlinedIcon from '@mui/icons-material/AccountCircleOutlined';
@@ -30,11 +31,22 @@ const USerProfile = () => {
     setUpdateData({ ...updateData, [name]: value });
   };
   const deleteUser = async () => {
-    API('delete', `/users/${user._id}`).then(res => {
-      toast.success('User deleted successfully');
-      localStorage.removeItem('user');
-      history.push('/');
-    });
+    // API('delete', `/users/${user._id}`).then(res => {
+    //   toast.success('User deleted successfully');
+    //   localStorage.removeItem('user');
+    //   history.push('/');
+    // });
+    // Display an alert before deleting the user
+    const confirmDelete = window.confirm('Are you sure you want to delete your account?');
+
+    if (confirmDelete) {
+      // User confirmed the deletion
+      API('delete', `/users/${user._id}`).then(res => {
+        toast.success('User deleted successfully');
+        localStorage.removeItem('user');
+        history.push('/');
+      });
+    }
   };
   const updateUserData = async () => {
     var formdata = new FormData();
@@ -112,10 +124,10 @@ const USerProfile = () => {
                                   : `${mediaUrl}${user.photo}`
                               }
                               style={{
-                                width: '200px',
+                                width: '189px',
                                 borderRadius: '50%',
                                 objectFit: 'cover',
-                                height: '200px'
+                                height: '189px'
                               }}
                             />
                           </>
@@ -193,7 +205,7 @@ const USerProfile = () => {
                 </div>
               </div>
             </div>
-            <hr style={{ width: '95%' }} />
+            <hr className="Linked_Account_Line" style={{ width: '95%' }} />
             <div className="Linked_Account_Div">
               <div className="Linked_Account_Div_P_Text ">
                 <p className=" container Linked_Account_Title">Linked Account</p>

@@ -7,6 +7,8 @@ import trendingTag from '../../../assets/Popular_Sales_Cards_Data/trendingTag.sv
 import heartIcon from '../../../assets/Popular_Sales_Cards_Data/Heart.svg';
 import locationIconCard from '../../../assets/Popular_Sales_Cards_Data/locationIconCard.svg';
 import FillHeart from '../../../assets/Popular_Store_Cards_Data/fillHeartIcon.svg';
+import picture from '../../../assets/chooseInterest/Picture.svg';
+
 import Drawer from '@mui/material/Drawer';
 import { useHistory } from 'react-router-dom';
 import { mediaUrl } from '../../../config';
@@ -33,6 +35,8 @@ const Popualar_Sales_Cards = props => {
   const [user, setUser] = useState(JSON.parse(localStorage.getItem('user')));
 
   const history = useHistory();
+  console.log('mediaUrl--', mediaUrl + ads[0]?.picture);
+  console.log('mediaUrl-- ads', ads);
 
   useEffect(() => {
     if (props?.data?.ads?.length) {
@@ -104,15 +108,24 @@ const Popualar_Sales_Cards = props => {
               md={3}
               lg={2.4}
               onClick={e => {
-                // handleDistance(obj);
-                props?.getAddDetailById(obj);
+                handleDistance(obj);
+                if (props?.handleNavigate) {
+                  props?.handleNavigate(obj._id);
+                }
+                if (props?.getAddDetailById) {
+                  props?.getAddDetailById(obj);
+                }
               }}
               className="gridddd">
               <div className="salesMain">
                 <div className="cardImageMain">
                   <div className="cardImageGradient"></div>
                   <div className="cardImageDiv">
-                    <img src={mediaUrl + obj?.picture} alt="ads" />
+                    <img
+                      // src={mediaUrl + obj?.picture}
+                      src={obj?.picture ? mediaUrl + obj?.picture : picture}
+                      alt="ads"
+                    />
                   </div>
                   <div className="cardImageIcons">
                     {obj?.views > 3 ? (
@@ -148,9 +161,9 @@ const Popualar_Sales_Cards = props => {
                             ).format('DD MMMM')} `}
                           </h2>
                         </div>
-                        {/* <div className="distance">
+                        <div className="distance">
                           <img src={obj?.distance} alt="distance" />
-                        </div> */}
+                        </div>
                       </div>
                     </div>
                   </div>

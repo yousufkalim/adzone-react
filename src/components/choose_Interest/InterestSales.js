@@ -1,3 +1,4 @@
+/* eslint-disable jsx-a11y/alt-text */
 import React from 'react';
 import Tick from '../../assets/chooseInterest/Tick.svg';
 import ProgressBar from 'react-bootstrap/ProgressBar';
@@ -5,6 +6,7 @@ import picture6 from '../../assets/chooseInterest/Picture6.svg';
 import { styled } from '@mui/material/styles';
 import Paper from '@mui/material/Paper';
 import Grid from '@mui/material/Grid';
+import { mediaUrl } from '../../config';
 
 const Item = styled(Paper)(({ theme }) => ({
   backgroundColor: theme.palette.mode === 'dark' ? '#1A2027' : '#fff',
@@ -51,7 +53,8 @@ const InterestSales = props => {
                     <div className="imageDiv">
                       <img
                         className="divImage"
-                        src={picture6}
+                        // src={picture6}
+                        src={obj?.picture6 ? mediaUrl + obj?.picture6 : picture6}
                         onClick={() => {
                           props.saleId?.includes(obj._id)
                             ? props.setSaleId(prev => {
@@ -70,7 +73,7 @@ const InterestSales = props => {
                         <span>{obj.name}</span>
                       </div>
                     </div>
-                    <div className="checkIcon">
+                    <div className="checkIcon checkIcon_interest">
                       {props.saleId?.includes(obj._id) ? (
                         <>
                           <img src={Tick} />

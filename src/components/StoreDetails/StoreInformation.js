@@ -1,3 +1,5 @@
+/* eslint-disable jsx-a11y/anchor-is-valid */
+/* eslint-disable jsx-a11y/alt-text */
 import React from 'react';
 import Grid from '@mui/material/Grid';
 import Typography from '@mui/material/Typography';
@@ -5,6 +7,8 @@ import ClothingIcon from '../../assets/images/ClothingIcon.svg';
 import CalendarIcon from '../../assets/images/CalendarIcon.svg';
 import StoreIcon from '../../assets/images/StoreIcon.svg';
 import FlagIcon from '../../assets/images/FlagIcon.svg';
+import picture from '../../assets/chooseInterest/Picture.svg';
+
 import StoreDetailCarousel from '../../components/StoreDetails/StoreDetailCarousel';
 import { mediaUrl } from '../../config';
 
@@ -19,7 +23,12 @@ function StoreInformation(props) {
               <div style={{ display: 'flex', justifyContent: 'center' }}>
                 <img
                   className="storeDetailLogo"
-                  src={mediaUrl + props?.brandById?.brand?.picture}
+                  // src={mediaUrl + props?.brandById?.brand?.picture}
+                  src={
+                    props?.brandById?.brand?.picture
+                      ? mediaUrl + props?.brandById?.brand?.picture
+                      : picture
+                  }
                 />
               </div>
               <p className="storeTitle">{props.brandById?.brand?.name}</p>

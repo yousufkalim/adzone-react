@@ -25,7 +25,7 @@
 
 .background_Text {
   text-align: center;
-  margin-top: -10%;
+  padding-bottom: 10%;
 }
 
 .background_Text h4 {
@@ -144,17 +144,10 @@
 }
 
 @media screen and (max-width: 1120px) {
-  /* .multiple_Girl_Div {
-    right: 15%;
-  } */
   .background_Text h4 {
     color: #ffffff;
     font-size: 22px;
     font-weight: 600;
-  }
-
-  .background_Text {
-    margin-top: -20%;
   }
 
   .multiple_Girl {
@@ -177,10 +170,6 @@
 }
 
 @media screen and (max-width: 1080px) {
-  /* .header_Sub_Div {
-    width: 48%;
-  } */
-
   .header_Nav {
     width: 22%;
   }
@@ -188,17 +177,9 @@
   .background_Text h1 {
     font-size: 40px;
   }
-
-  /* .multiple_Girl_Div {
-    right: 5%;
-  } */
 }
 
 @media screen and (max-width: 991px) {
-  .background_Text {
-    margin-top: -8%;
-  }
-
   .header_Nav {
     display: none;
   }

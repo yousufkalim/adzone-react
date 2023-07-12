@@ -67,7 +67,12 @@ const Profile_Edit = () => {
                 </div>
               </div>
             </div>
-            <hr style={{ width: '95%', marginTop: '5%' }} />
+            <hr
+              style={{
+                width: '95%',
+                marginTop: '5%'
+              }}
+            />
             <div className="Linked_Account_Div">
               <div className="Linked_Account_Div_P_Text ">
                 <p className=" container Linked_Account_Title">Linked Account</p>
