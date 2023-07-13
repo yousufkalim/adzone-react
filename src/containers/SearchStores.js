@@ -1,8 +1,8 @@
 import React, { useState, useEffect } from 'react';
 
-import Appbar from '../components/Common/Navbars';
+import Appbar from '../components/CommonComponents/Navbars';
 import SearchStoresHeader from '../components/Search/SearchStoresHeader';
-import Popular_Store_Cards from '../components/Common/Popular_Store/Popular_Store_Cards';
+import Popular_Store_Cards from '../components/CommonComponents/Popular_Store/Popular_Store_Cards';
 import API from '../api';
 import { useHistory } from 'react-router-dom';
 

@@ -6,7 +6,7 @@ import Input from '@material-ui/core/Input';
 import Button from '@mui/material/Button';
 import API from '../../api';
 import { toast } from 'react-toastify';
-import Profile_Slidebar from '../Common/Profile_Slide_Bar';
+import Profile_Slidebar from '../CommonComponents/Profile_Slide_Bar';
 const Profile_Password = () => {
   const user = JSON.parse(localStorage.getItem('user'));
   const [values, setValues] = React.useState({

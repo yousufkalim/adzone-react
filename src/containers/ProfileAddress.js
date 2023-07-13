@@ -1,11 +1,11 @@
 import React, { useState, useEffect } from 'react';
-import Navbar from '../components/Common/Navbars';
+import Navbar from '../components/CommonComponents/Navbars';
 import Addetails from '../components/AddDetails/add_Details_Data';
 import ColorLocation from '../assets/images/ColoredIconLocation.svg';
 import Location from '../assets/images/location.svg';
-import Footer from '../components/Common/Footer';
-import BasicModal from '../components/Common/Popup';
-import Profile_Slidebar from '../components/Common/Profile_Slide_Bar';
+import Footer from '../components/CommonComponents/Footer';
+import BasicModal from '../components/CommonComponents/Popup';
+import Profile_Slidebar from '../components/CommonComponents/Profile_Slide_Bar';
 import Api from '../api';
 import { toast } from 'react-toastify';
 

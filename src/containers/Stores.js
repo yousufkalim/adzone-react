@@ -1,8 +1,8 @@
 import React, { useEffect, useState } from 'react';
-import StoresPageHeader from '../components/Common/PageHeader';
-import Appbar from '../components/Common/Navbars';
-import Footer from '../components/Common/Footer';
-import AllStoreCarousel from '../components/Common/AllStoreCarousel';
+import StoresPageHeader from '../components/CommonComponents/PageHeader';
+import Appbar from '../components/CommonComponents/Navbars';
+import Footer from '../components/CommonComponents/Footer';
+import AllStoreCarousel from '../components/CommonComponents/AllStoreCarousel';
 import API from '../api';
 
 export default function Sales() {

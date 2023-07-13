@@ -1,6 +1,6 @@
 import React from 'react';
-import Footer from '../components/Common/Footer';
-import Appbar from '../components/Common/Navbars';
+import Footer from '../components/CommonComponents/Footer';
+import Appbar from '../components/CommonComponents/Navbars';
 import Profile_Notifications from '../components/Profile/Profile_Notifications';
 const ProfileNotifications = () => {
   return (

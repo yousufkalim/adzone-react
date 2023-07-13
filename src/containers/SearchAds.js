@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
-import Appbar from '../components/Common/Navbars';
+import Appbar from '../components/CommonComponents/Navbars';
 import SearchAdsHeader from '../components/Search/SearchAdsHeader';
-import Popular_Sales_Cards from '../components/Common/Popular_Sales/Popular_Sales_Cards';
+import Popular_Sales_Cards from '../components/CommonComponents/Popular_Sales/Popular_Sales_Cards';
 import API from '../api';
 import { useHistory } from 'react-router-dom';
 

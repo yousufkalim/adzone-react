@@ -1,7 +1,7 @@
 import React from "react";
-import Appbar from "../components/Common/Navbars";
+import Appbar from "../components/CommonComponents/Navbars";
 import Notifications from "../components/Notifications/Notifications";
-import Footer from "../components/Common/Footer";
+import Footer from "../components/CommonComponents/Footer";
 
 const Notification = () => {
   return (

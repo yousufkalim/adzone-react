@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
-import SalesPageHeader from '../components/Common/PageHeader';
-import Appbar from '../components/Common/Navbars';
-import Footer from '../components/Common/Footer';
+import SalesPageHeader from '../components/CommonComponents/PageHeader';
+import Appbar from '../components/CommonComponents/Navbars';
+import Footer from '../components/CommonComponents/Footer';
 import StoreDetailCarousel from '../components/StoreDetails/StoreDetailCarousel';
 import API from '../api';
 

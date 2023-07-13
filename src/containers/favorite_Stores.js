@@ -1,10 +1,10 @@
 // Init
 import React, { useEffect, useState } from 'react';
 // Importing Components
-import Appbar from '../components/Common/Navbars';
-import Footer from '../components/Common/Footer';
+import Appbar from '../components/CommonComponents/Navbars';
+import Footer from '../components/CommonComponents/Footer';
 import Favorite_Store_Header from '../components/favorite_Store/Favorite_Store_Header';
-import Popualar_Store_Cards from '../components/Common/Popular_Store/Popular_Store_Cards';
+import Popualar_Store_Cards from '../components/CommonComponents/Popular_Store/Popular_Store_Cards';
 import API from '../api';
 // Home Component
 function Favorite_Stores() {

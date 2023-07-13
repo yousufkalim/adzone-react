@@ -1,5 +1,5 @@
 import React from 'react';
-import PopularStoreCards from '../Common/Popular_Store/Popular_Store_Cards';
+import PopularStoreCards from '../CommonComponents/Popular_Store/Popular_Store_Cards';
 
 function PopularStore(props) {
   const user = JSON.parse(localStorage.getItem('user'));

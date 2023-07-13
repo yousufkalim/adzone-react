@@ -3,8 +3,8 @@ import LoactionSlider from '../components/AddDetails/LoactionSlider';
 import Perbar from '../components/AddDetails/Perbar';
 import TrendingUpToOff from '../components/AddDetails/TrendingUpToOff';
 
-import Appbar from '../components/Common/Navbars';
-import Footer from '../components/Common/Footer';
+import Appbar from '../components/CommonComponents/Navbars';
+import Footer from '../components/CommonComponents/Footer';
 import { useParams } from 'react-router-dom';
 import API from '../api';
 

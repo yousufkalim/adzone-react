@@ -1,7 +1,7 @@
 
 import React from 'react'
-import Footer from '../components/Common/Footer'
-import Appbar from "../components/Common/Navbars";
+import Footer from '../components/CommonComponents/Footer'
+import Appbar from "../components/CommonComponents/Navbars";
 import USerProfile from '../components/Profile/Profile';
 
 const Profile = () => {

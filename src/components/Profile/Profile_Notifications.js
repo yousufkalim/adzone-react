@@ -1,5 +1,5 @@
 import React from 'react';
-import Profile_Slidebar from '../Common/Profile_Slide_Bar';
+import Profile_Slidebar from '../CommonComponents/Profile_Slide_Bar';
 import Switch from './Switch';
 import API from '../../api';
 import { toast } from 'react-toastify';

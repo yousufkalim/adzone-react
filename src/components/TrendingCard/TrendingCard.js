@@ -5,8 +5,8 @@
 import React, { useEffect, useState } from 'react';
 
 // Importing Components
-import Appbar from '../Common/Navbars';
-import Footer from '..//Common/Footer';
+import Appbar from '../CommonComponents/Navbars';
+import Footer from '../CommonComponents/Footer';
 
 import trendingTag from '../../assets/Popular_Sales_Cards_Data/trendingTag.svg';
 import heartIcon from '../../assets/Popular_Sales_Cards_Data/Heart.svg';

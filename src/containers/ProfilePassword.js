@@ -1,7 +1,7 @@
 import React from 'react'
 import Profile_Password from '../components/Profile/Profile_Password'
-import Footer from '../components/Common/Footer'
-import Appbar from "../components/Common/Navbars";
+import Footer from '../components/CommonComponents/Footer'
+import Appbar from "../components/CommonComponents/Navbars";
 const ProfilePassword = () => {
     return (
         <div>

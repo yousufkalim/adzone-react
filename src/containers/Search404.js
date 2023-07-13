@@ -1,4 +1,4 @@
-import Navbar from '../components/Common/Navbars';
+import Navbar from '../components/CommonComponents/Navbars';
 import React from 'react';
 import cartoon from '../assets/images/404 Error.svg';
 

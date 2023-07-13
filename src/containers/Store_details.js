@@ -1,11 +1,11 @@
 import React, { useState, useEffect } from 'react';
-import Appbar from '../components/Common/Navbars';
-import Footer from '../components/Common/Footer';
+import Appbar from '../components/CommonComponents/Navbars';
+import Footer from '../components/CommonComponents/Footer';
 import StoreDetailHeader from '../components/StoreDetails/StoreDetailHeader';
 import StoreInformation from '../components/StoreDetails/StoreInformation';
 import Map from '../components/StoreDetails/GoogleMap';
 import { useParams } from 'react-router-dom';
-import PopularStoreCards from '../components/Common/Popular_Store/Popular_Store_Cards';
+import PopularStoreCards from '../components/CommonComponents/Popular_Store/Popular_Store_Cards';
 
 import API from '../api';
 

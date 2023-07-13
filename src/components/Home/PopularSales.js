@@ -1,5 +1,5 @@
 /* eslint-disable react/jsx-pascal-case */
-import Popualar_Sales_Cards from '../Common/Popular_Sales/Popular_Sales_Cards';
+import Popualar_Sales_Cards from '../CommonComponents/Popular_Sales/Popular_Sales_Cards';
 
 function PopularSales(props) {
   const user = JSON.parse(localStorage.getItem('user'));

@@ -1,10 +1,10 @@
 // Init
 import React, { useEffect, useState } from 'react';
 // Importing Components
-import Appbar from '../components/Common/Navbars';
-import Footer from '../components/Common/Footer';
+import Appbar from '../components/CommonComponents/Navbars';
+import Footer from '../components/CommonComponents/Footer';
 import Favorite_Sale_Header from '../components/favorite_Sale/Favorite_Sale_Header';
-import Popular_Sales_Cards from '../components/Common/Popular_Sales/Popular_Sales_Cards';
+import Popular_Sales_Cards from '../components/CommonComponents/Popular_Sales/Popular_Sales_Cards';
 import API from '../api';
 import { useHistory } from 'react-router-dom';
 

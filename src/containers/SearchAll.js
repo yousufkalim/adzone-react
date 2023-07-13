@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import Navbar from '../components/Common/Navbars';
+import Navbar from '../components/CommonComponents/Navbars';
 import Vector from '../assets/Vectorarrow.svg';
 import StoreDetailCarousel from '../components/StoreDetails/StoreDetailCarousel';
 import StoreSlider from '../components/AddDetails/RelatedStoreSlider';

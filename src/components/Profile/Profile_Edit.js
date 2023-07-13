@@ -5,7 +5,7 @@ import Button from '@mui/material/Button';
 import { ReactComponent as Facebook } from '../../assets/facebookIcon.svg';
 import { ReactComponent as GoogleIcon } from '../../assets/images/googleIcon.svg';
 import Edit from '../../assets/Edit.svg';
-import Profile_Slidebar from '../Common/Profile_Slide_Bar';
+import Profile_Slidebar from '../CommonComponents/Profile_Slide_Bar';
 const Profile_Edit = () => {
   return (
     <>

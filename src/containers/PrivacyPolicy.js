@@ -1,7 +1,7 @@
 import React from 'react';
-import SalesPageHeader from '../components/Common/PageHeader';
-import Appbar from '../components/Common/Navbars';
-import Footer from '../components/Common/Footer';
+import SalesPageHeader from '../components/CommonComponents/PageHeader';
+import Appbar from '../components/CommonComponents/Navbars';
+import Footer from '../components/CommonComponents/Footer';
 import TermsAndConditionsData from '../components/TermsAndConditions/TermsAndConditonsComponent';
 
 export default function TermsAndConditions() {

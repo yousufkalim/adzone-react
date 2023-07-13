@@ -12,7 +12,7 @@ import { toast } from 'react-toastify';
 import { useHistory } from 'react-router-dom';
 import { mediaUrl } from '../../config';
 
-import Profile_Slidebar from '../Common/Profile_Slide_Bar';
+import Profile_Slidebar from '../CommonComponents/Profile_Slide_Bar';
 const USerProfile = () => {
   const user = JSON.parse(localStorage.getItem('user'));
   const history = useHistory();
